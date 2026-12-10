@@ -8,128 +8,146 @@
     {
       "id": "japan",
       "name": "Japan",
-      "imageUrl": "",
       "meta": {
         "region": "East Asia",
         "population": "123M"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "italy",
       "name": "Italy",
+      "wiki": "Italy",
+      "imageFile": "Flag_of_Italy.svg",
       "imageUrl": "img/c/countries/italy.webp",
+      "imageCredit": "Unknown author / PD / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Flag_of_Italy.svg",
       "meta": {
         "region": "Southern Europe",
         "population": "59M"
-      },
-      "imageCredit": "Unknown author / PD / via Wikimedia Commons",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Flag_of_Italy.svg"
+      }
     },
     {
       "id": "new-zealand",
       "name": "New Zealand",
+      "wiki": "New Zealand",
+      "imageFile": "Flag_of_New_Zealand.svg",
       "imageUrl": "img/c/countries/new-zealand.webp",
+      "imageCredit": "Original: Albert Hastings Markham Vector: Zscout370, Hugh Jass, s. File history / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
       "meta": {
         "region": "Oceania",
         "population": "5.2M"
-      },
-      "imageCredit": "Original: Albert Hastings Markham Vector: Zscout370, Hugh Jass, s. File history / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+      }
     },
     {
       "id": "portugal",
       "name": "Portugal",
+      "wiki": "Portugal",
+      "imageFile": "Flag_of_Portugal_(official).svg",
       "imageUrl": "img/c/countries/portugal.webp",
+      "imageCredit": "Original: Columbano Bordalo Pinheiro Vector: Vítor Luís Rodrigues, António Martins-Tuválkin / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg",
       "meta": {
         "region": "Iberia",
         "population": "10.6M"
-      },
-      "imageCredit": "Original: Columbano Bordalo Pinheiro Vector: Vítor Luís Rodrigues, António Martins-Tuválkin / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg"
+      }
     },
     {
       "id": "norway",
       "name": "Norway",
+      "wiki": "Norway",
+      "imageFile": "Flag_of_Norway.svg",
       "imageUrl": "img/c/countries/norway.webp",
+      "imageCredit": "Original: Fredrik Meltzer Vector: Gutten på Hemsen / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg",
       "meta": {
         "region": "Scandinavia",
         "population": "5.5M"
-      },
-      "imageCredit": "Original: Fredrik Meltzer Vector: Gutten på Hemsen / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
+      }
     },
     {
       "id": "costa-rica",
       "name": "Costa Rica",
-      "imageUrl": "",
       "meta": {
         "region": "Central America",
         "population": "5.2M"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "iceland",
       "name": "Iceland",
+      "wiki": "Iceland",
+      "imageFile": "Flag_of_Iceland.svg",
       "imageUrl": "img/c/countries/iceland.webp",
+      "imageCredit": "Original: Matthías Þórðarson Vector: Árni Dagur and Magasjukur2 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg",
       "meta": {
         "region": "North Atlantic",
         "population": "0.4M"
-      },
-      "imageCredit": "Original: Matthías Þórðarson Vector: Árni Dagur and Magasjukur2 / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
+      }
     },
     {
       "id": "thailand",
       "name": "Thailand",
+      "wiki": "Thailand",
+      "imageFile": "Flag_of_Thailand.svg",
       "imageUrl": "img/c/countries/thailand.webp",
+      "imageCredit": "Zscout370 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg",
       "meta": {
         "region": "Southeast Asia",
         "population": "72M"
-      },
-      "imageCredit": "Zscout370 / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+      }
     },
     {
       "id": "switzerland",
       "name": "Switzerland",
+      "wiki": "Switzerland",
+      "imageFile": "Flag_of_Switzerland_(Pantone).svg",
       "imageUrl": "img/c/countries/switzerland.webp",
+      "imageCredit": "Unknown Vector graphics: Flag_of_Switzerland.svg: User:Marc Mongenet Credits: User:-xfi- User:Zscout370 derivative work: / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland_(Pantone).svg",
       "meta": {
         "region": "Central Europe",
         "population": "8.8M"
-      },
-      "imageCredit": "Unknown Vector graphics: Flag_of_Switzerland.svg: User:Marc Mongenet Credits: User:-xfi- User:Zscout370 derivative work: / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland_(Pantone).svg"
+      }
     },
     {
       "id": "morocco",
       "name": "Morocco",
+      "wiki": "Morocco",
+      "imageFile": "Flag_of_Morocco.svg",
       "imageUrl": "img/c/countries/morocco.webp",
+      "imageCredit": "Denelson83, Zscout370 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
       "meta": {
         "region": "North Africa",
         "population": "37M"
-      },
-      "imageCredit": "Denelson83, Zscout370 / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg"
+      }
     },
     {
       "id": "ireland",
       "name": "Ireland",
-      "imageUrl": "",
       "meta": {
         "region": "Western Europe",
         "population": "5.3M"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "peru",
       "name": "Peru",
+      "wiki": "Peru",
+      "imageFile": "Flag_of_Peru.svg",
       "imageUrl": "img/c/countries/peru.webp",
+      "imageCredit": "David Benbennick / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
       "meta": {
         "region": "South America",
         "population": "34M"
-      },
-      "imageCredit": "David Benbennick / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
+      }
     }
   ]
 }

@@ -8,110 +8,110 @@
     {
       "id": "1949-1953-new-york-yankees",
       "name": "1949-1953 New York Yankees",
-      "imageUrl": "",
       "meta": {
         "span": "1949-1953",
         "titles": "5 straight World Series"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1927-1932-new-york-yankees",
       "name": "1927-1932 New York Yankees",
-      "imageUrl": "",
       "meta": {
         "span": "1927-1932",
         "titles": "Murderers' Row"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1996-2000-new-york-yankees",
       "name": "1996-2000 New York Yankees",
-      "imageUrl": "",
       "meta": {
         "span": "1996-2000",
         "titles": "4 World Series"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1972-1974-oakland-athletics",
       "name": "1972-1974 Oakland Athletics",
-      "imageUrl": "",
       "meta": {
         "span": "1972-1974",
         "titles": "3 straight titles"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1975-1976-cincinnati-reds",
       "name": "1975-1976 Cincinnati Reds",
-      "imageUrl": "",
       "meta": {
         "span": "1975-1976",
         "titles": "Big Red Machine"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1955-1966-los-angeles-dodgers",
       "name": "1955-1966 Los Angeles Dodgers",
-      "imageUrl": "",
       "meta": {
         "span": "1955-1966",
         "titles": "4 World Series"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1910-1914-philadelphia-athletics",
       "name": "1910-1914 Philadelphia Athletics",
-      "imageUrl": "",
       "meta": {
         "span": "1910-1914",
         "titles": "3 World Series"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1990s-atlanta-braves",
       "name": "1990s Atlanta Braves",
-      "imageUrl": "",
       "meta": {
         "span": "1991-2005",
         "titles": "14 straight division titles"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2004-2018-boston-red-sox",
       "name": "2004-2018 Boston Red Sox",
-      "imageUrl": "",
       "meta": {
         "span": "2004-2018",
         "titles": "4 World Series"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2010-2014-san-francisco-giants",
       "name": "2010-2014 San Francisco Giants",
-      "imageUrl": "",
       "meta": {
         "span": "2010-2014",
         "titles": "3 World Series"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1906-1908-chicago-cubs",
       "name": "1906-1908 Chicago Cubs",
-      "imageUrl": "",
       "meta": {
         "span": "1906-1908",
         "titles": "116-win season"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2017-2022-houston-astros",
       "name": "2017-2022 Houston Astros",
-      "imageUrl": "",
       "meta": {
         "span": "2017-2022",
         "titles": "2 World Series"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

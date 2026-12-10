@@ -8,110 +8,110 @@
     {
       "id": "michael-scott",
       "name": "Michael Scott",
-      "imageUrl": "",
       "meta": {
         "show": "The Office",
         "actor": "Steve Carell"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "dwight-schrute",
       "name": "Dwight Schrute",
-      "imageUrl": "",
       "meta": {
         "show": "The Office",
         "actor": "Rainn Wilson"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "cosmo-kramer",
       "name": "Cosmo Kramer",
-      "imageUrl": "",
       "meta": {
         "show": "Seinfeld",
         "actor": "Michael Richards"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "george-costanza",
       "name": "George Costanza",
-      "imageUrl": "",
       "meta": {
         "show": "Seinfeld",
         "actor": "Jason Alexander"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "barney-stinson",
       "name": "Barney Stinson",
-      "imageUrl": "",
       "meta": {
         "show": "How I Met Your Mother",
         "actor": "Neil Patrick Harris"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "ron-swanson",
       "name": "Ron Swanson",
-      "imageUrl": "",
       "meta": {
         "show": "Parks and Recreation",
         "actor": "Nick Offerman"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "leslie-knope",
       "name": "Leslie Knope",
-      "imageUrl": "",
       "meta": {
         "show": "Parks and Recreation",
         "actor": "Amy Poehler"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "charlie-kelly",
       "name": "Charlie Kelly",
-      "imageUrl": "",
       "meta": {
         "show": "It's Always Sunny",
         "actor": "Charlie Day"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "phoebe-buffay",
       "name": "Phoebe Buffay",
-      "imageUrl": "",
       "meta": {
         "show": "Friends",
         "actor": "Lisa Kudrow"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "jack-donaghy",
       "name": "Jack Donaghy",
-      "imageUrl": "",
       "meta": {
         "show": "30 Rock",
         "actor": "Alec Baldwin"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "abed-nadir",
       "name": "Abed Nadir",
-      "imageUrl": "",
       "meta": {
         "show": "Community",
         "actor": "Danny Pudi"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "gob-bluth",
       "name": "Gob Bluth",
-      "imageUrl": "",
       "meta": {
         "show": "Arrested Development",
         "actor": "Will Arnett"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

@@ -8,134 +8,158 @@
     {
       "id": "levi-s",
       "name": "Levi's",
+      "wiki": "Levi Strauss & Co.",
+      "imageFile": "Levi's_logo.svg",
       "imageUrl": "img/c/clothing-brands/levi-s.webp",
+      "imageCredit": "Levi Strauss &amp; Co. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Levi%27s_logo.svg",
       "meta": {
         "founded": "1853",
         "country": "United States"
-      },
-      "imageCredit": "Levi Strauss &amp; Co. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Levi%27s_logo.svg"
+      }
     },
     {
       "id": "patagonia",
       "name": "Patagonia",
+      "wiki": "Patagonia, Inc.",
+      "imageFile": "Patagonia_(Unternehmen)_logo.svg",
       "imageUrl": "img/c/clothing-brands/patagonia.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Patagonia_(Unternehmen)_logo.svg",
       "meta": {
         "founded": "1973",
         "country": "United States"
-      },
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Patagonia_(Unternehmen)_logo.svg"
+      }
     },
     {
       "id": "nike",
       "name": "Nike",
+      "wiki": "Nike, Inc.",
+      "imageFile": "Logo_NIKE.svg",
       "imageUrl": "img/c/clothing-brands/nike.webp",
+      "imageCredit": "Carolyn Davidson, Nike / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
       "meta": {
         "founded": "1964",
         "country": "United States"
-      },
-      "imageCredit": "Carolyn Davidson, Nike / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg"
+      }
     },
     {
       "id": "ralph-lauren",
       "name": "Ralph Lauren",
+      "wiki": "Ralph Lauren Corporation",
+      "imageFile": "Gertrude_Rhinelander_Waldo_House_(51660337406).jpg",
       "imageUrl": "img/c/clothing-brands/ralph-lauren.webp",
+      "imageCredit": "ajay_suresh / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gertrude_Rhinelander_Waldo_House_(51660337406).jpg",
       "meta": {
         "founded": "1967",
         "country": "United States"
-      },
-      "imageCredit": "ajay_suresh / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Gertrude_Rhinelander_Waldo_House_(51660337406).jpg"
+      }
     },
     {
       "id": "carhartt",
       "name": "Carhartt",
+      "wiki": "Carhartt",
+      "imageFile": "Carhartt_logo.svg",
       "imageUrl": "img/c/clothing-brands/carhartt.webp",
+      "imageCredit": "Carhartt / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carhartt_logo.svg",
       "meta": {
         "founded": "1889",
         "country": "United States"
-      },
-      "imageCredit": "Carhartt / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Carhartt_logo.svg"
+      }
     },
     {
       "id": "uniqlo",
       "name": "Uniqlo",
+      "wiki": "Uniqlo",
+      "imageFile": "Uniqlo_logo_Japanese.svg",
       "imageUrl": "img/c/clothing-brands/uniqlo.webp",
+      "imageCredit": "Kashiwa Satō / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Uniqlo_logo_Japanese.svg",
       "meta": {
         "founded": "1984",
         "country": "Japan"
-      },
-      "imageCredit": "Kashiwa Satō / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Uniqlo_logo_Japanese.svg"
+      }
     },
     {
       "id": "the-north-face",
       "name": "The North Face",
+      "wiki": "The North Face",
+      "imageFile": "TheNorthFace_logo.svg",
       "imageUrl": "img/c/clothing-brands/the-north-face.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TheNorthFace_logo.svg",
       "meta": {
         "founded": "1966",
         "country": "United States"
-      },
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:TheNorthFace_logo.svg"
+      }
     },
     {
       "id": "l-l-bean",
       "name": "L.L. Bean",
+      "wiki": "L.L.Bean",
+      "imageFile": "L.L.Bean_wordmark.svg",
       "imageUrl": "img/c/clothing-brands/l-l-bean.webp",
+      "imageCredit": "L.L. Bean, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:L.L.Bean_wordmark.svg",
       "meta": {
         "founded": "1912",
         "country": "United States"
-      },
-      "imageCredit": "L.L. Bean, Inc. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:L.L.Bean_wordmark.svg"
+      }
     },
     {
       "id": "j-crew",
       "name": "J.Crew",
+      "wiki": "J.Crew",
+      "imageFile": "JCrewLogo.png",
       "imageUrl": "img/c/clothing-brands/j-crew.webp",
+      "imageCredit": "The original uploader was 718 Bot at English Wikipedia. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JCrewLogo.png",
       "meta": {
         "founded": "1983",
         "country": "United States"
-      },
-      "imageCredit": "The original uploader was 718 Bot at English Wikipedia. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:JCrewLogo.png"
+      }
     },
     {
       "id": "filson",
       "name": "Filson",
+      "wiki": "Filson (company)",
+      "imageFile": "フィルソンのタグ.jpg",
       "imageUrl": "img/c/clothing-brands/filson.webp",
+      "imageCredit": "Pikaichi35910 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BD%E3%83%B3%E3%81%AE%E3%82%BF%E3%82%B0.jpg",
       "meta": {
         "founded": "1897",
         "country": "United States"
-      },
-      "imageCredit": "Pikaichi35910 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BD%E3%83%B3%E3%81%AE%E3%82%BF%E3%82%B0.jpg"
+      }
     },
     {
       "id": "adidas",
       "name": "Adidas",
+      "wiki": "Adidas",
+      "imageFile": "Adidas_2022_logo.svg",
       "imageUrl": "img/c/clothing-brands/adidas.webp",
+      "imageCredit": "Adidas / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg",
       "meta": {
         "founded": "1949",
         "country": "Germany"
-      },
-      "imageCredit": "Adidas / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg"
+      }
     },
     {
       "id": "lululemon",
       "name": "Lululemon",
+      "wiki": "Lululemon",
+      "imageFile": "Lululemon_Athletica_logo.svg",
       "imageUrl": "img/c/clothing-brands/lululemon.webp",
+      "imageCredit": "Lululemon Athletica. The original uploader was Esrever at English Wikipedia.. Later version(s) were uploaded by KarimKou / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_logo.svg",
       "meta": {
         "founded": "1998",
         "country": "Canada"
-      },
-      "imageCredit": "Lululemon Athletica. The original uploader was Esrever at English Wikipedia.. Later version(s) were uploaded by KarimKou / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_logo.svg"
+      }
     }
   ]
 }

@@ -8,134 +8,158 @@
     {
       "id": "in-n-out-burger",
       "name": "In-N-Out Burger",
+      "wiki": "In-N-Out Burger",
+      "imageFile": "InNOut_2021_logo.svg",
       "imageUrl": "img/c/burger-chains/in-n-out-burger.webp",
+      "imageCredit": "The original uploader was Fryboy Editor at English Wikipedia. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg",
       "meta": {
         "founded": "1948",
         "home": "Baldwin Park, CA"
-      },
-      "imageCredit": "The original uploader was Fryboy Editor at English Wikipedia. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg"
+      }
     },
     {
       "id": "whataburger",
       "name": "Whataburger",
+      "wiki": "Whataburger",
+      "imageFile": "Whataburger_logo.svg",
       "imageUrl": "img/c/burger-chains/whataburger.webp",
+      "imageCredit": "Whataburger / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Whataburger_logo.svg",
       "meta": {
         "founded": "1950",
         "home": "Corpus Christi, TX"
-      },
-      "imageCredit": "Whataburger / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Whataburger_logo.svg"
+      }
     },
     {
       "id": "five-guys",
       "name": "Five Guys",
+      "wiki": "Five Guys",
+      "imageFile": "Five_Guys_logo.svg",
       "imageUrl": "img/c/burger-chains/five-guys.webp",
+      "imageCredit": "Five GuysSVG conversion by Jbarta / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Five_Guys_logo.svg",
       "meta": {
         "founded": "1986",
         "home": "Arlington, VA"
-      },
-      "imageCredit": "Five GuysSVG conversion by Jbarta / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Five_Guys_logo.svg"
+      }
     },
     {
       "id": "shake-shack",
       "name": "Shake Shack",
+      "wiki": "Shake Shack",
+      "imageFile": "Shake_Shack_logo.svg",
       "imageUrl": "img/c/burger-chains/shake-shack.webp",
+      "imageCredit": "Shake Shack / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shake_Shack_logo.svg",
       "meta": {
         "founded": "2004",
         "home": "New York, NY"
-      },
-      "imageCredit": "Shake Shack / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Shake_Shack_logo.svg"
+      }
     },
     {
       "id": "culver-s",
       "name": "Culver's",
+      "wiki": "Culver's",
+      "imageFile": "Culver's_logo.svg",
       "imageUrl": "img/c/burger-chains/culver-s.webp",
+      "imageCredit": "Culver's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Culver%27s_logo.svg",
       "meta": {
         "founded": "1984",
         "home": "Sauk City, WI"
-      },
-      "imageCredit": "Culver's / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Culver%27s_logo.svg"
+      }
     },
     {
       "id": "steak-n-shake",
       "name": "Steak 'n Shake",
+      "wiki": "Steak 'n Shake",
+      "imageFile": "2011-06-21_Raleigh_Steak-n-Shake_at_night.jpg",
       "imageUrl": "img/c/burger-chains/steak-n-shake.webp",
+      "imageCredit": "Ildar Sagdejev (Specious) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011-06-21_Raleigh_Steak-n-Shake_at_night.jpg",
       "meta": {
         "founded": "1934",
         "home": "Normal, IL"
-      },
-      "imageCredit": "Ildar Sagdejev (Specious) / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:2011-06-21_Raleigh_Steak-n-Shake_at_night.jpg"
+      }
     },
     {
       "id": "wendy-s",
       "name": "Wendy's",
+      "wiki": "Wendy's",
+      "imageFile": "Wendy's_logo_black.jpg",
       "imageUrl": "img/c/burger-chains/wendy-s.webp",
+      "imageCredit": "Wendy's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wendy%27s_logo_black.jpg",
       "meta": {
         "founded": "1969",
         "home": "Columbus, OH"
-      },
-      "imageCredit": "Wendy's / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Wendy%27s_logo_black.jpg"
+      }
     },
     {
       "id": "mcdonald-s",
       "name": "McDonald's",
+      "wiki": "McDonald's",
+      "imageFile": "McDonald's_with_slogan_2020.svg",
       "imageUrl": "img/c/burger-chains/mcdonald-s.webp",
+      "imageCredit": "ProTheGoodGuy / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:McDonald%27s_with_slogan_2020.svg",
       "meta": {
         "founded": "1940",
         "home": "San Bernardino, CA"
-      },
-      "imageCredit": "ProTheGoodGuy / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:McDonald%27s_with_slogan_2020.svg"
+      }
     },
     {
       "id": "burger-king",
       "name": "Burger King",
+      "wiki": "Burger King",
+      "imageFile": "Burger_King_1969_logo.svg",
       "imageUrl": "img/c/burger-chains/burger-king.webp",
+      "imageCredit": "Burger King Corporation / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Burger_King_1969_logo.svg",
       "meta": {
         "founded": "1953",
         "home": "Miami, FL"
-      },
-      "imageCredit": "Burger King Corporation / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Burger_King_1969_logo.svg"
+      }
     },
     {
       "id": "smashburger",
       "name": "Smashburger",
+      "wiki": "Smashburger (restaurant chain)",
+      "imageFile": "Smashburgerlogo.jpg",
       "imageUrl": "img/c/burger-chains/smashburger.webp",
+      "imageCredit": "JoshKern / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Smashburgerlogo.jpg",
       "meta": {
         "founded": "2007",
         "home": "Denver, CO"
-      },
-      "imageCredit": "JoshKern / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Smashburgerlogo.jpg"
+      }
     },
     {
       "id": "freddy-s",
       "name": "Freddy's",
+      "wiki": "Freddy's Frozen Custard & Steakburgers",
+      "imageFile": "Freddy's_Frozen_Custard_&_Steakburgers_logo.svg",
       "imageUrl": "img/c/burger-chains/freddy-s.webp",
+      "imageCredit": "Freddy's Frozen Custard &amp; Steakburgers / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Freddy%27s_Frozen_Custard_%26_Steakburgers_logo.svg",
       "meta": {
         "founded": "2002",
         "home": "Wichita, KS"
-      },
-      "imageCredit": "Freddy's Frozen Custard &amp; Steakburgers / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Freddy%27s_Frozen_Custard_%26_Steakburgers_logo.svg"
+      }
     },
     {
       "id": "krystal",
       "name": "Krystal",
+      "wiki": "Krystal (restaurant)",
+      "imageFile": "Krystal_logo.svg",
       "imageUrl": "img/c/burger-chains/krystal.webp",
+      "imageCredit": "Krystal / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Krystal_logo.svg",
       "meta": {
         "founded": "1932",
         "home": "Chattanooga, TN"
-      },
-      "imageCredit": "Krystal / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Krystal_logo.svg"
+      }
     }
   ]
 }

@@ -8,134 +8,158 @@
     {
       "id": "domino-s",
       "name": "Domino's",
+      "wiki": "Domino's",
+      "imageFile": "Domino's_2025.svg",
       "imageUrl": "img/c/pizza-chains/domino-s.webp",
+      "imageCredit": "Domino's Pizza Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Domino%27s_2025.svg",
       "meta": {
         "founded": "1960",
         "home": "Ypsilanti, MI"
-      },
-      "imageCredit": "Domino's Pizza Inc. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Domino%27s_2025.svg"
+      }
     },
     {
       "id": "papa-john-s",
       "name": "Papa John's",
+      "wiki": "Papa John's",
+      "imageFile": "Papa_Johns_logo.svg",
       "imageUrl": "img/c/pizza-chains/papa-john-s.webp",
+      "imageCredit": "Papa Johns / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Papa_Johns_logo.svg",
       "meta": {
         "founded": "1984",
         "home": "Jeffersonville, IN"
-      },
-      "imageCredit": "Papa Johns / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Papa_Johns_logo.svg"
+      }
     },
     {
       "id": "pizza-hut",
       "name": "Pizza Hut",
+      "wiki": "Pizza Hut",
+      "imageFile": "Pizza_Hut_(2019).svg",
       "imageUrl": "img/c/pizza-chains/pizza-hut.webp",
+      "imageCredit": "This logo was devised when the chain was still functioning independently, and then carried over into its subsequent acqu / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_(2019).svg",
       "meta": {
         "founded": "1958",
         "home": "Wichita, KS"
-      },
-      "imageCredit": "This logo was devised when the chain was still functioning independently, and then carried over into its subsequent acqu / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_(2019).svg"
+      }
     },
     {
       "id": "little-caesars",
       "name": "Little Caesars",
+      "wiki": "Little Caesars",
+      "imageFile": "Little_Caesars_wordmark.svg",
       "imageUrl": "img/c/pizza-chains/little-caesars.webp",
+      "imageCredit": "Little Caesar Enterprises Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Little_Caesars_wordmark.svg",
       "meta": {
         "founded": "1959",
         "home": "Garden City, MI"
-      },
-      "imageCredit": "Little Caesar Enterprises Inc. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Little_Caesars_wordmark.svg"
+      }
     },
     {
       "id": "marco-s-pizza",
       "name": "Marco's Pizza",
+      "wiki": "Marco's Pizza",
+      "imageFile": "Marco's_Pizza_Van_Buren_Township_Michigan.JPG",
       "imageUrl": "img/c/pizza-chains/marco-s-pizza.webp",
+      "imageCredit": "Dwight Burdette / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marco%27s_Pizza_Van_Buren_Township_Michigan.JPG",
       "meta": {
         "founded": "1978",
         "home": "Toledo, OH"
-      },
-      "imageCredit": "Dwight Burdette / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Marco%27s_Pizza_Van_Buren_Township_Michigan.JPG"
+      }
     },
     {
       "id": "blaze-pizza",
       "name": "Blaze Pizza",
+      "wiki": "Blaze Pizza",
+      "imageFile": "Blaze_Pizza,_Tallahassee.jpg",
       "imageUrl": "img/c/pizza-chains/blaze-pizza.webp",
+      "imageCredit": "Michael Rivera / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Blaze_Pizza,_Tallahassee.jpg",
       "meta": {
         "founded": "2011",
         "home": "Pasadena, CA"
-      },
-      "imageCredit": "Michael Rivera / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Blaze_Pizza,_Tallahassee.jpg"
+      }
     },
     {
       "id": "mod-pizza",
       "name": "MOD Pizza",
+      "wiki": "MOD Pizza",
+      "imageFile": "MOD_Pizza_logo.svg",
       "imageUrl": "img/c/pizza-chains/mod-pizza.webp",
+      "imageCredit": "MOD Pizza / PD / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:MOD_Pizza_logo.svg",
       "meta": {
         "founded": "2008",
         "home": "Seattle, WA"
-      },
-      "imageCredit": "MOD Pizza / PD / via Wikimedia Commons",
-      "imageSource": "https://en.wikipedia.org/wiki/File:MOD_Pizza_logo.svg"
+      }
     },
     {
       "id": "jet-s-pizza",
       "name": "Jet's Pizza",
+      "wiki": "Jet's Pizza",
+      "imageFile": "Jet's_Pizza_Store,_Ypsilanti_Township,_Michigan.JPG",
       "imageUrl": "img/c/pizza-chains/jet-s-pizza.webp",
+      "imageCredit": "Dwight Burdette / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jet%27s_Pizza_Store,_Ypsilanti_Township,_Michigan.JPG",
       "meta": {
         "founded": "1978",
         "home": "Sterling Heights, MI"
-      },
-      "imageCredit": "Dwight Burdette / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Jet%27s_Pizza_Store,_Ypsilanti_Township,_Michigan.JPG"
+      }
     },
     {
       "id": "casey-s",
       "name": "Casey's",
+      "wiki": "Casey's",
+      "imageFile": "Casey's_logo.svg",
       "imageUrl": "img/c/pizza-chains/casey-s.webp",
+      "imageCredit": "Casey's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Casey%27s_logo.svg",
       "meta": {
         "founded": "1968",
         "home": "Ankeny, IA"
-      },
-      "imageCredit": "Casey's / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Casey%27s_logo.svg"
+      }
     },
     {
       "id": "mellow-mushroom",
       "name": "Mellow Mushroom",
+      "wiki": "Mellow Mushroom",
+      "imageFile": "Mellow_Mushroom_in_Hiram,_Georgia,_September_2016.jpg",
       "imageUrl": "img/c/pizza-chains/mellow-mushroom.webp",
+      "imageCredit": "Thomson200 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mellow_Mushroom_in_Hiram,_Georgia,_September_2016.jpg",
       "meta": {
         "founded": "1974",
         "home": "Atlanta, GA"
-      },
-      "imageCredit": "Thomson200 / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Mellow_Mushroom_in_Hiram,_Georgia,_September_2016.jpg"
+      }
     },
     {
       "id": "round-table-pizza",
       "name": "Round Table Pizza",
+      "wiki": "Round Table Pizza",
+      "imageFile": "MenloParkRoundTable.jpg",
       "imageUrl": "img/c/pizza-chains/round-table-pizza.webp",
+      "imageCredit": "Jesus Monroy / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MenloParkRoundTable.jpg",
       "meta": {
         "founded": "1959",
         "home": "Menlo Park, CA"
-      },
-      "imageCredit": "Jesus Monroy / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:MenloParkRoundTable.jpg"
+      }
     },
     {
       "id": "cicis",
       "name": "Cicis",
+      "wiki": "Cicis Pizza",
+      "imageFile": "Logo_of_CiCis_Pizza.svg",
       "imageUrl": "img/c/pizza-chains/cicis.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_of_CiCis_Pizza.svg",
       "meta": {
         "founded": "1985",
         "home": "Plano, TX"
-      },
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_of_CiCis_Pizza.svg"
+      }
     }
   ]
 }

@@ -8,130 +8,150 @@
     {
       "id": "fall-creek-falls",
       "name": "Fall Creek Falls",
+      "wiki": "Fall Creek Falls State Park",
+      "imageFile": "Fall_creek_falls_2003.jpg",
       "imageUrl": "img/c/tennessee-state-parks/fall-creek-falls.webp",
+      "imageCredit": "Ichabod / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fall_creek_falls_2003.jpg",
       "meta": {
         "region": "Cumberland Plateau",
         "known for": "256-foot waterfall"
-      },
-      "imageCredit": "Ichabod / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Fall_creek_falls_2003.jpg"
+      }
     },
     {
       "id": "radnor-lake",
       "name": "Radnor Lake",
-      "imageUrl": "",
       "meta": {
         "region": "Middle TN",
         "known for": "Wildlife, no-wake lake"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "cummins-falls",
       "name": "Cummins Falls",
+      "wiki": "Cummins Falls State Park",
+      "imageFile": "Cummins_Falls_by_Brenton_Rogers_04.jpg",
       "imageUrl": "img/c/tennessee-state-parks/cummins-falls.webp",
+      "imageCredit": "Brenton Rogers from Cumberland Gap, TN / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cummins_Falls_by_Brenton_Rogers_04.jpg",
       "meta": {
         "region": "Middle TN",
         "known for": "Gorge swimming hole"
-      },
-      "imageCredit": "Brenton Rogers from Cumberland Gap, TN / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cummins_Falls_by_Brenton_Rogers_04.jpg"
+      }
     },
     {
       "id": "rock-island",
       "name": "Rock Island",
-      "imageUrl": "",
       "meta": {
         "region": "Middle TN",
         "known for": "Twin Falls, kayaking"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "burgess-falls",
       "name": "Burgess Falls",
+      "wiki": "Burgess Falls",
+      "imageFile": "Burgess-falls-big-falls-tn2.jpg",
       "imageUrl": "img/c/tennessee-state-parks/burgess-falls.webp",
+      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Burgess-falls-big-falls-tn2.jpg",
       "meta": {
         "region": "Middle TN",
         "known for": "Four-waterfall trail"
-      },
-      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Burgess-falls-big-falls-tn2.jpg"
+      }
     },
     {
       "id": "roan-mountain",
       "name": "Roan Mountain",
+      "wiki": "Roan Mountain (Roan Highlands)",
+      "imageFile": "Grassy-bald-roan-mountain.jpg",
       "imageUrl": "img/c/tennessee-state-parks/roan-mountain.webp",
+      "imageCredit": "Brian Stansberry / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grassy-bald-roan-mountain.jpg",
       "meta": {
         "region": "East TN",
         "known for": "Rhododendron balds"
-      },
-      "imageCredit": "Brian Stansberry / CC BY 2.5 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Grassy-bald-roan-mountain.jpg"
+      }
     },
     {
       "id": "cedars-of-lebanon",
       "name": "Cedars of Lebanon",
+      "wiki": "Cedars of Lebanon State Park",
+      "imageFile": "Cedar-glade-col-tn1.jpg",
       "imageUrl": "img/c/tennessee-state-parks/cedars-of-lebanon.webp",
+      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cedar-glade-col-tn1.jpg",
       "meta": {
         "region": "Middle TN",
         "known for": "Cedar glades"
-      },
-      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cedar-glade-col-tn1.jpg"
+      }
     },
     {
       "id": "reelfoot-lake",
       "name": "Reelfoot Lake",
+      "wiki": "Reelfoot Lake",
+      "imageFile": "Reelfoot_Lake.jpg",
       "imageUrl": "img/c/tennessee-state-parks/reelfoot-lake.webp",
+      "imageCredit": "User:JeremyA / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reelfoot_Lake.jpg",
       "meta": {
         "region": "West TN",
         "known for": "Earthquake lake, eagles"
-      },
-      "imageCredit": "User:JeremyA / CC BY-SA 2.5 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Reelfoot_Lake.jpg"
+      }
     },
     {
       "id": "pickwick-landing",
       "name": "Pickwick Landing",
+      "wiki": "Pickwick Landing State Park",
+      "imageFile": "Pickwick_Landing_Dam_from_Pickwick_Inn_096.jpg",
       "imageUrl": "img/c/tennessee-state-parks/pickwick-landing.webp",
+      "imageCredit": "Kbh3rd / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pickwick_Landing_Dam_from_Pickwick_Inn_096.jpg",
       "meta": {
         "region": "West TN",
         "known for": "Tennessee River"
-      },
-      "imageCredit": "Kbh3rd / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Pickwick_Landing_Dam_from_Pickwick_Inn_096.jpg"
+      }
     },
     {
       "id": "meeman-shelby-forest",
       "name": "Meeman-Shelby Forest",
+      "wiki": "Meeman-Shelby Forest State Park",
+      "imageFile": "Meeman_shelby_park_scenic.jpg",
       "imageUrl": "img/c/tennessee-state-parks/meeman-shelby-forest.webp",
+      "imageCredit": "Thomas R Machnitzki - DoxTxob at English Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Meeman_shelby_park_scenic.jpg",
       "meta": {
         "region": "West TN",
         "known for": "Bottomland near Memphis"
-      },
-      "imageCredit": "Thomas R Machnitzki - DoxTxob at English Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Meeman_shelby_park_scenic.jpg"
+      }
     },
     {
       "id": "savage-gulf",
       "name": "Savage Gulf",
+      "wiki": "Savage Gulf State Park",
+      "imageFile": "Savage_Gulf_State_Natural_Area_(13280673355).jpg",
       "imageUrl": "img/c/tennessee-state-parks/savage-gulf.webp",
+      "imageCredit": "Mark Spangler / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Savage_Gulf_State_Natural_Area_(13280673355).jpg",
       "meta": {
         "region": "Cumberland Plateau",
         "known for": "Backcountry gorges"
-      },
-      "imageCredit": "Mark Spangler / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Savage_Gulf_State_Natural_Area_(13280673355).jpg"
+      }
     },
     {
       "id": "big-ridge",
       "name": "Big Ridge",
+      "wiki": "Big Ridge State Park",
+      "imageFile": "Big-ridge-lake-tn1.jpg",
       "imageUrl": "img/c/tennessee-state-parks/big-ridge.webp",
+      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Big-ridge-lake-tn1.jpg",
       "meta": {
         "region": "East TN",
         "known for": "Norris Lake, cabins"
-      },
-      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Big-ridge-lake-tn1.jpg"
+      }
     }
   ]
 }

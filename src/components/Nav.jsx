@@ -1,7 +1,7 @@
 // Nav per design spec section 7: fixed, z-50, h-16, bg-background/90 with
-// backdrop-blur-md, 1px outline-variant bottom border. Links are label-mono
-// uppercase tracking-widest in on-surface-variant, hover cyan; the active
-// link is cyan with a 2px cyan bottom border.
+// backdrop-blur-md, 1px outline-variant bottom border. The four domains are
+// icons in their accent color (dimmed until hovered); the active one gets a
+// 2px accent bottom border. Other links are label-mono uppercase.
 //
 // PHASE 9 BUG FIX, and the cause is not obvious. PasswordGate used to render
 // INSIDE this header. The header carries backdrop-blur-md, and a backdrop-filter
@@ -17,17 +17,7 @@ import { useState } from 'react'
 import { DOMAINS } from '../lib/taxonomy'
 import { useEditMode } from '../lib/EditMode'
 import PasswordGate from './PasswordGate'
-
-const linkBase =
-  'focus-ring flex h-16 items-center border-b-2 font-mono text-label-mono uppercase tracking-widest transition-colors'
-
-function navClass({ isActive }) {
-  return `${linkBase} ${
-    isActive
-      ? 'border-secondary-container text-secondary-container'
-      : 'border-transparent text-on-surface-variant hover:text-secondary-container'
-  }`
-}
+import DomainIcon from './DomainIcon'
 
 export default function Nav() {
   const { canEdit, lock } = useEditMode()
@@ -40,10 +30,28 @@ export default function Nav() {
         <Link to="/" className="focus-ring font-ui text-xl font-bold tracking-tight">
           R8<span className="text-on-surface-variant">ted</span>
         </Link>
-        <nav className="hidden items-center gap-6 md:flex">
+        {/* Domains are icons only; the name shows on hover or keyboard focus
+            and is always the link's accessible name. */}
+        <nav className="hidden items-center gap-2 md:flex">
           {DOMAINS.map((d) => (
-            <NavLink key={d.id} to={`/domain/${d.id}`} className={navClass}>
-              {d.name}
+            <NavLink
+              key={d.id}
+              to={`/domain/${d.id}`}
+              aria-label={d.name}
+              className={({ isActive }) =>
+                `group focus-ring relative flex h-16 w-20 items-center justify-center border-b-2 transition-opacity ${
+                  isActive ? '' : 'border-transparent opacity-70 hover:opacity-100 focus-visible:opacity-100'
+                }`
+              }
+              style={({ isActive }) => ({ color: d.accent, ...(isActive ? { borderColor: d.accent } : {}) })}
+            >
+              <DomainIcon domainId={d.id} size={36} strokeWidth={2.2} />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute top-full mt-1 whitespace-nowrap rounded-sm bg-on-surface px-2 py-1 font-mono text-[11px] uppercase tracking-widest text-background opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+              >
+                {d.name}
+              </span>
             </NavLink>
           ))}
         </nav>

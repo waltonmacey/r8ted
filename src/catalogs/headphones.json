@@ -8,114 +8,119 @@
     {
       "id": "sony-wh-1000xm5",
       "name": "Sony WH-1000XM5",
-      "imageUrl": "",
       "meta": {
         "type": "Over-ear ANC",
         "maker": "Sony"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "apple-airpods-pro",
       "name": "Apple AirPods Pro",
-      "imageUrl": "",
       "meta": {
         "type": "In-ear ANC",
         "maker": "Apple"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "bose-quietcomfort",
       "name": "Bose QuietComfort",
-      "imageUrl": "",
       "meta": {
         "type": "Over-ear ANC",
         "maker": "Bose"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "sennheiser-hd-600",
       "name": "Sennheiser HD 600",
-      "imageUrl": "",
       "meta": {
         "type": "Open-back wired",
         "maker": "Sennheiser"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "audio-technica-ath-m50x",
       "name": "Audio-Technica ATH-M50x",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "type": "Closed-back wired",
         "maker": "Audio-Technica"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "beats-studio-pro",
       "name": "Beats Studio Pro",
-      "imageUrl": "",
       "meta": {
         "type": "Over-ear ANC",
         "maker": "Beats"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "airpods-max",
       "name": "AirPods Max",
+      "wiki": "AirPods Max",
+      "imageFile": "Apple_airpods_max_1.jpg",
       "imageUrl": "img/c/headphones/airpods-max.webp",
+      "imageCredit": "Arne Müseler / CC BY-SA 3.0 de / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Apple_airpods_max_1.jpg",
       "meta": {
         "type": "Over-ear ANC",
         "maker": "Apple"
-      },
-      "imageCredit": "Arne Müseler / CC BY-SA 3.0 de / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Apple_airpods_max_1.jpg"
+      }
     },
     {
       "id": "sennheiser-hd-800s",
       "name": "Sennheiser HD 800S",
-      "imageUrl": "",
       "meta": {
         "type": "Open-back wired",
         "maker": "Sennheiser"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "shure-se535",
       "name": "Shure SE535",
-      "imageUrl": "",
       "meta": {
         "type": "In-ear monitor",
         "maker": "Shure"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "beyerdynamic-dt-770",
       "name": "Beyerdynamic DT 770",
+      "wiki": "Beyerdynamic",
+      "imageFile": "Beyerdynamic_headphones_IBC_2008.jpg",
       "imageUrl": "img/c/headphones/beyerdynamic-dt-770.webp",
+      "imageCredit": "CLI / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beyerdynamic_headphones_IBC_2008.jpg",
       "meta": {
         "type": "Closed-back wired",
         "maker": "Beyerdynamic"
-      },
-      "imageCredit": "CLI / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Beyerdynamic_headphones_IBC_2008.jpg"
+      }
     },
     {
       "id": "jabra-elite-85t",
       "name": "Jabra Elite 85t",
-      "imageUrl": "",
       "meta": {
         "type": "In-ear ANC",
         "maker": "Jabra"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "koss-porta-pro",
       "name": "Koss Porta Pro",
-      "imageUrl": "",
       "meta": {
         "type": "On-ear wired",
         "maker": "Koss"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

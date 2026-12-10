@@ -8,116 +8,123 @@
     {
       "id": "mario",
       "name": "Mario",
+      "wiki": "Mario (franchise)",
+      "imageFile": "Mario_emblem.svg",
       "imageUrl": "img/c/video-game-characters/mario.webp",
+      "imageCredit": "Original: Nintendo Vector: Hayden Schiff / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mario_emblem.svg",
       "meta": {
         "franchise": "Super Mario",
         "debut": "1981"
-      },
-      "imageCredit": "Original: Nintendo Vector: Hayden Schiff / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Mario_emblem.svg"
+      }
     },
     {
       "id": "link",
       "name": "Link",
-      "imageUrl": "",
       "meta": {
         "franchise": "The Legend of Zelda",
         "debut": "1986"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "master-chief",
       "name": "Master Chief",
-      "imageUrl": "",
       "meta": {
         "franchise": "Halo",
         "debut": "2001"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "kratos",
       "name": "Kratos",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "franchise": "God of War",
         "debut": "2005"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "sonic-the-hedgehog",
       "name": "Sonic the Hedgehog",
+      "wiki": "Sonic the Hedgehog",
+      "imageFile": "Sonic_The_Hedgehog.svg",
       "imageUrl": "img/c/video-game-characters/sonic-the-hedgehog.webp",
+      "imageCredit": "Sega / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sonic_The_Hedgehog.svg",
       "meta": {
         "franchise": "Sonic",
         "debut": "1991"
-      },
-      "imageCredit": "Sega / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Sonic_The_Hedgehog.svg"
+      }
     },
     {
       "id": "lara-croft",
       "name": "Lara Croft",
-      "imageUrl": "",
       "meta": {
         "franchise": "Tomb Raider",
         "debut": "1996"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "solid-snake",
       "name": "Solid Snake",
-      "imageUrl": "",
       "meta": {
         "franchise": "Metal Gear",
         "debut": "1987"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "samus-aran",
       "name": "Samus Aran",
-      "imageUrl": "",
       "meta": {
         "franchise": "Metroid",
         "debut": "1986"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "pikachu",
       "name": "Pikachu",
-      "imageUrl": "",
       "meta": {
         "franchise": "Pokemon",
         "debut": "1996"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "geralt-of-rivia",
       "name": "Geralt of Rivia",
+      "wiki": "Geralt of Rivia",
+      "imageFile": "The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg",
       "imageUrl": "img/c/video-game-characters/geralt-of-rivia.webp",
+      "imageCredit": "BANDAI NAMCO Entertainment Europe / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg",
       "meta": {
         "franchise": "The Witcher",
         "debut": "2007"
-      },
-      "imageCredit": "BANDAI NAMCO Entertainment Europe / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg"
+      }
     },
     {
       "id": "arthur-morgan",
       "name": "Arthur Morgan",
-      "imageUrl": "",
       "meta": {
         "franchise": "Red Dead Redemption 2",
         "debut": "2018"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "donkey-kong",
       "name": "Donkey Kong",
-      "imageUrl": "",
       "meta": {
         "franchise": "Donkey Kong",
         "debut": "1981"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

@@ -41,5 +41,25 @@ touching live data:
 
 If the repo name is not `r8ted`, update `base` in vite.config.js to match.
 
+## Curating catalogs and images
+Run `npm run dev`, unlock edit mode, then open **Images** in the nav and a
+catalog's **Curate** link (or go to `#/admin/curate`). The studio saves straight
+into `src/catalogs/*.json` and `public/img/c/`, so commit and `npm run ship` to
+publish. It only works under `npm run dev`.
+
+Per item you can rename it, edit its details, pin a Wikipedia article, set a
+search phrase, pick the primary image from that article's free images or from a
+Wikipedia / Wikimedia Commons search, mark it as having no image, reorder,
+delete, and add new items. Item ids never change, so existing lists keep working.
+
+Each catalog item can carry `wiki` (pinned article), `search` (custom phrase),
+`imageFile` (chosen Commons file) and `noImage`, plus the derived `imageUrl`,
+`imageCredit` and `imageSource`. To fill a new catalog in bulk:
+
+    node scripts/enrich-images.mjs <catalogId>     # or --all
+
+Confident matches are applied and pinned; the rest are listed in
+`scripts/.image-cache/image-report.md` for the studio.
+
 ## Add a catalog
 Drop a JSON file in `src/catalogs/`. Format is documented at the top of `src/lib/catalogLoader.js`. It appears in the New list flow automatically at next build.

@@ -8,122 +8,134 @@
     {
       "id": "new-york-slice",
       "name": "New York Slice",
-      "imageUrl": "",
       "meta": {
         "origin": "New York City",
         "signature": "Foldable, wide"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "chicago-deep-dish",
       "name": "Chicago Deep Dish",
-      "imageUrl": "",
       "meta": {
         "origin": "Chicago",
         "signature": "Sauce on top"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "detroit-style",
       "name": "Detroit Style",
+      "wiki": "Detroit-style pizza",
+      "imageFile": "Detroit_Style_Pizza_in_Lloyds_Detroit_Style_Pan.png",
       "imageUrl": "img/c/pizza-styles/detroit-style.webp",
+      "imageCredit": "CarbertWiki / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Detroit_Style_Pizza_in_Lloyds_Detroit_Style_Pan.png",
       "meta": {
         "origin": "Detroit",
         "signature": "Crispy cheese edge"
-      },
-      "imageCredit": "CarbertWiki / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Detroit_Style_Pizza_in_Lloyds_Detroit_Style_Pan.png"
+      }
     },
     {
       "id": "neapolitan",
       "name": "Neapolitan",
+      "wiki": "Neapolitan cuisine",
+      "imageFile": "Neapolitan_pizza_at_Trappica_(48701940197).jpg",
       "imageUrl": "img/c/pizza-styles/neapolitan.webp",
+      "imageCredit": "Bex Walton from London, England / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
       "meta": {
         "origin": "Naples, Italy",
         "signature": "Charred, soft center"
-      },
-      "imageCredit": "Bex Walton from London, England / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg"
+      }
     },
     {
       "id": "sicilian",
       "name": "Sicilian",
+      "wiki": "Sicilian pizza",
+      "imageFile": "Sfincione_palermitano.jpg",
       "imageUrl": "img/c/pizza-styles/sicilian.webp",
+      "imageCredit": "Rino Porrovecchio / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano.jpg",
       "meta": {
         "origin": "Sicily / NYC",
         "signature": "Thick square"
-      },
-      "imageCredit": "Rino Porrovecchio / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano.jpg"
+      }
     },
     {
       "id": "st-louis-style",
       "name": "St. Louis Style",
+      "wiki": "St. Louis–style pizza",
+      "imageFile": "St_Louis_Missouri_pizza_in_cardboard_box.jpg",
       "imageUrl": "img/c/pizza-styles/st-louis-style.webp",
+      "imageCredit": "Dale Cruse from San Francisco, CA, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:St_Louis_Missouri_pizza_in_cardboard_box.jpg",
       "meta": {
         "origin": "St. Louis",
         "signature": "Provel, cracker crust"
-      },
-      "imageCredit": "Dale Cruse from San Francisco, CA, USA / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:St_Louis_Missouri_pizza_in_cardboard_box.jpg"
+      }
     },
     {
       "id": "new-haven-apizza",
       "name": "New Haven Apizza",
-      "imageUrl": "",
       "meta": {
         "origin": "New Haven, CT",
         "signature": "Coal-fired, charred"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "california-style",
       "name": "California Style",
+      "wiki": "California-style pizza",
+      "imageFile": "Chez_Panisse_pizza.jpg",
       "imageUrl": "img/c/pizza-styles/california-style.webp",
+      "imageCredit": "stu_spivack / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chez_Panisse_pizza.jpg",
       "meta": {
         "origin": "Berkeley, CA",
         "signature": "Nontraditional toppings"
-      },
-      "imageCredit": "stu_spivack / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Chez_Panisse_pizza.jpg"
+      }
     },
     {
       "id": "grandma-pie",
       "name": "Grandma Pie",
-      "imageUrl": "",
       "meta": {
         "origin": "Long Island, NY",
         "signature": "Thin square, pan"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "tavern-style",
       "name": "Tavern Style",
-      "imageUrl": "",
       "meta": {
         "origin": "Chicago",
         "signature": "Cracker thin, party cut"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "roman-al-taglio",
       "name": "Roman Al Taglio",
-      "imageUrl": "",
       "meta": {
         "origin": "Rome",
         "signature": "Rectangular, by weight"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "greek-style",
       "name": "Greek Style",
+      "wiki": "Greek-style fish",
+      "imageFile": "Ryba_po_grecku.jpg",
       "imageUrl": "img/c/pizza-styles/greek-style.webp",
+      "imageCredit": "Steifer z Szadółek / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ryba_po_grecku.jpg",
       "meta": {
         "origin": "New England",
         "signature": "Oiled pan, chewy"
-      },
-      "imageCredit": "Steifer z Szadółek / CC BY 2.5 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Ryba_po_grecku.jpg"
+      }
     }
   ]
 }

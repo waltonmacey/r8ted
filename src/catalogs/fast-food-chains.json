@@ -8,134 +8,158 @@
     {
       "id": "chick-fil-a",
       "name": "Chick-fil-A",
+      "wiki": "Chick-fil-A",
+      "imageFile": "Chick-fil-A_Logo.svg",
       "imageUrl": "img/c/fast-food-chains/chick-fil-a.webp",
+      "imageCredit": "Chick-fil-A / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chick-fil-A_Logo.svg",
       "meta": {
         "founded": "1946",
         "home": "Atlanta, GA"
-      },
-      "imageCredit": "Chick-fil-A / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Chick-fil-A_Logo.svg"
+      }
     },
     {
       "id": "mcdonald-s",
       "name": "McDonald's",
+      "wiki": "McDonald's",
+      "imageFile": "McDonald's_with_slogan_2020.svg",
       "imageUrl": "img/c/fast-food-chains/mcdonald-s.webp",
+      "imageCredit": "ProTheGoodGuy / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:McDonald%27s_with_slogan_2020.svg",
       "meta": {
         "founded": "1940",
         "home": "San Bernardino, CA"
-      },
-      "imageCredit": "ProTheGoodGuy / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:McDonald%27s_with_slogan_2020.svg"
+      }
     },
     {
       "id": "taco-bell",
       "name": "Taco Bell",
+      "wiki": "Taco Bell",
+      "imageFile": "1984TacoBellSign.svg",
       "imageUrl": "img/c/fast-food-chains/taco-bell.webp",
+      "imageCredit": "NissanFanatic245 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984TacoBellSign.svg",
       "meta": {
         "founded": "1962",
         "home": "Downey, CA"
-      },
-      "imageCredit": "NissanFanatic245 / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:1984TacoBellSign.svg"
+      }
     },
     {
       "id": "wendy-s",
       "name": "Wendy's",
+      "wiki": "Wendy's",
+      "imageFile": "Wendy's_logo_black.jpg",
       "imageUrl": "img/c/fast-food-chains/wendy-s.webp",
+      "imageCredit": "Wendy's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wendy%27s_logo_black.jpg",
       "meta": {
         "founded": "1969",
         "home": "Columbus, OH"
-      },
-      "imageCredit": "Wendy's / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Wendy%27s_logo_black.jpg"
+      }
     },
     {
       "id": "chipotle",
       "name": "Chipotle",
+      "wiki": "Chipotle Mexican Grill",
+      "imageFile": "Chipotle,_Lecanto,_Florida.jpg",
       "imageUrl": "img/c/fast-food-chains/chipotle.webp",
+      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chipotle,_Lecanto,_Florida.jpg",
       "meta": {
         "founded": "1993",
         "home": "Denver, CO"
-      },
-      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Chipotle,_Lecanto,_Florida.jpg"
+      }
     },
     {
       "id": "popeyes",
       "name": "Popeyes",
+      "wiki": "Popeyes",
+      "imageFile": "Popeyes_Louisiana_Kitchen_(51195358373).jpg",
       "imageUrl": "img/c/fast-food-chains/popeyes.webp",
+      "imageCredit": "Phillip Pessar / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Popeyes_Louisiana_Kitchen_(51195358373).jpg",
       "meta": {
         "founded": "1972",
         "home": "New Orleans, LA"
-      },
-      "imageCredit": "Phillip Pessar / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Popeyes_Louisiana_Kitchen_(51195358373).jpg"
+      }
     },
     {
       "id": "raising-cane-s",
       "name": "Raising Cane's",
+      "wiki": "Raising Cane's Chicken Fingers",
+      "imageFile": "Raising_Cane's_Chicken_Fingers_logo.png",
       "imageUrl": "img/c/fast-food-chains/raising-cane-s.webp",
+      "imageCredit": "Raising Cane's Chicken Fingers / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Raising_Cane%27s_Chicken_Fingers_logo.png",
       "meta": {
         "founded": "1996",
         "home": "Baton Rouge, LA"
-      },
-      "imageCredit": "Raising Cane's Chicken Fingers / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Raising_Cane%27s_Chicken_Fingers_logo.png"
+      }
     },
     {
       "id": "in-n-out-burger",
       "name": "In-N-Out Burger",
+      "wiki": "In-N-Out Burger",
+      "imageFile": "InNOut_2021_logo.svg",
       "imageUrl": "img/c/fast-food-chains/in-n-out-burger.webp",
+      "imageCredit": "The original uploader was Fryboy Editor at English Wikipedia. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg",
       "meta": {
         "founded": "1948",
         "home": "Baldwin Park, CA"
-      },
-      "imageCredit": "The original uploader was Fryboy Editor at English Wikipedia. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg"
+      }
     },
     {
       "id": "zaxby-s",
       "name": "Zaxby's",
+      "wiki": "Zaxby's",
+      "imageFile": "Zaxby's,_Keystone_Heights,_Florida.jpg",
       "imageUrl": "img/c/fast-food-chains/zaxby-s.webp",
+      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zaxby%27s,_Keystone_Heights,_Florida.jpg",
       "meta": {
         "founded": "1990",
         "home": "Statesboro, GA"
-      },
-      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Zaxby%27s,_Keystone_Heights,_Florida.jpg"
+      }
     },
     {
       "id": "culver-s",
       "name": "Culver's",
+      "wiki": "Culver's",
+      "imageFile": "Culver's_logo.svg",
       "imageUrl": "img/c/fast-food-chains/culver-s.webp",
+      "imageCredit": "Culver's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Culver%27s_logo.svg",
       "meta": {
         "founded": "1984",
         "home": "Sauk City, WI"
-      },
-      "imageCredit": "Culver's / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Culver%27s_logo.svg"
+      }
     },
     {
       "id": "arby-s",
       "name": "Arby's",
+      "wiki": "Arby's",
+      "imageFile": "Arby's_logo.svg",
       "imageUrl": "img/c/fast-food-chains/arby-s.webp",
+      "imageCredit": "Arby's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Arby%27s_logo.svg",
       "meta": {
         "founded": "1964",
         "home": "Boardman, OH"
-      },
-      "imageCredit": "Arby's / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Arby%27s_logo.svg"
+      }
     },
     {
       "id": "whataburger",
       "name": "Whataburger",
+      "wiki": "Whataburger",
+      "imageFile": "Whataburger_logo.svg",
       "imageUrl": "img/c/fast-food-chains/whataburger.webp",
+      "imageCredit": "Whataburger / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Whataburger_logo.svg",
       "meta": {
         "founded": "1950",
         "home": "Corpus Christi, TX"
-      },
-      "imageCredit": "Whataburger / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Whataburger_logo.svg"
+      }
     }
   ]
 }

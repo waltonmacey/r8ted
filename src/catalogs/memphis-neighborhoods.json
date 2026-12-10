@@ -8,112 +8,114 @@
     {
       "id": "downtown",
       "name": "Downtown",
-      "imageUrl": "",
       "meta": {
         "side of town": "Core",
         "known for": "River, Beale, Redbirds"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "cooper-young",
       "name": "Cooper-Young",
-      "imageUrl": "",
       "meta": {
         "side of town": "Midtown",
         "known for": "Restaurants, festival"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "overton-square",
       "name": "Overton Square",
-      "imageUrl": "",
       "meta": {
         "side of town": "Midtown",
         "known for": "Theaters, patios"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "central-gardens",
       "name": "Central Gardens",
-      "imageUrl": "",
       "meta": {
         "side of town": "Midtown",
         "known for": "Historic homes"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "harbor-town",
       "name": "Harbor Town",
-      "imageUrl": "",
       "meta": {
         "side of town": "Mud Island",
         "known for": "Walkable, riverfront"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "east-memphis",
       "name": "East Memphis",
-      "imageUrl": "",
       "meta": {
         "side of town": "East",
         "known for": "Shopping, Poplar corridor"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "germantown",
       "name": "Germantown",
-      "imageUrl": "",
       "meta": {
         "side of town": "Suburb",
         "known for": "Schools, parks"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "collierville",
       "name": "Collierville",
-      "imageUrl": "",
       "meta": {
         "side of town": "Suburb",
         "known for": "Historic town square"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "binghampton",
       "name": "Binghampton",
-      "imageUrl": "",
       "meta": {
         "side of town": "Midtown-East",
         "known for": "Greenline, arts"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "chickasaw-gardens",
       "name": "Chickasaw Gardens",
+      "wiki": "Chickasaw Gardens",
+      "imageFile": "Chickasaw_Gardens_Lake_Memphis_TN_016.jpg",
       "imageUrl": "img/c/memphis-neighborhoods/chickasaw-gardens.webp",
+      "imageCredit": "Thomas R Machnitzki (thomas@machnitzki.com) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chickasaw_Gardens_Lake_Memphis_TN_016.jpg",
       "meta": {
         "side of town": "East",
         "known for": "Lake, estate homes"
-      },
-      "imageCredit": "Thomas R Machnitzki (thomas@machnitzki.com) / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Chickasaw_Gardens_Lake_Memphis_TN_016.jpg"
+      }
     },
     {
       "id": "south-main",
       "name": "South Main",
-      "imageUrl": "",
       "meta": {
         "side of town": "Downtown",
         "known for": "Arts district, trolley"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "bartlett",
       "name": "Bartlett",
-      "imageUrl": "",
       "meta": {
         "side of town": "Suburb",
         "known for": "Quiet, residential"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

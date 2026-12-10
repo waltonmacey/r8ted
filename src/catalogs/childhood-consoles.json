@@ -8,134 +8,160 @@
     {
       "id": "nintendo-64",
       "name": "Nintendo 64",
+      "wiki": "Nintendo 64",
+      "imageFile": "Nintendo-64-wController-L.jpg",
       "imageUrl": "img/c/childhood-consoles/nintendo-64.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg",
       "meta": {
         "released": "1996",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"
+      }
     },
     {
       "id": "super-nintendo",
       "name": "Super Nintendo",
+      "wiki": "Super Nintendo Entertainment System",
+      "imageFile": "SNES-Mod1-Console-Set.png",
       "imageUrl": "img/c/childhood-consoles/super-nintendo.webp",
+      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.png",
       "meta": {
         "released": "1991",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.png"
+      }
     },
     {
       "id": "sega-genesis",
       "name": "Sega Genesis",
+      "wiki": "Sega Genesis",
+      "imageFile": "Sega-Mega-Drive-JP-Mk1-Console-Set.jpg",
       "imageUrl": "img/c/childhood-consoles/sega-genesis.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg",
       "meta": {
         "released": "1989",
         "maker": "Sega"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
+      }
     },
     {
       "id": "playstation",
       "name": "PlayStation",
+      "wiki": "PlayStation (console)",
+      "search": "playstation console 1996",
+      "imageFile": "PSX-Console-wController.jpg",
       "imageUrl": "img/c/childhood-consoles/playstation.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.jpg",
       "meta": {
         "released": "1995",
         "maker": "Sony"
-      },
-      "imageCredit": "Sony - Manabu Sakamoto / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Playstation_logo_colour.svg"
+      }
     },
     {
       "id": "playstation-2",
       "name": "PlayStation 2",
+      "wiki": "PlayStation 2",
+      "imageFile": "Sony_PlayStation_2.png",
       "imageUrl": "img/c/childhood-consoles/playstation-2.webp",
+      "imageCredit": "Perchybits / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png",
       "meta": {
         "released": "2000",
         "maker": "Sony"
-      },
-      "imageCredit": "Perchybits / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png"
+      }
     },
     {
       "id": "nintendo-entertainment-system",
       "name": "Nintendo Entertainment System",
+      "wiki": "Nintendo Entertainment System",
+      "imageFile": "NES-Console-Set.png",
       "imageUrl": "img/c/childhood-consoles/nintendo-entertainment-system.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.png",
       "meta": {
         "released": "1985",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.png"
+      }
     },
     {
       "id": "gamecube",
       "name": "GameCube",
+      "wiki": "GameCube",
+      "imageFile": "GameCube-Console-Set.png",
       "imageUrl": "img/c/childhood-consoles/gamecube.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GameCube-Console-Set.png",
       "meta": {
         "released": "2001",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:GameCube-Console-Set.png"
+      }
     },
     {
       "id": "xbox",
       "name": "Xbox",
+      "wiki": "Xbox (console)",
+      "imageFile": "Xbox-Console-wDuke-L.png",
       "imageUrl": "img/c/childhood-consoles/xbox.webp",
+      "imageCredit": "Remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png",
       "meta": {
         "released": "2001",
         "maker": "Microsoft"
-      },
-      "imageCredit": "Remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png"
+      }
     },
     {
       "id": "game-boy",
       "name": "Game Boy",
+      "wiki": "Game Boy",
+      "imageFile": "Game-Boy-FL.png",
       "imageUrl": "img/c/childhood-consoles/game-boy.webp",
+      "imageCredit": "Transfrom JPEG version and remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png",
       "meta": {
         "released": "1989",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Transfrom JPEG version and remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
+      }
     },
     {
       "id": "game-boy-advance",
       "name": "Game Boy Advance",
+      "wiki": "Game Boy Advance",
+      "imageFile": "Nintendo-Game-Boy-Advance-Purple-FL.png",
       "imageUrl": "img/c/childhood-consoles/game-boy-advance.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png",
       "meta": {
         "released": "2001",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png"
+      }
     },
     {
       "id": "sega-dreamcast",
       "name": "Sega Dreamcast",
+      "wiki": "Dreamcast",
+      "search": "Dreamcast",
+      "imageFile": "Sega-dreamcast-set.png",
       "imageUrl": "img/c/childhood-consoles/sega-dreamcast.webp",
+      "imageCredit": "Asim Saleem (Asim18) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-dreamcast-set.png",
       "meta": {
         "released": "1999",
         "maker": "Sega"
-      },
-      "imageCredit": "Logopedia; Fandom; Sega / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Dreamcast_logo_Japan.svg"
+      }
     },
     {
       "id": "nintendo-wii",
       "name": "Nintendo Wii",
+      "wiki": "Wii",
+      "imageFile": "Wii-Console.png",
       "imageUrl": "img/c/childhood-consoles/nintendo-wii.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wii-Console.png",
       "meta": {
         "released": "2006",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Wii-Console.png"
+      }
     }
   ]
 }

@@ -9,6 +9,7 @@
 // nothing is seeded. Also hosts the one-time localStorage to Firestore
 // migration button (edit-mode-only, guarded, see lib/migrate.js).
 
+import DomainIcon from '../components/DomainIcon'
 import { Link } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { DOMAINS } from '../lib/taxonomy'
@@ -121,11 +122,14 @@ export default function Home() {
             <Link
               key={d.id}
               to={`/domain/${d.id}`}
-              className="group focus-ring relative rounded border border-outline-variant bg-surface-container p-6 transition-colors hover:border-[color:var(--accent-50)] hover:bg-surface-container-high"
+              className="group focus-ring relative rounded border border-outline-variant bg-surface-container p-6 transition-colors [--knock:#1e2020] hover:border-[color:var(--accent-50)] hover:bg-surface-container-high hover:[--knock:#282a2b]"
               style={{ '--accent-50': `${d.accent}80` }}
             >
               <span className="absolute inset-x-0 top-0 h-0.5" style={{ background: d.accent }} />
-              <h2 className="font-ui text-2xl font-bold tracking-tight">{d.name}</h2>
+              <div className="flex items-center gap-4">
+                <DomainIcon domainId={d.id} size={48} style={{ color: d.accent }} />
+                <h2 className="font-ui text-2xl font-bold tracking-tight">{d.name}</h2>
+              </div>
               <p className="mt-2 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
                 {d.subcategories.map((s) => s.name).join(' / ')}
               </p>

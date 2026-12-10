@@ -8,118 +8,127 @@
     {
       "id": "the-joe-rogan-experience",
       "name": "The Joe Rogan Experience",
-      "imageUrl": "",
       "meta": {
         "host": "Joe Rogan",
         "started": "2009"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "serial",
       "name": "Serial",
-      "imageUrl": "",
       "meta": {
         "host": "Sarah Koenig",
         "started": "2014"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "this-american-life",
       "name": "This American Life",
+      "wiki": "This American Life",
+      "imageFile": "This_American_Life.svg",
       "imageUrl": "img/c/podcasts/this-american-life.webp",
+      "imageCredit": "Erik Jarlsson / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:This_American_Life.svg",
       "meta": {
         "host": "Ira Glass",
         "started": "1995"
-      },
-      "imageCredit": "Erik Jarlsson / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:This_American_Life.svg"
+      }
     },
     {
       "id": "radiolab",
       "name": "Radiolab",
-      "imageUrl": "",
       "meta": {
         "host": "Latif Nasser / Lulu Miller",
         "started": "2002"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "hardcore-history",
       "name": "Hardcore History",
-      "imageUrl": "",
       "meta": {
         "host": "Dan Carlin",
         "started": "2006"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-bill-simmons-podcast",
       "name": "The Bill Simmons Podcast",
+      "wiki": "Bill Simmons",
+      "imageFile": "Connor_Schell._Bill_Simmons,_John_Dahl_and_Raúl_Garza,_May_2011_(3)_(cropped).jpg",
       "imageUrl": "img/c/podcasts/the-bill-simmons-podcast.webp",
+      "imageCredit": "Peabody Awards / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Connor_Schell._Bill_Simmons,_John_Dahl_and_Ra%C3%BAl_Garza,_May_2011_(3)_(cropped).jpg",
       "meta": {
         "host": "Bill Simmons",
         "started": "2007"
-      },
-      "imageCredit": "Peabody Awards / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Connor_Schell._Bill_Simmons,_John_Dahl_and_Ra%C3%BAl_Garza,_May_2011_(3)_(cropped).jpg"
+      }
     },
     {
       "id": "planet-money",
       "name": "Planet Money",
-      "imageUrl": "",
       "meta": {
         "host": "NPR",
         "started": "2008"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "smartless",
       "name": "SmartLess",
-      "imageUrl": "",
       "meta": {
         "host": "Bateman / Arnett / Hayes",
         "started": "2020"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "pardon-my-take",
       "name": "Pardon My Take",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "host": "Big Cat / PFT Commenter",
         "started": "2016"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "lex-fridman-podcast",
       "name": "Lex Fridman Podcast",
+      "wiki": "Lex Fridman",
+      "imageFile": "Lex_Fridman_teaching_at_MIT_in_2018.png",
       "imageUrl": "img/c/podcasts/lex-fridman-podcast.webp",
+      "imageCredit": "lexfridman / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lex_Fridman_teaching_at_MIT_in_2018.png",
       "meta": {
         "host": "Lex Fridman",
         "started": "2018"
-      },
-      "imageCredit": "lexfridman / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Lex_Fridman_teaching_at_MIT_in_2018.png"
+      }
     },
     {
       "id": "my-favorite-murder",
       "name": "My Favorite Murder",
-      "imageUrl": "",
       "meta": {
         "host": "Kilgariff / Hardstark",
         "started": "2016"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "acquired",
       "name": "Acquired",
+      "wiki": "Acquired",
+      "imageFile": "Acquired_Album_Art.png",
       "imageUrl": "img/c/podcasts/acquired.webp",
+      "imageCredit": "ACQ, LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acquired_Album_Art.png",
       "meta": {
         "host": "Gilbert / Rosenthal",
         "started": "2015"
-      },
-      "imageCredit": "ACQ, LLC / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Acquired_Album_Art.png"
+      }
     }
   ]
 }

@@ -8,116 +8,123 @@
     {
       "id": "dune",
       "name": "Dune",
+      "wiki": "Dune (novel)",
+      "imageFile": "Dune_by_Frank_Herbert_first_edition_cover.jpg",
       "imageUrl": "img/c/sci-fi-novels/dune.webp",
+      "imageCredit": "John Schoenherr / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dune_by_Frank_Herbert_first_edition_cover.jpg",
       "meta": {
         "author": "Frank Herbert",
         "year": "1965"
-      },
-      "imageCredit": "John Schoenherr / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Dune_by_Frank_Herbert_first_edition_cover.jpg"
+      }
     },
     {
       "id": "ender-s-game",
       "name": "Ender's Game",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "author": "Orson Scott Card",
         "year": "1985"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "neuromancer",
       "name": "Neuromancer",
-      "imageUrl": "",
       "meta": {
         "author": "William Gibson",
         "year": "1984"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "foundation",
       "name": "Foundation",
-      "imageUrl": "",
       "meta": {
         "author": "Isaac Asimov",
         "year": "1951"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "snow-crash",
       "name": "Snow Crash",
-      "imageUrl": "",
       "meta": {
         "author": "Neal Stephenson",
         "year": "1992"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "hyperion",
       "name": "Hyperion",
-      "imageUrl": "",
       "meta": {
         "author": "Dan Simmons",
         "year": "1989"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-left-hand-of-darkness",
       "name": "The Left Hand of Darkness",
-      "imageUrl": "",
       "meta": {
         "author": "Ursula K. Le Guin",
         "year": "1969"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-three-body-problem",
       "name": "The Three-Body Problem",
-      "imageUrl": "",
       "meta": {
         "author": "Liu Cixin",
         "year": "2008"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "do-androids-dream-of-electric-sheep",
       "name": "Do Androids Dream of Electric Sheep?",
+      "wiki": "Do Androids Dream of Electric Sheep?",
+      "imageFile": "DoAndroidsDream.png",
       "imageUrl": "img/c/sci-fi-novels/do-androids-dream-of-electric-sheep.webp",
+      "imageCredit": "Harry Sehring / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DoAndroidsDream.png",
       "meta": {
         "author": "Philip K. Dick",
         "year": "1968"
-      },
-      "imageCredit": "Harry Sehring / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:DoAndroidsDream.png"
+      }
     },
     {
       "id": "the-martian",
       "name": "The Martian",
+      "wiki": "The Martian (Weir novel)",
+      "imageFile": "The_Martian_(Weir_novel).jpg",
       "imageUrl": "img/c/sci-fi-novels/the-martian.webp",
+      "imageCredit": "Andy Weir / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Martian_(Weir_novel).jpg",
       "meta": {
         "author": "Andy Weir",
         "year": "2011"
-      },
-      "imageCredit": "Andy Weir / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Martian_(Weir_novel).jpg"
+      }
     },
     {
       "id": "a-fire-upon-the-deep",
       "name": "A Fire Upon the Deep",
-      "imageUrl": "",
       "meta": {
         "author": "Vernor Vinge",
         "year": "1992"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "blindsight",
       "name": "Blindsight",
-      "imageUrl": "",
       "meta": {
         "author": "Peter Watts",
         "year": "2006"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

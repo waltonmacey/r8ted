@@ -44,6 +44,7 @@ for (const f of files) {
     seenIds.add(cat.id);
   }
   if (!cat.name) err(f, 'missing name');
+  if (cat.grade !== undefined && !['A', 'B', 'C', 'D', 'F'].includes(cat.grade)) err(f, `grade "${cat.grade}" must be A, B, C, D or F`);
   if (!Array.isArray(cat.subcategories) || cat.subcategories.length === 0) {
     err(f, 'missing subcategories');
   } else {
@@ -74,6 +75,12 @@ for (const f of files) {
       if (itemIds.has(it.id)) err(f, `duplicate item id "${it.id}"`);
       itemIds.add(it.id);
     }
+    // Curation fields (see scripts/enrich-images.mjs): optional, but typed.
+    for (const k of ['wiki', 'search', 'imageFile']) {
+      if (it[k] !== undefined && (typeof it[k] !== 'string' || !it[k].trim())) err(f, `item "${it.name}" ${k} must be a non-empty string`);
+    }
+    if (it.noImage !== undefined && it.noImage !== true) err(f, `item "${it.name}" noImage must be true or absent`);
+    if (it.imageFile && !(it.imageUrl || '').startsWith('img/')) warn(f, `item "${it.name}" has imageFile but no self-hosted image; run enrich-images`);
     if (it.imageUrl === undefined) err(f, `item "${it.name}" missing imageUrl field`);
     else if (it.imageUrl === '') missingImages++;
     else if (it.imageUrl.startsWith('img/')) {

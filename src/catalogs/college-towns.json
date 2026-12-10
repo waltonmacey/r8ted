@@ -8,128 +8,146 @@
     {
       "id": "athens",
       "name": "Athens",
+      "wiki": "Athens, Georgia",
+      "imageFile": "Athens_Georgia_City_Hall_1.jpg",
       "imageUrl": "img/c/college-towns/athens.webp",
+      "imageCredit": "Jud McCranie / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Athens_Georgia_City_Hall_1.jpg",
       "meta": {
         "school": "University of Georgia",
         "state": "Georgia"
-      },
-      "imageCredit": "Jud McCranie / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Athens_Georgia_City_Hall_1.jpg"
+      }
     },
     {
       "id": "ann-arbor",
       "name": "Ann Arbor",
+      "wiki": "Ann Arbor, Michigan",
+      "imageFile": "University_of_Michigan_Law_School.jpg",
       "imageUrl": "img/c/college-towns/ann-arbor.webp",
+      "imageCredit": "Flavinista / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:University_of_Michigan_Law_School.jpg",
       "meta": {
         "school": "University of Michigan",
         "state": "Michigan"
-      },
-      "imageCredit": "Flavinista / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:University_of_Michigan_Law_School.jpg"
+      }
     },
     {
       "id": "madison",
       "name": "Madison",
-      "imageUrl": "",
       "meta": {
         "school": "University of Wisconsin",
         "state": "Wisconsin"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "austin",
       "name": "Austin",
+      "wiki": "Austin, Texas",
+      "imageFile": "Skyline_of_Austin,_Texas_(cropped).jpg",
       "imageUrl": "img/c/college-towns/austin.webp",
+      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg",
       "meta": {
         "school": "University of Texas",
         "state": "Texas"
-      },
-      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg"
+      }
     },
     {
       "id": "chapel-hill",
       "name": "Chapel Hill",
+      "wiki": "Chapel Hill, North Carolina",
+      "imageFile": "Franklin_Street_Chapel_Hill_NC.jpg",
       "imageUrl": "img/c/college-towns/chapel-hill.webp",
+      "imageCredit": "(User:Wgreaves) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Franklin_Street_Chapel_Hill_NC.jpg",
       "meta": {
         "school": "UNC",
         "state": "North Carolina"
-      },
-      "imageCredit": "(User:Wgreaves) / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Franklin_Street_Chapel_Hill_NC.jpg"
+      }
     },
     {
       "id": "boulder",
       "name": "Boulder",
+      "wiki": "Boulder, Colorado",
+      "imageFile": "Pearl_Street_Mall.jpg",
       "imageUrl": "img/c/college-towns/boulder.webp",
+      "imageCredit": "Lee Coursey / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pearl_Street_Mall.jpg",
       "meta": {
         "school": "University of Colorado",
         "state": "Colorado"
-      },
-      "imageCredit": "Lee Coursey / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Pearl_Street_Mall.jpg"
+      }
     },
     {
       "id": "oxford",
       "name": "Oxford",
+      "wiki": "Oxford, Mississippi",
+      "imageFile": "Oxford,_MS_collage.png",
       "imageUrl": "img/c/college-towns/oxford.webp",
+      "imageCredit": "Lsw2472 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oxford,_MS_collage.png",
       "meta": {
         "school": "Ole Miss",
         "state": "Mississippi"
-      },
-      "imageCredit": "Lsw2472 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Oxford,_MS_collage.png"
+      }
     },
     {
       "id": "knoxville",
       "name": "Knoxville",
+      "wiki": "Knoxville, Tennessee",
+      "imageFile": "Four-market-square-tn1.jpg",
       "imageUrl": "img/c/college-towns/knoxville.webp",
+      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Four-market-square-tn1.jpg",
       "meta": {
         "school": "University of Tennessee",
         "state": "Tennessee"
-      },
-      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Four-market-square-tn1.jpg"
+      }
     },
     {
       "id": "charlottesville",
       "name": "Charlottesville",
+      "wiki": "Charlottesville, Virginia",
+      "imageFile": "Charlottesville,_Virginia.jpg",
       "imageUrl": "img/c/college-towns/charlottesville.webp",
+      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Charlottesville,_Virginia.jpg",
       "meta": {
         "school": "University of Virginia",
         "state": "Virginia"
-      },
-      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Charlottesville,_Virginia.jpg"
+      }
     },
     {
       "id": "tuscaloosa",
       "name": "Tuscaloosa",
+      "wiki": "Tuscaloosa, Alabama",
+      "imageFile": "Downtown_Tuscaloosa_Alabama.png",
       "imageUrl": "img/c/college-towns/tuscaloosa.webp",
+      "imageCredit": "RhYno12 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Downtown_Tuscaloosa_Alabama.png",
       "meta": {
         "school": "University of Alabama",
         "state": "Alabama"
-      },
-      "imageCredit": "RhYno12 / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Downtown_Tuscaloosa_Alabama.png"
+      }
     },
     {
       "id": "bloomington",
       "name": "Bloomington",
-      "imageUrl": "",
       "meta": {
         "school": "Indiana University",
         "state": "Indiana"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "state-college",
       "name": "State College",
-      "imageUrl": "",
       "meta": {
         "school": "Penn State",
         "state": "Pennsylvania"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

@@ -53,65 +53,66 @@
     {
       "id": "super-mario-64",
       "name": "Super Mario 64",
-      "imageUrl": "",
       "meta": {
         "year": "1996",
         "developer": "Nintendo EAD"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "year": "1998",
         "developer": "Nintendo EAD"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "perfect-dark",
       "name": "Perfect Dark",
-      "imageUrl": "",
       "meta": {
         "year": "2000",
         "developer": "Rare"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "star-fox-64",
       "name": "Star Fox 64",
-      "imageUrl": "",
       "meta": {
         "year": "1997",
         "developer": "Nintendo EAD"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "donkey-kong-64",
       "name": "Donkey Kong 64",
-      "imageUrl": "",
       "meta": {
         "year": "1999",
         "developer": "Rare"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "paper-mario",
       "name": "Paper Mario",
-      "imageUrl": "",
       "meta": {
         "year": "2000",
         "developer": "Intelligent Systems"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "diddy-kong-racing",
       "name": "Diddy Kong Racing",
-      "imageUrl": "",
       "meta": {
         "year": "1997",
         "developer": "Rare"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

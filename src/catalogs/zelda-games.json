@@ -8,112 +8,114 @@
     {
       "id": "the-legend-of-zelda",
       "name": "The Legend of Zelda",
+      "wiki": "The Legend of Zelda",
+      "imageFile": "Zelda_2017.svg",
       "imageUrl": "img/c/zelda-games/the-legend-of-zelda.webp",
+      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zelda_2017.svg",
       "meta": {
         "year": "1986",
         "platform": "NES"
-      },
-      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Zelda_2017.svg"
+      }
     },
     {
       "id": "zelda-ii-the-adventure-of-link",
       "name": "Zelda II: The Adventure of Link",
-      "imageUrl": "",
       "meta": {
         "year": "1987",
         "platform": "NES"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "a-link-to-the-past",
       "name": "A Link to the Past",
-      "imageUrl": "",
       "meta": {
         "year": "1991",
         "platform": "SNES"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "link-s-awakening",
       "name": "Link's Awakening",
-      "imageUrl": "",
       "meta": {
         "year": "1993",
         "platform": "Game Boy"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "ocarina-of-time",
       "name": "Ocarina of Time",
-      "imageUrl": "",
       "meta": {
         "year": "1998",
         "platform": "Nintendo 64"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "majora-s-mask",
       "name": "Majora's Mask",
-      "imageUrl": "",
       "meta": {
         "year": "2000",
         "platform": "Nintendo 64"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-wind-waker",
       "name": "The Wind Waker",
-      "imageUrl": "",
       "meta": {
         "year": "2002",
         "platform": "GameCube"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "twilight-princess",
       "name": "Twilight Princess",
-      "imageUrl": "",
       "meta": {
         "year": "2006",
         "platform": "GameCube / Wii"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "skyward-sword",
       "name": "Skyward Sword",
-      "imageUrl": "",
       "meta": {
         "year": "2011",
         "platform": "Wii"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "a-link-between-worlds",
       "name": "A Link Between Worlds",
-      "imageUrl": "",
       "meta": {
         "year": "2013",
         "platform": "Nintendo 3DS"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "breath-of-the-wild",
       "name": "Breath of the Wild",
-      "imageUrl": "",
       "meta": {
         "year": "2017",
         "platform": "Switch / Wii U"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "tears-of-the-kingdom",
       "name": "Tears of the Kingdom",
-      "imageUrl": "",
       "meta": {
         "year": "2023",
         "platform": "Switch"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

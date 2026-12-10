@@ -8,132 +8,154 @@
     {
       "id": "reese-s-peanut-butter-cups",
       "name": "Reese's Peanut Butter Cups",
+      "wiki": "Reese's Peanut Butter Cups",
+      "imageFile": "Reese's_logo.svg",
       "imageUrl": "img/c/candy/reese-s-peanut-butter-cups.webp",
+      "imageCredit": "The Hershey Company / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reese%27s_logo.svg",
       "meta": {
         "maker": "Hershey",
         "introduced": "1928"
-      },
-      "imageCredit": "The Hershey Company / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Reese%27s_logo.svg"
+      }
     },
     {
       "id": "snickers",
       "name": "Snickers",
+      "wiki": "Snickers",
+      "imageFile": "Snickers-broken.png",
       "imageUrl": "img/c/candy/snickers.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Snickers-broken.png",
       "meta": {
         "maker": "Mars",
         "introduced": "1930"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Snickers-broken.png"
+      }
     },
     {
       "id": "kit-kat",
       "name": "Kit Kat",
+      "wiki": "KitKat",
+      "imageFile": "Logo_of_the_KitKat.svg",
       "imageUrl": "img/c/candy/kit-kat.webp",
+      "imageCredit": "Anonykitten / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_KitKat.svg",
       "meta": {
         "maker": "Nestle / Hershey",
         "introduced": "1935"
-      },
-      "imageCredit": "Anonykitten / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_KitKat.svg"
+      }
     },
     {
       "id": "twix",
       "name": "Twix",
+      "wiki": "Twix",
+      "imageFile": "Twix_brand_logo.png",
       "imageUrl": "img/c/candy/twix.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Twix_brand_logo.png",
       "meta": {
         "maker": "Mars",
         "introduced": "1967"
-      },
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Twix_brand_logo.png"
+      }
     },
     {
       "id": "m-and-m-s",
       "name": "M&M's",
+      "wiki": "M&M's",
+      "imageFile": "Plain-M&Ms-Pile.jpg",
       "imageUrl": "img/c/candy/m-and-m-s.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Plain-M%26Ms-Pile.jpg",
       "meta": {
         "maker": "Mars",
         "introduced": "1941"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Plain-M%26Ms-Pile.jpg"
+      }
     },
     {
       "id": "sour-patch-kids",
       "name": "Sour Patch Kids",
+      "wiki": "Sour Patch Kids",
+      "imageFile": "Sour-Patch-Kids.jpg",
       "imageUrl": "img/c/candy/sour-patch-kids.webp",
+      "imageCredit": "Evan-Amos / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sour-Patch-Kids.jpg",
       "meta": {
         "maker": "Mondelez",
         "introduced": "1985"
-      },
-      "imageCredit": "Evan-Amos / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Sour-Patch-Kids.jpg"
+      }
     },
     {
       "id": "skittles",
       "name": "Skittles",
+      "wiki": "Skittles (confectionery)",
+      "imageFile": "Skittles-Louisiana-2003.jpg",
       "imageUrl": "img/c/candy/skittles.webp",
+      "imageCredit": "User PiccoloNamek on en.wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skittles-Louisiana-2003.jpg",
       "meta": {
         "maker": "Mars",
         "introduced": "1974"
-      },
-      "imageCredit": "User PiccoloNamek on en.wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Skittles-Louisiana-2003.jpg"
+      }
     },
     {
       "id": "milky-way",
       "name": "Milky Way",
+      "wiki": "Milky Way (chocolate bar)",
+      "imageFile": "Milky-Way-Bars-USUK-Whole.jpg",
       "imageUrl": "img/c/candy/milky-way.webp",
+      "imageCredit": "Evan-Amos / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Milky-Way-Bars-USUK-Whole.jpg",
       "meta": {
         "maker": "Mars",
-        "introduced": "1923"
-      },
-      "imageCredit": "Evan-Amos / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Milky-Way-Bars-USUK-Whole.jpg"
-    },
-    {
-      "id": "butterfinger",
-      "name": "Butterfinger",
-      "imageUrl": "",
-      "meta": {
-        "maker": "Ferrara",
         "introduced": "1923"
       }
     },
     {
+      "id": "butterfinger",
+      "name": "Butterfinger",
+      "meta": {
+        "maker": "Ferrara",
+        "introduced": "1923"
+      },
+      "imageUrl": ""
+    },
+    {
       "id": "starburst",
       "name": "Starburst",
+      "wiki": "Starburst (candy)",
+      "imageFile": "Starburst-Candies.jpg",
       "imageUrl": "img/c/candy/starburst.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Starburst-Candies.jpg",
       "meta": {
         "maker": "Mars",
         "introduced": "1960"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Starburst-Candies.jpg"
+      }
     },
     {
       "id": "almond-joy",
       "name": "Almond Joy",
+      "wiki": "Almond Joy",
+      "imageFile": "Almond-joy-broken.jpg",
       "imageUrl": "img/c/candy/almond-joy.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Almond-joy-broken.jpg",
       "meta": {
         "maker": "Hershey",
         "introduced": "1946"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Almond-joy-broken.jpg"
+      }
     },
     {
       "id": "nerds",
       "name": "Nerds",
+      "wiki": "Nerds (candy)",
+      "imageFile": "Nerds-Candies.jpg",
       "imageUrl": "img/c/candy/nerds.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nerds-Candies.jpg",
       "meta": {
         "maker": "Ferrara",
         "introduced": "1983"
-      },
-      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nerds-Candies.jpg"
+      }
     }
   ]
 }

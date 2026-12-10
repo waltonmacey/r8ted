@@ -8,114 +8,118 @@
     {
       "id": "distracted-boyfriend",
       "name": "Distracted Boyfriend",
-      "imageUrl": "",
       "meta": {
         "origin": "Stock photo",
         "era": "2017"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "rickroll",
       "name": "Rickroll",
-      "imageUrl": "",
       "meta": {
         "origin": "Rick Astley video",
         "era": "2007"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "doge",
       "name": "Doge",
+      "wiki": "Doge (meme)",
+      "imageFile": "Doge_meme_example.jpg",
       "imageUrl": "img/c/iconic-memes/doge.webp",
+      "imageCredit": "likeaduck / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Doge_meme_example.jpg",
       "meta": {
         "origin": "Shiba Inu photo",
         "era": "2013"
-      },
-      "imageCredit": "likeaduck / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Doge_meme_example.jpg"
+      }
     },
     {
       "id": "this-is-fine",
       "name": "This Is Fine",
-      "imageUrl": "",
       "meta": {
         "origin": "KC Green comic",
         "era": "2013"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "success-kid",
       "name": "Success Kid",
-      "imageUrl": "",
       "meta": {
         "origin": "Family photo",
         "era": "2007"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "grumpy-cat",
       "name": "Grumpy Cat",
+      "wiki": "Grumpy Cat",
+      "imageFile": "Grumpy_Cat_(14556024763)_(cropped).jpg",
       "imageUrl": "img/c/iconic-memes/grumpy-cat.webp",
+      "imageCredit": "Gage Skidmore from Peoria, AZ, United States of America / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grumpy_Cat_(14556024763)_(cropped).jpg",
       "meta": {
         "origin": "Tardar Sauce",
         "era": "2012"
-      },
-      "imageCredit": "Gage Skidmore from Peoria, AZ, United States of America / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Grumpy_Cat_(14556024763)_(cropped).jpg"
+      }
     },
     {
       "id": "drakeposting",
       "name": "Drakeposting",
-      "imageUrl": "",
       "meta": {
         "origin": "Hotline Bling",
         "era": "2015"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "woman-yelling-at-a-cat",
       "name": "Woman Yelling at a Cat",
-      "imageUrl": "",
       "meta": {
         "origin": "RHOBH / Smudge",
         "era": "2019"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "nyan-cat",
       "name": "Nyan Cat",
-      "imageUrl": "",
       "meta": {
         "origin": "Animated GIF",
         "era": "2011"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "bad-luck-brian",
       "name": "Bad Luck Brian",
-      "imageUrl": "",
       "meta": {
         "origin": "Yearbook photo",
         "era": "2012"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "y-u-no-guy",
       "name": "Y U NO Guy",
-      "imageUrl": "",
       "meta": {
         "origin": "Rage comics",
         "era": "2010"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "wojak-feels-guy",
       "name": "Wojak / Feels Guy",
-      "imageUrl": "",
       "meta": {
         "origin": "Imageboards",
         "era": "2010"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

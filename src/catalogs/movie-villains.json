@@ -71,47 +71,48 @@
     {
       "id": "darth-vader",
       "name": "Darth Vader",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "film": "Star Wars",
         "actor": "James Earl Jones"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-joker",
       "name": "The Joker",
-      "imageUrl": "",
       "meta": {
         "film": "The Dark Knight",
         "actor": "Heath Ledger"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "hannibal-lecter",
       "name": "Hannibal Lecter",
-      "imageUrl": "",
       "meta": {
         "film": "The Silence of the Lambs",
         "actor": "Anthony Hopkins"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "anton-chigurh",
       "name": "Anton Chigurh",
-      "imageUrl": "",
       "meta": {
         "film": "No Country for Old Men",
         "actor": "Javier Bardem"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "nurse-ratched",
       "name": "Nurse Ratched",
-      "imageUrl": "",
       "meta": {
         "film": "One Flew Over the Cuckoo's Nest",
         "actor": "Louise Fletcher"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

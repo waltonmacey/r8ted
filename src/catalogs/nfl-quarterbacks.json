@@ -8,134 +8,158 @@
     {
       "id": "tom-brady",
       "name": "Tom Brady",
+      "wiki": "Tom Brady",
+      "imageFile": "25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/tom-brady.webp",
+      "imageCredit": "Barcex / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg",
       "meta": {
         "years": "2000-2022",
         "accolades": "7 rings, 3 MVP"
-      },
-      "imageCredit": "Barcex / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg"
+      }
     },
     {
       "id": "peyton-manning",
       "name": "Peyton Manning",
+      "wiki": "Peyton Manning",
+      "imageFile": "Peyton_Manning_(51665689271).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/peyton-manning.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peyton_Manning_(51665689271).jpg",
       "meta": {
         "years": "1998-2015",
         "accolades": "2 rings, 5 MVP"
-      },
-      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Peyton_Manning_(51665689271).jpg"
+      }
     },
     {
       "id": "joe-montana",
       "name": "Joe Montana",
+      "wiki": "Joe Montana",
+      "imageFile": "Joe_Montana_ESPN_cropped2.jpg",
       "imageUrl": "img/c/nfl-quarterbacks/joe-montana.webp",
+      "imageCredit": "photo taken by flcikr user Phil Hull / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe_Montana_ESPN_cropped2.jpg",
       "meta": {
         "years": "1979-1994",
         "accolades": "4 rings, 2 MVP"
-      },
-      "imageCredit": "photo taken by flcikr user Phil Hull / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe_Montana_ESPN_cropped2.jpg"
+      }
     },
     {
       "id": "patrick-mahomes",
       "name": "Patrick Mahomes",
+      "wiki": "Patrick Mahomes",
+      "imageFile": "Patrick_Mahomes_(51615475056).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/patrick-mahomes.webp",
+      "imageCredit": "All-Pro Reels from District of Columbia, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Patrick_Mahomes_(51615475056).jpg",
       "meta": {
         "years": "2017-",
         "accolades": "3 rings, 2 MVP"
-      },
-      "imageCredit": "All-Pro Reels from District of Columbia, USA / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Patrick_Mahomes_(51615475056).jpg"
+      }
     },
     {
       "id": "john-elway",
       "name": "John Elway",
+      "wiki": "John Elway",
+      "imageFile": "John_Elway_OCT2021_(cropped).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/john-elway.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:John_Elway_OCT2021_(cropped).jpg",
       "meta": {
         "years": "1983-1998",
         "accolades": "2 rings, 1 MVP"
-      },
-      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:John_Elway_OCT2021_(cropped).jpg"
+      }
     },
     {
       "id": "aaron-rodgers",
       "name": "Aaron Rodgers",
+      "wiki": "Aaron Rodgers",
+      "imageFile": "AaronRodgersSteelers_(cropped).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/aaron-rodgers.webp",
+      "imageCredit": "Cramerwiki / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AaronRodgersSteelers_(cropped).jpg",
       "meta": {
         "years": "2005-",
         "accolades": "1 ring, 4 MVP"
-      },
-      "imageCredit": "Cramerwiki / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:AaronRodgersSteelers_(cropped).jpg"
+      }
     },
     {
       "id": "brett-favre",
       "name": "Brett Favre",
+      "wiki": "Brett Favre",
+      "imageFile": "Brett_Favre_Super_Bowl_50.jpg",
       "imageUrl": "img/c/nfl-quarterbacks/brett-favre.webp",
+      "imageCredit": "Arnie Papp / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brett_Favre_Super_Bowl_50.jpg",
       "meta": {
         "years": "1991-2010",
         "accolades": "1 ring, 3 MVP"
-      },
-      "imageCredit": "Arnie Papp / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Brett_Favre_Super_Bowl_50.jpg"
+      }
     },
     {
       "id": "dan-marino",
       "name": "Dan Marino",
+      "wiki": "Dan Marino",
+      "imageFile": "Danmarino.jpg",
       "imageUrl": "img/c/nfl-quarterbacks/dan-marino.webp",
+      "imageCredit": "Unknown author / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Danmarino.jpg",
       "meta": {
         "years": "1983-1999",
         "accolades": "0 rings, 1 MVP"
-      },
-      "imageCredit": "Unknown author / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Danmarino.jpg"
+      }
     },
     {
       "id": "johnny-unitas",
       "name": "Johnny Unitas",
+      "wiki": "Johnny Unitas",
+      "imageFile": "Unitas-Johnny-1963.jpg",
       "imageUrl": "img/c/nfl-quarterbacks/johnny-unitas.webp",
+      "imageCredit": "Unknown author / PD-US / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Unitas-Johnny-1963.jpg",
       "meta": {
         "years": "1956-1973",
         "accolades": "3 titles, 3 MVP"
-      },
-      "imageCredit": "Unknown author / PD-US / via Wikimedia Commons",
-      "imageSource": "https://en.wikipedia.org/wiki/File:Unitas-Johnny-1963.jpg"
+      }
     },
     {
       "id": "drew-brees",
       "name": "Drew Brees",
+      "wiki": "Drew Brees",
+      "imageFile": "MedalCeremony_1_011520_(61_of_69)_(49396271982)_(cropped).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/drew-brees.webp",
+      "imageCredit": "Senate Democrats / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MedalCeremony_1_011520_(61_of_69)_(49396271982)_(cropped).jpg",
       "meta": {
         "years": "2001-2020",
         "accolades": "1 ring, all-time yards"
-      },
-      "imageCredit": "Senate Democrats / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:MedalCeremony_1_011520_(61_of_69)_(49396271982)_(cropped).jpg"
+      }
     },
     {
       "id": "steve-young",
       "name": "Steve Young",
+      "wiki": "Steve Young",
+      "imageFile": "Steve_Young_(6837509849)_(cropped).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/steve-young.webp",
+      "imageCredit": "SAB0TEUR / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Steve_Young_(6837509849)_(cropped).jpg",
       "meta": {
         "years": "1985-1999",
         "accolades": "3 rings, 2 MVP"
-      },
-      "imageCredit": "SAB0TEUR / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Steve_Young_(6837509849)_(cropped).jpg"
+      }
     },
     {
       "id": "roger-staubach",
       "name": "Roger Staubach",
+      "wiki": "Roger Staubach",
+      "imageFile": "President_Donald_J._Trump_Presents_Medal_of_Freedom_-_45863432812_(cropped).jpg",
       "imageUrl": "img/c/nfl-quarterbacks/roger-staubach.webp",
+      "imageCredit": "The White House / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Presents_Medal_of_Freedom_-_45863432812_(cropped).jpg",
       "meta": {
         "years": "1969-1979",
         "accolades": "2 rings, 1 MVP"
-      },
-      "imageCredit": "The White House / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Presents_Medal_of_Freedom_-_45863432812_(cropped).jpg"
+      }
     }
   ]
 }

@@ -8,110 +8,110 @@
     {
       "id": "1992-usa-dream-team",
       "name": "1992 USA Dream Team",
-      "imageUrl": "",
       "meta": {
         "games": "Barcelona",
         "result": "Gold, +43.8 margin"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2008-usa-redeem-team",
       "name": "2008 USA Redeem Team",
-      "imageUrl": "",
       "meta": {
         "games": "Beijing",
         "result": "Gold"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2012-usa",
       "name": "2012 USA",
-      "imageUrl": "",
       "meta": {
         "games": "London",
         "result": "Gold"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1996-usa-dream-team-iii",
       "name": "1996 USA Dream Team III",
-      "imageUrl": "",
       "meta": {
         "games": "Atlanta",
         "result": "Gold"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2024-usa",
       "name": "2024 USA",
-      "imageUrl": "",
       "meta": {
         "games": "Paris",
         "result": "Gold"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1960-usa",
       "name": "1960 USA",
-      "imageUrl": "",
       "meta": {
         "games": "Rome",
         "result": "Gold, Robertson / West"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2004-usa",
       "name": "2004 USA",
-      "imageUrl": "",
       "meta": {
         "games": "Athens",
         "result": "Bronze"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1972-soviet-union",
       "name": "1972 Soviet Union",
-      "imageUrl": "",
       "meta": {
         "games": "Munich",
         "result": "Gold, disputed finish"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1988-soviet-union",
       "name": "1988 Soviet Union",
-      "imageUrl": "",
       "meta": {
         "games": "Seoul",
         "result": "Gold"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2016-usa",
       "name": "2016 USA",
-      "imageUrl": "",
       "meta": {
         "games": "Rio",
         "result": "Gold"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2000-usa",
       "name": "2000 USA",
-      "imageUrl": "",
       "meta": {
         "games": "Sydney",
         "result": "Gold"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2004-argentina",
       "name": "2004 Argentina",
-      "imageUrl": "",
       "meta": {
         "games": "Athens",
         "result": "Gold, Ginobili"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

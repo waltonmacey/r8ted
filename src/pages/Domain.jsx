@@ -9,6 +9,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getDomain } from '../lib/taxonomy'
+import DomainIcon from '../components/DomainIcon'
 import { getStorage } from '../lib/storage'
 import { rankedEntries, entryHeroImage, onImageError } from '../lib/entries'
 
@@ -27,7 +28,10 @@ export default function Domain() {
       <p className="eyebrow">
         <Link to="/" className="focus-ring hover:text-on-surface">Home</Link> / {domain.name}
       </p>
-      <h1 className="mt-3 font-display text-headline-lg-mobile sm:text-headline-lg">{domain.name}</h1>
+      <div className="mt-3 flex items-center gap-5">
+        <DomainIcon domainId={domain.id} size={64} style={{ color: domain.accent }} className="shrink-0" />
+        <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">{domain.name}</h1>
+      </div>
       <div className="mt-10 grid gap-6 sm:grid-cols-2">
         {domain.subcategories.map((s) => {
           const mine = lists.filter((l) => l.domainId === domain.id && l.subId === s.id)

@@ -25,8 +25,36 @@ export function allCatalogs() {
   return catalogs
 }
 
+// ---- inclusion (Step 2b) ----
+//
+// A catalog is offered on the site only if it passes two checks:
+//  1. Images: at least MIN_IMAGES items have one, enough to fill the Power of
+//     Eight with real pictures.
+//  2. Grade: the owner's subjective A to F grade (catalog.grade) is C or
+//     better. An ungraded catalog passes for now, so nothing disappears before
+//     it has been looked at; flip UNGRADED_PASSES once everything is graded.
+// Excluded catalogs drop out of the New List flow only. Lists already built
+// from one keep working, since getCatalog still finds it.
+export const MIN_IMAGES = 8
+export const GRADES = ['A', 'B', 'C', 'D', 'F']
+export const PASSING_GRADES = new Set(['A', 'B', 'C'])
+export const UNGRADED_PASSES = true
+
+export function catalogStatus(c, grade = c.grade) {
+  const total = c.items.length
+  const withImages = c.items.filter((i) => i.imageUrl).length
+  const imagesOk = withImages >= MIN_IMAGES
+  const gradeOk = grade ? PASSING_GRADES.has(grade) : UNGRADED_PASSES
+  const reasons = []
+  if (!imagesOk) reasons.push(`${withImages} of ${MIN_IMAGES} images needed`)
+  if (!gradeOk) reasons.push(grade ? `grade ${grade} is below C` : 'not graded yet')
+  return { total, withImages, imagesOk, grade: grade || null, gradeOk, included: imagesOk && gradeOk, reasons }
+}
+
 export function catalogsForSubcategory(subId) {
-  return catalogs.filter((c) => !c.subcategories || c.subcategories.includes(subId))
+  return catalogs.filter(
+    (c) => (!c.subcategories || c.subcategories.includes(subId)) && catalogStatus(c).included,
+  )
 }
 
 export function getCatalog(id) {

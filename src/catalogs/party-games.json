@@ -8,124 +8,139 @@
     {
       "id": "charades",
       "name": "Charades",
+      "wiki": "Charades",
+      "imageFile": "Game_of_Charades_-_01.jpg",
       "imageUrl": "img/c/party-games/charades.webp",
+      "imageCredit": "Scott / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Game_of_Charades_-_01.jpg",
       "meta": {
         "players": "6+",
         "format": "Acting"
-      },
-      "imageCredit": "Scott / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Game_of_Charades_-_01.jpg"
+      }
     },
     {
       "id": "beer-pong",
       "name": "Beer Pong",
+      "wiki": "Beer pong",
+      "imageFile": "Beer_pong_table.jpg",
       "imageUrl": "img/c/party-games/beer-pong.webp",
+      "imageCredit": "Epauwels / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beer_pong_table.jpg",
       "meta": {
         "players": "4",
         "format": "Table"
-      },
-      "imageCredit": "Epauwels / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Beer_pong_table.jpg"
+      }
     },
     {
       "id": "cornhole",
       "name": "Cornhole",
+      "wiki": "Cornhole",
+      "imageFile": "Cornhole,_Homerville.JPG",
       "imageUrl": "img/c/party-games/cornhole.webp",
+      "imageCredit": "Michael Rivera / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cornhole,_Homerville.JPG",
       "meta": {
         "players": "4",
         "format": "Yard"
-      },
-      "imageCredit": "Michael Rivera / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cornhole,_Homerville.JPG"
+      }
     },
     {
       "id": "codenames",
       "name": "Codenames",
+      "wiki": "Codenames (board game)",
+      "imageFile": "Codenames_board_game.jpg",
       "imageUrl": "img/c/party-games/codenames.webp",
+      "imageCredit": "JIP / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg",
       "meta": {
         "players": "4-8",
         "format": "Word association"
-      },
-      "imageCredit": "JIP / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg"
+      }
     },
     {
       "id": "jackbox-party-pack",
       "name": "Jackbox Party Pack",
-      "imageUrl": "",
       "meta": {
         "players": "3-8",
         "format": "Phones + screen"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "werewolf-mafia",
       "name": "Werewolf / Mafia",
-      "imageUrl": "",
       "meta": {
         "players": "7+",
         "format": "Social deduction"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "heads-up",
       "name": "Heads Up!",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "players": "4+",
         "format": "Phone"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "never-have-i-ever",
       "name": "Never Have I Ever",
+      "wiki": "Never have I ever",
+      "imageFile": "Ten_Fingers.jpg",
       "imageUrl": "img/c/party-games/never-have-i-ever.webp",
+      "imageCredit": "JJ from Washington, DC, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ten_Fingers.jpg",
       "meta": {
         "players": "4+",
         "format": "Conversation"
-      },
-      "imageCredit": "JJ from Washington, DC, USA / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Ten_Fingers.jpg"
+      }
     },
     {
       "id": "karaoke",
       "name": "Karaoke",
+      "wiki": "Karaoke",
+      "imageFile": "卡拉OK.jpg",
       "imageUrl": "img/c/party-games/karaoke.webp",
+      "imageCredit": "Pokman817 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E6%8B%89OK.jpg",
       "meta": {
         "players": "Any",
         "format": "Performance"
-      },
-      "imageCredit": "Pokman817 / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E6%8B%89OK.jpg"
+      }
     },
     {
       "id": "two-truths-and-a-lie",
       "name": "Two Truths and a Lie",
-      "imageUrl": "",
       "meta": {
         "players": "4+",
         "format": "Icebreaker"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "catchphrase",
       "name": "Catchphrase",
-      "imageUrl": "",
       "meta": {
         "players": "6+",
         "format": "Word guessing"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "pictionary",
       "name": "Pictionary",
+      "wiki": "Pictionary",
+      "imageFile": "Pictionary_Party.jpg",
       "imageUrl": "img/c/party-games/pictionary.webp",
+      "imageCredit": "User François Haffner on fr.wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pictionary_Party.jpg",
       "meta": {
         "players": "6+",
         "format": "Drawing"
-      },
-      "imageCredit": "User François Haffner on fr.wikipedia / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Pictionary_Party.jpg"
+      }
     }
   ]
 }

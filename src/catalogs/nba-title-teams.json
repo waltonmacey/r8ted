@@ -8,112 +8,114 @@
     {
       "id": "1995-96-chicago-bulls",
       "name": "1995-96 Chicago Bulls",
-      "imageUrl": "",
       "meta": {
         "record": "72-10",
         "note": "Jordan, Pippen, Rodman"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2016-17-golden-state-warriors",
       "name": "2016-17 Golden State Warriors",
-      "imageUrl": "",
       "meta": {
         "record": "67-15",
         "note": "Durant added"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1986-87-los-angeles-lakers",
       "name": "1986-87 Los Angeles Lakers",
+      "wiki": "1986–87 Los Angeles Lakers season",
+      "imageFile": "Los_Angeles_Lakers_1987_NBA_Championship_parade.jpg",
       "imageUrl": "img/c/nba-title-teams/1986-87-los-angeles-lakers.webp",
+      "imageCredit": "Joe Kennedy, Los Angeles Times / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Lakers_1987_NBA_Championship_parade.jpg",
       "meta": {
         "record": "65-17",
         "note": "Showtime peak"
-      },
-      "imageCredit": "Joe Kennedy, Los Angeles Times / CC BY 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Lakers_1987_NBA_Championship_parade.jpg"
+      }
     },
     {
       "id": "1985-86-boston-celtics",
       "name": "1985-86 Boston Celtics",
-      "imageUrl": "",
       "meta": {
         "record": "67-15",
         "note": "Bird, McHale, Walton"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1971-72-los-angeles-lakers",
       "name": "1971-72 Los Angeles Lakers",
-      "imageUrl": "",
       "meta": {
         "record": "69-13",
         "note": "33-game win streak"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1966-67-philadelphia-76ers",
       "name": "1966-67 Philadelphia 76ers",
-      "imageUrl": "",
       "meta": {
         "record": "68-13",
         "note": "Wilt's title"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2000-01-los-angeles-lakers",
       "name": "2000-01 Los Angeles Lakers",
-      "imageUrl": "",
       "meta": {
         "record": "56-26",
         "note": "15-1 playoff run"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2012-13-miami-heat",
       "name": "2012-13 Miami Heat",
-      "imageUrl": "",
       "meta": {
         "record": "66-16",
         "note": "27-game win streak"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1988-89-detroit-pistons",
       "name": "1988-89 Detroit Pistons",
-      "imageUrl": "",
       "meta": {
         "record": "63-19",
         "note": "Bad Boys"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2013-14-san-antonio-spurs",
       "name": "2013-14 San Antonio Spurs",
-      "imageUrl": "",
       "meta": {
         "record": "62-20",
         "note": "Beautiful game"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "1961-62-boston-celtics",
       "name": "1961-62 Boston Celtics",
-      "imageUrl": "",
       "meta": {
         "record": "60-20",
         "note": "Russell dynasty"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2007-08-boston-celtics",
       "name": "2007-08 Boston Celtics",
-      "imageUrl": "",
       "meta": {
         "record": "66-16",
         "note": "Big Three formed"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

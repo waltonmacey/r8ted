@@ -8,122 +8,134 @@
     {
       "id": "hiking",
       "name": "Hiking",
+      "wiki": "Hiking",
+      "imageFile": "Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg",
       "imageUrl": "img/c/outdoor-activities/hiking.webp",
+      "imageCredit": "Paxson Woelber / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg",
       "meta": {
         "gear load": "Light",
         "season": "Year round"
-      },
-      "imageCredit": "Paxson Woelber / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg"
+      }
     },
     {
       "id": "backpacking",
       "name": "Backpacking",
-      "imageUrl": "",
       "meta": {
         "gear load": "Heavy",
         "season": "Spring to fall"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "camping",
       "name": "Camping",
+      "wiki": "Camping",
+      "imageFile": "Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg",
       "imageUrl": "img/c/outdoor-activities/camping.webp",
+      "imageCredit": "Trougnouf (Benoit Brummer) / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg",
       "meta": {
         "gear load": "Medium",
         "season": "Spring to fall"
-      },
-      "imageCredit": "Trougnouf (Benoit Brummer) / CC BY 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg"
+      }
     },
     {
       "id": "fishing",
       "name": "Fishing",
+      "wiki": "Fishing",
+      "imageFile": "Stilts_fishermen_Sri_Lanka_02.jpg",
       "imageUrl": "img/c/outdoor-activities/fishing.webp",
+      "imageCredit": "Bernard Gagnon / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stilts_fishermen_Sri_Lanka_02.jpg",
       "meta": {
         "gear load": "Medium",
         "season": "Year round"
-      },
-      "imageCredit": "Bernard Gagnon / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Stilts_fishermen_Sri_Lanka_02.jpg"
+      }
     },
     {
       "id": "kayaking",
       "name": "Kayaking",
-      "imageUrl": "",
       "meta": {
         "gear load": "Heavy",
         "season": "Warm months"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "mountain-biking",
       "name": "Mountain Biking",
+      "wiki": "Mountain biking",
+      "imageFile": "Alexandra_Engen_2012_London_Olympics_002.jpg",
       "imageUrl": "img/c/outdoor-activities/mountain-biking.webp",
+      "imageCredit": "Jahn Ekman / SFF / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alexandra_Engen_2012_London_Olympics_002.jpg",
       "meta": {
         "gear load": "Medium",
         "season": "Year round"
-      },
-      "imageCredit": "Jahn Ekman / SFF / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Alexandra_Engen_2012_London_Olympics_002.jpg"
+      }
     },
     {
       "id": "rock-climbing",
       "name": "Rock Climbing",
+      "wiki": "Rock climbing",
+      "imageFile": "Crack_climbing_in_Indian_Creek,_Utah.jpg",
       "imageUrl": "img/c/outdoor-activities/rock-climbing.webp",
+      "imageCredit": "Crystal / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Crack_climbing_in_Indian_Creek,_Utah.jpg",
       "meta": {
         "gear load": "Heavy",
         "season": "Year round"
-      },
-      "imageCredit": "Crystal / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Crack_climbing_in_Indian_Creek,_Utah.jpg"
+      }
     },
     {
       "id": "trail-running",
       "name": "Trail Running",
-      "imageUrl": "",
       "meta": {
         "gear load": "Light",
         "season": "Year round"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "hunting",
       "name": "Hunting",
+      "wiki": "Hunting",
+      "imageFile": "Paul_Childerley_driven_hunt_Finland_04.png",
       "imageUrl": "img/c/outdoor-activities/hunting.webp",
+      "imageCredit": "FieldsportsChannel.tv / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Paul_Childerley_driven_hunt_Finland_04.png",
       "meta": {
         "gear load": "Heavy",
         "season": "Fall / winter"
-      },
-      "imageCredit": "FieldsportsChannel.tv / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Paul_Childerley_driven_hunt_Finland_04.png"
+      }
     },
     {
       "id": "skiing",
       "name": "Skiing",
-      "imageUrl": "",
       "meta": {
         "gear load": "Heavy",
         "season": "Winter"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "canoeing",
       "name": "Canoeing",
-      "imageUrl": "",
       "meta": {
         "gear load": "Heavy",
         "season": "Warm months"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "birding",
       "name": "Birding",
-      "imageUrl": "",
       "meta": {
         "gear load": "Light",
         "season": "Year round"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

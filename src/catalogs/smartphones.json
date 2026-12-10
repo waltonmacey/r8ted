@@ -8,134 +8,158 @@
     {
       "id": "iphone-original",
       "name": "iPhone (original)",
+      "wiki": "IPhone (1st generation)",
+      "imageFile": "IPhone_1st_Gen.svg",
       "imageUrl": "img/c/smartphones/iphone-original.webp",
+      "imageCredit": "Rafael Fernandez / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_1st_Gen.svg",
       "meta": {
         "released": "2007",
         "maker": "Apple"
-      },
-      "imageCredit": "Rafael Fernandez / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_1st_Gen.svg"
+      }
     },
     {
       "id": "iphone-4",
       "name": "iPhone 4",
+      "wiki": "IPhone 4",
+      "imageFile": "IPhone_4_Mock_No_Shadow_PSD.png",
       "imageUrl": "img/c/smartphones/iphone-4.webp",
+      "imageCredit": "Justin14 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_4_Mock_No_Shadow_PSD.png",
       "meta": {
         "released": "2010",
         "maker": "Apple"
-      },
-      "imageCredit": "Justin14 / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_4_Mock_No_Shadow_PSD.png"
+      }
     },
     {
       "id": "iphone-x",
       "name": "iPhone X",
+      "wiki": "IPhone X",
+      "imageFile": "IPhone_X_vector.svg",
       "imageUrl": "img/c/smartphones/iphone-x.webp",
+      "imageCredit": "Rafael Fernandez / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_X_vector.svg",
       "meta": {
         "released": "2017",
         "maker": "Apple"
-      },
-      "imageCredit": "Rafael Fernandez / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_X_vector.svg"
+      }
     },
     {
       "id": "iphone-15-pro",
       "name": "iPhone 15 Pro",
+      "wiki": "IPhone 15 Pro",
+      "imageFile": "IPhone_15_Pro_Vector.svg",
       "imageUrl": "img/c/smartphones/iphone-15-pro.webp",
+      "imageCredit": "Rafael Fernandez / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_Vector.svg",
       "meta": {
         "released": "2023",
         "maker": "Apple"
-      },
-      "imageCredit": "Rafael Fernandez / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_Vector.svg"
+      }
     },
     {
       "id": "google-pixel-8-pro",
       "name": "Google Pixel 8 Pro",
+      "wiki": "Google Pixel",
+      "imageFile": "Pixel_wordmark.svg",
       "imageUrl": "img/c/smartphones/google-pixel-8-pro.webp",
+      "imageCredit": "Google / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pixel_wordmark.svg",
       "meta": {
         "released": "2023",
         "maker": "Google"
-      },
-      "imageCredit": "Google / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Pixel_wordmark.svg"
+      }
     },
     {
       "id": "samsung-galaxy-s24-ultra",
       "name": "Samsung Galaxy S24 Ultra",
+      "wiki": "Samsung Galaxy S24",
+      "imageFile": "Samsung_Galaxy_S24,_Sperrbildschirm.JPG",
       "imageUrl": "img/c/smartphones/samsung-galaxy-s24-ultra.webp",
+      "imageCredit": "C.Stadler/Bwag / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24,_Sperrbildschirm.JPG",
       "meta": {
         "released": "2024",
         "maker": "Samsung"
-      },
-      "imageCredit": "C.Stadler/Bwag / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24,_Sperrbildschirm.JPG"
+      }
     },
     {
       "id": "samsung-galaxy-note-4",
       "name": "Samsung Galaxy Note 4",
+      "wiki": "Samsung Galaxy Note 4",
+      "imageFile": "Samsung_Galaxy_Note_4.png",
       "imageUrl": "img/c/smartphones/samsung-galaxy-note-4.webp",
+      "imageCredit": "GadgetsGuy / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Note_4.png",
       "meta": {
         "released": "2014",
         "maker": "Samsung"
-      },
-      "imageCredit": "GadgetsGuy / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Note_4.png"
+      }
     },
     {
       "id": "blackberry-bold-9000",
       "name": "BlackBerry Bold 9000",
+      "wiki": "BlackBerry",
+      "imageFile": "BlackBerry_Bold9700.jpg",
       "imageUrl": "img/c/smartphones/blackberry-bold-9000.webp",
+      "imageCredit": "個人 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BlackBerry_Bold9700.jpg",
       "meta": {
         "released": "2008",
         "maker": "BlackBerry"
-      },
-      "imageCredit": "個人 / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:BlackBerry_Bold9700.jpg"
+      }
     },
     {
       "id": "motorola-razr-v3",
       "name": "Motorola Razr V3",
+      "wiki": "Motorola Razr V3",
+      "imageFile": "Motorola_Razr_V3_montage_closed_open.png",
       "imageUrl": "img/c/smartphones/motorola-razr-v3.webp",
+      "imageCredit": "Raimond Spekking / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Motorola_Razr_V3_montage_closed_open.png",
       "meta": {
         "released": "2004",
         "maker": "Motorola"
-      },
-      "imageCredit": "Raimond Spekking / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Motorola_Razr_V3_montage_closed_open.png"
+      }
     },
     {
       "id": "google-nexus-5",
       "name": "Google Nexus 5",
+      "wiki": "Nexus 5",
+      "imageFile": "Nexus_5_Front_View.png",
       "imageUrl": "img/c/smartphones/google-nexus-5.webp",
+      "imageCredit": "Google Android / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nexus_5_Front_View.png",
       "meta": {
         "released": "2013",
         "maker": "Google / LG"
-      },
-      "imageCredit": "Google Android / CC BY 2.5 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nexus_5_Front_View.png"
+      }
     },
     {
       "id": "htc-one-m8",
       "name": "HTC One M8",
+      "wiki": "HTC One (M8)",
+      "imageFile": "Htc_One_(2014).svg",
       "imageUrl": "img/c/smartphones/htc-one-m8.webp",
+      "imageCredit": "Rafael Fernandez / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Htc_One_(2014).svg",
       "meta": {
         "released": "2014",
         "maker": "HTC"
-      },
-      "imageCredit": "Rafael Fernandez / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Htc_One_(2014).svg"
+      }
     },
     {
       "id": "palm-treo-650",
       "name": "Palm Treo 650",
+      "wiki": "Treo 650",
+      "imageFile": "Treo650-Sprint.png",
       "imageUrl": "img/c/smartphones/palm-treo-650.webp",
+      "imageCredit": "ScaredPoet, ScaredPoet.com / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Treo650-Sprint.png",
       "meta": {
         "released": "2004",
         "maker": "Palm"
-      },
-      "imageCredit": "ScaredPoet, ScaredPoet.com / CC BY-SA 2.5 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Treo650-Sprint.png"
+      }
     }
   ]
 }

@@ -8,116 +8,122 @@
     {
       "id": "cast-iron-skillet",
       "name": "Cast Iron Skillet",
-      "imageUrl": "",
       "meta": {
         "type": "Cookware",
         "note": "Lasts generations"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "chef-s-knife",
       "name": "Chef's Knife",
-      "imageUrl": "",
       "meta": {
         "type": "Cutlery",
         "note": "The one tool to buy well"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "instant-pot",
       "name": "Instant Pot",
+      "wiki": "Instant Pot",
+      "imageFile": "Instant_Pot_(49907000991).jpg",
       "imageUrl": "img/c/kitchen-tools/instant-pot.webp",
+      "imageCredit": "Ajay Suresh from New York, NY, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Instant_Pot_(49907000991).jpg",
       "meta": {
         "type": "Appliance",
         "note": "Pressure cooker"
-      },
-      "imageCredit": "Ajay Suresh from New York, NY, USA / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Instant_Pot_(49907000991).jpg"
+      }
     },
     {
       "id": "dutch-oven",
       "name": "Dutch Oven",
-      "imageUrl": "",
       "meta": {
         "type": "Cookware",
         "note": "Braises and bread"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "stand-mixer",
       "name": "Stand Mixer",
-      "imageUrl": "",
       "meta": {
         "type": "Appliance",
         "note": "KitchenAid standard"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "immersion-blender",
       "name": "Immersion Blender",
-      "imageUrl": "",
       "meta": {
         "type": "Appliance",
         "note": "Blends in the pot"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "digital-thermometer",
       "name": "Digital Thermometer",
-      "imageUrl": "",
       "meta": {
         "type": "Measurement",
         "note": "Thermapen class"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "sheet-pan",
       "name": "Sheet Pan",
-      "imageUrl": "",
       "meta": {
         "type": "Bakeware",
         "note": "Half sheet workhorse"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "microplane",
       "name": "Microplane",
+      "wiki": "Microplane",
+      "imageFile": "Micro_Plane.jpg",
       "imageUrl": "img/c/kitchen-tools/microplane.webp",
+      "imageCredit": "Donovan Govan. / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Micro_Plane.jpg",
       "meta": {
         "type": "Prep",
         "note": "Zest and hard cheese"
-      },
-      "imageCredit": "Donovan Govan. / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Micro_Plane.jpg"
+      }
     },
     {
       "id": "food-processor",
       "name": "Food Processor",
+      "wiki": "Food processor",
+      "imageFile": "Food_Processor_2.jpg",
       "imageUrl": "img/c/kitchen-tools/food-processor.webp",
+      "imageCredit": "Donovan Govan / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Food_Processor_2.jpg",
       "meta": {
         "type": "Appliance",
         "note": "Doughs and purees"
-      },
-      "imageCredit": "Donovan Govan / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Food_Processor_2.jpg"
+      }
     },
     {
       "id": "kitchen-scale",
       "name": "Kitchen Scale",
-      "imageUrl": "",
       "meta": {
         "type": "Measurement",
         "note": "Baking by weight"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "wooden-spoon",
       "name": "Wooden Spoon",
-      "imageUrl": "",
       "meta": {
         "type": "Prep",
         "note": "Never scratches"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

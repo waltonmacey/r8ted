@@ -8,130 +8,150 @@
     {
       "id": "jay-z",
       "name": "Jay-Z",
+      "wiki": "Jay-Z",
+      "imageFile": "Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp",
       "imageUrl": "img/c/rappers/jay-z.webp",
+      "imageCredit": "Photo Courtesy of NYS Senate Media Services / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp",
       "meta": {
         "origin": "Brooklyn, NY",
         "era": "1996-"
-      },
-      "imageCredit": "Photo Courtesy of NYS Senate Media Services / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp"
+      }
     },
     {
       "id": "nas",
       "name": "Nas",
+      "wiki": "Nas",
+      "imageFile": "Nas_(52380600682)_(cropped).jpg",
       "imageUrl": "img/c/rappers/nas.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nas_(52380600682)_(cropped).jpg",
       "meta": {
         "origin": "Queens, NY",
         "era": "1994-"
-      },
-      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nas_(52380600682)_(cropped).jpg"
+      }
     },
     {
       "id": "the-notorious-b-i-g",
       "name": "The Notorious B.I.G.",
-      "imageUrl": "",
       "meta": {
         "origin": "Brooklyn, NY",
         "era": "1994-1997"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "2pac",
       "name": "2Pac",
+      "wiki": "Tupac Shakur",
+      "imageFile": "Tupac_Shakur_in_1995.jpg",
       "imageUrl": "img/c/rappers/2pac.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tupac_Shakur_in_1995.jpg",
       "meta": {
         "origin": "East Harlem / Oakland",
         "era": "1991-1996"
-      },
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tupac_Shakur_in_1995.jpg"
+      }
     },
     {
       "id": "eminem",
       "name": "Eminem",
+      "wiki": "Eminem",
+      "imageFile": "Eminem_2021_Color_Corrected.jpg",
       "imageUrl": "img/c/rappers/eminem.webp",
+      "imageCredit": "Brendan_linden / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg",
       "meta": {
         "origin": "Detroit, MI",
         "era": "1996-"
-      },
-      "imageCredit": "Brendan_linden / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg"
+      }
     },
     {
       "id": "kendrick-lamar",
       "name": "Kendrick Lamar",
+      "wiki": "Kendrick Lamar",
+      "imageFile": "KendrickSZASPurs230725-144_(cropped)_desaturated.jpg",
       "imageUrl": "img/c/rappers/kendrick-lamar.webp",
+      "imageCredit": "Raph_PH / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg",
       "meta": {
         "origin": "Compton, CA",
         "era": "2011-"
-      },
-      "imageCredit": "Raph_PH / CC BY 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg"
+      }
     },
     {
       "id": "andre-3000",
       "name": "Andre 3000",
+      "wiki": "André 3000",
+      "imageFile": "2014227233523_2014-08-15_Rock'n'Heim_-_Sven_-_1D_X_-_328_-_DV3P8951_mod_(cropped).jpg",
       "imageUrl": "img/c/rappers/andre-3000.webp",
+      "imageCredit": "Sven Mandel / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014227233523_2014-08-15_Rock%27n%27Heim_-_Sven_-_1D_X_-_328_-_DV3P8951_mod_(cropped).jpg",
       "meta": {
         "origin": "Atlanta, GA",
         "era": "1994-"
-      },
-      "imageCredit": "Sven Mandel / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:2014227233523_2014-08-15_Rock%27n%27Heim_-_Sven_-_1D_X_-_328_-_DV3P8951_mod_(cropped).jpg"
+      }
     },
     {
       "id": "lil-wayne",
       "name": "Lil Wayne",
+      "wiki": "Lil Wayne",
+      "imageFile": "Lil_Wayne_(23513397583).jpg",
       "imageUrl": "img/c/rappers/lil-wayne.webp",
+      "imageCredit": "Megan Elice Meadows / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lil_Wayne_(23513397583).jpg",
       "meta": {
         "origin": "New Orleans, LA",
         "era": "1999-"
-      },
-      "imageCredit": "Megan Elice Meadows / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Lil_Wayne_(23513397583).jpg"
+      }
     },
     {
       "id": "kanye-west",
       "name": "Kanye West",
+      "wiki": "Kanye West",
+      "imageFile": "Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg",
       "imageUrl": "img/c/rappers/kanye-west.webp",
+      "imageCredit": "David Shankbone / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg",
       "meta": {
         "origin": "Chicago, IL",
         "era": "2004-"
-      },
-      "imageCredit": "David Shankbone / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg"
+      }
     },
     {
       "id": "rakim",
       "name": "Rakim",
+      "wiki": "Rakim",
+      "imageFile": "Rakim_at_Paid_Dues_4_(cropped).jpg",
       "imageUrl": "img/c/rappers/rakim.webp",
+      "imageCredit": "Flowizm / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rakim_at_Paid_Dues_4_(cropped).jpg",
       "meta": {
         "origin": "Long Island, NY",
         "era": "1986-"
-      },
-      "imageCredit": "Flowizm / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Rakim_at_Paid_Dues_4_(cropped).jpg"
+      }
     },
     {
       "id": "drake",
       "name": "Drake",
+      "wiki": "Drake (musician)",
+      "imageFile": "Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
       "imageUrl": "img/c/rappers/drake.webp",
+      "imageCredit": "GabboT / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
       "meta": {
         "origin": "Toronto, ON",
         "era": "2009-"
-      },
-      "imageCredit": "GabboT / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg"
+      }
     },
     {
       "id": "scarface",
       "name": "Scarface",
-      "imageUrl": "",
       "meta": {
         "origin": "Houston, TX",
         "era": "1991-"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

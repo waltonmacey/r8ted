@@ -8,132 +8,154 @@
     {
       "id": "the-beatles",
       "name": "The Beatles",
+      "wiki": "The Beatles",
+      "imageFile": "The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg",
       "imageUrl": "img/c/classic-rock-bands/the-beatles.webp",
+      "imageCredit": "Dezo Hoffmann, Distributed by Capitol Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg",
       "meta": {
         "formed": "1960",
         "origin": "Liverpool, England"
-      },
-      "imageCredit": "Dezo Hoffmann, Distributed by Capitol Records / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg"
+      }
     },
     {
       "id": "led-zeppelin",
       "name": "Led Zeppelin",
+      "wiki": "Led Zeppelin",
+      "imageFile": "Led_Zeppelin_-_promotional_image_(1971).jpg",
       "imageUrl": "img/c/classic-rock-bands/led-zeppelin.webp",
+      "imageCredit": "Atlantic Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Led_Zeppelin_-_promotional_image_(1971).jpg",
       "meta": {
         "formed": "1968",
-        "origin": "London, England"
-      },
-      "imageCredit": "Atlantic Records / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Led_Zeppelin_-_promotional_image_(1971).jpg"
-    },
-    {
-      "id": "pink-floyd",
-      "name": "Pink Floyd",
-      "imageUrl": "",
-      "meta": {
-        "formed": "1965",
         "origin": "London, England"
       }
     },
     {
+      "id": "pink-floyd",
+      "name": "Pink Floyd",
+      "meta": {
+        "formed": "1965",
+        "origin": "London, England"
+      },
+      "imageUrl": ""
+    },
+    {
       "id": "the-rolling-stones",
       "name": "The Rolling Stones",
+      "wiki": "The Rolling Stones",
+      "imageFile": "RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg",
       "imageUrl": "img/c/classic-rock-bands/the-rolling-stones.webp",
+      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg",
       "meta": {
         "formed": "1962",
         "origin": "London, England"
-      },
-      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg"
+      }
     },
     {
       "id": "queen",
       "name": "Queen",
+      "wiki": "Queen (band)",
+      "imageFile": "Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
       "imageUrl": "img/c/classic-rock-bands/queen.webp",
+      "imageCredit": "Koh Hasebe; Distributed by Elektra Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
       "meta": {
         "formed": "1970",
         "origin": "London, England"
-      },
-      "imageCredit": "Koh Hasebe; Distributed by Elektra Records / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg"
+      }
     },
     {
       "id": "the-who",
       "name": "The Who",
+      "wiki": "The Who",
+      "imageFile": "Who_-_1975.jpg",
       "imageUrl": "img/c/classic-rock-bands/the-who.webp",
+      "imageCredit": "Jim Summaria / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Who_-_1975.jpg",
       "meta": {
         "formed": "1964",
         "origin": "London, England"
-      },
-      "imageCredit": "Jim Summaria / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Who_-_1975.jpg"
+      }
     },
     {
       "id": "ac-dc",
       "name": "AC/DC",
+      "wiki": "AC/DC",
+      "imageFile": "AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_(4238680962).jpg",
       "imageUrl": "img/c/classic-rock-bands/ac-dc.webp",
+      "imageCredit": "Ed Vill from Caracas, Venezuela / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_(4238680962).jpg",
       "meta": {
         "formed": "1973",
         "origin": "Sydney, Australia"
-      },
-      "imageCredit": "Ed Vill from Caracas, Venezuela / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_(4238680962).jpg"
+      }
     },
     {
       "id": "fleetwood-mac",
       "name": "Fleetwood Mac",
+      "wiki": "Fleetwood Mac",
+      "imageFile": "Fleetwood_Mac_Billboard_1977.jpg",
       "imageUrl": "img/c/classic-rock-bands/fleetwood-mac.webp",
+      "imageCredit": "Warner Bros. Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fleetwood_Mac_Billboard_1977.jpg",
       "meta": {
         "formed": "1967",
         "origin": "London, England"
-      },
-      "imageCredit": "Warner Bros. Records / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Fleetwood_Mac_Billboard_1977.jpg"
+      }
     },
     {
       "id": "creedence-clearwater-revival",
       "name": "Creedence Clearwater Revival",
+      "wiki": "Creedence Clearwater Revival",
+      "imageFile": "Creedence_Clearwater_Revival_1968.jpg",
       "imageUrl": "img/c/classic-rock-bands/creedence-clearwater-revival.webp",
+      "imageCredit": "Fantasy Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Creedence_Clearwater_Revival_1968.jpg",
       "meta": {
         "formed": "1967",
         "origin": "El Cerrito, CA"
-      },
-      "imageCredit": "Fantasy Records / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Creedence_Clearwater_Revival_1968.jpg"
+      }
     },
     {
       "id": "lynyrd-skynyrd",
       "name": "Lynyrd Skynyrd",
+      "wiki": "Lynyrd Skynyrd",
+      "imageFile": "Lynyrd_Skynyrd_(1977).jpg",
       "imageUrl": "img/c/classic-rock-bands/lynyrd-skynyrd.webp",
+      "imageCredit": "MCA Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lynyrd_Skynyrd_(1977).jpg",
       "meta": {
         "formed": "1964",
         "origin": "Jacksonville, FL"
-      },
-      "imageCredit": "MCA Records / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Lynyrd_Skynyrd_(1977).jpg"
+      }
     },
     {
       "id": "the-eagles",
       "name": "The Eagles",
+      "wiki": "Eagles (band)",
+      "imageFile": "The_Eagles_in_performance,_2008.jpg",
       "imageUrl": "img/c/classic-rock-bands/the-eagles.webp",
+      "imageCredit": "Steve Alexander / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Eagles_in_performance,_2008.jpg",
       "meta": {
         "formed": "1971",
         "origin": "Los Angeles, CA"
-      },
-      "imageCredit": "Steve Alexander / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Eagles_in_performance,_2008.jpg"
+      }
     },
     {
       "id": "aerosmith",
       "name": "Aerosmith",
+      "wiki": "Aerosmith",
+      "imageFile": "Aerosmith_member.png",
       "imageUrl": "img/c/classic-rock-bands/aerosmith.webp",
+      "imageCredit": "https://www.flickr.com/photos/daigooliva/ https://www.flickr.com/photos/c32/ https://www.flickr.com/photos/edvill/ https / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aerosmith_member.png",
       "meta": {
         "formed": "1970",
         "origin": "Boston, MA"
-      },
-      "imageCredit": "https://www.flickr.com/photos/daigooliva/ https://www.flickr.com/photos/c32/ https://www.flickr.com/photos/edvill/ https / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Aerosmith_member.png"
+      }
     }
   ]
 }

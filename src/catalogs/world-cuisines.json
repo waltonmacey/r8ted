@@ -8,122 +8,134 @@
     {
       "id": "italian",
       "name": "Italian",
+      "wiki": "Italian cuisine",
+      "imageFile": "Italian_food.JPG",
       "imageUrl": "img/c/world-cuisines/italian.webp",
+      "imageCredit": "Various: ElfQrin (Valerio Capello) for File:Eq it-na pizza-margherita sep2005 sml.jpg Ed Hawco for File:Classic-spaghett / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Italian_food.JPG",
       "meta": {
         "region": "Southern Europe",
         "staple": "Pasta, olive oil"
-      },
-      "imageCredit": "Various: ElfQrin (Valerio Capello) for File:Eq it-na pizza-margherita sep2005 sml.jpg Ed Hawco for File:Classic-spaghett / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Italian_food.JPG"
+      }
     },
     {
       "id": "mexican",
       "name": "Mexican",
-      "imageUrl": "",
       "meta": {
         "region": "North America",
         "staple": "Corn, chiles"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "japanese",
       "name": "Japanese",
+      "wiki": "Japanese cuisine",
+      "imageFile": "Oseti.jpg",
       "imageUrl": "img/c/world-cuisines/japanese.webp",
+      "imageCredit": "No machine-readable author provided. Sixgimic assumed (based on copyright claims). / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oseti.jpg",
       "meta": {
         "region": "East Asia",
         "staple": "Rice, dashi"
-      },
-      "imageCredit": "No machine-readable author provided. Sixgimic assumed (based on copyright claims). / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Oseti.jpg"
+      }
     },
     {
       "id": "thai",
       "name": "Thai",
+      "wiki": "Thai cuisine",
+      "imageFile": "Cha_yen.JPG",
       "imageUrl": "img/c/world-cuisines/thai.webp",
+      "imageCredit": "Takeaway / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cha_yen.JPG",
       "meta": {
         "region": "Southeast Asia",
         "staple": "Rice, fish sauce"
-      },
-      "imageCredit": "Takeaway / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cha_yen.JPG"
+      }
     },
     {
       "id": "indian",
       "name": "Indian",
+      "wiki": "Indian cuisine",
+      "imageFile": "Tradtional_Thali.jpg",
       "imageUrl": "img/c/world-cuisines/indian.webp",
+      "imageCredit": "VinPrasad / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tradtional_Thali.jpg",
       "meta": {
         "region": "South Asia",
         "staple": "Rice, lentils, spice"
-      },
-      "imageCredit": "VinPrasad / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tradtional_Thali.jpg"
+      }
     },
     {
       "id": "chinese-sichuan",
       "name": "Chinese (Sichuan)",
+      "wiki": "Sichuan cuisine",
+      "imageFile": "Kung-pao-shanghai.jpg",
       "imageUrl": "img/c/world-cuisines/chinese-sichuan.webp",
+      "imageCredit": "Steven G. Johnson / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg",
       "meta": {
         "region": "East Asia",
         "staple": "Chile, peppercorn"
-      },
-      "imageCredit": "Steven G. Johnson / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg"
+      }
     },
     {
       "id": "french",
       "name": "French",
+      "wiki": "French cuisine",
+      "imageFile": "Jacques_Lameloise,_escabèche_d'écrevisses_sur_gaspacho_d'asperge_et_cresson.jpg",
       "imageUrl": "img/c/world-cuisines/french.webp",
+      "imageCredit": "Jacques Lameloise - Editer par Arnaud 25 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg",
       "meta": {
         "region": "Western Europe",
         "staple": "Butter, stock"
-      },
-      "imageCredit": "Jacques Lameloise - Editer par Arnaud 25 / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg"
+      }
     },
     {
       "id": "greek",
       "name": "Greek",
-      "imageUrl": "",
       "meta": {
         "region": "Mediterranean",
         "staple": "Olive oil, lamb"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "korean",
       "name": "Korean",
-      "imageUrl": "",
       "meta": {
         "region": "East Asia",
         "staple": "Rice, gochujang"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "vietnamese",
       "name": "Vietnamese",
-      "imageUrl": "",
       "meta": {
         "region": "Southeast Asia",
         "staple": "Herbs, broth"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "spanish",
       "name": "Spanish",
-      "imageUrl": "",
       "meta": {
         "region": "Iberia",
         "staple": "Olive oil, paprika"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "southern-us",
       "name": "Southern US",
-      "imageUrl": "",
       "meta": {
         "region": "American South",
         "staple": "Pork, corn, greens"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

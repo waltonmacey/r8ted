@@ -1,0 +1,560 @@
+// Curation studio: edit catalogs and pick their images, saving straight into
+// src/catalogs/*.json. Talks to scripts/curate-plugin.mjs, which only exists
+// under `npm run dev`, so on the live site this page explains itself instead.
+//
+//   #/admin/curate             every catalog, with image coverage
+//   #/admin/curate/:catalogId  one catalog: items, their data, their images
+//
+// Per item: rename, edit meta (the key stat details), pin a Wikipedia article,
+// set a search phrase, browse image options (the article's lead image,
+// Wikidata image and logo, and the other free images in the article), search
+// articles and Wikimedia Commons by any phrase, click an option to make it the
+// primary image, mark it as having no image, reorder, delete. New items can be
+// added at the bottom. Nothing goes live until it is committed and shipped.
+
+import { useEffect, useState } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import { useEditMode } from '../lib/EditMode'
+import { DOMAINS } from '../lib/taxonomy'
+import { placeholderImage } from '../lib/entries'
+
+async function api(route, body) {
+  const r = await fetch(`/__curate/${route}`, body === undefined ? undefined : {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  })
+  const j = await r.json().catch(() => ({ error: `HTTP ${r.status}` }))
+  if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`)
+  return j
+}
+
+const input =
+  'focus-ring w-full rounded-sm border border-outline-variant bg-surface-container-low px-2.5 py-1.5 font-body text-sm text-on-surface'
+const small = 'font-mono text-[10px] uppercase tracking-[0.1em]'
+const chip = `focus-ring rounded-sm border border-outline-variant px-2.5 py-1 ${small} text-on-surface-variant hover:border-on-surface hover:text-on-surface disabled:opacity-40`
+
+export default function Curate() {
+  const { catalogId } = useParams()
+  const { canEdit } = useEditMode()
+  if (!import.meta.env.DEV)
+    return (
+      <div className="py-20">
+        <h1 className="font-display text-headline-md">The studio runs locally.</h1>
+        <p className="mt-2 max-w-xl font-body text-on-surface-variant">
+          It saves into the catalog files on your machine, so it only works under <code>npm run dev</code>. Open it there
+          at <code>localhost:5173/r8ted/#/admin/curate</code>, then commit and run <code>npm run ship</code>.
+        </p>
+      </div>
+    )
+  if (!canEdit)
+    return (
+      <div className="py-20">
+        <h1 className="font-display text-headline-md">Edit mode required.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to curate.</p>
+      </div>
+    )
+  return catalogId ? <CatalogStudio key={catalogId} catalogId={catalogId} /> : <CatalogIndex />
+}
+
+// ---- index ----
+
+function CatalogIndex() {
+  const [cats, setCats] = useState(null)
+  const [error, setError] = useState(null)
+  useEffect(() => {
+    api('catalogs').then(setCats, (e) => setError(e.message))
+  }, [])
+  return (
+    <div className="py-12">
+      <p className="eyebrow">
+        <Link to="/admin/images" className="focus-ring hover:text-on-surface">
+          Admin
+        </Link>{' '}
+        / Curate
+      </p>
+      <h1 className="mt-3 font-display text-headline-lg-mobile sm:text-headline-lg">Curation studio</h1>
+      <p className="mt-3 max-w-2xl font-body text-sm text-on-surface-variant">
+        Pick a catalog to edit its items and choose their images. Saves go straight into the catalog files; commit and
+        ship to publish.
+      </p>
+      {error && <p className="mt-6 font-body text-sm text-error">{error}</p>}
+      {!cats && !error && <p className={`mt-6 ${small} text-on-surface-variant`}>Loading</p>}
+      {cats && (
+        <div className="mt-8 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+          {cats.map((c) => (
+            <Link
+              key={c.id}
+              to={`/admin/curate/${c.id}`}
+              className="focus-ring flex items-center justify-between gap-3 rounded-sm border border-outline-variant bg-surface-container px-4 py-3 hover:border-on-surface"
+            >
+              <span className="font-body text-sm text-on-surface">{c.name}</span>
+              <span className={`${small} ${c.withImages === c.count ? 'text-on-surface-variant' : 'text-outline'}`}>
+                {c.withImages}/{c.count}
+              </span>
+            </Link>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
+// ---- one catalog ----
+
+function CatalogStudio({ catalogId }) {
+  const [cat, setCat] = useState(null)
+  const [error, setError] = useState(null)
+  const [newName, setNewName] = useState('')
+  const [onlyMissing, setOnlyMissing] = useState(false)
+  // Everything saves as it happens (fields on blur, buttons on click), so the
+  // page says so and shows the last save, rather than offering a Save button.
+  const [status, setStatus] = useState({ saving: 0, at: null, error: null })
+  const track = async (fn) => {
+    setStatus((s) => ({ ...s, saving: s.saving + 1, error: null }))
+    try {
+      const out = await fn()
+      setStatus((s) => ({ ...s, saving: s.saving - 1, at: new Date() }))
+      return out
+    } catch (e) {
+      setStatus((s) => ({ ...s, saving: s.saving - 1, error: e.message }))
+      throw e
+    }
+  }
+
+  const reload = () => api(`catalog?id=${encodeURIComponent(catalogId)}`).then(setCat, (e) => setError(e.message))
+  useEffect(() => {
+    reload()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [catalogId])
+
+  if (error) return <p className="py-20 font-body text-error">{error}</p>
+  if (!cat) return <p className={`py-20 ${small} text-on-surface-variant`}>Loading</p>
+
+  const replaceItem = (item) => setCat((c) => ({ ...c, items: c.items.map((i) => (i.id === item.id ? item : i)) }))
+
+  async function patchCatalog(patch) {
+    try {
+      setCat(await track(() => api('catalog', { catalog: cat.id, patch })))
+    } catch {
+      // shown in the status bar
+    }
+  }
+  async function addItem() {
+    if (!newName.trim()) return
+    const item = await track(() => api('add-item', { catalog: cat.id, name: newName }))
+    setCat((c) => ({ ...c, items: [...c.items, item] }))
+    setNewName('')
+  }
+  async function move(id, dir) {
+    await track(() => api('move-item', { catalog: cat.id, item: id, dir }))
+    reload()
+  }
+  async function remove(id) {
+    await track(() => api('delete-item', { catalog: cat.id, item: id }))
+    setCat((c) => ({ ...c, items: c.items.filter((i) => i.id !== id) }))
+  }
+
+  const subs = DOMAINS.flatMap((d) => d.subcategories.map((s) => ({ ...s, domain: d.name })))
+  const shown = onlyMissing ? cat.items.filter((i) => !i.imageUrl) : cat.items
+  const have = cat.items.filter((i) => i.imageUrl).length
+
+  return (
+    <div className="py-12">
+      <p className="eyebrow">
+        <Link to="/admin/curate" className="focus-ring hover:text-on-surface">
+          Curate
+        </Link>{' '}
+        / {cat.id}
+      </p>
+      <SaveBar status={status} />
+      <input
+        defaultValue={cat.name}
+        onBlur={(e) => e.target.value.trim() !== cat.name && patchCatalog({ name: e.target.value })}
+        className="focus-ring mt-3 w-full bg-transparent font-display text-headline-lg-mobile outline-none sm:text-headline-lg"
+        aria-label="Catalog name"
+      />
+      <div className="mt-3 flex flex-wrap gap-1.5">
+        {subs.map((s) => {
+          const on = cat.subcategories.includes(s.id)
+          return (
+            <button
+              key={s.id}
+              title={s.domain}
+              onClick={() => {
+                const next = on ? cat.subcategories.filter((x) => x !== s.id) : [...cat.subcategories, s.id]
+                if (next.length) patchCatalog({ subcategories: next })
+              }}
+              className={`${chip} ${on ? 'border-on-surface text-on-surface' : 'text-outline'}`}
+            >
+              {s.name}
+            </button>
+          )
+        })}
+      </div>
+      <div className="mt-5 flex flex-wrap items-center gap-3">
+        <span className={`${small} text-on-surface-variant`}>
+          {cat.items.length} items / {have} with images
+        </span>
+        <label className={`${small} flex items-center gap-1.5 text-on-surface-variant`}>
+          <input type="checkbox" checked={onlyMissing} onChange={(e) => setOnlyMissing(e.target.checked)} />
+          only missing
+        </label>
+        <span className={`${small} text-outline`}>The first subcategory sets the search hint.</span>
+      </div>
+
+      <div className="mt-6 space-y-3">
+        {shown.map((item) => (
+          <ItemRow
+            key={item.id}
+            catalog={cat}
+            item={item}
+            index={cat.items.indexOf(item)}
+            count={cat.items.length}
+            onChange={replaceItem}
+            track={track}
+            onMove={move}
+            onDelete={remove}
+          />
+        ))}
+      </div>
+
+      <div className="mt-6 flex max-w-xl gap-2">
+        <input
+          value={newName}
+          onChange={(e) => setNewName(e.target.value)}
+          onKeyDown={(e) => e.key === 'Enter' && addItem()}
+          placeholder="New item name"
+          className={input}
+        />
+        <button onClick={addItem} className="focus-ring btn-primary shrink-0">
+          Add item
+        </button>
+      </div>
+    </div>
+  )
+}
+
+// ---- one item ----
+
+// Sticky line under the nav: saving, saved at, or the last error.
+function SaveBar({ status }) {
+  const text = status.error
+    ? `Not saved: ${status.error}`
+    : status.saving > 0
+      ? 'Saving…'
+      : status.at
+        ? `All changes saved / last at ${status.at.toLocaleTimeString()}`
+        : 'Changes save automatically: fields when you leave them, buttons when clicked'
+  return (
+    <div className="sticky top-16 z-10 -mx-4 mb-2 border-b border-outline-variant bg-background/95 px-4 py-2 backdrop-blur lg:-mx-16 lg:px-16">
+      <p className={`${small} ${status.error ? 'text-error' : status.saving ? 'text-on-surface' : 'text-on-surface-variant'}`}>
+        {text}
+      </p>
+    </div>
+  )
+}
+
+function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, track }) {
+  const [open, setOpen] = useState(false)
+  const [busy, setBusy] = useState(null)
+  const [error, setError] = useState(null)
+  const [options, setOptions] = useState(null) // { article, candidates, articles }
+  const [found, setFound] = useState(null) // { articles, files } from a phrase search
+  const [phrase, setPhrase] = useState(item.search || item.name)
+  const [bust, setBust] = useState(0)
+  const [armed, setArmed] = useState(false)
+  const [meta, setMeta] = useState(Object.entries(item.meta || {}))
+
+  const [saved, setSaved] = useState(false)
+  async function run(label, fn) {
+    setBusy(label)
+    setError(null)
+    const saving = label.startsWith('Saving')
+    try {
+      const out = await (saving ? track(fn) : fn())
+      if (saving) {
+        setSaved(true)
+        setTimeout(() => setSaved(false), 1800)
+      }
+      return out
+    } catch (e) {
+      setError(e.message)
+    } finally {
+      setBusy(null)
+    }
+  }
+
+  const loadOptions = (title) =>
+    run('Loading options', async () => {
+      setOptions(await api('candidates', { catalog: catalog.id, item: item.id, title }))
+    })
+
+  function toggle() {
+    const next = !open
+    setOpen(next)
+    if (next && !options) loadOptions()
+  }
+
+  const search = () => searchFor(phrase)
+  // Opens the options panel and shows results for a phrase. Used by the
+  // panel's search box and by the item's Search phrase field.
+  const searchFor = (p) =>
+    run('Searching', async () => {
+      setPhrase(p)
+      setOpen(true)
+      setFound(await api('search', { catalog: catalog.id, phrase: p }))
+    })
+
+  const choose = (cand, { wiki, search: phraseUsed } = {}) =>
+    run('Saving image', async () => {
+      const next = await api('select', {
+        catalog: catalog.id,
+        item: item.id,
+        file: cand.file,
+        credit: cand.credit,
+        source: cand.source,
+        wiki,
+        search: phraseUsed,
+      })
+      onChange(next)
+      setBust(Date.now())
+    })
+
+  const patch = (p) =>
+    run('Saving', async () => {
+      onChange(await api('item', { catalog: catalog.id, item: item.id, patch: p }))
+      // A newly pinned article means the open options are stale.
+      if (p.wiki !== undefined) {
+        setOptions(null)
+        if (open) setOptions(await api('candidates', { catalog: catalog.id, item: item.id }))
+      }
+    })
+
+  const noImage = () =>
+    run('Saving', async () => {
+      onChange(await api('no-image', { catalog: catalog.id, item: item.id }))
+    })
+
+  const src = item.imageUrl
+    ? `${item.imageUrl}${item.imageUrl.startsWith('img/') && bust ? `?v=${bust}` : ''}`
+    : placeholderImage(item.name)
+
+  return (
+    <section className="rounded-lg border border-outline-variant bg-surface-container p-3">
+      <div className="flex gap-4">
+        <button onClick={toggle} className="focus-ring w-24 shrink-0" title="Show image options">
+          <div
+            className={`aspect-[4/5] overflow-hidden rounded-sm border ${
+              item.imageUrl ? 'border-outline-variant' : 'border-dashed border-outline'
+            }`}
+          >
+            <img src={src} alt={item.name} className="h-full w-full object-cover" />
+          </div>
+          <span className={`mt-1 block ${small} text-on-surface-variant`}>{open ? 'hide' : 'options'}</span>
+        </button>
+
+        <div className="min-w-0 flex-1 space-y-2">
+          <div className="flex items-center gap-2">
+            <input
+              defaultValue={item.name}
+              onBlur={(e) => e.target.value.trim() && e.target.value.trim() !== item.name && patch({ name: e.target.value })}
+              className={`${input} font-semibold`}
+              aria-label="Name"
+            />
+            <span className={`shrink-0 ${small} text-outline`} title="Permanent id">
+              {item.id}
+            </span>
+          </div>
+
+          <div className="grid gap-2 sm:grid-cols-2">
+            <label className="block">
+              <span className={`${small} text-outline`}>Wikipedia article</span>
+              <input
+                defaultValue={item.wiki || ''}
+                onBlur={(e) => e.target.value.trim() !== (item.wiki || '') && patch({ wiki: e.target.value })}
+                placeholder="not pinned"
+                className={input}
+              />
+            </label>
+            <label className="block">
+              <span className={`${small} text-outline`}>Search phrase</span>
+              <input
+                defaultValue={item.search || ''}
+                onBlur={(e) => {
+                  const v = e.target.value.trim()
+                  if (v === (item.search || '')) return
+                  patch({ search: v })
+                  if (v) searchFor(v)
+                }}
+                onKeyDown={(e) => e.key === 'Enter' && e.currentTarget.blur()}
+                placeholder="uses the name / type a phrase to search"
+                className={input}
+              />
+            </label>
+          </div>
+
+          <div className="flex flex-wrap items-end gap-2">
+            {meta.map(([k, v], i) => (
+              <span key={i} className="flex gap-1">
+                <input
+                  value={k}
+                  onChange={(e) => setMeta(meta.map((m, j) => (j === i ? [e.target.value, m[1]] : m)))}
+                  onBlur={() => patch({ meta: Object.fromEntries(meta) })}
+                  className={`${input} w-28`}
+                  aria-label="Detail label"
+                />
+                <input
+                  value={v}
+                  onChange={(e) => setMeta(meta.map((m, j) => (j === i ? [m[0], e.target.value] : m)))}
+                  onBlur={() => patch({ meta: Object.fromEntries(meta) })}
+                  className={`${input} w-40`}
+                  aria-label="Detail value"
+                />
+              </span>
+            ))}
+            <button onClick={() => setMeta([...meta, ['', '']])} className={chip}>
+              + detail
+            </button>
+          </div>
+
+          <p className={`truncate ${small} text-outline`} title={item.imageCredit || ''}>
+            {item.noImage ? 'marked: no image' : item.imageCredit || (item.imageUrl ? 'external image' : 'no image yet')}
+          </p>
+        </div>
+
+        <div className="flex shrink-0 flex-col items-end gap-1.5">
+          <div className="flex gap-1">
+            <button onClick={() => onMove(item.id, -1)} disabled={index === 0} className={chip} aria-label="Move up">
+              ↑
+            </button>
+            <button onClick={() => onMove(item.id, 1)} disabled={index === count - 1} className={chip} aria-label="Move down">
+              ↓
+            </button>
+          </div>
+          <button onClick={noImage} disabled={item.noImage} className={chip}>
+            No image
+          </button>
+          <button
+            onClick={() => (armed ? onDelete(item.id) : setArmed(true))}
+            onBlur={() => setArmed(false)}
+            className={`${chip} ${armed ? 'border-error text-error' : ''}`}
+          >
+            {armed ? 'Confirm delete' : 'Delete'}
+          </button>
+        </div>
+      </div>
+
+      {(busy || error || saved) && (
+        <p className={`mt-2 ${small} ${error ? 'text-error' : saved && !busy ? 'text-secondary-container' : 'text-on-surface-variant'}`}>
+          {error || (busy ? `${busy}…` : 'Saved')}
+        </p>
+      )}
+
+      {open && (
+        <div className="mt-3 border-t border-outline-variant pt-3">
+          {options?.article && (
+            <p className={`${small} text-on-surface-variant`}>
+              From{' '}
+              <a
+                href={`https://en.wikipedia.org/wiki/${encodeURIComponent(options.article.title.replace(/ /g, '_'))}`}
+                target="_blank"
+                rel="noreferrer"
+                className="text-on-surface underline underline-offset-2"
+              >
+                {options.article.title}
+              </a>{' '}
+              {options.article.desc && `/ ${options.article.desc}`}
+            </p>
+          )}
+          {options && options.candidates.length === 0 && (
+            <p className={`${small} text-outline`}>No free images in this article. Try a search below.</p>
+          )}
+          <Grid
+            items={options?.candidates || []}
+            current={item.imageFile}
+            onPick={(c) => choose(c, { wiki: options.article?.title })}
+          />
+
+          {options?.articles?.length > 1 && (
+            <div className="mt-3">
+              <p className={`${small} text-outline`}>Other articles</p>
+              <ArticleList articles={options.articles.slice(1)} onPick={(a) => loadOptions(a.title)} />
+            </div>
+          )}
+
+          <div className="mt-4 flex max-w-xl gap-2">
+            <input
+              value={phrase}
+              onChange={(e) => setPhrase(e.target.value)}
+              onKeyDown={(e) => e.key === 'Enter' && search()}
+              placeholder="Search Wikipedia and Commons"
+              className={input}
+            />
+            <button onClick={search} className="focus-ring btn-ghost shrink-0">
+              Search
+            </button>
+          </div>
+          {found && (
+            <div className="mt-3 space-y-3">
+              {found.articles.length > 0 && (
+                <div>
+                  <p className={`${small} text-outline`}>Articles: open one to see its images</p>
+                  <ArticleList articles={found.articles} onPick={(a) => loadOptions(a.title)} />
+                </div>
+              )}
+              <div>
+                <p className={`${small} text-outline`}>Commons files</p>
+                {found.files.length === 0 && <p className={`${small} text-outline`}>none</p>}
+                <Grid items={found.files} current={item.imageFile} onPick={(c) => choose(c, { search: phrase })} />
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+    </section>
+  )
+}
+
+function Grid({ items, current, onPick }) {
+  if (!items.length) return null
+  return (
+    <div className="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-5 lg:grid-cols-8">
+      {items.map((c) => (
+        <button
+          key={c.file}
+          onClick={() => onPick(c)}
+          title={`${c.file}\n${c.credit}`}
+          className={`focus-ring group text-left ${c.file === current ? 'ring-2 ring-secondary-container' : ''} rounded-sm`}
+        >
+          <div className="aspect-[4/5] overflow-hidden rounded-sm border border-outline-variant bg-surface-variant">
+            <img src={c.thumb} alt="" loading="lazy" className="h-full w-full object-cover group-hover:opacity-80" />
+          </div>
+          <span className={`mt-0.5 block truncate ${small} text-outline`}>
+            {c.file === current ? 'primary' : c.from || 'option'}
+          </span>
+        </button>
+      ))}
+    </div>
+  )
+}
+
+function ArticleList({ articles, onPick }) {
+  return (
+    <div className="mt-1 flex flex-wrap gap-2">
+      {articles.map((a) => (
+        <button
+          key={a.title}
+          onClick={() => onPick(a)}
+          className="focus-ring flex max-w-xs items-center gap-2 rounded-sm border border-outline-variant px-2 py-1 text-left hover:border-on-surface"
+        >
+          {a.thumb && <img src={a.thumb} alt="" className="h-8 w-8 shrink-0 rounded-sm object-cover" />}
+          <span className="min-w-0">
+            <span className="block truncate font-body text-xs text-on-surface">{a.title}</span>
+            <span className={`block truncate ${small} text-outline`}>{a.desc}</span>
+          </span>
+        </button>
+      ))}
+    </div>
+  )
+}

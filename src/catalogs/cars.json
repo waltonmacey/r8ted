@@ -8,132 +8,154 @@
     {
       "id": "ford-bronco-1966-1977",
       "name": "Ford Bronco (1966-1977)",
+      "wiki": "Ford Bronco",
+      "imageFile": "Ford_Bronco_(6th_generation)_Outer_Banks_1X7A0384.jpg",
       "imageUrl": "img/c/cars/ford-bronco-1966-1977.webp",
+      "imageCredit": "Alexander Migl / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Bronco_(6th_generation)_Outer_Banks_1X7A0384.jpg",
       "meta": {
         "years": "1966-1977",
-        "maker": "Ford"
-      },
-      "imageCredit": "Alexander Migl / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Bronco_(6th_generation)_Outer_Banks_1X7A0384.jpg"
-    },
-    {
-      "id": "toyota-land-cruiser-fj40",
-      "name": "Toyota Land Cruiser FJ40",
-      "imageUrl": "img/c/cars/toyota-land-cruiser-fj40.webp",
-      "meta": {
-        "years": "1960-1984",
-        "maker": "Toyota"
-      },
-      "imageCredit": "Autosdeprimera / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png"
-    },
-    {
-      "id": "jeep-wrangler",
-      "name": "Jeep Wrangler",
-      "imageUrl": "img/c/cars/jeep-wrangler.webp",
-      "meta": {
-        "years": "1986-",
-        "maker": "Jeep"
-      },
-      "imageCredit": "IFCAR / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:TJ-Jeep-Wrangler-X.jpg"
-    },
-    {
-      "id": "ford-f-150",
-      "name": "Ford F-150",
-      "imageUrl": "",
-      "meta": {
-        "years": "1975-",
         "maker": "Ford"
       }
     },
     {
+      "id": "toyota-land-cruiser-fj40",
+      "name": "Toyota Land Cruiser FJ40",
+      "wiki": "Toyota Land Cruiser",
+      "imageFile": "2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png",
+      "imageUrl": "img/c/cars/toyota-land-cruiser-fj40.webp",
+      "imageCredit": "Autosdeprimera / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png",
+      "meta": {
+        "years": "1960-1984",
+        "maker": "Toyota"
+      }
+    },
+    {
+      "id": "jeep-wrangler",
+      "name": "Jeep Wrangler",
+      "wiki": "Jeep Wrangler (TJ)",
+      "imageFile": "TJ-Jeep-Wrangler-X.jpg",
+      "imageUrl": "img/c/cars/jeep-wrangler.webp",
+      "imageCredit": "IFCAR / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TJ-Jeep-Wrangler-X.jpg",
+      "meta": {
+        "years": "1986-",
+        "maker": "Jeep"
+      }
+    },
+    {
+      "id": "ford-f-150",
+      "name": "Ford F-150",
+      "meta": {
+        "years": "1975-",
+        "maker": "Ford"
+      },
+      "imageUrl": ""
+    },
+    {
       "id": "porsche-911",
       "name": "Porsche 911",
+      "wiki": "Porsche 911",
+      "imageFile": "Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
       "imageUrl": "img/c/cars/porsche-911.webp",
+      "imageCredit": "Matti Blume / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
       "meta": {
         "years": "1964-",
         "maker": "Porsche"
-      },
-      "imageCredit": "Matti Blume / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg"
+      }
     },
     {
       "id": "chevrolet-corvette-c2",
       "name": "Chevrolet Corvette C2",
+      "wiki": "Chevrolet Corvette (C2)",
+      "imageFile": "1963_Chevrolet_Corvette_Sting_Ray_Sport_Coupe,_front_left,_08-25-2024.jpg",
       "imageUrl": "img/c/cars/chevrolet-corvette-c2.webp",
+      "imageCredit": "MercurySable99 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Corvette_Sting_Ray_Sport_Coupe,_front_left,_08-25-2024.jpg",
       "meta": {
         "years": "1963-1967",
         "maker": "Chevrolet"
-      },
-      "imageCredit": "MercurySable99 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Corvette_Sting_Ray_Sport_Coupe,_front_left,_08-25-2024.jpg"
+      }
     },
     {
       "id": "ford-mustang-1965",
       "name": "Ford Mustang (1965)",
+      "wiki": "Ford Mustang",
+      "imageFile": "Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
       "imageUrl": "img/c/cars/ford-mustang-1965.webp",
+      "imageCredit": "Alexander Migl / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
       "meta": {
         "years": "1964-1973",
         "maker": "Ford"
-      },
-      "imageCredit": "Alexander Migl / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg"
+      }
     },
     {
       "id": "toyota-tacoma",
       "name": "Toyota Tacoma",
+      "wiki": "Toyota Tacoma",
+      "imageFile": "Toyota_Tacoma_(N300)_TRD_1X7A2438.jpg",
       "imageUrl": "img/c/cars/toyota-tacoma.webp",
+      "imageCredit": "Alexander-93 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_(N300)_TRD_1X7A2438.jpg",
       "meta": {
         "years": "1995-",
         "maker": "Toyota"
-      },
-      "imageCredit": "Alexander-93 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_(N300)_TRD_1X7A2438.jpg"
+      }
     },
     {
       "id": "honda-civic",
       "name": "Honda Civic",
+      "wiki": "Honda Civic",
+      "imageFile": "Honda_Civic_e-HEV_Sport_(XI)_–_f_30062024.jpg",
       "imageUrl": "img/c/cars/honda-civic.webp",
+      "imageCredit": "© M 93 / CC BY-SA 3.0 de / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Civic_e-HEV_Sport_(XI)_%E2%80%93_f_30062024.jpg",
       "meta": {
         "years": "1972-",
         "maker": "Honda"
-      },
-      "imageCredit": "© M 93 / CC BY-SA 3.0 de / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Civic_e-HEV_Sport_(XI)_%E2%80%93_f_30062024.jpg"
+      }
     },
     {
       "id": "tesla-model-3",
       "name": "Tesla Model 3",
+      "wiki": "Tesla Model 3",
+      "imageFile": "Tesla_Model_3_(2023)_Autofrühling_Ulm_IMG_9282.jpg",
       "imageUrl": "img/c/cars/tesla-model-3.webp",
+      "imageCredit": "Alexander-93 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
       "meta": {
         "years": "2017-",
         "maker": "Tesla"
-      },
-      "imageCredit": "Alexander-93 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg"
+      }
     },
     {
       "id": "land-rover-defender",
       "name": "Land Rover Defender",
+      "wiki": "Land Rover Defender (L663)",
+      "imageFile": "Land_Rover_Defender_110_D40_SE_L663_Pangea_Green_(1)_(cropped).jpg",
       "imageUrl": "img/c/cars/land-rover-defender.webp",
+      "imageCredit": "Damian B Oh / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_110_D40_SE_L663_Pangea_Green_(1)_(cropped).jpg",
       "meta": {
         "years": "1983-2016",
         "maker": "Land Rover"
-      },
-      "imageCredit": "Damian B Oh / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_110_D40_SE_L663_Pangea_Green_(1)_(cropped).jpg"
+      }
     },
     {
       "id": "subaru-outback",
       "name": "Subaru Outback",
+      "wiki": "Subaru Outback",
+      "imageFile": "2026_Subaru_Outback_Wilderness,_front_left,_05-24-2026.jpg",
       "imageUrl": "img/c/cars/subaru-outback.webp",
+      "imageCredit": "MercurySable99 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_Wilderness,_front_left,_05-24-2026.jpg",
       "meta": {
         "years": "1994-",
         "maker": "Subaru"
-      },
-      "imageCredit": "MercurySable99 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_Wilderness,_front_left,_05-24-2026.jpg"
+      }
     }
   ]
 }

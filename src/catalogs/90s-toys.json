@@ -2,55 +2,74 @@
   "id": "90s-toys",
   "name": "90s Toys",
   "subcategories": [
-    "gaming-nostalgia"
+    "gaming-nostalgia",
+    "restaurants"
   ],
+  "grade": "A",
   "items": [
     {
       "id": "super-soaker-50",
       "name": "Super Soaker 50",
-      "imageUrl": "",
+      "wiki": "Super Soaker",
+      "search": "nerf super soaker water gun",
+      "imageFile": "Cps2000front.jpg",
+      "imageUrl": "img/c/90s-toys/super-soaker-50.webp",
+      "imageCredit": "Unknown author / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cps2000front.jpg",
       "meta": {
         "released": "1990",
-        "maker": "Larami"
+        "maker": "Nerf"
       }
     },
     {
       "id": "tamagotchi",
       "name": "Tamagotchi",
+      "wiki": "Tamagotchi",
+      "imageFile": "Tamagotchi_0124_ubt.jpeg",
       "imageUrl": "img/c/90s-toys/tamagotchi.webp",
+      "imageCredit": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com] / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tamagotchi_0124_ubt.jpeg",
       "meta": {
         "released": "1996",
         "maker": "Bandai"
-      },
-      "imageCredit": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com] / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tamagotchi_0124_ubt.jpeg"
+      }
     },
     {
       "id": "beanie-babies",
       "name": "Beanie Babies",
+      "wiki": "Beanie Babies",
+      "search": "Beanie Baby",
+      "imageFile": "Mom's_Beanies_(9120344523).jpg",
       "imageUrl": "img/c/90s-toys/beanie-babies.webp",
+      "imageCredit": "daryl_mitchell from Saskatoon, Saskatchewan, Canada / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mom%27s_Beanies_(9120344523).jpg",
       "meta": {
         "released": "1993",
         "maker": "Ty"
-      },
-      "imageCredit": "Ty Inc. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Beanie_Babies_Logo.jpg"
+      }
     },
     {
       "id": "furby",
       "name": "Furby",
+      "wiki": "Furby",
+      "imageFile": "Furby_brand_logo.svg",
       "imageUrl": "img/c/90s-toys/furby.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Furby_brand_logo.svg",
       "meta": {
         "released": "1998",
         "maker": "Tiger Electronics"
-      },
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Furby_brand_logo.svg"
+      }
     },
     {
       "id": "pokemon-trading-cards",
       "name": "Pokemon Trading Cards",
-      "imageUrl": "",
+      "wiki": "Pikachu",
+      "search": "pikachu",
+      "imageFile": "Pikachu_Parade_(14905092432).jpg",
+      "imageUrl": "img/c/90s-toys/pokemon-trading-cards.webp",
+      "imageCredit": "Yoshikazu TAKADA from Tokyo, Japan / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pikachu_Parade_(14905092432).jpg",
       "meta": {
         "released": "1996",
         "maker": "Wizards of the Coast"
@@ -59,69 +78,76 @@
     {
       "id": "nerf-blasters",
       "name": "Nerf Blasters",
+      "wiki": "Nerf Blaster",
+      "search": "nerf dart gun",
+      "imageFile": "Nerf_Shockwave.jpg",
       "imageUrl": "img/c/90s-toys/nerf-blasters.webp",
+      "imageCredit": "Ich, Gabriel / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nerf_Shockwave.jpg",
       "meta": {
         "released": "1989",
         "maker": "Hasbro"
-      },
-      "imageCredit": "Unknown / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nerf_orange_logo.png"
+      }
     },
     {
       "id": "game-boy-pocket",
       "name": "Game Boy Pocket",
+      "wiki": "Game Boy",
+      "imageFile": "Game-Boy-FL.png",
       "imageUrl": "img/c/90s-toys/game-boy-pocket.webp",
+      "imageCredit": "Transfrom JPEG version and remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png",
       "meta": {
         "released": "1996",
         "maker": "Nintendo"
-      },
-      "imageCredit": "Transfrom JPEG version and remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
+      }
     },
     {
       "id": "bop-it",
       "name": "Bop It",
+      "wiki": "Bop It",
+      "search": "bip it bop it",
+      "imageFile": "Bop_it.jpg",
       "imageUrl": "img/c/90s-toys/bop-it.webp",
+      "imageCredit": "Nv8200p at English Wikipedia / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bop_it.jpg",
       "meta": {
         "released": "1996",
         "maker": "Hasbro"
-      },
-      "imageCredit": "Hasbro / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Bop_It_logo.svg"
+      }
     },
     {
       "id": "skip-it",
       "name": "Skip-It",
+      "wiki": "Skip-It",
+      "imageFile": "Remember_skip-its?!_(13064331794).jpg",
       "imageUrl": "img/c/90s-toys/skip-it.webp",
+      "imageCredit": "Saskatoon Public Library / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Remember_skip-its%3F!_(13064331794).jpg",
       "meta": {
         "released": "1990",
         "maker": "Tiger Electronics"
-      },
-      "imageCredit": "Saskatoon Public Library / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Remember_skip-its%3F!_(13064331794).jpg"
+      }
     },
     {
       "id": "polly-pocket",
       "name": "Polly Pocket",
-      "imageUrl": "",
+      "search": "polly pocket toy",
       "meta": {
-        "released": "1989",
-        "maker": "Bluebird Toys"
-      }
-    },
-    {
-      "id": "sky-dancers",
-      "name": "Sky Dancers",
-      "imageUrl": "",
-      "meta": {
-        "released": "1994",
-        "maker": "Galoob"
-      }
+        "buy": "1995",
+        "maker": "Mattel"
+      },
+      "imageUrl": ""
     },
     {
       "id": "yo-yo-yomega-brain",
-      "name": "Yo-Yo (Yomega Brain)",
-      "imageUrl": "",
+      "name": "Yo-Yo",
+      "wiki": "Yo-yo",
+      "search": "yo-yo",
+      "imageFile": "Wooden_yo-yo.jpg",
+      "imageUrl": "img/c/90s-toys/yo-yo-yomega-brain.webp",
+      "imageCredit": "XuliánConX / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wooden_yo-yo.jpg",
       "meta": {
         "released": "1992",
         "maker": "Yomega"

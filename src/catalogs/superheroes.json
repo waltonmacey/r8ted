@@ -8,110 +8,110 @@
     {
       "id": "batman",
       "name": "Batman",
-      "imageUrl": "",
       "meta": {
         "publisher": "DC",
         "debut": "1939"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "superman",
       "name": "Superman",
-      "imageUrl": "",
       "meta": {
         "publisher": "DC",
         "debut": "1938"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "spider-man",
       "name": "Spider-Man",
-      "imageUrl": "",
       "meta": {
         "publisher": "Marvel",
         "debut": "1962"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "iron-man",
       "name": "Iron Man",
-      "imageUrl": "",
       "meta": {
         "publisher": "Marvel",
         "debut": "1963"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "wolverine",
       "name": "Wolverine",
-      "imageUrl": "",
       "meta": {
         "publisher": "Marvel",
         "debut": "1974"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "wonder-woman",
       "name": "Wonder Woman",
-      "imageUrl": "",
       "meta": {
         "publisher": "DC",
         "debut": "1941"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "captain-america",
       "name": "Captain America",
-      "imageUrl": "",
       "meta": {
         "publisher": "Marvel",
         "debut": "1941"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-hulk",
       "name": "The Hulk",
-      "imageUrl": "",
       "meta": {
         "publisher": "Marvel",
         "debut": "1962"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "black-panther",
       "name": "Black Panther",
-      "imageUrl": "",
       "meta": {
         "publisher": "Marvel",
         "debut": "1966"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-flash",
       "name": "The Flash",
-      "imageUrl": "",
       "meta": {
         "publisher": "DC",
         "debut": "1940"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "deadpool",
       "name": "Deadpool",
-      "imageUrl": "",
       "meta": {
         "publisher": "Marvel",
         "debut": "1991"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "invincible",
       "name": "Invincible",
-      "imageUrl": "",
       "meta": {
         "publisher": "Image",
         "debut": "2003"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

@@ -8,128 +8,146 @@
     {
       "id": "grand-canyon",
       "name": "Grand Canyon",
+      "wiki": "Grand Canyon",
+      "imageFile": "Canyon_River_Tree_(165872763).jpeg",
       "imageUrl": "img/c/natural-wonders/grand-canyon.webp",
+      "imageCredit": "Lennart Sikkema / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg",
       "meta": {
         "location": "Arizona",
         "note": "277 river miles"
-      },
-      "imageCredit": "Lennart Sikkema / CC BY 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg"
+      }
     },
     {
       "id": "niagara-falls",
       "name": "Niagara Falls",
+      "wiki": "Niagara Falls",
+      "imageFile": "3Falls_Niagara.jpg",
       "imageUrl": "img/c/natural-wonders/niagara-falls.webp",
+      "imageCredit": "Saffron Blaze / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
       "meta": {
         "location": "New York / Ontario",
         "note": "3,160 tons per second"
-      },
-      "imageCredit": "Saffron Blaze / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg"
+      }
     },
     {
       "id": "yellowstone-geysers",
       "name": "Yellowstone Geysers",
-      "imageUrl": "",
       "meta": {
         "location": "Wyoming",
         "note": "Half the world's geysers"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "northern-lights",
       "name": "Northern Lights",
-      "imageUrl": "",
       "meta": {
         "location": "Arctic latitudes",
         "note": "Aurora borealis"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "mount-everest",
       "name": "Mount Everest",
+      "wiki": "Mount Everest",
+      "imageFile": "Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
       "imageUrl": "img/c/natural-wonders/mount-everest.webp",
+      "imageCredit": "Rdevany / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
       "meta": {
         "location": "Nepal / Tibet",
         "note": "29,032 feet"
-      },
-      "imageCredit": "Rdevany / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg"
+      }
     },
     {
       "id": "great-barrier-reef",
       "name": "Great Barrier Reef",
+      "wiki": "Great Barrier Reef",
+      "imageFile": "ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg",
       "imageUrl": "img/c/natural-wonders/great-barrier-reef.webp",
+      "imageCredit": "NASA/Kjell Lindgren / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg",
       "meta": {
         "location": "Australia",
         "note": "1,400 miles long"
-      },
-      "imageCredit": "NASA/Kjell Lindgren / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg"
+      }
     },
     {
       "id": "victoria-falls",
       "name": "Victoria Falls",
+      "wiki": "Victoria Falls",
+      "imageFile": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
       "imageUrl": "img/c/natural-wonders/victoria-falls.webp",
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
       "meta": {
         "location": "Zambia / Zimbabwe",
         "note": "354-foot drop"
-      },
-      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg"
+      }
     },
     {
       "id": "antelope-canyon",
       "name": "Antelope Canyon",
+      "wiki": "Antelope Canyon",
+      "imageFile": "USA_Antelope-Canyon.jpg",
       "imageUrl": "img/c/natural-wonders/antelope-canyon.webp",
+      "imageCredit": "Lucas Löffler / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:USA_Antelope-Canyon.jpg",
       "meta": {
         "location": "Arizona",
         "note": "Slot canyon"
-      },
-      "imageCredit": "Lucas Löffler / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:USA_Antelope-Canyon.jpg"
+      }
     },
     {
       "id": "iguazu-falls",
       "name": "Iguazu Falls",
+      "wiki": "Iguazu Falls",
+      "imageFile": "Aerial_Foz_de_Iguaçu_26_Nov_2005.jpg",
       "imageUrl": "img/c/natural-wonders/iguazu-falls.webp",
+      "imageCredit": "Mariordo (Mario Roberto Durán Ortiz) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
       "meta": {
         "location": "Argentina / Brazil",
         "note": "275 falls"
-      },
-      "imageCredit": "Mariordo (Mario Roberto Durán Ortiz) / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg"
+      }
     },
     {
       "id": "redwood-forests",
       "name": "Redwood Forests",
-      "imageUrl": "",
       "meta": {
         "location": "California",
         "note": "Tallest trees on earth"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "ha-long-bay",
       "name": "Ha Long Bay",
+      "wiki": "Hạ Long Bay",
+      "imageFile": "Ha_Long_Bay_in_2019.jpg",
       "imageUrl": "img/c/natural-wonders/ha-long-bay.webp",
+      "imageCredit": "Taewangkorea / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg",
       "meta": {
         "location": "Vietnam",
         "note": "1,600 limestone islands"
-      },
-      "imageCredit": "Taewangkorea / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg"
+      }
     },
     {
       "id": "denali",
       "name": "Denali",
+      "wiki": "Denali",
+      "imageFile": "Wonder_Lake_and_Denali.jpg",
       "imageUrl": "img/c/natural-wonders/denali.webp",
+      "imageCredit": "Denali National Park and Preserve / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg",
       "meta": {
         "location": "Alaska",
         "note": "20,310 feet"
-      },
-      "imageCredit": "Denali National Park and Preserve / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg"
+      }
     }
   ]
 }

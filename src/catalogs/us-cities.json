@@ -8,128 +8,146 @@
     {
       "id": "new-york",
       "name": "New York",
+      "wiki": "New York City",
+      "imageFile": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
       "imageUrl": "img/c/us-cities/new-york.webp",
+      "imageCredit": "Dllu / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
       "meta": {
         "state": "New York",
         "metro population": "19.5M"
-      },
-      "imageCredit": "Dllu / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg"
+      }
     },
     {
       "id": "chicago",
       "name": "Chicago",
+      "wiki": "Chicago",
+      "imageFile": "Chicago_River_ferry_b.jpg",
       "imageUrl": "img/c/us-cities/chicago.webp",
+      "imageCredit": "File:Chicago River ferry.jpg: John Picken derivative work: Georgfotoart / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg",
       "meta": {
         "state": "Illinois",
         "metro population": "9.3M"
-      },
-      "imageCredit": "File:Chicago River ferry.jpg: John Picken derivative work: Georgfotoart / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg"
+      }
     },
     {
       "id": "austin",
       "name": "Austin",
+      "wiki": "Austin, Texas",
+      "imageFile": "Skyline_of_Austin,_Texas_(cropped).jpg",
       "imageUrl": "img/c/us-cities/austin.webp",
+      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg",
       "meta": {
         "state": "Texas",
         "metro population": "2.5M"
-      },
-      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg"
+      }
     },
     {
       "id": "nashville",
       "name": "Nashville",
-      "imageUrl": "",
       "meta": {
         "state": "Tennessee",
         "metro population": "2.1M"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "memphis",
       "name": "Memphis",
-      "imageUrl": "",
       "meta": {
         "state": "Tennessee",
         "metro population": "1.3M"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "denver",
       "name": "Denver",
+      "wiki": "Denver",
+      "imageFile": "Denver,_Colorado_skyline_(cropped_3x5).jpg",
       "imageUrl": "img/c/us-cities/denver.webp",
+      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denver,_Colorado_skyline_(cropped_3x5).jpg",
       "meta": {
         "state": "Colorado",
         "metro population": "3.0M"
-      },
-      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Denver,_Colorado_skyline_(cropped_3x5).jpg"
+      }
     },
     {
       "id": "seattle",
       "name": "Seattle",
+      "wiki": "Seattle",
+      "imageFile": "Seattle_Center_as_night_falls.jpg",
       "imageUrl": "img/c/us-cities/seattle.webp",
+      "imageCredit": "Jeffery Hayes / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Seattle_Center_as_night_falls.jpg",
       "meta": {
         "state": "Washington",
         "metro population": "4.0M"
-      },
-      "imageCredit": "Jeffery Hayes / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Seattle_Center_as_night_falls.jpg"
+      }
     },
     {
       "id": "new-orleans",
       "name": "New Orleans",
+      "wiki": "New Orleans",
+      "imageFile": "New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg",
       "imageUrl": "img/c/us-cities/new-orleans.webp",
+      "imageCredit": "George Bannister / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg",
       "meta": {
         "state": "Louisiana",
         "metro population": "1.3M"
-      },
-      "imageCredit": "George Bannister / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg"
+      }
     },
     {
       "id": "san-francisco",
       "name": "San Francisco",
+      "wiki": "San Francisco",
+      "imageFile": "Zeppelin-ride-020100925-195_(5029394846).jpg",
       "imageUrl": "img/c/us-cities/san-francisco.webp",
+      "imageCredit": "Craig Howell from San Carlos, CA, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zeppelin-ride-020100925-195_(5029394846).jpg",
       "meta": {
         "state": "California",
         "metro population": "4.6M"
-      },
-      "imageCredit": "Craig Howell from San Carlos, CA, USA / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Zeppelin-ride-020100925-195_(5029394846).jpg"
+      }
     },
     {
       "id": "charleston",
       "name": "Charleston",
+      "wiki": "Charleston, South Carolina",
+      "imageFile": "East_Battery_Street_Charleston_Aug2010.jpg",
       "imageUrl": "img/c/us-cities/charleston.webp",
+      "imageCredit": "Chris Pruitt / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:East_Battery_Street_Charleston_Aug2010.jpg",
       "meta": {
         "state": "South Carolina",
         "metro population": "0.8M"
-      },
-      "imageCredit": "Chris Pruitt / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:East_Battery_Street_Charleston_Aug2010.jpg"
+      }
     },
     {
       "id": "portland",
       "name": "Portland",
+      "wiki": "Portland, Oregon",
+      "imageFile": "Portland_Oregon_Aerial,_June_2025.jpg",
       "imageUrl": "img/c/us-cities/portland.webp",
+      "imageCredit": "Spicypepper999 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Portland_Oregon_Aerial,_June_2025.jpg",
       "meta": {
         "state": "Oregon",
         "metro population": "2.5M"
-      },
-      "imageCredit": "Spicypepper999 / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Portland_Oregon_Aerial,_June_2025.jpg"
+      }
     },
     {
       "id": "savannah",
       "name": "Savannah",
-      "imageUrl": "",
       "meta": {
         "state": "Georgia",
         "metro population": "0.4M"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

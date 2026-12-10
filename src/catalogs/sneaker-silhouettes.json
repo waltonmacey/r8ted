@@ -8,134 +8,158 @@
     {
       "id": "air-jordan-1",
       "name": "Air Jordan 1",
+      "wiki": "Air Jordan",
+      "imageFile": "Air_Jordan.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/air-jordan-1.webp",
+      "imageCredit": "Manuelmiguelh / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Air_Jordan.jpg",
       "meta": {
         "released": "1985",
         "brand": "Nike"
-      },
-      "imageCredit": "Manuelmiguelh / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Air_Jordan.jpg"
+      }
     },
     {
       "id": "nike-air-force-1",
       "name": "Nike Air Force 1",
+      "wiki": "Nike Air Force",
+      "imageFile": "Nike_air_Force_1_white_on_white.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/nike-air-force-1.webp",
+      "imageCredit": "HI 622 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nike_air_Force_1_white_on_white.jpg",
       "meta": {
         "released": "1982",
         "brand": "Nike"
-      },
-      "imageCredit": "HI 622 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nike_air_Force_1_white_on_white.jpg"
+      }
     },
     {
       "id": "air-jordan-4",
       "name": "Air Jordan 4",
+      "wiki": "Air Jordan",
+      "imageFile": "Air_Jordan.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/air-jordan-4.webp",
+      "imageCredit": "Manuelmiguelh / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Air_Jordan.jpg",
       "meta": {
         "released": "1989",
         "brand": "Nike"
-      },
-      "imageCredit": "Manuelmiguelh / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Air_Jordan.jpg"
+      }
     },
     {
       "id": "new-balance-550",
       "name": "New Balance 550",
+      "wiki": "New Balance 550",
+      "imageFile": "New_Balance_550.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/new-balance-550.webp",
+      "imageCredit": "LeDroider / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Balance_550.jpg",
       "meta": {
         "released": "1989",
         "brand": "New Balance"
-      },
-      "imageCredit": "LeDroider / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Balance_550.jpg"
+      }
     },
     {
       "id": "new-balance-990",
       "name": "New Balance 990",
+      "wiki": "New Balance 99X Series",
+      "imageFile": "New_Balance_Women's_990_Running_Shoes.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/new-balance-990.webp",
+      "imageCredit": "slgckgc / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Balance_Women%27s_990_Running_Shoes.jpg",
       "meta": {
         "released": "1982",
         "brand": "New Balance"
-      },
-      "imageCredit": "slgckgc / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Balance_Women%27s_990_Running_Shoes.jpg"
+      }
     },
     {
       "id": "adidas-samba",
       "name": "Adidas Samba",
+      "wiki": "Adidas Samba",
+      "imageFile": "Adidas_Samba_OG.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/adidas-samba.webp",
+      "imageCredit": "LeDroider / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Adidas_Samba_OG.jpg",
       "meta": {
         "released": "1950",
         "brand": "Adidas"
-      },
-      "imageCredit": "LeDroider / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Adidas_Samba_OG.jpg"
+      }
     },
     {
       "id": "adidas-stan-smith",
       "name": "Adidas Stan Smith",
+      "wiki": "Adidas Stan Smith",
+      "imageFile": "Stan_Smith_white_and_green.png",
       "imageUrl": "img/c/sneaker-silhouettes/adidas-stan-smith.webp",
+      "imageCredit": "Raizin / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stan_Smith_white_and_green.png",
       "meta": {
         "released": "1965",
         "brand": "Adidas"
-      },
-      "imageCredit": "Raizin / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Stan_Smith_white_and_green.png"
+      }
     },
     {
       "id": "converse-chuck-taylor",
       "name": "Converse Chuck Taylor",
+      "wiki": "Converse (brand)",
+      "imageFile": "Converse_logo.svg",
       "imageUrl": "img/c/sneaker-silhouettes/converse-chuck-taylor.webp",
+      "imageCredit": "Converse?; Bernardo Pereira; Quibik / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Converse_logo.svg",
       "meta": {
         "released": "1917",
         "brand": "Converse"
-      },
-      "imageCredit": "Converse?; Bernardo Pereira; Quibik / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Converse_logo.svg"
+      }
     },
     {
       "id": "vans-old-skool",
       "name": "Vans Old Skool",
+      "wiki": "Vans",
+      "imageFile": "Vans_company_logo.svg",
       "imageUrl": "img/c/sneaker-silhouettes/vans-old-skool.webp",
+      "imageCredit": "Vans / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vans_company_logo.svg",
       "meta": {
         "released": "1977",
         "brand": "Vans"
-      },
-      "imageCredit": "Vans / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Vans_company_logo.svg"
+      }
     },
     {
       "id": "nike-dunk",
       "name": "Nike Dunk",
+      "wiki": "Nike Dunk",
+      "imageFile": "Panda_Nike_Dunk.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/nike-dunk.webp",
+      "imageCredit": "LeDroider / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Panda_Nike_Dunk.jpg",
       "meta": {
         "released": "1985",
         "brand": "Nike"
-      },
-      "imageCredit": "LeDroider / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Panda_Nike_Dunk.jpg"
+      }
     },
     {
       "id": "air-jordan-11",
       "name": "Air Jordan 11",
+      "wiki": "Air Jordan",
+      "imageFile": "Air_Jordan.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/air-jordan-11.webp",
+      "imageCredit": "Manuelmiguelh / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Air_Jordan.jpg",
       "meta": {
         "released": "1995",
         "brand": "Nike"
-      },
-      "imageCredit": "Manuelmiguelh / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Air_Jordan.jpg"
+      }
     },
     {
       "id": "nike-air-max-1",
       "name": "Nike Air Max 1",
+      "wiki": "Nike Air Max",
+      "imageFile": "Nike_Air_Max_1.png",
       "imageUrl": "img/c/sneaker-silhouettes/nike-air-max-1.webp",
+      "imageCredit": "Footshop / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_1.png",
       "meta": {
         "released": "1987",
         "brand": "Nike"
-      },
-      "imageCredit": "Footshop / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_1.png"
+      }
     }
   ]
 }

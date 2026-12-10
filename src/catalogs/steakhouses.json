@@ -8,128 +8,147 @@
     {
       "id": "peter-luger",
       "name": "Peter Luger",
-      "imageUrl": "",
       "meta": {
         "founded": "1887",
         "home": "Brooklyn, NY"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "ruth-s-chris",
       "name": "Ruth's Chris",
+      "wiki": "Ruth's Chris Steak House",
+      "imageFile": "Ruths_Chris_Logo.svg",
       "imageUrl": "img/c/steakhouses/ruth-s-chris.webp",
+      "imageCredit": "Ruth's Chris Steak House / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ruths_Chris_Logo.svg",
       "meta": {
         "founded": "1965",
         "home": "New Orleans, LA"
-      },
-      "imageCredit": "Ruth's Chris Steak House / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Ruths_Chris_Logo.svg"
+      }
     },
     {
       "id": "morton-s",
       "name": "Morton's",
+      "wiki": "Morton's The Steakhouse",
+      "imageFile": "Morton's_The_Steakhouse_logo.jpg",
       "imageUrl": "img/c/steakhouses/morton-s.webp",
+      "imageCredit": "Landry's, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Morton%27s_The_Steakhouse_logo.jpg",
       "meta": {
         "founded": "1978",
         "home": "Chicago, IL"
-      },
-      "imageCredit": "Landry's, Inc. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Morton%27s_The_Steakhouse_logo.jpg"
+      }
     },
     {
       "id": "the-capital-grille",
       "name": "The Capital Grille",
+      "wiki": "The Capital Grille",
+      "imageFile": "Capital_Grille.svg",
       "imageUrl": "img/c/steakhouses/the-capital-grille.webp",
+      "imageCredit": "Logo: Darden Restaurants AI file: Brands of the World Converted to SVG by me using CloudConvert / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Capital_Grille.svg",
       "meta": {
         "founded": "1990",
         "home": "Providence, RI"
-      },
-      "imageCredit": "Logo: Darden Restaurants AI file: Brands of the World Converted to SVG by me using CloudConvert / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Capital_Grille.svg"
+      }
     },
     {
       "id": "del-frisco-s",
       "name": "Del Frisco's",
+      "wiki": "Del Frisco's Restaurant Group",
+      "imageFile": "DFRG_logo.png",
       "imageUrl": "img/c/steakhouses/del-frisco-s.webp",
+      "imageCredit": "Del Frisco's Restaurant Group, Inc. investor.dfrg.com / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DFRG_logo.png",
       "meta": {
         "founded": "1981",
         "home": "Dallas, TX"
-      },
-      "imageCredit": "Del Frisco's Restaurant Group, Inc. investor.dfrg.com / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:DFRG_logo.png"
+      }
     },
     {
       "id": "texas-roadhouse",
       "name": "Texas Roadhouse",
+      "wiki": "Texas Roadhouse",
+      "imageFile": "Texas_Roadhouse,_Dothan,_Alabama.jpg",
       "imageUrl": "img/c/steakhouses/texas-roadhouse.webp",
+      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse,_Dothan,_Alabama.jpg",
       "meta": {
         "founded": "1993",
         "home": "Clarksville, IN"
-      },
-      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse,_Dothan,_Alabama.jpg"
+      }
     },
     {
       "id": "outback-steakhouse",
       "name": "Outback Steakhouse",
+      "wiki": "Outback Steakhouse",
+      "imageFile": "Outback_Steakhouse.jpg",
       "imageUrl": "img/c/steakhouses/outback-steakhouse.webp",
+      "imageCredit": "Wikideas1 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Outback_Steakhouse.jpg",
       "meta": {
         "founded": "1988",
         "home": "Tampa, FL"
-      },
-      "imageCredit": "Wikideas1 / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Outback_Steakhouse.jpg"
+      }
     },
     {
       "id": "longhorn-steakhouse",
       "name": "LongHorn Steakhouse",
+      "wiki": "LongHorn Steakhouse",
+      "imageFile": "LongHorn_Steakhouse,_Thomasville,_Georgia.jpg",
       "imageUrl": "img/c/steakhouses/longhorn-steakhouse.webp",
+      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LongHorn_Steakhouse,_Thomasville,_Georgia.jpg",
       "meta": {
         "founded": "1981",
         "home": "Atlanta, GA"
-      },
-      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:LongHorn_Steakhouse,_Thomasville,_Georgia.jpg"
+      }
     },
     {
       "id": "fogo-de-chao",
       "name": "Fogo de Chao",
+      "wiki": "Fogo de Chão",
+      "imageFile": "Fogo_de_Chão,_Brazilian_steakhouse_logo.png",
       "imageUrl": "img/c/steakhouses/fogo-de-chao.webp",
+      "imageCredit": "Fogo de Chão / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fogo_de_Ch%C3%A3o,_Brazilian_steakhouse_logo.png",
       "meta": {
         "founded": "1979",
         "home": "Porto Alegre, Brazil"
-      },
-      "imageCredit": "Fogo de Chão / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Fogo_de_Ch%C3%A3o,_Brazilian_steakhouse_logo.png"
+      }
     },
     {
       "id": "st-elmo-steak-house",
       "name": "St. Elmo Steak House",
+      "wiki": "St. Elmo Steak House",
+      "imageFile": "St._Elmo_Steak_House_(35379p).jpg",
       "imageUrl": "img/c/steakhouses/st-elmo-steak-house.webp",
+      "imageCredit": "Rhododendrites / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:St._Elmo_Steak_House_(35379p).jpg",
       "meta": {
         "founded": "1902",
         "home": "Indianapolis, IN"
-      },
-      "imageCredit": "Rhododendrites / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:St._Elmo_Steak_House_(35379p).jpg"
+      }
     },
     {
       "id": "folks-folly",
       "name": "Folks Folly",
-      "imageUrl": "",
       "meta": {
         "founded": "1977",
         "home": "Memphis, TN"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "gibsons",
       "name": "Gibsons",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "founded": "1989",
         "home": "Chicago, IL"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

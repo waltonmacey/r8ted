@@ -8,126 +8,142 @@
     {
       "id": "supreme",
       "name": "Supreme",
+      "wiki": "Supreme (brand)",
+      "imageFile": "Supreme_Logo.svg",
       "imageUrl": "img/c/streetwear-brands/supreme.webp",
+      "imageCredit": "Bizart / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Logo.svg",
       "meta": {
         "founded": "1994",
         "home": "New York, NY"
-      },
-      "imageCredit": "Bizart / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Logo.svg"
+      }
     },
     {
       "id": "stussy",
       "name": "Stussy",
+      "wiki": "Stüssy",
+      "imageFile": "ステューシー.jpg",
       "imageUrl": "img/c/streetwear-brands/stussy.webp",
+      "imageCredit": "Stussyec / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%E3%82%B9%E3%83%86%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%BC.jpg",
       "meta": {
         "founded": "1980",
         "home": "Laguna Beach, CA"
-      },
-      "imageCredit": "Stussyec / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:%E3%82%B9%E3%83%86%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%BC.jpg"
+      }
     },
     {
       "id": "a-bathing-ape",
       "name": "A Bathing Ape",
+      "wiki": "A Bathing Ape",
+      "imageFile": "Bape_Store_Harajuku_2015.jpg",
       "imageUrl": "img/c/streetwear-brands/a-bathing-ape.webp",
+      "imageCredit": "Wpcpey / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bape_Store_Harajuku_2015.jpg",
       "meta": {
         "founded": "1993",
         "home": "Tokyo, Japan"
-      },
-      "imageCredit": "Wpcpey / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Bape_Store_Harajuku_2015.jpg"
+      }
     },
     {
       "id": "palace",
       "name": "Palace",
+      "wiki": "Palace Skateboards",
+      "imageFile": "Palace_Logo.jpg",
       "imageUrl": "img/c/streetwear-brands/palace.webp",
+      "imageCredit": "Jsherbert36 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Palace_Logo.jpg",
       "meta": {
         "founded": "2009",
         "home": "London, UK"
-      },
-      "imageCredit": "Jsherbert36 / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Palace_Logo.jpg"
+      }
     },
     {
       "id": "off-white",
       "name": "Off-White",
+      "wiki": "Off-White (company)",
+      "imageFile": "Off-White_Logo.svg",
       "imageUrl": "img/c/streetwear-brands/off-white.webp",
+      "imageCredit": "Off-White (Virgil Abloh) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Off-White_Logo.svg",
       "meta": {
         "founded": "2013",
         "home": "Milan, Italy"
-      },
-      "imageCredit": "Off-White (Virgil Abloh) / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Off-White_Logo.svg"
+      }
     },
     {
       "id": "kith",
       "name": "Kith",
+      "wiki": "Kith (brand)",
+      "imageFile": "Kith_brand_logo.svg",
       "imageUrl": "img/c/streetwear-brands/kith.webp",
+      "imageCredit": "Kith / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kith_brand_logo.svg",
       "meta": {
         "founded": "2011",
         "home": "New York, NY"
-      },
-      "imageCredit": "Kith / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Kith_brand_logo.svg"
+      }
     },
     {
       "id": "fear-of-god",
       "name": "Fear of God",
-      "imageUrl": "",
       "meta": {
         "founded": "2013",
         "home": "Los Angeles, CA"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "the-hundreds",
       "name": "The Hundreds",
-      "imageUrl": "",
       "meta": {
         "founded": "2003",
         "home": "Los Angeles, CA"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "undefeated",
       "name": "Undefeated",
-      "imageUrl": "",
       "meta": {
         "founded": "2002",
         "home": "Los Angeles, CA"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "aime-leon-dore",
       "name": "Aime Leon Dore",
+      "wiki": "Aimé Leon Dore",
+      "imageFile": "Aimé_Leon_Dore_Store_Entrance.jpg",
       "imageUrl": "img/c/streetwear-brands/aime-leon-dore.webp",
+      "imageCredit": "Chive Cream Cheese / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aim%C3%A9_Leon_Dore_Store_Entrance.jpg",
       "meta": {
         "founded": "2014",
         "home": "New York, NY"
-      },
-      "imageCredit": "Chive Cream Cheese / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Aim%C3%A9_Leon_Dore_Store_Entrance.jpg"
+      }
     },
     {
       "id": "carhartt-wip",
       "name": "Carhartt WIP",
+      "wiki": "Carhartt",
+      "imageFile": "Carhartt_logo.svg",
       "imageUrl": "img/c/streetwear-brands/carhartt-wip.webp",
+      "imageCredit": "Carhartt / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carhartt_logo.svg",
       "meta": {
         "founded": "1989",
         "home": "Weinheim, Germany"
-      },
-      "imageCredit": "Carhartt / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Carhartt_logo.svg"
+      }
     },
     {
       "id": "noah",
       "name": "Noah",
-      "imageUrl": "",
       "meta": {
         "founded": "2015",
         "home": "New York, NY"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }

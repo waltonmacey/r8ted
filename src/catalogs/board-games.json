@@ -8,124 +8,139 @@
     {
       "id": "settlers-of-catan",
       "name": "Settlers of Catan",
-      "imageUrl": "",
       "meta": {
         "released": "1995",
         "players": "3-4"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "ticket-to-ride",
       "name": "Ticket to Ride",
-      "imageUrl": "",
       "meta": {
         "released": "2004",
         "players": "2-5"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "monopoly",
       "name": "Monopoly",
+      "wiki": "Monopoly (game)",
+      "imageFile": "Monopoly_board_on_white_bg.jpg",
       "imageUrl": "img/c/board-games/monopoly.webp",
+      "imageCredit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L / GFDL 1.2 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Monopoly_board_on_white_bg.jpg",
       "meta": {
         "released": "1935",
         "players": "2-8"
-      },
-      "imageCredit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L / GFDL 1.2 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Monopoly_board_on_white_bg.jpg"
+      }
     },
     {
       "id": "risk",
       "name": "Risk",
+      "wiki": "Risk (game)",
+      "imageFile": "Amsterdam_-_Risk_players_-_1136_(cropped).jpg",
       "imageUrl": "img/c/board-games/risk.webp",
+      "imageCredit": "Jorge Royan / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Risk_players_-_1136_(cropped).jpg",
       "meta": {
         "released": "1959",
         "players": "2-6"
-      },
-      "imageCredit": "Jorge Royan / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Risk_players_-_1136_(cropped).jpg"
+      }
     },
     {
       "id": "scrabble",
       "name": "Scrabble",
+      "wiki": "Scrabble",
+      "imageFile": "Scrabble_game_in_progress.jpg",
       "imageUrl": "img/c/board-games/scrabble.webp",
+      "imageCredit": "thebarrowboy / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scrabble_game_in_progress.jpg",
       "meta": {
         "released": "1948",
         "players": "2-4"
-      },
-      "imageCredit": "thebarrowboy / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Scrabble_game_in_progress.jpg"
+      }
     },
     {
       "id": "clue",
       "name": "Clue",
+      "wiki": "Cluedo",
+      "imageFile": "Cluedo_Clue_pack_logo.png",
       "imageUrl": "img/c/board-games/clue.webp",
+      "imageCredit": "Unknown / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cluedo_Clue_pack_logo.png",
       "meta": {
         "released": "1949",
         "players": "3-6"
-      },
-      "imageCredit": "Unknown / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cluedo_Clue_pack_logo.png"
+      }
     },
     {
       "id": "chess",
       "name": "Chess",
+      "wiki": "Chess",
+      "imageFile": "ChessSet.jpg",
       "imageUrl": "img/c/board-games/chess.webp",
+      "imageCredit": "Alan Light / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg",
       "meta": {
         "released": "c. 1475",
         "players": "2"
-      },
-      "imageCredit": "Alan Light / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg"
+      }
     },
     {
       "id": "carcassonne",
       "name": "Carcassonne",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "released": "2000",
         "players": "2-5"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "pandemic",
       "name": "Pandemic",
-      "imageUrl": "",
       "meta": {
         "released": "2008",
         "players": "2-4"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "wingspan",
       "name": "Wingspan",
-      "imageUrl": "",
       "meta": {
         "released": "2019",
         "players": "1-5"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "axis-and-allies",
       "name": "Axis & Allies",
+      "wiki": "Axis & Allies",
+      "imageFile": "Axis_n_allies_europe_(356614157).jpg",
       "imageUrl": "img/c/board-games/axis-and-allies.webp",
+      "imageCredit": "Ivan Salas from Inglewood CA, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Axis_n_allies_europe_(356614157).jpg",
       "meta": {
         "released": "1981",
         "players": "2-5"
-      },
-      "imageCredit": "Ivan Salas from Inglewood CA, USA / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Axis_n_allies_europe_(356614157).jpg"
+      }
     },
     {
       "id": "codenames",
       "name": "Codenames",
+      "wiki": "Codenames (board game)",
+      "imageFile": "Codenames_board_game.jpg",
       "imageUrl": "img/c/board-games/codenames.webp",
+      "imageCredit": "JIP / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg",
       "meta": {
         "released": "2015",
         "players": "2-8+"
-      },
-      "imageCredit": "JIP / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg"
+      }
     }
   ]
 }

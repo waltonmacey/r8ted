@@ -8,134 +8,158 @@
     {
       "id": "biscuits-and-gravy",
       "name": "Biscuits and Gravy",
+      "wiki": "Biscuits and gravy",
+      "imageFile": "Biscuits-and-gravy.jpg",
       "imageUrl": "img/c/breakfast-foods/biscuits-and-gravy.webp",
+      "imageCredit": "No machine-readable author provided. Kaszeta assumed (based on copyright claims). / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Biscuits-and-gravy.jpg",
       "meta": {
         "type": "Savory",
         "effort": "Medium"
-      },
-      "imageCredit": "No machine-readable author provided. Kaszeta assumed (based on copyright claims). / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Biscuits-and-gravy.jpg"
+      }
     },
     {
       "id": "pancakes",
       "name": "Pancakes",
+      "wiki": "Pancake",
+      "imageFile": "Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
       "imageUrl": "img/c/breakfast-foods/pancakes.webp",
+      "imageCredit": "Mae Mu / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
       "meta": {
         "type": "Sweet",
         "effort": "Medium"
-      },
-      "imageCredit": "Mae Mu / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg"
+      }
     },
     {
       "id": "bacon",
       "name": "Bacon",
+      "wiki": "Bacon",
+      "imageFile": "Made20bacon.png",
       "imageUrl": "img/c/breakfast-foods/bacon.webp",
+      "imageCredit": "Made20rder555 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Made20bacon.png",
       "meta": {
         "type": "Savory",
         "effort": "Low"
-      },
-      "imageCredit": "Made20rder555 / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Made20bacon.png"
+      }
     },
     {
       "id": "waffles",
       "name": "Waffles",
+      "wiki": "Waffle",
+      "imageFile": "Waffles_with_Strawberries.jpg",
       "imageUrl": "img/c/breakfast-foods/waffles.webp",
+      "imageCredit": "Parkerman &amp; Christie from San Diego, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg",
       "meta": {
         "type": "Sweet",
         "effort": "Medium"
-      },
-      "imageCredit": "Parkerman &amp; Christie from San Diego, USA / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg"
+      }
     },
     {
       "id": "breakfast-burrito",
       "name": "Breakfast Burrito",
+      "wiki": "Breakfast burrito",
+      "imageFile": "New_Mexican_breakfast_burrito.jpg",
       "imageUrl": "img/c/breakfast-foods/breakfast-burrito.webp",
+      "imageCredit": "Nurban / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Mexican_breakfast_burrito.jpg",
       "meta": {
         "type": "Savory",
         "effort": "Medium"
-      },
-      "imageCredit": "Nurban / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Mexican_breakfast_burrito.jpg"
+      }
     },
     {
       "id": "french-toast",
       "name": "French Toast",
+      "wiki": "French toast",
+      "imageFile": "FrenchToast.JPG",
       "imageUrl": "img/c/breakfast-foods/french-toast.webp",
+      "imageCredit": "Jonathunder / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG",
       "meta": {
         "type": "Sweet",
         "effort": "Medium"
-      },
-      "imageCredit": "Jonathunder / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG"
+      }
     },
     {
       "id": "eggs-benedict",
       "name": "Eggs Benedict",
+      "wiki": "Eggs Benedict",
+      "imageFile": "Traditional_Eggs_Benedict.jpg",
       "imageUrl": "img/c/breakfast-foods/eggs-benedict.webp",
+      "imageCredit": "Mark Miller / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Traditional_Eggs_Benedict.jpg",
       "meta": {
         "type": "Savory",
         "effort": "High"
-      },
-      "imageCredit": "Mark Miller / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Traditional_Eggs_Benedict.jpg"
+      }
     },
     {
       "id": "omelette",
       "name": "Omelette",
+      "wiki": "Omelette",
+      "imageFile": "FoodOmelete.jpg",
       "imageUrl": "img/c/breakfast-foods/omelette.webp",
+      "imageCredit": "Renee Comet (photographer) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg",
       "meta": {
         "type": "Savory",
         "effort": "Medium"
-      },
-      "imageCredit": "Renee Comet (photographer) / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg"
+      }
     },
     {
       "id": "cinnamon-roll",
       "name": "Cinnamon Roll",
+      "wiki": "Cinnamon roll",
+      "imageFile": "Cinnamon_roll_in_Stockholm.jpg",
       "imageUrl": "img/c/breakfast-foods/cinnamon-roll.webp",
+      "imageCredit": "Kritzolina / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg",
       "meta": {
         "type": "Sweet",
         "effort": "High"
-      },
-      "imageCredit": "Kritzolina / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg"
+      }
     },
     {
       "id": "bagel-and-cream-cheese",
       "name": "Bagel and Cream Cheese",
+      "wiki": "Bagel and cream cheese",
+      "imageFile": "NCI_cream_cheese_bagel.jpg",
       "imageUrl": "img/c/breakfast-foods/bagel-and-cream-cheese.webp",
+      "imageCredit": "Renee Comet / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NCI_cream_cheese_bagel.jpg",
       "meta": {
         "type": "Savory",
         "effort": "Low"
-      },
-      "imageCredit": "Renee Comet / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:NCI_cream_cheese_bagel.jpg"
+      }
     },
     {
       "id": "chicken-and-waffles",
       "name": "Chicken and Waffles",
+      "wiki": "Chicken and waffles",
+      "imageFile": "Chicken_and_waffles_with_peaches_and_cream.jpg",
       "imageUrl": "img/c/breakfast-foods/chicken-and-waffles.webp",
+      "imageCredit": "arnold inuyaki / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicken_and_waffles_with_peaches_and_cream.jpg",
       "meta": {
         "type": "Both",
         "effort": "High"
-      },
-      "imageCredit": "arnold inuyaki / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicken_and_waffles_with_peaches_and_cream.jpg"
+      }
     },
     {
       "id": "cereal",
       "name": "Cereal",
+      "wiki": "Breakfast cereal",
+      "imageFile": "NCI_Visuals_Food_Meal_Breakfast.jpg",
       "imageUrl": "img/c/breakfast-foods/cereal.webp",
+      "imageCredit": "Unknown photographer/artist / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Meal_Breakfast.jpg",
       "meta": {
         "type": "Sweet",
         "effort": "None"
-      },
-      "imageCredit": "Unknown photographer/artist / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Meal_Breakfast.jpg"
+      }
     }
   ]
 }

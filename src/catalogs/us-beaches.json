@@ -8,120 +8,130 @@
     {
       "id": "siesta-key",
       "name": "Siesta Key",
-      "imageUrl": "",
       "meta": {
         "state": "Florida",
         "known for": "Quartz sand"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "cannon-beach",
       "name": "Cannon Beach",
-      "imageUrl": "",
       "meta": {
         "state": "Oregon",
         "known for": "Haystack Rock"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "coronado-beach",
       "name": "Coronado Beach",
-      "imageUrl": "",
       "meta": {
         "state": "California",
         "known for": "Wide, Hotel del"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "kaanapali-beach",
       "name": "Kaanapali Beach",
-      "imageUrl": "",
       "meta": {
         "state": "Hawaii",
         "known for": "Snorkeling, cliff dive"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "cape-hatteras",
       "name": "Cape Hatteras",
+      "wiki": "Cape Hatteras",
+      "imageFile": "Cape_Hatteras_lighthouse_North_Carolina_(improved).jpg",
       "imageUrl": "img/c/us-beaches/cape-hatteras.webp",
+      "imageCredit": "Tech. Sgt. Howard Blair, U.S. Air Force / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cape_Hatteras_lighthouse_North_Carolina_(improved).jpg",
       "meta": {
         "state": "North Carolina",
         "known for": "Outer Banks, surf"
-      },
-      "imageCredit": "Tech. Sgt. Howard Blair, U.S. Air Force / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cape_Hatteras_lighthouse_North_Carolina_(improved).jpg"
+      }
     },
     {
       "id": "gulf-shores",
       "name": "Gulf Shores",
-      "imageUrl": "",
       "meta": {
         "state": "Alabama",
         "known for": "White sand, family"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "30a-seaside",
       "name": "30A / Seaside",
-      "imageUrl": "",
       "meta": {
         "state": "Florida",
         "known for": "Panhandle towns"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "myrtle-beach",
       "name": "Myrtle Beach",
+      "wiki": "Myrtle Beach State Park",
+      "imageFile": "Myrtle_Beach_State_Park.jpg",
       "imageUrl": "img/c/us-beaches/myrtle-beach.webp",
+      "imageCredit": "Jacklyn Viazanica / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_State_Park.jpg",
       "meta": {
         "state": "South Carolina",
         "known for": "Boardwalk"
-      },
-      "imageCredit": "Jacklyn Viazanica / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_State_Park.jpg"
+      }
     },
     {
       "id": "hilton-head",
       "name": "Hilton Head",
-      "imageUrl": "",
       "meta": {
         "state": "South Carolina",
         "known for": "Bike paths, golf"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "pfeiffer-beach",
       "name": "Pfeiffer Beach",
+      "wiki": "Pfeiffer Beach",
+      "imageFile": "Pfieffer_Beach.jpg",
       "imageUrl": "img/c/us-beaches/pfeiffer-beach.webp",
+      "imageCredit": "Bradley Weber / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pfieffer_Beach.jpg",
       "meta": {
         "state": "California",
         "known for": "Big Sur, purple sand"
-      },
-      "imageCredit": "Bradley Weber / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Pfieffer_Beach.jpg"
+      }
     },
     {
       "id": "nantucket",
       "name": "Nantucket",
+      "wiki": "Nantucket",
+      "imageFile": "Nantucket-08-2004.jpg",
       "imageUrl": "img/c/us-beaches/nantucket.webp",
+      "imageCredit": "The original uploader was Bobak at English Wikipedia. / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nantucket-08-2004.jpg",
       "meta": {
         "state": "Massachusetts",
         "known for": "Island, cottages"
-      },
-      "imageCredit": "The original uploader was Bobak at English Wikipedia. / CC BY-SA 2.5 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Nantucket-08-2004.jpg"
+      }
     },
     {
       "id": "padre-island",
       "name": "Padre Island",
+      "wiki": "Padre Island",
+      "imageFile": "Padre_island_0001.png",
       "imageUrl": "img/c/us-beaches/padre-island.webp",
+      "imageCredit": "Kharker at English Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Padre_island_0001.png",
       "meta": {
         "state": "Texas",
         "known for": "Longest barrier island"
-      },
-      "imageCredit": "Kharker at English Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Padre_island_0001.png"
+      }
     }
   ]
 }

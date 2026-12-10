@@ -8,110 +8,111 @@
     {
       "id": "take-on-me",
       "name": "Take On Me",
-      "imageUrl": "",
       "meta": {
         "artist": "a-ha",
         "year": "1985"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "tainted-love",
       "name": "Tainted Love",
-      "imageUrl": "",
+      "noImage": true,
       "meta": {
         "artist": "Soft Cell",
         "year": "1981"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "come-on-eileen",
       "name": "Come On Eileen",
-      "imageUrl": "",
       "meta": {
         "artist": "Dexys Midnight Runners",
         "year": "1982"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "ice-ice-baby",
       "name": "Ice Ice Baby",
-      "imageUrl": "",
       "meta": {
         "artist": "Vanilla Ice",
         "year": "1990"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "macarena",
       "name": "Macarena",
-      "imageUrl": "",
       "meta": {
         "artist": "Los del Rio",
         "year": "1995"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "mambo-no-5",
       "name": "Mambo No. 5",
-      "imageUrl": "",
       "meta": {
         "artist": "Lou Bega",
         "year": "1999"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "who-let-the-dogs-out",
       "name": "Who Let the Dogs Out",
-      "imageUrl": "",
       "meta": {
         "artist": "Baha Men",
         "year": "2000"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "bitter-sweet-symphony",
       "name": "Bitter Sweet Symphony",
-      "imageUrl": "",
       "meta": {
         "artist": "The Verve",
         "year": "1997"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "somebody-that-i-used-to-know",
       "name": "Somebody That I Used to Know",
-      "imageUrl": "",
       "meta": {
         "artist": "Gotye",
         "year": "2011"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "closing-time",
       "name": "Closing Time",
-      "imageUrl": "",
       "meta": {
         "artist": "Semisonic",
         "year": "1998"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "blue-da-ba-dee",
       "name": "Blue (Da Ba Dee)",
-      "imageUrl": "",
       "meta": {
         "artist": "Eiffel 65",
         "year": "1998"
-      }
+      },
+      "imageUrl": ""
     },
     {
       "id": "kiss-me",
       "name": "Kiss Me",
-      "imageUrl": "",
       "meta": {
         "artist": "Sixpence None the Richer",
         "year": "1997"
-      }
+      },
+      "imageUrl": ""
     }
   ]
 }
