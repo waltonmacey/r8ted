@@ -2,8 +2,9 @@
   "id": "youtube-channels",
   "name": "YouTube Channels",
   "subcategories": [
-    "internet-apps"
+    "style-brands"
   ],
+  "grade": "D",
   "items": [
     {
       "id": "mrbeast",
@@ -32,37 +33,6 @@
       }
     },
     {
-      "id": "veritasium",
-      "name": "Veritasium",
-      "meta": {
-        "started": "2011",
-        "lane": "Science"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "kurzgesagt",
-      "name": "Kurzgesagt",
-      "meta": {
-        "started": "2013",
-        "lane": "Animation / science"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "marques-brownlee",
-      "name": "Marques Brownlee",
-      "wiki": "Marques Brownlee",
-      "imageFile": "Marques_Brownlee_cropped.jpg",
-      "imageUrl": "img/c/youtube-channels/marques-brownlee.webp",
-      "imageCredit": "Marques Brownlee / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Marques_Brownlee_cropped.jpg",
-      "meta": {
-        "started": "2008",
-        "lane": "Tech reviews"
-      }
-    },
-    {
       "id": "dude-perfect",
       "name": "Dude Perfect",
       "wiki": "Dude Perfect",
@@ -76,28 +46,6 @@
       }
     },
     {
-      "id": "smarter-every-day",
-      "name": "Smarter Every Day",
-      "meta": {
-        "started": "2007",
-        "lane": "Science"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "tom-scott",
-      "name": "Tom Scott",
-      "wiki": "Tom Scott (presenter)",
-      "imageFile": "Tom_Scott_in_2026_(cropped).jpg",
-      "imageUrl": "img/c/youtube-channels/tom-scott.webp",
-      "imageCredit": "Mateusz Malta / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tom_Scott_in_2026_(cropped).jpg",
-      "meta": {
-        "started": "2006",
-        "lane": "Explainers"
-      }
-    },
-    {
       "id": "binging-with-babish",
       "name": "Binging with Babish",
       "wiki": "Binging with Babish",
@@ -108,19 +56,6 @@
       "meta": {
         "started": "2016",
         "lane": "Cooking"
-      }
-    },
-    {
-      "id": "linus-tech-tips",
-      "name": "Linus Tech Tips",
-      "wiki": "Linus Media Group",
-      "imageFile": "Linus_Media_Group_logo_new.svg",
-      "imageUrl": "img/c/youtube-channels/linus-tech-tips.webp",
-      "imageCredit": "Linus Media Group / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Linus_Media_Group_logo_new.svg",
-      "meta": {
-        "started": "2008",
-        "lane": "PC hardware"
       }
     },
     {
@@ -140,6 +75,16 @@
         "lane": "Theme park history"
       },
       "imageUrl": ""
+    },
+    {
+      "id": "dropout",
+      "name": "dropout",
+      "wiki": "Dropout (streaming service)",
+      "search": "dropout youtube",
+      "imageFile": "Samreich.jpg",
+      "imageUrl": "img/c/youtube-channels/dropout.webp",
+      "imageCredit": "Sela Shiloni / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Samreich.jpg"
     }
   ]
 }

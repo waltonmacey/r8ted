@@ -11,7 +11,7 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { allCatalogs, catalogStatus, GRADES, MIN_IMAGES } from '../lib/catalogLoader'
+import { allCatalogs, catalogStatus, GRADES, MIN_IMAGE_SHARE } from '../lib/catalogLoader'
 import { getStorage } from '../lib/storage'
 import { entryImage, onImageError } from '../lib/entries'
 import { useEditMode } from '../lib/EditMode'
@@ -145,7 +145,7 @@ export default function AdminImages() {
         <span className="text-on-surface">
           {counts.included} of {counts.all} catalogs are on the site.
         </span>{' '}
-        A catalog is offered when at least {MIN_IMAGES} items have images and its grade is C or better (ungraded passes
+        A catalog is offered when at least {Math.round(MIN_IMAGE_SHARE * 100)}% of its items have images and its grade is C or better (ungraded passes
         for now). Hidden catalogs drop out of the New List flow; lists already made from them keep working.
         {!import.meta.env.DEV && ' Grades can be changed under npm run dev.'}
       </p>
@@ -222,7 +222,7 @@ export default function AdminImages() {
                 <span
                   className={`font-mono text-[10px] uppercase tracking-[0.1em] ${st.imagesOk ? 'text-on-surface-variant' : 'text-error'}`}
                 >
-                  {st.withImages}/{st.total} images {st.imagesOk ? '✓' : `(need ${MIN_IMAGES})`}
+                  {st.withImages}/{st.total} images {st.imagesOk ? '✓' : `(need ${st.needed})`}
                 </span>
               </div>
               <div className="mt-2 flex items-center gap-1" role="group" aria-label={`Grade for ${catalog.name}`}>

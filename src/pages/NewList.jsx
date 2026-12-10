@@ -3,11 +3,10 @@
 // Catalog items land on the Bench until scored.
 //
 // PHASE 8 amends locked decision 4, which sent this form straight into a duel
-// session. A catalog of MIN_CONTENDERS or more now routes through
-// #/pick/{listId} first, so the user chooses which 8 to 15 items are worth
-// ranking rather than being handed the whole catalog as a queue. A catalog
-// smaller than the floor has nothing to choose and goes straight to the duel as
-// before; harry-potter-books, at 7, is the only one in the library.
+// session: a catalog list now routes through #/pick/{listId} first, so the user
+// chooses which items are worth ranking. Since December 2026 every catalog does,
+// whatever its size, because the picker is also where the user chooses between
+// arranging the list by hand and dueling.
 
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useState } from 'react'
@@ -15,7 +14,6 @@ import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { catalogsForSubcategory, suggestKeyStat, itemRef, imageFields } from '../lib/catalogLoader'
 import { getStorage } from '../lib/storage'
 import { makeId } from '../lib/entries'
-import { MIN_CONTENDERS } from '../lib/placement'
 import { useEditMode } from '../lib/EditMode'
 import { NotFound } from './Domain'
 
@@ -65,8 +63,8 @@ export default function NewList() {
       entries,
     }
     await getStorage().saveList(list)
-    if (entries.length >= MIN_CONTENDERS) navigate(`/pick/${list.id}`)
-    else if (entries.length >= 2) navigate(`/session/${list.id}`)
+    // Two or more go to the picker, which offers Arrange or Duel.
+    if (entries.length >= 2) navigate(`/pick/${list.id}`)
     else navigate(`/list/${list.id}`)
   }
 
@@ -137,9 +135,7 @@ export default function NewList() {
         >
           {!catalogId
             ? 'Create list'
-            : (catalogs.find((c) => c.id === catalogId)?.items.length ?? 0) >= MIN_CONTENDERS
-              ? 'Create and pick contenders'
-              : 'Create and start dueling'}
+            : 'Create and pick contenders'}
         </button>
       </div>
     </div>

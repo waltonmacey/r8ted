@@ -12,7 +12,7 @@
 // primary image, mark it as having no image, reorder, delete. New items can be
 // added at the bottom. Nothing goes live until it is committed and shipped.
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useEditMode } from '../lib/EditMode'
 import { DOMAINS } from '../lib/taxonomy'
@@ -107,6 +107,10 @@ function CatalogStudio({ catalogId }) {
   const [error, setError] = useState(null)
   const [newName, setNewName] = useState('')
   const [onlyMissing, setOnlyMissing] = useState(false)
+  const [subsNote, setSubsNote] = useState('')
+  const subsRef = useRef([])
+  const subsSeq = useRef(0)
+  const subsChain = useRef(Promise.resolve())
   // Everything saves as it happens (fields on blur, buttons on click), so the
   // page says so and shows the last save, rather than offering a Save button.
   const [status, setStatus] = useState({ saving: 0, at: null, error: null })
@@ -124,9 +128,12 @@ function CatalogStudio({ catalogId }) {
 
   const reload = () => api(`catalog?id=${encodeURIComponent(catalogId)}`).then(setCat, (e) => setError(e.message))
   useEffect(() => {
+    subsSeq.current = 0
     reload()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [catalogId])
+
+  if (cat && subsSeq.current === 0) subsRef.current = cat.subcategories
 
   if (error) return <p className="py-20 font-body text-error">{error}</p>
   if (!cat) return <p className={`py-20 ${small} text-on-surface-variant`}>Loading</p>
@@ -139,6 +146,24 @@ function CatalogStudio({ catalogId }) {
     } catch {
       // shown in the status bar
     }
+  }
+  function toggleSub(id) {
+    const cur = subsRef.current
+    const next = cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]
+    if (!next.length) {
+      setSubsNote('A catalog needs at least one subcategory.')
+      return
+    }
+    setSubsNote('')
+    subsRef.current = next
+    setCat((c) => ({ ...c, subcategories: next }))
+    const n = ++subsSeq.current
+    subsChain.current = subsChain.current
+      .then(() => track(() => api('catalog', { catalog: cat.id, patch: { subcategories: next } })))
+      .then((saved) => {
+        if (n === subsSeq.current) setCat((c) => ({ ...c, subcategories: saved.subcategories }))
+      })
+      .catch(() => {})
   }
   async function addItem() {
     if (!newName.trim()) return
@@ -155,7 +180,6 @@ function CatalogStudio({ catalogId }) {
     setCat((c) => ({ ...c, items: c.items.filter((i) => i.id !== id) }))
   }
 
-  const subs = DOMAINS.flatMap((d) => d.subcategories.map((s) => ({ ...s, domain: d.name })))
   const shown = onlyMissing ? cat.items.filter((i) => !i.imageUrl) : cat.items
   const have = cat.items.filter((i) => i.imageUrl).length
 
@@ -174,23 +198,39 @@ function CatalogStudio({ catalogId }) {
         className="focus-ring mt-3 w-full bg-transparent font-display text-headline-lg-mobile outline-none sm:text-headline-lg"
         aria-label="Catalog name"
       />
-      <div className="mt-3 flex flex-wrap gap-1.5">
-        {subs.map((s) => {
-          const on = cat.subcategories.includes(s.id)
-          return (
-            <button
-              key={s.id}
-              title={s.domain}
-              onClick={() => {
-                const next = on ? cat.subcategories.filter((x) => x !== s.id) : [...cat.subcategories, s.id]
-                if (next.length) patchCatalog({ subcategories: next })
-              }}
-              className={`${chip} ${on ? 'border-on-surface text-on-surface' : 'text-outline'}`}
-            >
-              {s.name}
-            </button>
-          )
-        })}
+      {/* Subcategories decide which New List pages offer this catalog. A click
+          flips the chip at once and saves the whole set; saves go out in
+          order and the latest set always wins, so quick clicks cannot undo
+          each other. */}
+      <div className="mt-4 rounded border border-outline-variant p-3">
+        <p className={`${small} text-on-surface-variant`}>
+          Shown in these subcategories: click to add or remove. {subsNote}
+        </p>
+        <div className="mt-3 flex flex-col gap-2.5">
+          {DOMAINS.map((d) => (
+            <div key={d.id} className="flex flex-wrap items-center gap-1.5">
+              <span className={`${small} w-36 shrink-0 text-outline`}>{d.name}</span>
+              {d.subcategories.map((s) => {
+                const on = cat.subcategories.includes(s.id)
+                return (
+                  <button
+                    key={s.id}
+                    aria-pressed={on}
+                    onClick={() => toggleSub(s.id)}
+                    className={`focus-ring rounded-sm border px-2.5 py-1 ${small} transition-colors ${
+                      on
+                        ? 'border-on-surface bg-on-surface text-background'
+                        : 'border-outline-variant text-on-surface-variant hover:border-on-surface hover:text-on-surface'
+                    }`}
+                  >
+                    {on ? '✓ ' : '+ '}
+                    {s.name}
+                  </button>
+                )
+              })}
+            </div>
+          ))}
+        </div>
       </div>
       <div className="mt-5 flex flex-wrap items-center gap-3">
         <span className={`${small} text-on-surface-variant`}>

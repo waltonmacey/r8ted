@@ -11,6 +11,7 @@ import Subcategory from './pages/Subcategory'
 import ListDetail from './pages/ListDetail'
 import NewList from './pages/NewList'
 import ContenderPicker from './pages/ContenderPicker'
+import Arrange from './pages/Arrange'
 import DuelSession from './pages/DuelSession'
 import ScorePass from './pages/ScorePass'
 import Credits from './pages/Credits'
@@ -37,6 +38,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/list/:listId" element={<ListDetail />} />
             <Route path="/new/:domainId/:subId" element={<NewList />} />
             <Route path="/pick/:listId" element={<ContenderPicker />} />
+            <Route path="/arrange/:listId" element={<Arrange />} />
             <Route path="/session/:listId" element={<DuelSession />} />
             <Route path="/score/:listId" element={<ScorePass />} />
             <Route path="/credits" element={<Credits />} />

@@ -4,6 +4,7 @@
   "subcategories": [
     "books-comics"
   ],
+  "grade": "B",
   "items": [
     {
       "id": "the-sorcerer-s-stone",
@@ -67,6 +68,16 @@
         "year": "2007",
         "pages": "759"
       }
+    },
+    {
+      "id": "the-cursed-child",
+      "name": "The Cursed Child",
+      "wiki": "Harry Potter and the Cursed Child",
+      "search": "harry potter and the Cursed Child book",
+      "imageFile": "Harry_Potter_and_the_Cursed_Child_-_London_Book_Fair_2016.jpg",
+      "imageUrl": "img/c/harry-potter-books/the-cursed-child.webp",
+      "imageCredit": "ActuaLitté / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Harry_Potter_and_the_Cursed_Child_-_London_Book_Fair_2016.jpg"
     }
   ]
 }

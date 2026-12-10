@@ -35,8 +35,11 @@
 // Catalog order was the other allowed option and is worse, because a catalog is
 // itself an authored order and the bias would land on that instead.
 //
-// Nothing here numbers the tiles as they are tapped, for the same reason: a
-// visible ordinal invites the user to believe the order means something.
+// DECEMBER 2026: after picking, the user chooses how to rank. Duel keeps all
+// of the above: its queue is still shuffled. Arrange is the other choice, and
+// there tap order IS meant to matter: it is the starting order of a list the
+// user then nudges by hand (#/arrange). So tiles now show their tap number,
+// which only Arrange uses.
 //
 // IMAGERY. 61 of 879 catalog items carry an image, and only 6 of 73 catalogs
 // carry any at all, so this grid renders mostly placeholder initials today. Names
@@ -67,27 +70,15 @@ export default function ContenderPicker() {
   const navigate = useNavigate()
   const { canEdit } = useEditMode()
   const [list, setList] = useState(undefined)
-  const [picked, setPicked] = useState(() => new Set())
+  // In tap order: Arrange starts from it, Duel shuffles it.
+  const [picked, setPicked] = useState([])
+  const [choosing, setChoosing] = useState(false)
 
   useEffect(() => {
     getStorage().getList(listId).then(setList)
   }, [listId])
 
   const bench = useMemo(() => (list ? benchEntries(list.entries) : []), [list])
-
-  // A catalog smaller than the floor has nothing to choose: every item is a
-  // contender. Skip the step rather than showing a grid where the only legal
-  // move is to select all of it. harry-potter-books, at 7, is the only catalog
-  // in the library this fires for.
-  useEffect(() => {
-    if (!list || !canEdit) return
-    if (bench.length > 0 && bench.length < MIN_CONTENDERS) {
-      navigate(`/session/${list.id}`, {
-        replace: true,
-        state: { queueIds: shuffled(bench.map((e) => e.id)) },
-      })
-    }
-  }, [list, bench, canEdit, navigate])
 
   if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
@@ -112,28 +103,30 @@ export default function ContenderPicker() {
       </div>
     )
 
-  const count = picked.size
-  const atCap = count >= MAX_CONTENDERS
-  const ready = count >= MIN_CONTENDERS
-  const shortBy = MIN_CONTENDERS - count
+  const count = picked.length
+  // Duel needs MIN_CONTENDERS, or every item when the bench is smaller than
+  // that (the seven Harry Potter books), and stops at MAX_CONTENDERS. Arrange
+  // takes any number.
+  const duelMin = Math.min(MIN_CONTENDERS, bench.length)
+  const duelOk = count >= duelMin && count <= MAX_CONTENDERS
+  const allPicked = count === bench.length
 
-  // Taps at the ceiling are ignored rather than rolling the oldest selection
-  // off, which would make the grid feel like it was fighting back. Deselecting
-  // always works.
   function toggle(id) {
-    setPicked((prev) => {
-      const next = new Set(prev)
-      if (next.has(id)) next.delete(id)
-      else if (next.size < MAX_CONTENDERS) next.add(id)
-      return next
-    })
+    setPicked((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]))
+  }
+  // Select all keeps what was already tapped first, then adds the rest in
+  // grid order, so Arrange starts from the user's picks.
+  function selectAll() {
+    setPicked((prev) => (allPicked ? [] : [...prev, ...bench.map((e) => e.id).filter((id) => !prev.includes(id))]))
   }
 
-  function confirm() {
-    if (!ready) return
-    navigate(`/session/${list.id}`, {
-      state: { queueIds: shuffled(bench.filter((e) => picked.has(e.id)).map((e) => e.id)) },
-    })
+  function duel() {
+    if (!duelOk) return
+    navigate(`/session/${list.id}`, { state: { queueIds: shuffled(picked) } })
+  }
+  function arrange() {
+    if (!count) return
+    navigate(`/arrange/${list.id}`, { state: { newIds: picked } })
   }
 
   return (
@@ -146,9 +139,15 @@ export default function ContenderPicker() {
       </p>
       <h1 className="mt-3 font-display text-headline-lg-mobile sm:text-headline-lg">Pick your contenders</h1>
       <p className="mt-2.5 max-w-2xl font-body text-[0.8125rem] leading-snug text-on-surface-variant sm:mt-3 sm:text-base sm:leading-normal">
-        Tap the ones worth ranking, {MIN_CONTENDERS} to {MAX_CONTENDERS}, in no particular order. The rest stay
-        on the Bench for a later session.
+        Tap the ones worth ranking. If you arrange the list yourself, the order you tap is the order it starts
+        in. The rest stay on the Bench for later.
       </p>
+      <button
+        onClick={selectAll}
+        className="focus-ring mt-5 rounded-sm border border-outline-variant px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant hover:border-on-surface hover:text-on-surface"
+      >
+        {allPicked ? 'Clear all' : `Select all ${bench.length}`}
+      </button>
 
       {/* Four columns at 390, owner decision 2026-08-13. Three columns put
           only 6 of a 15 item catalog on screen before scrolling; four puts most
@@ -160,21 +159,29 @@ export default function ContenderPicker() {
           <Tile
             key={entry.id}
             entry={entry}
-            picked={picked.has(entry.id)}
-            dimmed={atCap && !picked.has(entry.id)}
+            order={picked.indexOf(entry.id) + 1}
             onToggle={() => toggle(entry.id)}
           />
         ))}
       </div>
 
-      <ConfirmBar
-        count={count}
-        atCap={atCap}
-        ready={ready}
-        shortBy={shortBy}
-        total={bench.length}
-        onConfirm={confirm}
-      />
+      <ConfirmBar count={count} total={bench.length} onContinue={() => setChoosing(true)} />
+      {choosing && (
+        <ChooseMode
+          count={count}
+          duelOk={duelOk}
+          duelWhy={
+            count < duelMin
+              ? `Duel needs at least ${duelMin}`
+              : count > MAX_CONTENDERS
+                ? `Duel takes at most ${MAX_CONTENDERS}`
+                : ''
+          }
+          onArrange={arrange}
+          onDuel={duel}
+          onClose={() => setChoosing(false)}
+        />
+      )}
     </div>
   )
 }
@@ -188,7 +195,8 @@ export default function ContenderPicker() {
 // gave rows of uneven portraits, which reads as a broken grid rather than as a
 // catalog. The name is clamped to two lines over a reserved two line box; the
 // full name is in the title attribute and the tooltip.
-function Tile({ entry, picked, dimmed, onToggle }) {
+function Tile({ entry, order, onToggle }) {
+  const picked = order > 0
   return (
     <button
       onClick={onToggle}
@@ -197,9 +205,7 @@ function Tile({ entry, picked, dimmed, onToggle }) {
       className={`focus-ring group relative flex flex-col overflow-hidden rounded-lg border text-left transition-colors ${
         picked
           ? 'border-secondary-container bg-surface-container'
-          : dimmed
-            ? 'border-outline-variant/50 bg-surface-container-low opacity-40'
-            : 'border-outline-variant bg-surface-container-low hover:border-outline'
+          : 'border-outline-variant bg-surface-container-low hover:border-outline'
       }`}
     >
       <div className="aspect-[4/5] w-full shrink-0 overflow-hidden bg-surface-container-highest">
@@ -214,12 +220,9 @@ function Tile({ entry, picked, dimmed, onToggle }) {
         />
       </div>
       {picked && (
-        // A mark, not a number. See the file header: an ordinal would advertise
-        // a selection order the queue deliberately does not use.
-        <span className="absolute right-1.5 top-1.5 flex h-5 w-5 items-center justify-center rounded-sm bg-secondary-container text-primary-container">
-          <svg viewBox="0 0 12 12" className="h-3 w-3" aria-hidden="true">
-            <path d="M1.5 6.2 4.4 9 10.5 3" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
-          </svg>
+        // Tap order: the starting order if the user chooses Arrange.
+        <span className="absolute right-1.5 top-1.5 flex h-5 min-w-5 items-center justify-center rounded-sm bg-secondary-container px-1 font-mono text-[11px] font-semibold text-primary-container">
+          {order}
         </span>
       )}
       <div className="shrink-0 px-1.5 pb-1.5 pt-1.5 sm:px-2">
@@ -257,23 +260,77 @@ function Tile({ entry, picked, dimmed, onToggle }) {
 // lines. One line of counter, a tighter button and less vertical padding on
 // mobile buy back the third row. The bench total drops below 640, where it is
 // the least useful of the three numbers.
-function ConfirmBar({ count, atCap, ready, shortBy, total, onConfirm }) {
+function ConfirmBar({ count, total, onContinue }) {
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-outline-variant bg-background/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 py-2 sm:py-3.5 lg:px-16">
         <p className="min-w-0 font-mono text-[10px] uppercase leading-tight tracking-[0.08em] text-on-surface-variant sm:text-[11px] sm:tracking-[0.1em]">
           <span className="text-on-surface">{String(count).padStart(2, '0')} selected</span>
-          {!ready && <span> / {shortBy} more to unlock</span>}
-          {ready && !atCap && <span> / room for {MAX_CONTENDERS - count} more</span>}
-          {atCap && <span className="text-secondary-container"> / that is the ceiling</span>}
           <span className="hidden text-outline sm:ml-2 sm:inline">{total} on the bench</span>
         </p>
         <button
-          onClick={onConfirm}
-          disabled={!ready}
+          onClick={onContinue}
+          disabled={!count}
           className="focus-ring shrink-0 rounded bg-secondary-container px-3 py-2 font-mono text-[10px] uppercase leading-tight tracking-[0.06em] text-primary-container transition-colors hover:bg-secondary disabled:cursor-not-allowed disabled:opacity-30 sm:px-6 sm:py-3 sm:text-label-caps sm:tracking-[0.1em]"
         >
-          {ready ? `Rank ${count}, about ${sessionEstimate(count)} picks` : `Pick ${MIN_CONTENDERS} to start`}
+          {count ? `Rank ${count}` : 'Pick some to start'}
+        </button>
+      </div>
+    </div>
+  )
+}
+
+// How to rank the picks. Arrange is first: it is the quick path, and it works
+// for any number of picks.
+function ChooseMode({ count, duelOk, duelWhy, onArrange, onDuel, onClose }) {
+  const card =
+    'focus-ring flex flex-col gap-2 rounded-lg border p-5 text-left transition-colors disabled:cursor-not-allowed disabled:opacity-40'
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-end justify-center bg-background/80 p-4 backdrop-blur-sm sm:items-center"
+      onClick={onClose}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="choose-title"
+        className="w-full max-w-2xl rounded-lg border border-outline-variant bg-surface-container p-5 sm:p-6"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <h2 id="choose-title" className="font-display text-headline-md">
+          How do you want to rank {count}?
+        </h2>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2">
+          <button
+            onClick={onArrange}
+            autoFocus
+            className={`${card} border-secondary-container hover:bg-surface-container-high`}
+          >
+            <span className="font-mono text-label-caps uppercase tracking-[0.1em] text-secondary-container">
+              Arrange the list
+            </span>
+            <span className="font-body text-sm text-on-surface-variant">
+              See them as a list in the order you tapped, then move them up and down until it is right.
+            </span>
+          </button>
+          <button
+            onClick={onDuel}
+            disabled={!duelOk}
+            className={`${card} border-outline-variant enabled:hover:border-on-surface enabled:hover:bg-surface-container-high`}
+          >
+            <span className="font-mono text-label-caps uppercase tracking-[0.1em] text-on-surface">Duel</span>
+            <span className="font-body text-sm text-on-surface-variant">
+              {duelOk
+                ? `Pick between two at a time, about ${sessionEstimate(count)} picks. Tap order does not matter.`
+                : `${duelWhy}. Pick between two at a time.`}
+            </span>
+          </button>
+        </div>
+        <button
+          onClick={onClose}
+          className="focus-ring mt-4 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
+        >
+          Back to picking
         </button>
       </div>
     </div>
