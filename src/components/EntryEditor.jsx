@@ -31,6 +31,13 @@ export default function EntryEditor({ entry, scoreLabels, onSave, onDelete, onCl
     // and never removed here once earned. Blank scores return the entry to
     // the Bench and drop the mark.
     const payload = { ...entry, ...form, scores }
+    // A hand-changed image drops the catalog's credit for the old one and is
+    // marked so the catalog fill-in (upgradeRefs) never puts the old one back.
+    if ((form.imageUrl || '') !== (entry.imageUrl || '')) {
+      delete payload.imageCredit
+      delete payload.imageSource
+      payload.imageEdited = true
+    }
     if (scores === null) {
       delete payload.scoresEdited
     } else {

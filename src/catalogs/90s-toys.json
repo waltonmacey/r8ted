@@ -17,29 +17,35 @@
     {
       "id": "tamagotchi",
       "name": "Tamagotchi",
-      "imageUrl": "",
+      "imageUrl": "img/c/90s-toys/tamagotchi.webp",
       "meta": {
         "released": "1996",
         "maker": "Bandai"
-      }
+      },
+      "imageCredit": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com] / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tamagotchi_0124_ubt.jpeg"
     },
     {
       "id": "beanie-babies",
       "name": "Beanie Babies",
-      "imageUrl": "",
+      "imageUrl": "img/c/90s-toys/beanie-babies.webp",
       "meta": {
         "released": "1993",
         "maker": "Ty"
-      }
+      },
+      "imageCredit": "Ty Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beanie_Babies_Logo.jpg"
     },
     {
       "id": "furby",
       "name": "Furby",
-      "imageUrl": "",
+      "imageUrl": "img/c/90s-toys/furby.webp",
       "meta": {
         "released": "1998",
         "maker": "Tiger Electronics"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Furby_brand_logo.svg"
     },
     {
       "id": "pokemon-trading-cards",
@@ -53,38 +59,46 @@
     {
       "id": "nerf-blasters",
       "name": "Nerf Blasters",
-      "imageUrl": "",
+      "imageUrl": "img/c/90s-toys/nerf-blasters.webp",
       "meta": {
         "released": "1989",
         "maker": "Hasbro"
-      }
+      },
+      "imageCredit": "Unknown / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nerf_orange_logo.png"
     },
     {
       "id": "game-boy-pocket",
       "name": "Game Boy Pocket",
-      "imageUrl": "",
+      "imageUrl": "img/c/90s-toys/game-boy-pocket.webp",
       "meta": {
         "released": "1996",
         "maker": "Nintendo"
-      }
+      },
+      "imageCredit": "Transfrom JPEG version and remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
     },
     {
       "id": "bop-it",
       "name": "Bop It",
-      "imageUrl": "",
+      "imageUrl": "img/c/90s-toys/bop-it.webp",
       "meta": {
         "released": "1996",
         "maker": "Hasbro"
-      }
+      },
+      "imageCredit": "Hasbro / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bop_It_logo.svg"
     },
     {
       "id": "skip-it",
       "name": "Skip-It",
-      "imageUrl": "",
+      "imageUrl": "img/c/90s-toys/skip-it.webp",
       "meta": {
         "released": "1990",
         "maker": "Tiger Electronics"
-      }
+      },
+      "imageCredit": "Saskatoon Public Library / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Remember_skip-its%3F!_(13064331794).jpg"
     },
     {
       "id": "polly-pocket",

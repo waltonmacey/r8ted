@@ -8,38 +8,46 @@
     {
       "id": "facebook",
       "name": "Facebook",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/facebook.webp",
       "meta": {
         "launched": "2004",
         "peak": "2010s"
-      }
+      },
+      "imageCredit": "Facebook / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Facebook_icon.svg"
     },
     {
       "id": "instagram",
       "name": "Instagram",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/instagram.webp",
       "meta": {
         "launched": "2010",
         "peak": "2016-present"
-      }
+      },
+      "imageCredit": "Instagram / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Instagram_logo_2022.svg"
     },
     {
       "id": "twitter-x",
       "name": "Twitter / X",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/twitter-x.webp",
       "meta": {
         "launched": "2006",
         "peak": "2012-2020"
-      }
+      },
+      "imageCredit": "Sawyer Merritt on Twitter / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:X_logo_2023.svg"
     },
     {
       "id": "tiktok",
       "name": "TikTok",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/tiktok.webp",
       "meta": {
         "launched": "2016",
         "peak": "2020-present"
-      }
+      },
+      "imageCredit": "ByteDance / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tiktok_logo_text.svg"
     },
     {
       "id": "snapchat",
@@ -53,65 +61,79 @@
     {
       "id": "myspace",
       "name": "MySpace",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/myspace.webp",
       "meta": {
         "launched": "2003",
         "peak": "2005-2008"
-      }
+      },
+      "imageCredit": "Myspace LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Myspacelogo2013.svg"
     },
     {
       "id": "reddit",
       "name": "Reddit",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/reddit.webp",
       "meta": {
         "launched": "2005",
         "peak": "2015-present"
-      }
+      },
+      "imageCredit": "Reddit Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reddit_wordmark.svg"
     },
     {
       "id": "linkedin",
       "name": "LinkedIn",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/linkedin.webp",
       "meta": {
         "launched": "2003",
         "peak": "Steady"
-      }
+      },
+      "imageCredit": "Microsoft / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LinkedIn_2021.svg"
     },
     {
       "id": "vine",
       "name": "Vine",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/vine.webp",
       "meta": {
         "launched": "2013",
         "peak": "2014-2016"
-      }
+      },
+      "imageCredit": "Vine Labs, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vine_wordmark.svg"
     },
     {
       "id": "tumblr",
       "name": "Tumblr",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/tumblr.webp",
       "meta": {
         "launched": "2007",
         "peak": "2012-2014"
-      }
+      },
+      "imageCredit": "Tumblr / Dinamo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tumblr_Wordmark.svg"
     },
     {
       "id": "pinterest",
       "name": "Pinterest",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/pinterest.webp",
       "meta": {
         "launched": "2010",
         "peak": "2013-2016"
-      }
+      },
+      "imageCredit": "Grilli Type, Pinterest (Andreas Helin, Michelle Van Houten and Simon Blockley) and MadeThought / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pinterest_Logo_3.svg"
     },
     {
       "id": "youtube",
       "name": "YouTube",
-      "imageUrl": "",
+      "imageUrl": "img/c/social-platforms/youtube.webp",
       "meta": {
         "launched": "2005",
         "peak": "Still climbing"
-      }
+      },
+      "imageCredit": "Google, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:YouTube_2024.svg"
     }
   ]
 }

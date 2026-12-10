@@ -10,7 +10,7 @@ import { Link, useParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getDomain } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
-import { rankedEntries, entryImage } from '../lib/entries'
+import { rankedEntries, entryHeroImage, onImageError } from '../lib/entries'
 
 export default function Domain() {
   const { domainId } = useParams()
@@ -42,7 +42,8 @@ export default function Domain() {
             >
               {top && (
                 <img
-                  src={entryImage(top)}
+                  src={entryHeroImage(top)}
+                  onError={onImageError(top)}
                   alt=""
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover opacity-40 saturate-50 transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-105 group-hover:opacity-60 group-hover:saturate-100"

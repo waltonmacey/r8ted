@@ -13,7 +13,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useCallback, useEffect, useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
-import { rankedEntries, benchEntries, makeId, entryImage, moveAndRefit, onImageError } from '../lib/entries'
+import { rankedEntries, benchEntries, makeId, entryImage, entryHeroImage, moveAndRefit, onImageError } from '../lib/entries'
 import { useEditMode } from '../lib/EditMode'
 import { QuadCard, CompactCard } from '../components/Podium'
 import RankNudge from '../components/RankNudge'
@@ -121,7 +121,7 @@ export default function ListDetail() {
     }
   }
 
-  const heroImage = eight[0] ? entryImage(eight[0]) : null
+  const heroImage = eight[0] ? entryHeroImage(eight[0]) : null
 
   return (
     <div>

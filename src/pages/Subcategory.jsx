@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
-import { rankedEntries, compositeText, entryImage } from '../lib/entries'
+import { rankedEntries, compositeText, entryHeroImage, onImageError } from '../lib/entries'
 import { useEditMode } from '../lib/EditMode'
 import { NotFound } from './Domain'
 
@@ -55,7 +55,7 @@ export default function Subcategory() {
               >
                 {top && (
                   <div className="relative aspect-[16/9] overflow-hidden">
-                    <img src={entryImage(top)} alt="" className="img-muted h-full w-full object-cover" loading="lazy" />
+                    <img src={entryHeroImage(top)} onError={onImageError(top)} alt="" className="img-muted h-full w-full object-cover" loading="lazy" />
                     <span
                       className="absolute bottom-2 right-3 font-mono text-xl font-bold"
                       style={{ color: domain.accent, textShadow: '0 1px 6px rgba(0,0,0,0.8)' }}

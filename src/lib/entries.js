@@ -91,6 +91,16 @@ export function entryImage(entry) {
   return entry.imageUrl || placeholderImage(entry.name)
 }
 
+// Full-width surfaces (list header, home hero, domain and subcategory tiles)
+// stretch an image to 1200px or more. Self-hosted catalog images (img/...)
+// ship a 1200x675 -wide variant for exactly that; anything else falls back to
+// the normal image.
+export function entryHeroImage(entry) {
+  const url = entry.imageUrl || ''
+  if (url.startsWith('img/') && url.endsWith('.webp')) return url.replace(/\.webp$/, '-wide.webp')
+  return entryImage(entry)
+}
+
 // An imageUrl that 404s, rots, or is blocked renders the browser's broken image
 // icon, which looks like a bug rather than a missing asset. This falls back to
 // the same initials placeholder an item with no URL gets. The data attribute
@@ -100,10 +110,19 @@ export function entryImage(entry) {
 // TheOneCard, CompactCard, EntryCard, the score pass row thumbnail, the home
 // hero, the list header hero, and the bench row. BeyondTable was on the follow
 // up list but renders no image at all, so there was nothing to fix there.
+//
+// A missing -wide variant (entryHeroImage) steps down to the normal image
+// first, and only then to the placeholder.
 export function onImageError(entry) {
   return (ev) => {
     const img = ev.currentTarget
     if (img.dataset.fallback) return
+    const src = img.getAttribute('src') || ''
+    if (src.endsWith('-wide.webp') && entry.imageUrl && !img.dataset.narrow) {
+      img.dataset.narrow = '1'
+      img.src = entryImage(entry)
+      return
+    }
     img.dataset.fallback = '1'
     img.src = placeholderImage(entry.name)
   }

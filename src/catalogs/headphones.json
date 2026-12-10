@@ -62,11 +62,13 @@
     {
       "id": "airpods-max",
       "name": "AirPods Max",
-      "imageUrl": "",
+      "imageUrl": "img/c/headphones/airpods-max.webp",
       "meta": {
         "type": "Over-ear ANC",
         "maker": "Apple"
-      }
+      },
+      "imageCredit": "Arne Müseler / CC BY-SA 3.0 de / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Apple_airpods_max_1.jpg"
     },
     {
       "id": "sennheiser-hd-800s",
@@ -89,11 +91,13 @@
     {
       "id": "beyerdynamic-dt-770",
       "name": "Beyerdynamic DT 770",
-      "imageUrl": "",
+      "imageUrl": "img/c/headphones/beyerdynamic-dt-770.webp",
       "meta": {
         "type": "Closed-back wired",
         "maker": "Beyerdynamic"
-      }
+      },
+      "imageCredit": "CLI / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beyerdynamic_headphones_IBC_2008.jpg"
     },
     {
       "id": "jabra-elite-85t",

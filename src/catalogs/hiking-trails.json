@@ -8,56 +8,68 @@
     {
       "id": "appalachian-trail",
       "name": "Appalachian Trail",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/appalachian-trail.webp",
       "meta": {
         "location": "Georgia to Maine",
         "length": "2,197 miles"
-      }
+      },
+      "imageCredit": "Chesamo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Appalachian_Trail_Marker_Logo.svg"
     },
     {
       "id": "pacific-crest-trail",
       "name": "Pacific Crest Trail",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/pacific-crest-trail.webp",
       "meta": {
         "location": "California to Washington",
         "length": "2,650 miles"
-      }
+      },
+      "imageCredit": "MikOGNN / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pct-logo.svg"
     },
     {
       "id": "john-muir-trail",
       "name": "John Muir Trail",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/john-muir-trail.webp",
       "meta": {
         "location": "California",
         "length": "211 miles"
-      }
+      },
+      "imageCredit": "Member (talk · contribs) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMT_collage.png"
     },
     {
       "id": "angels-landing",
       "name": "Angels Landing",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/angels-landing.webp",
       "meta": {
         "location": "Zion, Utah",
         "length": "5.4 miles"
-      }
+      },
+      "imageCredit": "Óðinn / CC BY-SA 2.5 ca / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Angels_Landing_-_Zion_Canyon.jpg"
     },
     {
       "id": "half-dome",
       "name": "Half Dome",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/half-dome.webp",
       "meta": {
         "location": "Yosemite, California",
         "length": "14-16 miles"
-      }
+      },
+      "imageCredit": "Thomas Wolf, www.foto-tw.de / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(Zuschnitt).jpg"
     },
     {
       "id": "continental-divide-trail",
       "name": "Continental Divide Trail",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/continental-divide-trail.webp",
       "meta": {
         "location": "New Mexico to Montana",
         "length": "3,100 miles"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ContinentalDivideTrailLogo.png"
     },
     {
       "id": "alum-cave-to-mount-leconte",
@@ -71,47 +83,57 @@
     {
       "id": "kalalau-trail",
       "name": "Kalalau Trail",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/kalalau-trail.webp",
       "meta": {
         "location": "Kauai, Hawaii",
         "length": "22 miles"
-      }
+      },
+      "imageCredit": "Matt Wright / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kalalau_Trail_2004-08-22.JPG"
     },
     {
       "id": "the-narrows",
       "name": "The Narrows",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/the-narrows.webp",
       "meta": {
         "location": "Zion, Utah",
         "length": "9.4 miles"
-      }
+      },
+      "imageCredit": "Jon Sullivan / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zion_Narrows.jpg"
     },
     {
       "id": "grinnell-glacier",
       "name": "Grinnell Glacier",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/grinnell-glacier.webp",
       "meta": {
         "location": "Glacier, Montana",
         "length": "10.3 miles"
-      }
+      },
+      "imageCredit": "Alexander Bock / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grinnell_Glacier_with_Lake_and_Salamander_Glacier.jpg"
     },
     {
       "id": "bright-angel-trail",
       "name": "Bright Angel Trail",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/bright-angel-trail.webp",
       "meta": {
         "location": "Grand Canyon, Arizona",
         "length": "19 miles"
-      }
+      },
+      "imageCredit": "Jarek Tuszyński / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_-_South_-_03.jpg"
     },
     {
       "id": "art-loeb-trail",
       "name": "Art Loeb Trail",
-      "imageUrl": "",
+      "imageUrl": "img/c/hiking-trails/art-loeb-trail.webp",
       "meta": {
         "location": "Pisgah, North Carolina",
         "length": "30 miles"
-      }
+      },
+      "imageCredit": "The original uploader was Badgettrg at Wikipedia. / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shining_Rock_from_Black_Balsam_Knob.jpg"
     }
   ]
 }

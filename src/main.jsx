@@ -13,6 +13,8 @@ import NewList from './pages/NewList'
 import ContenderPicker from './pages/ContenderPicker'
 import DuelSession from './pages/DuelSession'
 import ScorePass from './pages/ScorePass'
+import Credits from './pages/Credits'
+import AdminImages from './pages/AdminImages'
 
 // HashRouter keeps GitHub Pages routing dead simple (no 404 fallback tricks),
 // and matches the POC's hash URL scheme: #/, #/domain/{id}, #/sub/{d}/{s},
@@ -36,6 +38,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/pick/:listId" element={<ContenderPicker />} />
             <Route path="/session/:listId" element={<DuelSession />} />
             <Route path="/score/:listId" element={<ScorePass />} />
+            <Route path="/credits" element={<Credits />} />
+            <Route path="/admin/images" element={<AdminImages />} />
           </Routes>
         </main>
         <Footer />

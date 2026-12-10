@@ -8,20 +8,24 @@
     {
       "id": "grand-canyon",
       "name": "Grand Canyon",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/grand-canyon.webp",
       "meta": {
         "location": "Arizona",
         "note": "277 river miles"
-      }
+      },
+      "imageCredit": "Lennart Sikkema / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg"
     },
     {
       "id": "niagara-falls",
       "name": "Niagara Falls",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/niagara-falls.webp",
       "meta": {
         "location": "New York / Ontario",
         "note": "3,160 tons per second"
-      }
+      },
+      "imageCredit": "Saffron Blaze / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg"
     },
     {
       "id": "yellowstone-geysers",
@@ -44,47 +48,57 @@
     {
       "id": "mount-everest",
       "name": "Mount Everest",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/mount-everest.webp",
       "meta": {
         "location": "Nepal / Tibet",
         "note": "29,032 feet"
-      }
+      },
+      "imageCredit": "Rdevany / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg"
     },
     {
       "id": "great-barrier-reef",
       "name": "Great Barrier Reef",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/great-barrier-reef.webp",
       "meta": {
         "location": "Australia",
         "note": "1,400 miles long"
-      }
+      },
+      "imageCredit": "NASA/Kjell Lindgren / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg"
     },
     {
       "id": "victoria-falls",
       "name": "Victoria Falls",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/victoria-falls.webp",
       "meta": {
         "location": "Zambia / Zimbabwe",
         "note": "354-foot drop"
-      }
+      },
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg"
     },
     {
       "id": "antelope-canyon",
       "name": "Antelope Canyon",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/antelope-canyon.webp",
       "meta": {
         "location": "Arizona",
         "note": "Slot canyon"
-      }
+      },
+      "imageCredit": "Lucas Löffler / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:USA_Antelope-Canyon.jpg"
     },
     {
       "id": "iguazu-falls",
       "name": "Iguazu Falls",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/iguazu-falls.webp",
       "meta": {
         "location": "Argentina / Brazil",
         "note": "275 falls"
-      }
+      },
+      "imageCredit": "Mariordo (Mario Roberto Durán Ortiz) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg"
     },
     {
       "id": "redwood-forests",
@@ -98,20 +112,24 @@
     {
       "id": "ha-long-bay",
       "name": "Ha Long Bay",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/ha-long-bay.webp",
       "meta": {
         "location": "Vietnam",
         "note": "1,600 limestone islands"
-      }
+      },
+      "imageCredit": "Taewangkorea / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg"
     },
     {
       "id": "denali",
       "name": "Denali",
-      "imageUrl": "",
+      "imageUrl": "img/c/natural-wonders/denali.webp",
       "meta": {
         "location": "Alaska",
         "note": "20,310 feet"
-      }
+      },
+      "imageCredit": "Denali National Park and Preserve / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg"
     }
   ]
 }

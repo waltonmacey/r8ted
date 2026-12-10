@@ -76,7 +76,13 @@ for (const f of files) {
     }
     if (it.imageUrl === undefined) err(f, `item "${it.name}" missing imageUrl field`);
     else if (it.imageUrl === '') missingImages++;
-    else if (!/^https:\/\//.test(it.imageUrl)) err(f, `item "${it.name}" imageUrl is not https`);
+    else if (it.imageUrl.startsWith('img/')) {
+      // Self-hosted by scripts/enrich-images.mjs: the file has to exist, and a
+      // freely licensed image has to carry its credit.
+      if (!fs.existsSync(path.join(process.cwd(), 'public', it.imageUrl))) err(f, `item "${it.name}" image file ${it.imageUrl} is missing`);
+      if (!it.imageCredit) err(f, `item "${it.name}" has a self-hosted image but no imageCredit`);
+    }
+    else if (!/^https:\/\//.test(it.imageUrl)) err(f, `item "${it.name}" imageUrl is not https or img/`);
     else if (checkUrls) allItems.push({ f, name: it.name, url: it.imageUrl });
 
     // meta is optional, but when present it has to be a flat object of

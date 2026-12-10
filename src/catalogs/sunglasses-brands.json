@@ -8,56 +8,68 @@
     {
       "id": "ray-ban",
       "name": "Ray-Ban",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/ray-ban.webp",
       "meta": {
         "founded": "1936",
         "country": "United States"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ray-Ban_logo_2.svg"
     },
     {
       "id": "oakley",
       "name": "Oakley",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/oakley.webp",
       "meta": {
         "founded": "1975",
         "country": "United States"
-      }
+      },
+      "imageCredit": "Oakley, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oakley_logo.svg"
     },
     {
       "id": "persol",
       "name": "Persol",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/persol.webp",
       "meta": {
         "founded": "1917",
         "country": "Italy"
-      }
+      },
+      "imageCredit": "Persol / PD / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Persol_logo.svg"
     },
     {
       "id": "costa-del-mar",
       "name": "Costa Del Mar",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/costa-del-mar.webp",
       "meta": {
         "founded": "1983",
         "country": "United States"
-      }
+      },
+      "imageCredit": "Costa Del Mar / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Costa-del-mar-caldera-sunglasses.jpg"
     },
     {
       "id": "maui-jim",
       "name": "Maui Jim",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/maui-jim.webp",
       "meta": {
         "founded": "1980",
         "country": "United States"
-      }
+      },
+      "imageCredit": "Maui Jim, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maui_Jim_logo.svg"
     },
     {
       "id": "warby-parker",
       "name": "Warby Parker",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/warby-parker.webp",
       "meta": {
         "founded": "2010",
         "country": "United States"
-      }
+      },
+      "imageCredit": "Warby Parker / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Warby_Parker_logo.svg"
     },
     {
       "id": "goodr",
@@ -80,11 +92,13 @@
     {
       "id": "smith-optics",
       "name": "Smith Optics",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/smith-optics.webp",
       "meta": {
         "founded": "1965",
         "country": "United States"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Safilo_logo.svg"
     },
     {
       "id": "native-eyewear",
@@ -107,11 +121,13 @@
     {
       "id": "vuarnet",
       "name": "Vuarnet",
-      "imageUrl": "",
+      "imageUrl": "img/c/sunglasses-brands/vuarnet.webp",
       "meta": {
         "founded": "1957",
         "country": "France"
-      }
+      },
+      "imageCredit": "Vuarnet / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Vuarnet.png"
     }
   ]
 }

@@ -45,26 +45,40 @@ export function itemRef(catalog, item) {
   return `${catalog.id}:${item.id}`
 }
 
-// Lists created before item ids existed stored `${catalogId}:${itemName}`.
-// Rewrite those to the id form when the catalog still has an item by that
-// name. Returns the same object when nothing changed, so callers can cheaply
-// tell whether an upgrade happened. Unknown refs are left as they are.
+// Brings a stored list up to date with its catalog, on read:
+//  - Lists created before item ids existed stored `${catalogId}:${itemName}`;
+//    those refs are rewritten to the id form.
+//  - An entry with no image picks up its catalog item's image and credit, so
+//    lists made before the image pipeline (Step 2) get pictures without being
+//    recreated. Entries whose image was changed by hand (imageEdited) are left
+//    alone.
+// Returns the same object when nothing changed. Unknown refs are left as is.
 export function upgradeRefs(list) {
   const catalog = list?.catalogId ? getCatalog(list.catalogId) : null
   if (!catalog || !Array.isArray(list.entries)) return list
   const prefix = `${catalog.id}:`
   const byName = new Map(catalog.items.map((i) => [i.name, i]))
-  const ids = new Set(catalog.items.map((i) => i.id))
+  const byId = new Map(catalog.items.map((i) => [i.id, i]))
   let changed = false
   const entries = list.entries.map((e) => {
     const ref = e.catalogItemRef
     if (typeof ref !== 'string' || !ref.startsWith(prefix)) return e
     const tail = ref.slice(prefix.length)
-    if (ids.has(tail)) return e
-    const item = byName.get(tail)
+    const item = byId.get(tail) || byName.get(tail)
     if (!item) return e
-    changed = true
-    return { ...e, catalogItemRef: itemRef(catalog, item) }
+    let next = e
+    if (!byId.has(tail)) next = { ...next, catalogItemRef: itemRef(catalog, item) }
+    if (!next.imageUrl && !next.imageEdited && item.imageUrl) next = { ...next, ...imageFields(item) }
+    if (next !== e) changed = true
+    return next
   })
   return changed ? { ...list, entries } : list
+}
+
+// The image fields an entry copies from its catalog item.
+export function imageFields(item) {
+  const out = { imageUrl: item.imageUrl || '' }
+  if (item.imageCredit) out.imageCredit = item.imageCredit
+  if (item.imageSource) out.imageSource = item.imageSource
+  return out
 }

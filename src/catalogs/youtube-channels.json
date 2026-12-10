@@ -8,20 +8,24 @@
     {
       "id": "mrbeast",
       "name": "MrBeast",
-      "imageUrl": "",
+      "imageUrl": "img/c/youtube-channels/mrbeast.webp",
       "meta": {
         "started": "2012",
         "lane": "Stunts"
-      }
+      },
+      "imageCredit": "Tyren Redd / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MrBeast_in_2026_(cropped_4).png"
     },
     {
       "id": "mark-rober",
       "name": "Mark Rober",
-      "imageUrl": "",
+      "imageUrl": "img/c/youtube-channels/mark-rober.webp",
       "meta": {
         "started": "2011",
         "lane": "Engineering"
-      }
+      },
+      "imageCredit": "Newhcrossaint / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mark_Rober-_Close.png"
     },
     {
       "id": "veritasium",
@@ -44,20 +48,24 @@
     {
       "id": "marques-brownlee",
       "name": "Marques Brownlee",
-      "imageUrl": "",
+      "imageUrl": "img/c/youtube-channels/marques-brownlee.webp",
       "meta": {
         "started": "2008",
         "lane": "Tech reviews"
-      }
+      },
+      "imageCredit": "Marques Brownlee / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marques_Brownlee_cropped.jpg"
     },
     {
       "id": "dude-perfect",
       "name": "Dude Perfect",
-      "imageUrl": "",
+      "imageUrl": "img/c/youtube-channels/dude-perfect.webp",
       "meta": {
         "started": "2009",
         "lane": "Trick shots"
-      }
+      },
+      "imageCredit": "Dude Perfect / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dude_Perfect_logo.svg"
     },
     {
       "id": "smarter-every-day",
@@ -71,29 +79,35 @@
     {
       "id": "tom-scott",
       "name": "Tom Scott",
-      "imageUrl": "",
+      "imageUrl": "img/c/youtube-channels/tom-scott.webp",
       "meta": {
         "started": "2006",
         "lane": "Explainers"
-      }
+      },
+      "imageCredit": "Mateusz Malta / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tom_Scott_in_2026_(cropped).jpg"
     },
     {
       "id": "binging-with-babish",
       "name": "Binging with Babish",
-      "imageUrl": "",
+      "imageUrl": "img/c/youtube-channels/binging-with-babish.webp",
       "meta": {
         "started": "2016",
         "lane": "Cooking"
-      }
+      },
+      "imageCredit": "Binging with Babish / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BingingWithBabishLogo.png"
     },
     {
       "id": "linus-tech-tips",
       "name": "Linus Tech Tips",
-      "imageUrl": "",
+      "imageUrl": "img/c/youtube-channels/linus-tech-tips.webp",
       "meta": {
         "started": "2008",
         "lane": "PC hardware"
-      }
+      },
+      "imageCredit": "Linus Media Group / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Linus_Media_Group_logo_new.svg"
     },
     {
       "id": "practical-engineering",

@@ -8,110 +8,134 @@
     {
       "id": "google-maps",
       "name": "Google Maps",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/google-maps.webp",
       "meta": {
         "launched": "2005",
         "category": "Navigation"
-      }
+      },
+      "imageCredit": "Google Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Google_Maps_icon_(2026).svg"
     },
     {
       "id": "spotify",
       "name": "Spotify",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/spotify.webp",
       "meta": {
         "launched": "2008",
         "category": "Music"
-      }
+      },
+      "imageCredit": "Spotify AB, Dinamo Typefaces / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Spotify_Logo.svg"
     },
     {
       "id": "youtube",
       "name": "YouTube",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/youtube.webp",
       "meta": {
         "launched": "2005",
         "category": "Video"
-      }
+      },
+      "imageCredit": "Google, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:YouTube_2024.svg"
     },
     {
       "id": "gmail",
       "name": "Gmail",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/gmail.webp",
       "meta": {
         "launched": "2004",
         "category": "Email"
-      }
+      },
+      "imageCredit": "Google / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gmail_icon_(2026).svg"
     },
     {
       "id": "instagram",
       "name": "Instagram",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/instagram.webp",
       "meta": {
         "launched": "2010",
         "category": "Social"
-      }
+      },
+      "imageCredit": "Instagram / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Instagram_logo_2022.svg"
     },
     {
       "id": "whatsapp",
       "name": "WhatsApp",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/whatsapp.webp",
       "meta": {
         "launched": "2009",
         "category": "Messaging"
-      }
+      },
+      "imageCredit": "WhatsApp / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WhatsApp_Logo_green.svg"
     },
     {
       "id": "slack",
       "name": "Slack",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/slack.webp",
       "meta": {
         "launched": "2013",
         "category": "Work chat"
-      }
+      },
+      "imageCredit": "Slack Technologies / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Slack_Technologies_Logo.svg"
     },
     {
       "id": "notion",
       "name": "Notion",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/notion.webp",
       "meta": {
         "launched": "2016",
         "category": "Notes"
-      }
+      },
+      "imageCredit": "Notion Labs, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Notion-logo.svg"
     },
     {
       "id": "venmo",
       "name": "Venmo",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/venmo.webp",
       "meta": {
         "launched": "2009",
         "category": "Payments"
-      }
+      },
+      "imageCredit": "Originally Venmo, derivative work by User:ContinueWithCaution / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Venmo_Logo.svg"
     },
     {
       "id": "uber",
       "name": "Uber",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/uber.webp",
       "meta": {
         "launched": "2010",
         "category": "Rides"
-      }
+      },
+      "imageCredit": "Wolff Olins, in collaboration with Uber's Brand Team [1] / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Uber_logo_2018.svg"
     },
     {
       "id": "strava",
       "name": "Strava",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/strava.webp",
       "meta": {
         "launched": "2009",
         "category": "Fitness"
-      }
+      },
+      "imageCredit": "Strava / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Strava_Logo.svg"
     },
     {
       "id": "duolingo",
       "name": "Duolingo",
-      "imageUrl": "",
+      "imageUrl": "img/c/everyday-apps/duolingo.webp",
       "meta": {
         "launched": "2012",
         "category": "Learning"
-      }
+      },
+      "imageCredit": "Duolingo, Inc. / Johnson Banks / Fontsmith (Monotype) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Duolingo_logo_(2019).svg"
     }
   ]
 }

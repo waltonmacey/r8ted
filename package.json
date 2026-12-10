@@ -22,6 +22,7 @@
     "autoprefixer": "^10.4.19",
     "gh-pages": "^6.1.1",
     "postcss": "^8.4.39",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.7",
     "vite": "^5.4.0"
   }

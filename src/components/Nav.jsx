@@ -48,6 +48,18 @@ export default function Nav() {
           ))}
         </nav>
         <div className="flex items-center gap-4">
+          {canEdit && (
+            <NavLink
+              to="/admin/images"
+              className={({ isActive }) =>
+                `focus-ring font-mono text-label-mono uppercase tracking-widest ${
+                  isActive ? 'text-secondary-container' : 'text-on-surface-variant hover:text-secondary-container'
+                }`
+              }
+            >
+              Images
+            </NavLink>
+          )}
           {canEdit ? (
             <button
               onClick={lock}

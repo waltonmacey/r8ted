@@ -29,6 +29,12 @@ export default function Footer() {
                 {d.name}
               </Link>
             ))}
+            <Link
+              to="/credits"
+              className="focus-ring font-mono text-label-mono uppercase tracking-widest underline underline-offset-4 hover:text-secondary-container"
+            >
+              Image credits
+            </Link>
           </nav>
           <p className="font-mono text-label-mono text-on-surface-variant">
             &copy; {new Date().getFullYear()} R8ted. Everything, R8ted.

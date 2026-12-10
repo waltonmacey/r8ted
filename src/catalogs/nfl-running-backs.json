@@ -8,110 +8,134 @@
     {
       "id": "jim-brown",
       "name": "Jim Brown",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/jim-brown.webp",
       "meta": {
         "years": "1957-1965",
         "teams": "Browns"
-      }
+      },
+      "imageCredit": "Topps / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jim_Brown_1959_Topps_cropped_and_recoloured.jpg"
     },
     {
       "id": "barry-sanders",
       "name": "Barry Sanders",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/barry-sanders.webp",
       "meta": {
         "years": "1989-1998",
         "teams": "Lions"
-      }
+      },
+      "imageCredit": "City of Detroit / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Barry_Sanders2023_(cropped)2.jpg"
     },
     {
       "id": "walter-payton",
       "name": "Walter Payton",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/walter-payton.webp",
       "meta": {
         "years": "1975-1987",
         "teams": "Bears"
-      }
+      },
+      "imageCredit": "Jeno's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_12_-_Walter_Payton_(Walter_Payton_crop)_(cropped).jpg"
     },
     {
       "id": "emmitt-smith",
       "name": "Emmitt Smith",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/emmitt-smith.webp",
       "meta": {
         "years": "1990-2004",
         "teams": "Cowboys / Cardinals"
-      }
+      },
+      "imageCredit": "Anthony Quintano from Honolulu, HI, United States / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Super_Bowl_44_Emmitt_Smith_(4344089199)_(cropped).jpg"
     },
     {
       "id": "adrian-peterson",
       "name": "Adrian Peterson",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/adrian-peterson.webp",
       "meta": {
         "years": "2007-2021",
         "teams": "Vikings"
-      }
+      },
+      "imageCredit": "2C2K Photography / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Adrian_Peterson_2026_(cropped).jpg"
     },
     {
       "id": "ladainian-tomlinson",
       "name": "LaDainian Tomlinson",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/ladainian-tomlinson.webp",
       "meta": {
         "years": "2001-2011",
         "teams": "Chargers / Jets"
-      }
+      },
+      "imageCredit": "original: U.S. Navy MC2 Jesse Monford on behalf of Naval Surface Warriorsderivative: Diddykong1130 / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LaDainian_Tomlinson_2017_closeup.jpg"
     },
     {
       "id": "marshall-faulk",
       "name": "Marshall Faulk",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/marshall-faulk.webp",
       "meta": {
         "years": "1994-2005",
         "teams": "Colts / Rams"
-      }
+      },
+      "imageCredit": "Gage Skidmore / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marshall_Faulk_by_Gage_Skidmore.jpg"
     },
     {
       "id": "eric-dickerson",
       "name": "Eric Dickerson",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/eric-dickerson.webp",
       "meta": {
         "years": "1983-1993",
         "teams": "Rams / Colts"
-      }
+      },
+      "imageCredit": "Master Sgt. Cohen A. Young / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eric_Dickerson.jpg"
     },
     {
       "id": "derrick-henry",
       "name": "Derrick Henry",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/derrick-henry.webp",
       "meta": {
         "years": "2016-",
         "teams": "Titans / Ravens"
-      }
+      },
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Derrick_Henry_OCT2022_(cropped).jpg"
     },
     {
       "id": "marcus-allen",
       "name": "Marcus Allen",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/marcus-allen.webp",
       "meta": {
         "years": "1982-1997",
         "teams": "Raiders / Chiefs"
-      }
+      },
+      "imageCredit": "Pfc. Victor Blanco / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pro_Football_Hall_of_Famer_Speaks_at_Award_Ceremony_130104-A-GX635-439_(cropped).jpg"
     },
     {
       "id": "tony-dorsett",
       "name": "Tony Dorsett",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/tony-dorsett.webp",
       "meta": {
         "years": "1977-1988",
         "teams": "Cowboys / Broncos"
-      }
+      },
+      "imageCredit": "OPEN Sports / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tony_Dorsett.jpg"
     },
     {
       "id": "earl-campbell",
       "name": "Earl Campbell",
-      "imageUrl": "",
+      "imageUrl": "img/c/nfl-running-backs/earl-campbell.webp",
       "meta": {
         "years": "1978-1985",
         "teams": "Oilers / Saints"
-      }
+      },
+      "imageCredit": "TankedBevo of ShaggyBevo.com / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Earl_campbell_shaggybevo.jpg"
     }
   ]
 }

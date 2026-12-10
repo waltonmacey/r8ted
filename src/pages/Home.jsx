@@ -13,7 +13,7 @@ import { Link } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { DOMAINS } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
-import { rankedEntries, compositeText, entryImage, onImageError } from '../lib/entries'
+import { rankedEntries, compositeText, entryHeroImage, onImageError } from '../lib/entries'
 import { migrationCandidates, migrateLocalToFirestore } from '../lib/migrate'
 import { useEditMode } from '../lib/EditMode'
 
@@ -54,7 +54,7 @@ export default function Home() {
               aria-hidden="true"
             >
               <img
-                src={entryImage(leader)}
+                src={entryHeroImage(leader)}
                 onError={onImageError(leader)}
                 alt=""
                 className="h-full w-full object-cover opacity-50 brightness-95 saturate-[.55]"

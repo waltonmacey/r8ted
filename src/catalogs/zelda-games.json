@@ -8,11 +8,13 @@
     {
       "id": "the-legend-of-zelda",
       "name": "The Legend of Zelda",
-      "imageUrl": "",
+      "imageUrl": "img/c/zelda-games/the-legend-of-zelda.webp",
       "meta": {
         "year": "1986",
         "platform": "NES"
-      }
+      },
+      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zelda_2017.svg"
     },
     {
       "id": "zelda-ii-the-adventure-of-link",

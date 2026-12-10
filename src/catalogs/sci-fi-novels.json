@@ -8,11 +8,13 @@
     {
       "id": "dune",
       "name": "Dune",
-      "imageUrl": "",
+      "imageUrl": "img/c/sci-fi-novels/dune.webp",
       "meta": {
         "author": "Frank Herbert",
         "year": "1965"
-      }
+      },
+      "imageCredit": "John Schoenherr / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dune_by_Frank_Herbert_first_edition_cover.jpg"
     },
     {
       "id": "ender-s-game",
@@ -80,20 +82,24 @@
     {
       "id": "do-androids-dream-of-electric-sheep",
       "name": "Do Androids Dream of Electric Sheep?",
-      "imageUrl": "",
+      "imageUrl": "img/c/sci-fi-novels/do-androids-dream-of-electric-sheep.webp",
       "meta": {
         "author": "Philip K. Dick",
         "year": "1968"
-      }
+      },
+      "imageCredit": "Harry Sehring / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DoAndroidsDream.png"
     },
     {
       "id": "the-martian",
       "name": "The Martian",
-      "imageUrl": "",
+      "imageUrl": "img/c/sci-fi-novels/the-martian.webp",
       "meta": {
         "author": "Andy Weir",
         "year": "2011"
-      }
+      },
+      "imageCredit": "Andy Weir / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Martian_(Weir_novel).jpg"
     },
     {
       "id": "a-fire-upon-the-deep",

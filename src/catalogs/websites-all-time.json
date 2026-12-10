@@ -8,74 +8,90 @@
     {
       "id": "wikipedia",
       "name": "Wikipedia",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/wikipedia.webp",
       "meta": {
         "launched": "2001",
         "what it did": "Free encyclopedia"
-      }
+      },
+      "imageCredit": "Version 1 by Nohat (concept by Paullusmagnus); Wikimedia. / CC-BY-SA-3.0 / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Wikipedia-logo-v2.svg"
     },
     {
       "id": "google",
       "name": "Google",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/google.webp",
       "meta": {
         "launched": "1998",
         "what it did": "Search"
-      }
+      },
+      "imageCredit": "Google LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg"
     },
     {
       "id": "craigslist",
       "name": "Craigslist",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/craigslist.webp",
       "meta": {
         "launched": "1995",
         "what it did": "Classifieds"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Craigslist_logo.svg"
     },
     {
       "id": "ebay",
       "name": "eBay",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/ebay.webp",
       "meta": {
         "launched": "1995",
         "what it did": "Auctions"
-      }
+      },
+      "imageCredit": "Lippincott Studio/Adrian Frutiger (typeface). / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:EBay_logo.svg"
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/amazon.webp",
       "meta": {
         "launched": "1994",
         "what it did": "Storefront"
-      }
+      },
+      "imageCredit": "Amazon.com, Inc., Koto, and NaN (typeface creator) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg"
     },
     {
       "id": "reddit",
       "name": "Reddit",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/reddit.webp",
       "meta": {
         "launched": "2005",
         "what it did": "Link aggregation"
-      }
+      },
+      "imageCredit": "Reddit Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reddit_wordmark.svg"
     },
     {
       "id": "youtube",
       "name": "YouTube",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/youtube.webp",
       "meta": {
         "launched": "2005",
         "what it did": "Video hosting"
-      }
+      },
+      "imageCredit": "Google, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:YouTube_2024.svg"
     },
     {
       "id": "napster",
       "name": "Napster",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/napster.webp",
       "meta": {
         "launched": "1999",
         "what it did": "File sharing"
-      }
+      },
+      "imageCredit": "Unknown author / Fair use / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Napster_logo.svg"
     },
     {
       "id": "imdb",
@@ -89,20 +105,24 @@
     {
       "id": "stack-overflow",
       "name": "Stack Overflow",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/stack-overflow.webp",
       "meta": {
         "launched": "2008",
         "what it did": "Developer Q&A"
-      }
+      },
+      "imageCredit": "Stack Overflow / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stack_Overflow_2026_logo.svg"
     },
     {
       "id": "google-maps",
       "name": "Google Maps",
-      "imageUrl": "",
+      "imageUrl": "img/c/websites-all-time/google-maps.webp",
       "meta": {
         "launched": "2005",
         "what it did": "Slippy maps"
-      }
+      },
+      "imageCredit": "Google Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Google_Maps_icon_(2026).svg"
     },
     {
       "id": "archive-org",

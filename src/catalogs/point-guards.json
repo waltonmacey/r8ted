@@ -8,128 +8,156 @@
     {
       "id": "magic-johnson",
       "name": "Magic Johnson",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/magic-johnson.webp",
       "meta": {
         "years": "1979-1996",
         "team": "Lakers"
-      }
+      },
+      "imageCredit": "Daniel Benavides from Austin, TX / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg"
     },
     {
       "id": "stephen-curry",
       "name": "Stephen Curry",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/stephen-curry.webp",
       "meta": {
         "years": "2009-",
         "team": "Warriors"
-      }
+      },
+      "imageCredit": "Clément Bardot / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg"
     },
     {
       "id": "oscar-robertson",
       "name": "Oscar Robertson",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/oscar-robertson.webp",
       "meta": {
         "years": "1960-1974",
         "team": "Royals / Bucks"
-      }
+      },
+      "imageCredit": "Governor Eric Holcomb / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson_2024.jpg"
     },
     {
       "id": "allen-iverson",
       "name": "Allen Iverson",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/allen-iverson.webp",
       "meta": {
         "years": "1996-2010",
         "team": "76ers"
-      }
+      },
+      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Allen_Iverson_08_B.jpg"
     },
     {
       "id": "isiah-thomas",
       "name": "Isiah Thomas",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/isiah-thomas.webp",
       "meta": {
         "years": "1981-1994",
         "team": "Pistons"
-      }
+      },
+      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isiah_Thomas_2007_(cropped).jpg"
     },
     {
       "id": "chris-paul",
       "name": "Chris Paul",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/chris-paul.webp",
       "meta": {
         "years": "2005-",
         "team": "Hornets / Clippers"
-      }
+      },
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chris_Paul_(2022_All-Star_Weekend)_(cropped).jpg"
     },
     {
       "id": "john-stockton",
       "name": "John Stockton",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/john-stockton.webp",
       "meta": {
         "years": "1984-2003",
         "team": "Jazz"
-      }
+      },
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:John_Stockton_2022.jpg"
     },
     {
       "id": "jason-kidd",
       "name": "Jason Kidd",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/jason-kidd.webp",
       "meta": {
         "years": "1994-2013",
         "team": "Nets / Mavericks"
-      }
+      },
+      "imageCredit": "File:Jason Kidd Nets coach.jpg: Keith Allison derivative work: Chrishmt0423 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jason_Kidd_Nets_coach_cropped.jpg"
     },
     {
       "id": "steve-nash",
       "name": "Steve Nash",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/steve-nash.webp",
       "meta": {
         "years": "1996-2014",
         "team": "Suns"
-      }
+      },
+      "imageCredit": "Scott L from Los Angeles, United States of America / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SteveNash2014.jpg"
     },
     {
       "id": "russell-westbrook",
       "name": "Russell Westbrook",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/russell-westbrook.webp",
       "meta": {
         "years": "2008-",
         "team": "Thunder"
-      }
+      },
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Russell_Westbrook_(March_21,_2022)_(cropped).jpg"
     },
     {
       "id": "walt-frazier",
       "name": "Walt Frazier",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/walt-frazier.webp",
       "meta": {
         "years": "1967-1980",
         "team": "Knicks"
-      }
+      },
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Walt_Frazier_(cropped).jpg"
     },
     {
       "id": "gary-payton",
       "name": "Gary Payton",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/gary-payton.webp",
       "meta": {
         "years": "1990-2007",
         "team": "SuperSonics"
-      }
+      },
+      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gary_Payton,_Miami_Heat_circa_2007_(cropped).jpg"
     },
     {
       "id": "derrick-rose",
       "name": "Derrick Rose",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/derrick-rose.webp",
       "meta": {
         "years": "2008-2024",
         "team": "Bulls"
-      }
+      },
+      "imageCredit": "Keith Allison from Owings Mills, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Derrick_Rose_03.jpg"
     },
     {
       "id": "ja-morant",
       "name": "Ja Morant",
-      "imageUrl": "",
+      "imageUrl": "img/c/point-guards/ja-morant.webp",
       "meta": {
         "years": "2019-",
         "team": "Grizzlies"
-      }
+      },
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ja_Morant_2021.jpg"
     }
   ]
 }

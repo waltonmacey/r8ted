@@ -8,56 +8,68 @@
     {
       "id": "supreme",
       "name": "Supreme",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/supreme.webp",
       "meta": {
         "founded": "1994",
         "home": "New York, NY"
-      }
+      },
+      "imageCredit": "Bizart / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Logo.svg"
     },
     {
       "id": "stussy",
       "name": "Stussy",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/stussy.webp",
       "meta": {
         "founded": "1980",
         "home": "Laguna Beach, CA"
-      }
+      },
+      "imageCredit": "Stussyec / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%E3%82%B9%E3%83%86%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%BC.jpg"
     },
     {
       "id": "a-bathing-ape",
       "name": "A Bathing Ape",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/a-bathing-ape.webp",
       "meta": {
         "founded": "1993",
         "home": "Tokyo, Japan"
-      }
+      },
+      "imageCredit": "Wpcpey / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bape_Store_Harajuku_2015.jpg"
     },
     {
       "id": "palace",
       "name": "Palace",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/palace.webp",
       "meta": {
         "founded": "2009",
         "home": "London, UK"
-      }
+      },
+      "imageCredit": "Jsherbert36 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Palace_Logo.jpg"
     },
     {
       "id": "off-white",
       "name": "Off-White",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/off-white.webp",
       "meta": {
         "founded": "2013",
         "home": "Milan, Italy"
-      }
+      },
+      "imageCredit": "Off-White (Virgil Abloh) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Off-White_Logo.svg"
     },
     {
       "id": "kith",
       "name": "Kith",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/kith.webp",
       "meta": {
         "founded": "2011",
         "home": "New York, NY"
-      }
+      },
+      "imageCredit": "Kith / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kith_brand_logo.svg"
     },
     {
       "id": "fear-of-god",
@@ -89,20 +101,24 @@
     {
       "id": "aime-leon-dore",
       "name": "Aime Leon Dore",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/aime-leon-dore.webp",
       "meta": {
         "founded": "2014",
         "home": "New York, NY"
-      }
+      },
+      "imageCredit": "Chive Cream Cheese / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aim%C3%A9_Leon_Dore_Store_Entrance.jpg"
     },
     {
       "id": "carhartt-wip",
       "name": "Carhartt WIP",
-      "imageUrl": "",
+      "imageUrl": "img/c/streetwear-brands/carhartt-wip.webp",
       "meta": {
         "founded": "1989",
         "home": "Weinheim, Germany"
-      }
+      },
+      "imageCredit": "Carhartt / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carhartt_logo.svg"
     },
     {
       "id": "noah",

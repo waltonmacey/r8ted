@@ -26,11 +26,13 @@
     {
       "id": "this-american-life",
       "name": "This American Life",
-      "imageUrl": "",
+      "imageUrl": "img/c/podcasts/this-american-life.webp",
       "meta": {
         "host": "Ira Glass",
         "started": "1995"
-      }
+      },
+      "imageCredit": "Erik Jarlsson / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:This_American_Life.svg"
     },
     {
       "id": "radiolab",
@@ -53,11 +55,13 @@
     {
       "id": "the-bill-simmons-podcast",
       "name": "The Bill Simmons Podcast",
-      "imageUrl": "",
+      "imageUrl": "img/c/podcasts/the-bill-simmons-podcast.webp",
       "meta": {
         "host": "Bill Simmons",
         "started": "2007"
-      }
+      },
+      "imageCredit": "Peabody Awards / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Connor_Schell._Bill_Simmons,_John_Dahl_and_Ra%C3%BAl_Garza,_May_2011_(3)_(cropped).jpg"
     },
     {
       "id": "planet-money",
@@ -89,11 +93,13 @@
     {
       "id": "lex-fridman-podcast",
       "name": "Lex Fridman Podcast",
-      "imageUrl": "",
+      "imageUrl": "img/c/podcasts/lex-fridman-podcast.webp",
       "meta": {
         "host": "Lex Fridman",
         "started": "2018"
-      }
+      },
+      "imageCredit": "lexfridman / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lex_Fridman_teaching_at_MIT_in_2018.png"
     },
     {
       "id": "my-favorite-murder",
@@ -107,11 +113,13 @@
     {
       "id": "acquired",
       "name": "Acquired",
-      "imageUrl": "",
+      "imageUrl": "img/c/podcasts/acquired.webp",
       "meta": {
         "host": "Gilbert / Rosenthal",
         "started": "2015"
-      }
+      },
+      "imageCredit": "ACQ, LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acquired_Album_Art.png"
     }
   ]
 }

@@ -8,11 +8,13 @@
     {
       "id": "italian",
       "name": "Italian",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cuisines/italian.webp",
       "meta": {
         "region": "Southern Europe",
         "staple": "Pasta, olive oil"
-      }
+      },
+      "imageCredit": "Various: ElfQrin (Valerio Capello) for File:Eq it-na pizza-margherita sep2005 sml.jpg Ed Hawco for File:Classic-spaghett / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Italian_food.JPG"
     },
     {
       "id": "mexican",
@@ -26,47 +28,57 @@
     {
       "id": "japanese",
       "name": "Japanese",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cuisines/japanese.webp",
       "meta": {
         "region": "East Asia",
         "staple": "Rice, dashi"
-      }
+      },
+      "imageCredit": "No machine-readable author provided. Sixgimic assumed (based on copyright claims). / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oseti.jpg"
     },
     {
       "id": "thai",
       "name": "Thai",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cuisines/thai.webp",
       "meta": {
         "region": "Southeast Asia",
         "staple": "Rice, fish sauce"
-      }
+      },
+      "imageCredit": "Takeaway / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cha_yen.JPG"
     },
     {
       "id": "indian",
       "name": "Indian",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cuisines/indian.webp",
       "meta": {
         "region": "South Asia",
         "staple": "Rice, lentils, spice"
-      }
+      },
+      "imageCredit": "VinPrasad / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tradtional_Thali.jpg"
     },
     {
       "id": "chinese-sichuan",
       "name": "Chinese (Sichuan)",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cuisines/chinese-sichuan.webp",
       "meta": {
         "region": "East Asia",
         "staple": "Chile, peppercorn"
-      }
+      },
+      "imageCredit": "Steven G. Johnson / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg"
     },
     {
       "id": "french",
       "name": "French",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cuisines/french.webp",
       "meta": {
         "region": "Western Europe",
         "staple": "Butter, stock"
-      }
+      },
+      "imageCredit": "Jacques Lameloise - Editer par Arnaud 25 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg"
     },
     {
       "id": "greek",

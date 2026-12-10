@@ -8,11 +8,13 @@
     {
       "id": "hiking",
       "name": "Hiking",
-      "imageUrl": "",
+      "imageUrl": "img/c/outdoor-activities/hiking.webp",
       "meta": {
         "gear load": "Light",
         "season": "Year round"
-      }
+      },
+      "imageCredit": "Paxson Woelber / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg"
     },
     {
       "id": "backpacking",
@@ -26,20 +28,24 @@
     {
       "id": "camping",
       "name": "Camping",
-      "imageUrl": "",
+      "imageUrl": "img/c/outdoor-activities/camping.webp",
       "meta": {
         "gear load": "Medium",
         "season": "Spring to fall"
-      }
+      },
+      "imageCredit": "Trougnouf (Benoit Brummer) / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg"
     },
     {
       "id": "fishing",
       "name": "Fishing",
-      "imageUrl": "",
+      "imageUrl": "img/c/outdoor-activities/fishing.webp",
       "meta": {
         "gear load": "Medium",
         "season": "Year round"
-      }
+      },
+      "imageCredit": "Bernard Gagnon / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stilts_fishermen_Sri_Lanka_02.jpg"
     },
     {
       "id": "kayaking",
@@ -53,20 +59,24 @@
     {
       "id": "mountain-biking",
       "name": "Mountain Biking",
-      "imageUrl": "",
+      "imageUrl": "img/c/outdoor-activities/mountain-biking.webp",
       "meta": {
         "gear load": "Medium",
         "season": "Year round"
-      }
+      },
+      "imageCredit": "Jahn Ekman / SFF / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alexandra_Engen_2012_London_Olympics_002.jpg"
     },
     {
       "id": "rock-climbing",
       "name": "Rock Climbing",
-      "imageUrl": "",
+      "imageUrl": "img/c/outdoor-activities/rock-climbing.webp",
       "meta": {
         "gear load": "Heavy",
         "season": "Year round"
-      }
+      },
+      "imageCredit": "Crystal / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Crack_climbing_in_Indian_Creek,_Utah.jpg"
     },
     {
       "id": "trail-running",
@@ -80,11 +90,13 @@
     {
       "id": "hunting",
       "name": "Hunting",
-      "imageUrl": "",
+      "imageUrl": "img/c/outdoor-activities/hunting.webp",
       "meta": {
         "gear load": "Heavy",
         "season": "Fall / winter"
-      }
+      },
+      "imageCredit": "FieldsportsChannel.tv / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Paul_Childerley_driven_hunt_Finland_04.png"
     },
     {
       "id": "skiing",

@@ -8,110 +8,134 @@
     {
       "id": "rolex",
       "name": "Rolex",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/rolex.webp",
       "meta": {
         "founded": "1905",
         "country": "Switzerland"
-      }
+      },
+      "imageCredit": "Hans Wilsdorf / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_da_Rolex.png"
     },
     {
       "id": "omega",
       "name": "Omega",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/omega.webp",
       "meta": {
         "founded": "1848",
         "country": "Switzerland"
-      }
+      },
+      "imageCredit": "Omega / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Omega_Logo.svg"
     },
     {
       "id": "seiko",
       "name": "Seiko",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/seiko.webp",
       "meta": {
         "founded": "1881",
         "country": "Japan"
-      }
+      },
+      "imageCredit": "Seiko / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Seiko_logo.svg"
     },
     {
       "id": "patek-philippe",
       "name": "Patek Philippe",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/patek-philippe.webp",
       "meta": {
         "founded": "1839",
         "country": "Switzerland"
-      }
+      },
+      "imageCredit": "Patek Philippe SA / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Patek_Philippe_Logo2.png"
     },
     {
       "id": "audemars-piguet",
       "name": "Audemars Piguet",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/audemars-piguet.webp",
       "meta": {
         "founded": "1875",
         "country": "Switzerland"
-      }
+      },
+      "imageCredit": "Audemars Piguet / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Audemars_Piguet.svg"
     },
     {
       "id": "tudor",
       "name": "Tudor",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/tudor.webp",
       "meta": {
         "founded": "1926",
         "country": "Switzerland"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tudor_(Uhrenmarke)_logo.svg"
     },
     {
       "id": "grand-seiko",
       "name": "Grand Seiko",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/grand-seiko.webp",
       "meta": {
         "founded": "1960",
         "country": "Japan"
-      }
+      },
+      "imageCredit": "Seiko Holdings Corporation / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grand_Seiko_Logo.svg"
     },
     {
       "id": "cartier",
       "name": "Cartier",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/cartier.webp",
       "meta": {
         "founded": "1847",
         "country": "France"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cartier_logo.svg"
     },
     {
       "id": "casio",
       "name": "Casio",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/casio.webp",
       "meta": {
         "founded": "1946",
         "country": "Japan"
-      }
+      },
+      "imageCredit": "Tkgd2007 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Casio_logo.svg"
     },
     {
       "id": "tag-heuer",
       "name": "Tag Heuer",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/tag-heuer.webp",
       "meta": {
         "founded": "1860",
         "country": "Switzerland"
-      }
+      },
+      "imageCredit": "TAG Heuer / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TAG_Heuer_logo.svg"
     },
     {
       "id": "iwc",
       "name": "IWC",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/iwc.webp",
       "meta": {
         "founded": "1868",
         "country": "Switzerland"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:International_Watch_Company_logo.svg"
     },
     {
       "id": "timex",
       "name": "Timex",
-      "imageUrl": "",
+      "imageUrl": "img/c/watch-brands/timex.webp",
       "meta": {
         "founded": "1854",
         "country": "United States"
-      }
+      },
+      "imageCredit": "Timex Group USA / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Timex_Logo.png"
     }
   ]
 }

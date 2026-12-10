@@ -8,110 +8,134 @@
     {
       "id": "tokyo",
       "name": "Tokyo",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/tokyo.webp",
       "meta": {
         "country": "Japan",
         "metro population": "37M"
-      }
+      },
+      "imageCredit": "Morio / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg"
     },
     {
       "id": "paris",
       "name": "Paris",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/paris.webp",
       "meta": {
         "country": "France",
         "metro population": "11M"
-      }
+      },
+      "imageCredit": "Yann Caradec from Paris, France / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg"
     },
     {
       "id": "london",
       "name": "London",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/london.webp",
       "meta": {
         "country": "United Kingdom",
         "metro population": "9.6M"
-      }
+      },
+      "imageCredit": "Ilya Grigorik / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg"
     },
     {
       "id": "rome",
       "name": "Rome",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/rome.webp",
       "meta": {
         "country": "Italy",
         "metro population": "4.3M"
-      }
+      },
+      "imageCredit": "FeaturedPics / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
     },
     {
       "id": "barcelona",
       "name": "Barcelona",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/barcelona.webp",
       "meta": {
         "country": "Spain",
         "metro population": "5.6M"
-      }
+      },
+      "imageCredit": "M McBey / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg"
     },
     {
       "id": "cape-town",
       "name": "Cape Town",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/cape-town.webp",
       "meta": {
         "country": "South Africa",
         "metro population": "4.8M"
-      }
+      },
+      "imageCredit": "Der Berzerker from Washington, DC, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Camps_bay_(53460319478)_(cropped).jpg"
     },
     {
       "id": "sydney",
       "name": "Sydney",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/sydney.webp",
       "meta": {
         "country": "Australia",
         "metro population": "5.3M"
-      }
+      },
+      "imageCredit": "Benh LIEU SONG (Flickr) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg"
     },
     {
       "id": "istanbul",
       "name": "Istanbul",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/istanbul.webp",
       "meta": {
         "country": "Turkey",
         "metro population": "15.8M"
-      }
+      },
+      "imageCredit": "Hunanuk / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg"
     },
     {
       "id": "mexico-city",
       "name": "Mexico City",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/mexico-city.webp",
       "meta": {
         "country": "Mexico",
         "metro population": "22M"
-      }
+      },
+      "imageCredit": "Gobierno CDMX / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg"
     },
     {
       "id": "kyoto",
       "name": "Kyoto",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/kyoto.webp",
       "meta": {
         "country": "Japan",
         "metro population": "1.5M"
-      }
+      },
+      "imageCredit": "Martin Falbisoner / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg"
     },
     {
       "id": "buenos-aires",
       "name": "Buenos Aires",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/buenos-aires.webp",
       "meta": {
         "country": "Argentina",
         "metro population": "15.4M"
-      }
+      },
+      "imageCredit": "Deensel / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg"
     },
     {
       "id": "lisbon",
       "name": "Lisbon",
-      "imageUrl": "",
+      "imageUrl": "img/c/world-cities/lisbon.webp",
       "meta": {
         "country": "Portugal",
         "metro population": "2.9M"
-      }
+      },
+      "imageCredit": "Deensel / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg"
     }
   ]
 }

@@ -44,11 +44,13 @@
     {
       "id": "cape-hatteras",
       "name": "Cape Hatteras",
-      "imageUrl": "",
+      "imageUrl": "img/c/us-beaches/cape-hatteras.webp",
       "meta": {
         "state": "North Carolina",
         "known for": "Outer Banks, surf"
-      }
+      },
+      "imageCredit": "Tech. Sgt. Howard Blair, U.S. Air Force / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cape_Hatteras_lighthouse_North_Carolina_(improved).jpg"
     },
     {
       "id": "gulf-shores",
@@ -71,11 +73,13 @@
     {
       "id": "myrtle-beach",
       "name": "Myrtle Beach",
-      "imageUrl": "",
+      "imageUrl": "img/c/us-beaches/myrtle-beach.webp",
       "meta": {
         "state": "South Carolina",
         "known for": "Boardwalk"
-      }
+      },
+      "imageCredit": "Jacklyn Viazanica / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_State_Park.jpg"
     },
     {
       "id": "hilton-head",
@@ -89,29 +93,35 @@
     {
       "id": "pfeiffer-beach",
       "name": "Pfeiffer Beach",
-      "imageUrl": "",
+      "imageUrl": "img/c/us-beaches/pfeiffer-beach.webp",
       "meta": {
         "state": "California",
         "known for": "Big Sur, purple sand"
-      }
+      },
+      "imageCredit": "Bradley Weber / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pfieffer_Beach.jpg"
     },
     {
       "id": "nantucket",
       "name": "Nantucket",
-      "imageUrl": "",
+      "imageUrl": "img/c/us-beaches/nantucket.webp",
       "meta": {
         "state": "Massachusetts",
         "known for": "Island, cottages"
-      }
+      },
+      "imageCredit": "The original uploader was Bobak at English Wikipedia. / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nantucket-08-2004.jpg"
     },
     {
       "id": "padre-island",
       "name": "Padre Island",
-      "imageUrl": "",
+      "imageUrl": "img/c/us-beaches/padre-island.webp",
       "meta": {
         "state": "Texas",
         "known for": "Longest barrier island"
-      }
+      },
+      "imageCredit": "Kharker at English Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Padre_island_0001.png"
     }
   ]
 }

@@ -8,101 +8,123 @@
     {
       "id": "nintendo-switch",
       "name": "Nintendo Switch",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/nintendo-switch.webp",
       "meta": {
         "released": "2017",
         "maker": "Nintendo"
-      }
+      },
+      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_logo.svg"
     },
     {
       "id": "steam-deck",
       "name": "Steam Deck",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/steam-deck.webp",
       "meta": {
         "released": "2022",
         "maker": "Valve"
-      }
+      },
+      "imageCredit": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png"
     },
     {
       "id": "nintendo-switch-2",
       "name": "Nintendo Switch 2",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/nintendo-switch-2.webp",
       "meta": {
         "released": "2025",
         "maker": "Nintendo"
-      }
+      },
+      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_logo.svg"
     },
     {
       "id": "nintendo-3ds",
       "name": "Nintendo 3DS",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/nintendo-3ds.webp",
       "meta": {
         "released": "2011",
         "maker": "Nintendo"
-      }
+      },
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.png"
     },
     {
       "id": "playstation-vita",
       "name": "PlayStation Vita",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/playstation-vita.webp",
       "meta": {
         "released": "2011",
         "maker": "Sony"
-      }
+      },
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.png"
     },
     {
       "id": "asus-rog-ally",
       "name": "ASUS ROG Ally",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/asus-rog-ally.webp",
       "meta": {
         "released": "2023",
         "maker": "ASUS"
-      }
+      },
+      "imageCredit": "KKPCW (Kyu3) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ROG_ALLY_-_11.jpg"
     },
     {
       "id": "nintendo-ds",
       "name": "Nintendo DS",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/nintendo-ds.webp",
       "meta": {
         "released": "2004",
         "maker": "Nintendo"
-      }
+      },
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.png"
     },
     {
       "id": "playstation-portable",
       "name": "PlayStation Portable",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/playstation-portable.webp",
       "meta": {
         "released": "2004",
         "maker": "Sony"
-      }
+      },
+      "imageCredit": "Psp-1000.jpg: Evan-Amos derivative work: Alphathon™ (talk) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PSP-1000.png"
     },
     {
       "id": "analogue-pocket",
       "name": "Analogue Pocket",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/analogue-pocket.webp",
       "meta": {
         "released": "2021",
         "maker": "Analogue"
-      }
+      },
+      "imageCredit": "Sergiy Galyonkin from Raleigh, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Analogue_Pocket_in_Yellow_(53367343185).jpg"
     },
     {
       "id": "lenovo-legion-go",
       "name": "Lenovo Legion Go",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/lenovo-legion-go.webp",
       "meta": {
         "released": "2023",
         "maker": "Lenovo"
-      }
+      },
+      "imageCredit": "TaurusEmerald / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lenovo_Legion_Go.jpg"
     },
     {
       "id": "game-boy-advance-sp",
       "name": "Game Boy Advance SP",
-      "imageUrl": "",
+      "imageUrl": "img/c/gaming-handhelds/game-boy-advance-sp.webp",
       "meta": {
         "released": "2003",
         "maker": "Nintendo"
-      }
+      },
+      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Game-Boy-Advance-SP-Mk1-Blue.png"
     },
     {
       "id": "playdate",

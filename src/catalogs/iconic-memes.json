@@ -26,11 +26,13 @@
     {
       "id": "doge",
       "name": "Doge",
-      "imageUrl": "",
+      "imageUrl": "img/c/iconic-memes/doge.webp",
       "meta": {
         "origin": "Shiba Inu photo",
         "era": "2013"
-      }
+      },
+      "imageCredit": "likeaduck / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Doge_meme_example.jpg"
     },
     {
       "id": "this-is-fine",
@@ -53,11 +55,13 @@
     {
       "id": "grumpy-cat",
       "name": "Grumpy Cat",
-      "imageUrl": "",
+      "imageUrl": "img/c/iconic-memes/grumpy-cat.webp",
       "meta": {
         "origin": "Tardar Sauce",
         "era": "2012"
-      }
+      },
+      "imageCredit": "Gage Skidmore from Peoria, AZ, United States of America / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grumpy_Cat_(14556024763)_(cropped).jpg"
     },
     {
       "id": "drakeposting",

@@ -26,47 +26,57 @@
     {
       "id": "monopoly",
       "name": "Monopoly",
-      "imageUrl": "",
+      "imageUrl": "img/c/board-games/monopoly.webp",
       "meta": {
         "released": "1935",
         "players": "2-8"
-      }
+      },
+      "imageCredit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L / GFDL 1.2 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Monopoly_board_on_white_bg.jpg"
     },
     {
       "id": "risk",
       "name": "Risk",
-      "imageUrl": "",
+      "imageUrl": "img/c/board-games/risk.webp",
       "meta": {
         "released": "1959",
         "players": "2-6"
-      }
+      },
+      "imageCredit": "Jorge Royan / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Risk_players_-_1136_(cropped).jpg"
     },
     {
       "id": "scrabble",
       "name": "Scrabble",
-      "imageUrl": "",
+      "imageUrl": "img/c/board-games/scrabble.webp",
       "meta": {
         "released": "1948",
         "players": "2-4"
-      }
+      },
+      "imageCredit": "thebarrowboy / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scrabble_game_in_progress.jpg"
     },
     {
       "id": "clue",
       "name": "Clue",
-      "imageUrl": "",
+      "imageUrl": "img/c/board-games/clue.webp",
       "meta": {
         "released": "1949",
         "players": "3-6"
-      }
+      },
+      "imageCredit": "Unknown / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cluedo_Clue_pack_logo.png"
     },
     {
       "id": "chess",
       "name": "Chess",
-      "imageUrl": "",
+      "imageUrl": "img/c/board-games/chess.webp",
       "meta": {
         "released": "c. 1475",
         "players": "2"
-      }
+      },
+      "imageCredit": "Alan Light / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg"
     },
     {
       "id": "carcassonne",
@@ -98,20 +108,24 @@
     {
       "id": "axis-and-allies",
       "name": "Axis & Allies",
-      "imageUrl": "",
+      "imageUrl": "img/c/board-games/axis-and-allies.webp",
       "meta": {
         "released": "1981",
         "players": "2-5"
-      }
+      },
+      "imageCredit": "Ivan Salas from Inglewood CA, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Axis_n_allies_europe_(356614157).jpg"
     },
     {
       "id": "codenames",
       "name": "Codenames",
-      "imageUrl": "",
+      "imageUrl": "img/c/board-games/codenames.webp",
       "meta": {
         "released": "2015",
         "players": "2-8+"
-      }
+      },
+      "imageCredit": "JIP / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg"
     }
   ]
 }

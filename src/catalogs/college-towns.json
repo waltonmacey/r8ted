@@ -8,20 +8,24 @@
     {
       "id": "athens",
       "name": "Athens",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/athens.webp",
       "meta": {
         "school": "University of Georgia",
         "state": "Georgia"
-      }
+      },
+      "imageCredit": "Jud McCranie / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Athens_Georgia_City_Hall_1.jpg"
     },
     {
       "id": "ann-arbor",
       "name": "Ann Arbor",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/ann-arbor.webp",
       "meta": {
         "school": "University of Michigan",
         "state": "Michigan"
-      }
+      },
+      "imageCredit": "Flavinista / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:University_of_Michigan_Law_School.jpg"
     },
     {
       "id": "madison",
@@ -35,65 +39,79 @@
     {
       "id": "austin",
       "name": "Austin",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/austin.webp",
       "meta": {
         "school": "University of Texas",
         "state": "Texas"
-      }
+      },
+      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg"
     },
     {
       "id": "chapel-hill",
       "name": "Chapel Hill",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/chapel-hill.webp",
       "meta": {
         "school": "UNC",
         "state": "North Carolina"
-      }
+      },
+      "imageCredit": "(User:Wgreaves) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Franklin_Street_Chapel_Hill_NC.jpg"
     },
     {
       "id": "boulder",
       "name": "Boulder",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/boulder.webp",
       "meta": {
         "school": "University of Colorado",
         "state": "Colorado"
-      }
+      },
+      "imageCredit": "Lee Coursey / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pearl_Street_Mall.jpg"
     },
     {
       "id": "oxford",
       "name": "Oxford",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/oxford.webp",
       "meta": {
         "school": "Ole Miss",
         "state": "Mississippi"
-      }
+      },
+      "imageCredit": "Lsw2472 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oxford,_MS_collage.png"
     },
     {
       "id": "knoxville",
       "name": "Knoxville",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/knoxville.webp",
       "meta": {
         "school": "University of Tennessee",
         "state": "Tennessee"
-      }
+      },
+      "imageCredit": "Brian Stansberry / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Four-market-square-tn1.jpg"
     },
     {
       "id": "charlottesville",
       "name": "Charlottesville",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/charlottesville.webp",
       "meta": {
         "school": "University of Virginia",
         "state": "Virginia"
-      }
+      },
+      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Charlottesville,_Virginia.jpg"
     },
     {
       "id": "tuscaloosa",
       "name": "Tuscaloosa",
-      "imageUrl": "",
+      "imageUrl": "img/c/college-towns/tuscaloosa.webp",
       "meta": {
         "school": "University of Alabama",
         "state": "Alabama"
-      }
+      },
+      "imageCredit": "RhYno12 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Downtown_Tuscaloosa_Alabama.png"
     },
     {
       "id": "bloomington",

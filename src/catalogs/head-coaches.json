@@ -8,110 +8,134 @@
     {
       "id": "bill-belichick",
       "name": "Bill Belichick",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/bill-belichick.webp",
       "meta": {
         "sport": "NFL",
         "accolades": "6 Super Bowls"
-      }
+      },
+      "imageCredit": "The White House from Washington, DC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Photo_of_the_Day-_4-20_(34163554775)_(cropped).jpg"
     },
     {
       "id": "vince-lombardi",
       "name": "Vince Lombardi",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/vince-lombardi.webp",
       "meta": {
         "sport": "NFL",
         "accolades": "5 NFL titles"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vince_Lombardi_(1913-1970)_in_1964_Crop.jpg"
     },
     {
       "id": "phil-jackson",
       "name": "Phil Jackson",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/phil-jackson.webp",
       "meta": {
         "sport": "NBA",
         "accolades": "11 titles"
-      }
+      },
+      "imageCredit": "Phil_Jackson_3.jpg: Keith Allison from Baltimore, USA derivative work: Chris! my talk / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Phil_Jackson_3_cropped.jpg"
     },
     {
       "id": "gregg-popovich",
       "name": "Gregg Popovich",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/gregg-popovich.webp",
       "meta": {
         "sport": "NBA",
         "accolades": "5 titles"
-      }
+      },
+      "imageCredit": "The Obama White House / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gregg_Popovich_speaks_at_the_White_House_2015-01-12_(cropped).jpg"
     },
     {
       "id": "nick-saban",
       "name": "Nick Saban",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/nick-saban.webp",
       "meta": {
         "sport": "College football",
         "accolades": "7 national titles"
-      }
+      },
+      "imageCredit": "Carol M. Highsmith / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nick_saban_cropped_2010.jpg"
     },
     {
       "id": "john-wooden",
       "name": "John Wooden",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/john-wooden.webp",
       "meta": {
         "sport": "College basketball",
         "accolades": "10 national titles"
-      }
+      },
+      "imageCredit": "Associated Students of the University of California at Los Angeles / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:John_Wooden.JPG"
     },
     {
       "id": "red-auerbach",
       "name": "Red Auerbach",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/red-auerbach.webp",
       "meta": {
         "sport": "NBA",
         "accolades": "9 titles"
-      }
+      },
+      "imageCredit": "[Copyright held by Steve Lipofsky Basketballphoto.com} / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Auerbach_Lipofsky.jpg"
     },
     {
       "id": "bear-bryant",
       "name": "Bear Bryant",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/bear-bryant.webp",
       "meta": {
         "sport": "College football",
         "accolades": "6 national titles"
-      }
+      },
+      "imageCredit": "Photographer: Malcolm W. Emmons Scanning auction house: Heritage Auctions / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bear_Bryant_1977.jpg"
     },
     {
       "id": "don-shula",
       "name": "Don Shula",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/don-shula.webp",
       "meta": {
         "sport": "NFL",
         "accolades": "2 Super Bowls, 347 wins"
-      }
+      },
+      "imageCredit": "JazzyJoeyD / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Don_Shula_at_Giants_Stadium.jpg"
     },
     {
       "id": "mike-krzyzewski",
       "name": "Mike Krzyzewski",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/mike-krzyzewski.webp",
       "meta": {
         "sport": "College basketball",
         "accolades": "5 national titles"
-      }
+      },
+      "imageCredit": "United State Army - West Point / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mike_Krzyzewski_in_2011_(cropped).jpg"
     },
     {
       "id": "chuck-noll",
       "name": "Chuck Noll",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/chuck-noll.webp",
       "meta": {
         "sport": "NFL",
         "accolades": "4 Super Bowls"
-      }
+      },
+      "imageCredit": "Cleveland Browns / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chuck_Noll_1954.jpg"
     },
     {
       "id": "bill-walsh",
       "name": "Bill Walsh",
-      "imageUrl": "",
+      "imageUrl": "img/c/head-coaches/bill-walsh.webp",
       "meta": {
         "sport": "NFL",
         "accolades": "3 Super Bowls"
-      }
+      },
+      "imageCredit": "en:User:Sjsualum / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Coach_Bill_Walsh.jpg"
     }
   ]
 }

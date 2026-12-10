@@ -89,11 +89,13 @@
     {
       "id": "chickasaw-gardens",
       "name": "Chickasaw Gardens",
-      "imageUrl": "",
+      "imageUrl": "img/c/memphis-neighborhoods/chickasaw-gardens.webp",
       "meta": {
         "side of town": "East",
         "known for": "Lake, estate homes"
-      }
+      },
+      "imageCredit": "Thomas R Machnitzki (thomas@machnitzki.com) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chickasaw_Gardens_Lake_Memphis_TN_016.jpg"
     },
     {
       "id": "south-main",

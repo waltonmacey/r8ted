@@ -8,110 +8,134 @@
     {
       "id": "basketball",
       "name": "Basketball",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/basketball.webp",
       "meta": {
         "players": "3v3 or 5v5",
         "setting": "Blacktop / gym"
-      }
+      },
+      "imageCredit": "kris krüg from Vancouver, Canada / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_(2751923597).jpg"
     },
     {
       "id": "flag-football",
       "name": "Flag Football",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/flag-football.webp",
       "meta": {
         "players": "5v5 or 7v7",
         "setting": "Open field"
-      }
+      },
+      "imageCredit": "Sean A. Foley / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BaghdadBowl07.jpg"
     },
     {
       "id": "soccer",
       "name": "Soccer",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/soccer.webp",
       "meta": {
         "players": "5v5 up",
         "setting": "Pitch / park"
-      }
+      },
+      "imageCredit": "Rick Dikeman / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg"
     },
     {
       "id": "volleyball",
       "name": "Volleyball",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/volleyball.webp",
       "meta": {
         "players": "6v6 or 2v2",
         "setting": "Sand / gym"
-      }
+      },
+      "imageCredit": "Fernando Frazão/Agência Brasil / CC BY 3.0 br / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037987-15.08.2016_ffz-6369.jpg"
     },
     {
       "id": "ultimate-frisbee",
       "name": "Ultimate Frisbee",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/ultimate-frisbee.webp",
       "meta": {
         "players": "7v7",
         "setting": "Open field"
-      }
+      },
+      "imageCredit": "Evanf32 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:James_White_Flick.jpg"
     },
     {
       "id": "softball",
       "name": "Softball",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/softball.webp",
       "meta": {
         "players": "9v9",
         "setting": "Diamond"
-      }
+      },
+      "imageCredit": "LauraHale / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Australia_v_Japan_Game_7_034.JPG"
     },
     {
       "id": "pickleball",
       "name": "Pickleball",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/pickleball.webp",
       "meta": {
         "players": "Singles or doubles",
         "setting": "Court"
-      }
+      },
+      "imageCredit": "CarVeFe / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pickle_Pro_Tour_2025_2.jpg"
     },
     {
       "id": "tennis",
       "name": "Tennis",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/tennis.webp",
       "meta": {
         "players": "Singles or doubles",
         "setting": "Court"
-      }
+      },
+      "imageCredit": "Brendan Dennis / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Australian_Open_-_Guillaume_Rufin.jpg"
     },
     {
       "id": "golf",
       "name": "Golf",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/golf.webp",
       "meta": {
         "players": "1-4",
         "setting": "Course"
-      }
+      },
+      "imageCredit": "Lilrizz / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Golfer_swing.jpg"
     },
     {
       "id": "kickball",
       "name": "Kickball",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/kickball.webp",
       "meta": {
         "players": "9v9",
         "setting": "Diamond"
-      }
+      },
+      "imageCredit": "Tulane Public Relations / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Upward_Bound_(3654408771).jpg"
     },
     {
       "id": "spikeball",
       "name": "Spikeball",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/spikeball.webp",
       "meta": {
         "players": "2v2",
         "setting": "Anywhere"
-      }
+      },
+      "imageCredit": "Theodore.shouse / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Spikeball_in_Jeanne_Mance_Park.jpg"
     },
     {
       "id": "cornhole",
       "name": "Cornhole",
-      "imageUrl": "",
+      "imageUrl": "img/c/pickup-sports/cornhole.webp",
       "meta": {
         "players": "1v1 or 2v2",
         "setting": "Anywhere"
-      }
+      },
+      "imageCredit": "Michael Rivera / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cornhole,_Homerville.JPG"
     }
   ]
 }

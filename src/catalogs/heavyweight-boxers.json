@@ -8,110 +8,134 @@
     {
       "id": "muhammad-ali",
       "name": "Muhammad Ali",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/muhammad-ali.webp",
       "meta": {
         "years": "1960-1981",
         "record": "56-5"
-      }
+      },
+      "imageCredit": "Ira Rosenberg / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"
     },
     {
       "id": "mike-tyson",
       "name": "Mike Tyson",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/mike-tyson.webp",
       "meta": {
         "years": "1985-2005",
         "record": "50-6"
-      }
+      },
+      "imageCredit": "Super Festivals / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg"
     },
     {
       "id": "joe-louis",
       "name": "Joe Louis",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/joe-louis.webp",
       "meta": {
         "years": "1934-1951",
         "record": "66-3"
-      }
+      },
+      "imageCredit": "Carl Van Vechten / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe_Louis_by_van_Vechten.jpg"
     },
     {
       "id": "george-foreman",
       "name": "George Foreman",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/george-foreman.webp",
       "meta": {
         "years": "1969-1997",
         "record": "76-5"
-      }
+      },
+      "imageCredit": "Bert Verhoeff, Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO),  / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:George_Foreman_(1973).jpg"
     },
     {
       "id": "rocky-marciano",
       "name": "Rocky Marciano",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/rocky-marciano.webp",
       "meta": {
         "years": "1947-1955",
         "record": "49-0"
-      }
+      },
+      "imageCredit": "Associated Press / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rocky_Marciano_(cropped).jpg"
     },
     {
       "id": "lennox-lewis",
       "name": "Lennox Lewis",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/lennox-lewis.webp",
       "meta": {
         "years": "1989-2003",
         "record": "41-2-1"
-      }
+      },
+      "imageCredit": "-nikkon- / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lenox_Lewis_2010_cropped.jpg"
     },
     {
       "id": "evander-holyfield",
       "name": "Evander Holyfield",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/evander-holyfield.webp",
       "meta": {
         "years": "1984-2011",
         "record": "44-10-2"
-      }
+      },
+      "imageCredit": "Toglenn / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Evander_Holyfield_LA_2011.jpg"
     },
     {
       "id": "joe-frazier",
       "name": "Joe Frazier",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/joe-frazier.webp",
       "meta": {
         "years": "1965-1981",
         "record": "32-4-1"
-      }
+      },
+      "imageCredit": "Hans Peters for Anefo , Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau  / CC BY-SA 3.0 nl / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe_Frazier_reading_newspaper_cropped.jpg"
     },
     {
       "id": "larry-holmes",
       "name": "Larry Holmes",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/larry-holmes.webp",
       "meta": {
         "years": "1973-2002",
         "record": "69-6"
-      }
+      },
+      "imageCredit": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Larry_Holmes_1996.jpg"
     },
     {
       "id": "jack-johnson",
       "name": "Jack Johnson",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/jack-johnson.webp",
       "meta": {
         "years": "1898-1938",
         "record": "73-13-10"
-      }
+      },
+      "imageCredit": "File:Jack Johnson LCCN2001704425.jpg: George Grantham Bain Collection / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jack_Johnson,_1915_(edit).jpg"
     },
     {
       "id": "wladimir-klitschko",
       "name": "Wladimir Klitschko",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/wladimir-klitschko.webp",
       "meta": {
         "years": "1996-2017",
         "record": "64-5"
-      }
+      },
+      "imageCredit": "MSC/Kuhlmann / CC BY 3.0 de / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volodymyr_Klychko_(Vladimir_Klitschko)_of_Ukraine_at_the_59th_Munich_Security_Conference_in_Munich_on_17_February_2023_-_(cropped).jpg"
     },
     {
       "id": "tyson-fury",
       "name": "Tyson Fury",
-      "imageUrl": "",
+      "imageUrl": "img/c/heavyweight-boxers/tyson-fury.webp",
       "meta": {
         "years": "2008-",
         "record": "34-2-1"
-      }
+      },
+      "imageCredit": "Mike DiDomizio / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg"
     }
   ]
 }

@@ -8,110 +8,134 @@
     {
       "id": "yellowstone",
       "name": "Yellowstone",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/yellowstone.webp",
       "meta": {
         "state": "Wyoming",
         "established": "1872"
-      }
+      },
+      "imageCredit": "Rhododendrites / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_Lower_Falls_(95819p).jpg"
     },
     {
       "id": "yosemite",
       "name": "Yosemite",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/yosemite.webp",
       "meta": {
         "state": "California",
         "established": "1890"
-      }
+      },
+      "imageCredit": "Thomas Wolf, www.foto-tw.de / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(50MP).jpg"
     },
     {
       "id": "grand-canyon",
       "name": "Grand Canyon",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/grand-canyon.webp",
       "meta": {
         "state": "Arizona",
         "established": "1919"
-      }
+      },
+      "imageCredit": "Lennart Sikkema / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg"
     },
     {
       "id": "zion",
       "name": "Zion",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/zion.webp",
       "meta": {
         "state": "Utah",
         "established": "1919"
-      }
+      },
+      "imageCredit": "Diliff / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zion_angels_landing_view.jpg"
     },
     {
       "id": "glacier",
       "name": "Glacier",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/glacier.webp",
       "meta": {
         "state": "Montana",
         "established": "1910"
-      }
+      },
+      "imageCredit": "Robert M. Russell / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mountain_Goat_at_Hidden_Lake.jpg"
     },
     {
       "id": "great-smoky-mountains",
       "name": "Great Smoky Mountains",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/great-smoky-mountains.webp",
       "meta": {
         "state": "Tennessee / NC",
         "established": "1934"
-      }
+      },
+      "imageCredit": "Aviator31 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Clifftops4-7-07.jpg"
     },
     {
       "id": "rocky-mountain",
       "name": "Rocky Mountain",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/rocky-mountain.webp",
       "meta": {
         "state": "Colorado",
         "established": "1915"
-      }
+      },
+      "imageCredit": "Rhododendrites / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maroon_Bells_(11553)a.jpg"
     },
     {
       "id": "acadia",
       "name": "Acadia",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/acadia.webp",
       "meta": {
         "state": "Maine",
         "established": "1919"
-      }
+      },
+      "imageCredit": "Plh1234us / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acadia_National_Park_02.JPG"
     },
     {
       "id": "arches",
       "name": "Arches",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/arches.webp",
       "meta": {
         "state": "Utah",
         "established": "1971"
-      }
+      },
+      "imageCredit": "Palacemusic / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Delicate_arch_sunset.jpg"
     },
     {
       "id": "olympic",
       "name": "Olympic",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/olympic.webp",
       "meta": {
         "state": "Washington",
         "established": "1938"
-      }
+      },
+      "imageCredit": "Adbar / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cedar_Creek_Abbey_Island_Ruby_Beach.jpg"
     },
     {
       "id": "grand-teton",
       "name": "Grand Teton",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/grand-teton.webp",
       "meta": {
         "state": "Wyoming",
         "established": "1929"
-      }
+      },
+      "imageCredit": "Jon Sullivan, PD Photo. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Barns_grand_tetons.jpg"
     },
     {
       "id": "big-bend",
       "name": "Big Bend",
-      "imageUrl": "",
+      "imageUrl": "img/c/national-parks/big-bend.webp",
       "meta": {
         "state": "Texas",
         "established": "1944"
-      }
+      },
+      "imageCredit": "Michael from Minnesota (@Michael) / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Canyon,_Rio_Grande,_Texas.jpeg"
     }
   ]
 }

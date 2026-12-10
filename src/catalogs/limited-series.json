@@ -80,11 +80,13 @@
     {
       "id": "fargo-season-1",
       "name": "Fargo: Season 1",
-      "imageUrl": "",
+      "imageUrl": "img/c/limited-series/fargo-season-1.webp",
       "meta": {
         "year": "2014",
         "network": "FX"
-      }
+      },
+      "imageCredit": "FX Networks / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fargo_(TV_logo).svg"
     },
     {
       "id": "the-jinx",

@@ -8,92 +8,112 @@
     {
       "id": "coca-cola",
       "name": "Coca-Cola",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/coca-cola.webp",
       "meta": {
         "maker": "Coca-Cola Co.",
         "introduced": "1886"
-      }
+      },
+      "imageCredit": "DYVER / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Flasche_-_Original_Taste.jpg"
     },
     {
       "id": "pepsi",
       "name": "Pepsi",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/pepsi.webp",
       "meta": {
         "maker": "PepsiCo",
         "introduced": "1893"
-      }
+      },
+      "imageCredit": "™/®PepsiCo, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pepsi_2023.svg"
     },
     {
       "id": "dr-pepper",
       "name": "Dr Pepper",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/dr-pepper.webp",
       "meta": {
         "maker": "Keurig Dr Pepper",
         "introduced": "1885"
-      }
+      },
+      "imageCredit": "DYVER / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dr_Pepper_Dose_2024.jpg"
     },
     {
       "id": "mountain-dew",
       "name": "Mountain Dew",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/mountain-dew.webp",
       "meta": {
         "maker": "PepsiCo",
         "introduced": "1940"
-      }
+      },
+      "imageCredit": "PepsiCo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mountain_Dew_2025_logo.svg"
     },
     {
       "id": "sprite",
       "name": "Sprite",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/sprite.webp",
       "meta": {
         "maker": "Coca-Cola Co.",
         "introduced": "1961"
-      }
+      },
+      "imageCredit": "J Bar / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sprite_Lemon_%2B.jpg"
     },
     {
       "id": "root-beer-a-and-w",
       "name": "Root Beer (A&W)",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/root-beer-a-and-w.webp",
       "meta": {
         "maker": "Keurig Dr Pepper",
         "introduced": "1919"
-      }
+      },
+      "imageCredit": "Markmark28 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Root_beer_in_glass_mug.jpg"
     },
     {
       "id": "cheerwine",
       "name": "Cheerwine",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/cheerwine.webp",
       "meta": {
         "maker": "Carolina Beverage",
         "introduced": "1917"
-      }
+      },
+      "imageCredit": "Carolina Beverage Group, LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cheerwine_Logo,_January_2018.svg"
     },
     {
       "id": "fanta-orange",
       "name": "Fanta Orange",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/fanta-orange.webp",
       "meta": {
         "maker": "Coca-Cola Co.",
         "introduced": "1940"
-      }
+      },
+      "imageCredit": "The Coca Cola Company / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fanta_2023.svg"
     },
     {
       "id": "sunkist",
       "name": "Sunkist",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/sunkist.webp",
       "meta": {
         "maker": "Keurig Dr Pepper",
         "introduced": "1979"
-      }
+      },
+      "imageCredit": "Dr Pepper Snapple Group / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sunkist_logo.svg"
     },
     {
       "id": "barq-s",
       "name": "Barq's",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/barq-s.webp",
       "meta": {
         "maker": "Coca-Cola Co.",
         "introduced": "1898"
-      }
+      },
+      "imageCredit": "Barq's / Coca-Cola Company / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Barq%27s_wordmark.svg"
     },
     {
       "id": "big-red",
@@ -107,11 +127,13 @@
     {
       "id": "ale-8-one",
       "name": "Ale-8-One",
-      "imageUrl": "",
+      "imageUrl": "img/c/sodas/ale-8-one.webp",
       "meta": {
         "maker": "Ale-8-One Bottling",
         "introduced": "1926"
-      }
+      },
+      "imageCredit": "Ale-8-One / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ale-8-One_logo.svg"
     }
   ]
 }

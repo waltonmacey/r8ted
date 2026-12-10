@@ -8,20 +8,24 @@
     {
       "id": "dragon-ball-z",
       "name": "Dragon Ball Z",
-      "imageUrl": "",
+      "imageUrl": "img/c/shonen-anime/dragon-ball-z.webp",
       "meta": {
         "years": "1989-1996",
         "studio": "Toei Animation"
-      }
+      },
+      "imageCredit": "Bird Studio/Shueisha, Toei Animation / PD / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Dragon_Ball_Z_Kai_logo.png"
     },
     {
       "id": "naruto",
       "name": "Naruto",
-      "imageUrl": "",
+      "imageUrl": "img/c/shonen-anime/naruto.webp",
       "meta": {
         "years": "2002-2007",
         "studio": "Pierrot"
-      }
+      },
+      "imageCredit": "Masashi Kishimoto / Pierrot / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Naruto_Shipp%C5%ABden.svg"
     },
     {
       "id": "one-piece",
@@ -35,11 +39,13 @@
     {
       "id": "bleach",
       "name": "Bleach",
-      "imageUrl": "",
+      "imageUrl": "img/c/shonen-anime/bleach.webp",
       "meta": {
         "years": "2004-2012",
         "studio": "Pierrot"
-      }
+      },
+      "imageCredit": "Tite Kubo/Shueisha, TV Tokyo, Dentsu, Pierrot / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bleach_Thousand-Year_Blood_War_Logo.svg"
     },
     {
       "id": "hunter-x-hunter",
@@ -53,20 +59,24 @@
     {
       "id": "fullmetal-alchemist-brotherhood",
       "name": "Fullmetal Alchemist: Brotherhood",
-      "imageUrl": "",
+      "imageUrl": "img/c/shonen-anime/fullmetal-alchemist-brotherhood.webp",
       "meta": {
         "years": "2009-2010",
         "studio": "Bones"
-      }
+      },
+      "imageCredit": "™/® 荒川弘／鋼の錬金術師製作委員会・MBS / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fullmetal_Alchemist_2003_logo.png"
     },
     {
       "id": "my-hero-academia",
       "name": "My Hero Academia",
-      "imageUrl": "",
+      "imageUrl": "img/c/shonen-anime/my-hero-academia.webp",
       "meta": {
         "years": "2016-2025",
         "studio": "Bones"
-      }
+      },
+      "imageCredit": "Kōhei Horikoshi, Shueisha / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:My_Hero_Academia_logo_in_Japan_20150106.png"
     },
     {
       "id": "attack-on-titan",
@@ -80,20 +90,24 @@
     {
       "id": "demon-slayer",
       "name": "Demon Slayer",
-      "imageUrl": "",
+      "imageUrl": "img/c/shonen-anime/demon-slayer.webp",
       "meta": {
         "years": "2019-",
         "studio": "Ufotable"
-      }
+      },
+      "imageCredit": "™/®吾峠呼世晴／集英社・アニプレックス・ufotable / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kimetsu_no_Yaiba_logo.svg"
     },
     {
       "id": "jujutsu-kaisen",
       "name": "Jujutsu Kaisen",
-      "imageUrl": "",
+      "imageUrl": "img/c/shonen-anime/jujutsu-kaisen.webp",
       "meta": {
         "years": "2020-",
         "studio": "MAPPA"
-      }
+      },
+      "imageCredit": "™/®Gege Akutami, Shueisha / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jujutsu_Kaisen_(Japanese)_logo.svg"
     },
     {
       "id": "yu-yu-hakusho",

@@ -26,11 +26,13 @@
     {
       "id": "1986-87-los-angeles-lakers",
       "name": "1986-87 Los Angeles Lakers",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-title-teams/1986-87-los-angeles-lakers.webp",
       "meta": {
         "record": "65-17",
         "note": "Showtime peak"
-      }
+      },
+      "imageCredit": "Joe Kennedy, Los Angeles Times / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Lakers_1987_NBA_Championship_parade.jpg"
     },
     {
       "id": "1985-86-boston-celtics",

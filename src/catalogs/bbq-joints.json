@@ -44,20 +44,24 @@
     {
       "id": "franklin-barbecue",
       "name": "Franklin Barbecue",
-      "imageUrl": "",
+      "imageUrl": "img/c/bbq-joints/franklin-barbecue.webp",
       "meta": {
         "city": "Austin, TX",
         "specialty": "Brisket"
-      }
+      },
+      "imageCredit": "Larry D. Moore / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Franklin_Barbecue_Austin_About_to_Open.jpg"
     },
     {
       "id": "snow-s-bbq",
       "name": "Snow's BBQ",
-      "imageUrl": "",
+      "imageUrl": "img/c/bbq-joints/snow-s-bbq.webp",
       "meta": {
         "city": "Lexington, TX",
         "specialty": "Brisket"
-      }
+      },
+      "imageCredit": "Unknown author / CC-BY-SA-3.0 / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Snows_BBQ_2009.jpg"
     },
     {
       "id": "skylight-inn",
@@ -80,20 +84,24 @@
     {
       "id": "arthur-bryant-s",
       "name": "Arthur Bryant's",
-      "imageUrl": "",
+      "imageUrl": "img/c/bbq-joints/arthur-bryant-s.webp",
       "meta": {
         "city": "Kansas City, MO",
         "specialty": "Burnt ends"
-      }
+      },
+      "imageCredit": "Americasroof / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Arthur-bryants.jpg"
     },
     {
       "id": "joe-s-kansas-city",
       "name": "Joe's Kansas City",
-      "imageUrl": "",
+      "imageUrl": "img/c/bbq-joints/joe-s-kansas-city.webp",
       "meta": {
         "city": "Kansas City, KS",
         "specialty": "Z-Man sandwich"
-      }
+      },
+      "imageCredit": "Joe's Kansas City Bar-B-Que / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe%27s_Kansas_City_Bar-B-Que_black_logo.webp"
     },
     {
       "id": "lexington-barbecue",

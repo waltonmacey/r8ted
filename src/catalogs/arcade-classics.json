@@ -53,11 +53,13 @@
     {
       "id": "mortal-kombat",
       "name": "Mortal Kombat",
-      "imageUrl": "",
+      "imageUrl": "img/c/arcade-classics/mortal-kombat.webp",
       "meta": {
         "year": "1992",
         "maker": "Midway"
-      }
+      },
+      "imageCredit": "Unknown author / Fair use / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_franchise_logo.svg"
     },
     {
       "id": "nba-jam",
@@ -89,11 +91,13 @@
     {
       "id": "frogger",
       "name": "Frogger",
-      "imageUrl": "",
+      "imageUrl": "img/c/arcade-classics/frogger.webp",
       "meta": {
         "year": "1981",
         "maker": "Konami"
-      }
+      },
+      "imageCredit": "Sega/Gremlin / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg"
     },
     {
       "id": "centipede",
@@ -107,11 +111,13 @@
     {
       "id": "dance-dance-revolution",
       "name": "Dance Dance Revolution",
-      "imageUrl": "",
+      "imageUrl": "img/c/arcade-classics/dance-dance-revolution.webp",
       "meta": {
         "year": "1998",
         "maker": "Konami"
-      }
+      },
+      "imageCredit": "Juwubeat / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dance_Dance_Revolution_World_-_Universal_Model_Cabinet_(cropped).jpg"
     }
   ]
 }

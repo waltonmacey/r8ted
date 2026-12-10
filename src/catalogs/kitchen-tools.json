@@ -26,11 +26,13 @@
     {
       "id": "instant-pot",
       "name": "Instant Pot",
-      "imageUrl": "",
+      "imageUrl": "img/c/kitchen-tools/instant-pot.webp",
       "meta": {
         "type": "Appliance",
         "note": "Pressure cooker"
-      }
+      },
+      "imageCredit": "Ajay Suresh from New York, NY, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Instant_Pot_(49907000991).jpg"
     },
     {
       "id": "dutch-oven",
@@ -80,20 +82,24 @@
     {
       "id": "microplane",
       "name": "Microplane",
-      "imageUrl": "",
+      "imageUrl": "img/c/kitchen-tools/microplane.webp",
       "meta": {
         "type": "Prep",
         "note": "Zest and hard cheese"
-      }
+      },
+      "imageCredit": "Donovan Govan. / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Micro_Plane.jpg"
     },
     {
       "id": "food-processor",
       "name": "Food Processor",
-      "imageUrl": "",
+      "imageUrl": "img/c/kitchen-tools/food-processor.webp",
       "meta": {
         "type": "Appliance",
         "note": "Doughs and purees"
-      }
+      },
+      "imageCredit": "Donovan Govan / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Food_Processor_2.jpg"
     },
     {
       "id": "kitchen-scale",

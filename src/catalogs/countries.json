@@ -17,38 +17,46 @@
     {
       "id": "italy",
       "name": "Italy",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/italy.webp",
       "meta": {
         "region": "Southern Europe",
         "population": "59M"
-      }
+      },
+      "imageCredit": "Unknown author / PD / via Wikimedia Commons",
+      "imageSource": "https://en.wikipedia.org/wiki/File:Flag_of_Italy.svg"
     },
     {
       "id": "new-zealand",
       "name": "New Zealand",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/new-zealand.webp",
       "meta": {
         "region": "Oceania",
         "population": "5.2M"
-      }
+      },
+      "imageCredit": "Original: Albert Hastings Markham Vector: Zscout370, Hugh Jass, s. File history / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
     },
     {
       "id": "portugal",
       "name": "Portugal",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/portugal.webp",
       "meta": {
         "region": "Iberia",
         "population": "10.6M"
-      }
+      },
+      "imageCredit": "Original: Columbano Bordalo Pinheiro Vector: Vítor Luís Rodrigues, António Martins-Tuválkin / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg"
     },
     {
       "id": "norway",
       "name": "Norway",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/norway.webp",
       "meta": {
         "region": "Scandinavia",
         "population": "5.5M"
-      }
+      },
+      "imageCredit": "Original: Fredrik Meltzer Vector: Gutten på Hemsen / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
     },
     {
       "id": "costa-rica",
@@ -62,38 +70,46 @@
     {
       "id": "iceland",
       "name": "Iceland",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/iceland.webp",
       "meta": {
         "region": "North Atlantic",
         "population": "0.4M"
-      }
+      },
+      "imageCredit": "Original: Matthías Þórðarson Vector: Árni Dagur and Magasjukur2 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
     },
     {
       "id": "thailand",
       "name": "Thailand",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/thailand.webp",
       "meta": {
         "region": "Southeast Asia",
         "population": "72M"
-      }
+      },
+      "imageCredit": "Zscout370 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
     },
     {
       "id": "switzerland",
       "name": "Switzerland",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/switzerland.webp",
       "meta": {
         "region": "Central Europe",
         "population": "8.8M"
-      }
+      },
+      "imageCredit": "Unknown Vector graphics: Flag_of_Switzerland.svg: User:Marc Mongenet Credits: User:-xfi- User:Zscout370 derivative work: / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland_(Pantone).svg"
     },
     {
       "id": "morocco",
       "name": "Morocco",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/morocco.webp",
       "meta": {
         "region": "North Africa",
         "population": "37M"
-      }
+      },
+      "imageCredit": "Denelson83, Zscout370 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg"
     },
     {
       "id": "ireland",
@@ -107,11 +123,13 @@
     {
       "id": "peru",
       "name": "Peru",
-      "imageUrl": "",
+      "imageUrl": "img/c/countries/peru.webp",
       "meta": {
         "region": "South America",
         "population": "34M"
-      }
+      },
+      "imageCredit": "David Benbennick / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
     }
   ]
 }

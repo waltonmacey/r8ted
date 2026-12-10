@@ -8,110 +8,134 @@
     {
       "id": "michael-jordan",
       "name": "Michael Jordan",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/michael-jordan.webp",
       "meta": {
         "years": "1984-2003",
         "accolades": "6 titles, 5 MVP"
-      }
+      },
+      "imageCredit": "DOD photo by D. Myles Cullen / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg"
     },
     {
       "id": "lebron-james",
       "name": "LeBron James",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/lebron-james.webp",
       "meta": {
         "years": "2003-",
         "accolades": "4 titles, 4 MVP"
-      }
+      },
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg"
     },
     {
       "id": "kareem-abdul-jabbar",
       "name": "Kareem Abdul-Jabbar",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/kareem-abdul-jabbar.webp",
       "meta": {
         "years": "1969-1989",
         "accolades": "6 titles, 6 MVP"
-      }
+      },
+      "imageCredit": "Yahoo from Sunnyvale, California, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kareem_Abdul-Jabbar_May_2014.jpg"
     },
     {
       "id": "magic-johnson",
       "name": "Magic Johnson",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/magic-johnson.webp",
       "meta": {
         "years": "1979-1996",
         "accolades": "5 titles, 3 MVP"
-      }
+      },
+      "imageCredit": "Daniel Benavides from Austin, TX / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg"
     },
     {
       "id": "larry-bird",
       "name": "Larry Bird",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/larry-bird.webp",
       "meta": {
         "years": "1979-1992",
         "accolades": "3 titles, 3 MVP"
-      }
+      },
+      "imageCredit": "Kurt Shimala / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Larrybird.jpg"
     },
     {
       "id": "bill-russell",
       "name": "Bill Russell",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/bill-russell.webp",
       "meta": {
         "years": "1956-1969",
         "accolades": "11 titles, 5 MVP"
-      }
+      },
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg"
     },
     {
       "id": "wilt-chamberlain",
       "name": "Wilt Chamberlain",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/wilt-chamberlain.webp",
       "meta": {
         "years": "1959-1973",
         "accolades": "2 titles, 4 MVP"
-      }
+      },
+      "imageCredit": "Bill Allen / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_1960_(cropped)_(cropped).jpg"
     },
     {
       "id": "tim-duncan",
       "name": "Tim Duncan",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/tim-duncan.webp",
       "meta": {
         "years": "1997-2016",
         "accolades": "5 titles, 2 MVP"
-      }
+      },
+      "imageCredit": "Keith Allison from Owings Mills, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tim_Duncan.jpg"
     },
     {
       "id": "shaquille-o-neal",
       "name": "Shaquille O'Neal",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/shaquille-o-neal.webp",
       "meta": {
         "years": "1992-2011",
         "accolades": "4 titles, 1 MVP"
-      }
+      },
+      "imageCredit": "TechCrunch / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2023_-_Day_1_(cropped).jpg"
     },
     {
       "id": "kobe-bryant",
       "name": "Kobe Bryant",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/kobe-bryant.webp",
       "meta": {
         "years": "1996-2016",
         "accolades": "5 titles, 1 MVP"
-      }
+      },
+      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_Dec_2014.jpg"
     },
     {
       "id": "stephen-curry",
       "name": "Stephen Curry",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/stephen-curry.webp",
       "meta": {
         "years": "2009-",
         "accolades": "4 titles, 2 MVP"
-      }
+      },
+      "imageCredit": "Clément Bardot / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg"
     },
     {
       "id": "hakeem-olajuwon",
       "name": "Hakeem Olajuwon",
-      "imageUrl": "",
+      "imageUrl": "img/c/nba-players/hakeem-olajuwon.webp",
       "meta": {
         "years": "1984-2002",
         "accolades": "2 titles, 1 MVP"
-      }
+      },
+      "imageCredit": "U.S. Department of State / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nigerian_President_Buhari_Stands_With_Secretary_Kerry,_U.S._Delegation_After_They_Attended_His_Inauguration_Ceremony_(cropped).jpg"
     }
   ]
 }

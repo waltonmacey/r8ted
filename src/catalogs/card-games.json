@@ -8,101 +8,123 @@
     {
       "id": "texas-hold-em",
       "name": "Texas Hold'em",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/texas-hold-em.webp",
       "meta": {
         "origin": "Early 1900s, Texas",
         "players": "2-10"
-      }
+      },
+      "imageCredit": "Todd Klassy / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Holdem.jpg"
     },
     {
       "id": "spades",
       "name": "Spades",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/spades.webp",
       "meta": {
         "origin": "1930s, US",
         "players": "4"
-      }
+      },
+      "imageCredit": "Andrew Smith from Seattle, WA, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Spades_(4371711785).jpg"
     },
     {
       "id": "uno",
       "name": "Uno",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/uno.webp",
       "meta": {
         "origin": "1971, Ohio",
         "players": "2-10"
-      }
+      },
+      "imageCredit": "Mattel / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UNO_Logo.svg"
     },
     {
       "id": "hearts",
       "name": "Hearts",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/hearts.webp",
       "meta": {
         "origin": "1850s, Europe",
         "players": "3-6"
-      }
+      },
+      "imageCredit": "Bermicourt / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:English_pattern_cards_-_Suit_of_Hearts_-_IMG_7731.jpg"
     },
     {
       "id": "rummy",
       "name": "Rummy",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/rummy.webp",
       "meta": {
         "origin": "1900s, US",
         "players": "2-6"
-      }
+      },
+      "imageCredit": "David Lazich / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A_Game_of_Rummy.JPG"
     },
     {
       "id": "euchre",
       "name": "Euchre",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/euchre.webp",
       "meta": {
         "origin": "1800s, US Midwest",
         "players": "4"
-      }
+      },
+      "imageCredit": "— atchius (msg) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Euchre.jpg"
     },
     {
       "id": "blackjack",
       "name": "Blackjack",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/blackjack.webp",
       "meta": {
         "origin": "1700s, France",
         "players": "2-7"
-      }
+      },
+      "imageCredit": "Rickyar (talk) Rickyar / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BlackJackGame.jpg"
     },
     {
       "id": "solitaire",
       "name": "Solitaire",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/solitaire.webp",
       "meta": {
         "origin": "1700s, Europe",
         "players": "1"
-      }
+      },
+      "imageCredit": "Orion 8 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carpet_patience_1.jpg"
     },
     {
       "id": "magic-the-gathering",
       "name": "Magic: The Gathering",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/magic-the-gathering.webp",
       "meta": {
         "origin": "1993, Wizards",
         "players": "2+"
-      }
+      },
+      "imageCredit": "Wizards of the Coast / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Magic_the_Gathering_2017.svg"
     },
     {
       "id": "cards-against-humanity",
       "name": "Cards Against Humanity",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/cards-against-humanity.webp",
       "meta": {
         "origin": "2011, Chicago",
         "players": "4-20"
-      }
+      },
+      "imageCredit": "D. Stempel AG / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cards_Against_Humanity_logo_2009.svg"
     },
     {
       "id": "go-fish",
       "name": "Go Fish",
-      "imageUrl": "",
+      "imageUrl": "img/c/card-games/go-fish.webp",
       "meta": {
         "origin": "1800s, US",
         "players": "2-6"
-      }
+      },
+      "imageCredit": "Sudzie / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Playing_Cards_-_number_fives.jpg"
     },
     {
       "id": "bridge",
