@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "1995-96-chicago-bulls",
       "name": "1995-96 Chicago Bulls",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "2016-17-golden-state-warriors",
       "name": "2016-17 Golden State Warriors",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "1986-87-los-angeles-lakers",
       "name": "1986-87 Los Angeles Lakers",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "1985-86-boston-celtics",
       "name": "1985-86 Boston Celtics",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "1971-72-los-angeles-lakers",
       "name": "1971-72 Los Angeles Lakers",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "1966-67-philadelphia-76ers",
       "name": "1966-67 Philadelphia 76ers",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "2000-01-los-angeles-lakers",
       "name": "2000-01 Los Angeles Lakers",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "2012-13-miami-heat",
       "name": "2012-13 Miami Heat",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "1988-89-detroit-pistons",
       "name": "1988-89 Detroit Pistons",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "2013-14-san-antonio-spurs",
       "name": "2013-14 San Antonio Spurs",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "1961-62-boston-celtics",
       "name": "1961-62 Boston Celtics",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "2007-08-boston-celtics",
       "name": "2007-08 Boston Celtics",
       "imageUrl": "",
       "meta": {

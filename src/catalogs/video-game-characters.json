@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "mario",
       "name": "Mario",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "link",
       "name": "Link",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "master-chief",
       "name": "Master Chief",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "kratos",
       "name": "Kratos",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "sonic-the-hedgehog",
       "name": "Sonic the Hedgehog",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "lara-croft",
       "name": "Lara Croft",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "solid-snake",
       "name": "Solid Snake",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "samus-aran",
       "name": "Samus Aran",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "pikachu",
       "name": "Pikachu",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "geralt-of-rivia",
       "name": "Geralt of Rivia",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "arthur-morgan",
       "name": "Arthur Morgan",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "donkey-kong",
       "name": "Donkey Kong",
       "imageUrl": "",
       "meta": {

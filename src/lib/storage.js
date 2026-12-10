@@ -1,10 +1,15 @@
 // Storage adapter pattern, carried over from the prototype so multi user stays open.
 // Interface: getLists(), getList(id), saveList(list), deleteList(id). All async.
 // A list document: { id, title, tagline, domainId, subId, scoreLabels[4],
-//   catalogId, entries: [{ id, name, blurb, keyStat, imageUrl, scores, catalogItemRef }] }
+//   catalogId, entries: [{ id, name, blurb, keyStat, imageUrl, scores, catalogItemRef }],
+//   duels: [{ a, b, winner, mode, ts }] }   // every pick, oldest first (Step 1)
+// catalogItemRef is `${catalogId}:${itemId}`. Older lists stored the item name
+// in place of the id; reads upgrade those (see upgradeRefs) and the next save
+// persists the upgrade.
 
 import { firebaseEnabled, getFirebase } from './firebase'
 import { SEED_LISTS } from './seed'
+import { upgradeRefs } from './catalogLoader'
 
 export const LS_KEY = 'r8ted:lists:v1'
 const SEED_FLAG = 'r8ted:seeded:v1'
@@ -98,8 +103,23 @@ function firestoreAdapter() {
   }
 }
 
+// Every adapter's reads pass through upgradeRefs, so pages only ever see
+// id-based catalog refs whichever backend is active.
+function withUpgrades(adapter) {
+  return {
+    ...adapter,
+    async getLists() {
+      return (await adapter.getLists()).map(upgradeRefs)
+    },
+    async getList(id) {
+      const list = await adapter.getList(id)
+      return list ? upgradeRefs(list) : list
+    },
+  }
+}
+
 let instance = null
 export function getStorage() {
-  if (!instance) instance = firebaseEnabled ? firestoreAdapter() : localAdapter()
+  if (!instance) instance = withUpgrades(firebaseEnabled ? firestoreAdapter() : localAdapter())
   return instance
 }

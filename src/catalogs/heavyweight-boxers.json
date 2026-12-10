@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "muhammad-ali",
       "name": "Muhammad Ali",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "mike-tyson",
       "name": "Mike Tyson",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "joe-louis",
       "name": "Joe Louis",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "george-foreman",
       "name": "George Foreman",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "rocky-marciano",
       "name": "Rocky Marciano",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "lennox-lewis",
       "name": "Lennox Lewis",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "evander-holyfield",
       "name": "Evander Holyfield",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "joe-frazier",
       "name": "Joe Frazier",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "larry-holmes",
       "name": "Larry Holmes",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "jack-johnson",
       "name": "Jack Johnson",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "wladimir-klitschko",
       "name": "Wladimir Klitschko",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "tyson-fury",
       "name": "Tyson Fury",
       "imageUrl": "",
       "meta": {

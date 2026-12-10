@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "new-york",
       "name": "New York",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "chicago",
       "name": "Chicago",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "austin",
       "name": "Austin",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "nashville",
       "name": "Nashville",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "memphis",
       "name": "Memphis",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "denver",
       "name": "Denver",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "seattle",
       "name": "Seattle",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "new-orleans",
       "name": "New Orleans",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "san-francisco",
       "name": "San Francisco",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "charleston",
       "name": "Charleston",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "portland",
       "name": "Portland",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "savannah",
       "name": "Savannah",
       "imageUrl": "",
       "meta": {

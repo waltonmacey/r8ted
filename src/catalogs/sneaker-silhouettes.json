@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "air-jordan-1",
       "name": "Air Jordan 1",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "nike-air-force-1",
       "name": "Nike Air Force 1",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "air-jordan-4",
       "name": "Air Jordan 4",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "new-balance-550",
       "name": "New Balance 550",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "new-balance-990",
       "name": "New Balance 990",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "adidas-samba",
       "name": "Adidas Samba",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "adidas-stan-smith",
       "name": "Adidas Stan Smith",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "converse-chuck-taylor",
       "name": "Converse Chuck Taylor",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "vans-old-skool",
       "name": "Vans Old Skool",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "nike-dunk",
       "name": "Nike Dunk",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "air-jordan-11",
       "name": "Air Jordan 11",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "nike-air-max-1",
       "name": "Nike Air Max 1",
       "imageUrl": "",
       "meta": {

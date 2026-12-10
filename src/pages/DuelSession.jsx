@@ -53,9 +53,29 @@
 // The chip strip collapses on mobile in the same change, from 321px to 33px: a
 // progress bar plus an uncertain count, expanding to the full strip on tap.
 // That is where most of the vertical budget comes from. Desktop is unchanged.
+//
+// ---- STEP 1 (2026-12) ----
+//
+// EVERY PICK IS SAVED. list.duels gets { a, b, winner, mode, ts } per pick, a
+// being the item in question and b the incumbent. Only the final order used to
+// survive; the raw picks are what rank history and community consensus will be
+// built from later.
+//
+// UNDO. Each pick pushes a { session, list } snapshot first, and undo restores
+// the latest one, list included, so a mis-tap costs one tap to fix. That works
+// because session state is plain immutable data. Starting a ladder from the hub
+// pushes one too, so undo walks back out of it. Keys: 1 / left arrow picks the
+// left card, 2 / right arrow the right, Z or Backspace undoes.
+//
+// RELOAD RESUMES. The session and its undo history are mirrored into
+// sessionStorage under the list id, tagged with the router location key. A
+// reload keeps the key, so it resumes exactly where it was; arriving by any new
+// navigation gets a new key and starts fresh, which is what the picker handoff
+// and ?reduel=1 rely on. This replaces the Phase 8 fallback above as the
+// reload path; the oversized guard still covers direct links.
 
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { getDomain } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
 import {
@@ -98,6 +118,34 @@ import { NotFound } from './Domain'
 // to repainting the chain. Ratings are a rendering of rank order, and on the
 // half point grid there is not always a value between two neighbours to squeeze
 // into. See regenerateFromOrder for the measurements.
+const UNDO_LIMIT = 50
+const resumeKey = (listId) => `r8ted:duel:${listId}`
+
+// A saved session is only trusted when every entry it names still exists.
+function sessionIds(session) {
+  if (session.mode === 'place') return [...session.state.order, ...session.state.open.map((z) => z.id)]
+  if (session.mode === 'ladder') return session.order
+  return []
+}
+
+function readResume(listId, locationKey, list) {
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(resumeKey(listId)))
+    if (!saved || saved.locationKey !== locationKey) return null
+    const ids = new Set(list.entries.map((e) => e.id))
+    if (!sessionIds(saved.session).every((id) => ids.has(id))) return null
+    return saved
+  } catch {
+    return null
+  }
+}
+
+// Append one pick to the list's duel log.
+function withDuel(list, aId, bId, winnerId, mode) {
+  const duel = { a: aId, b: bId, winner: winnerId, mode, ts: Date.now() }
+  return { ...list, duels: [...(list.duels || []), duel] }
+}
+
 function paintPlacements(entries, orderIds, placements) {
   let order = orderIds.slice()
   for (const p of placements) {
@@ -114,6 +162,10 @@ export default function DuelSession() {
   const [list, setList] = useState(undefined)
   const [session, setSession] = useState(null)
   const [stripOpen, setStripOpen] = useState(false)
+  const [history, setHistory] = useState([])
+  // Blocks a second pick while the first is still saving, so a double tap
+  // cannot answer the next duel before it has been seen.
+  const busy = useRef(false)
 
   useEffect(() => {
     getStorage().getList(listId).then(setList)
@@ -123,6 +175,12 @@ export default function DuelSession() {
   // ContenderPicker handed over, falling back to the whole Bench.
   useEffect(() => {
     if (!list || session || !canEdit) return
+    const resumed = readResume(listId, location.key, list)
+    if (resumed) {
+      setSession(resumed.session)
+      setHistory(resumed.history || [])
+      return
+    }
     const reduel = params.get('reduel') === '1'
     if (reduel) {
       setParams({}, { replace: true })
@@ -152,6 +210,47 @@ export default function DuelSession() {
     startPlacement(list, bench.map((e) => e.id), rankedIds, false)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [list, canEdit])
+
+  // Mirror a running session into sessionStorage so a reload resumes it. The
+  // hub and the oversized guard have nothing to resume, so they clear it.
+  useEffect(() => {
+    if (!session) return
+    const key = resumeKey(listId)
+    if (session.mode === 'place' || session.mode === 'ladder') {
+      try {
+        sessionStorage.setItem(key, JSON.stringify({ locationKey: location.key, session, history }))
+      } catch {
+        // Quota or private mode: resuming is a convenience, not a requirement.
+      }
+    } else {
+      sessionStorage.removeItem(key)
+    }
+  }, [session, history, listId, location.key])
+
+  // Keyboard picks and undo. Re-bound every render so the handlers always see
+  // the current session.
+  useEffect(() => {
+    function onKey(ev) {
+      if (ev.metaKey || ev.ctrlKey || ev.altKey) return
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(ev.target?.tagName)) return
+      const k = ev.key
+      if ((k === 'z' || k === 'Z' || k === 'Backspace') && history.length > 0) {
+        ev.preventDefault()
+        undo()
+        return
+      }
+      if (!session || (session.mode !== 'place' && session.mode !== 'ladder')) return
+      if (k === '1' || k === 'ArrowLeft') {
+        ev.preventDefault()
+        pick(true)
+      } else if (k === '2' || k === 'ArrowRight') {
+        ev.preventDefault()
+        pick(false)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
 
   if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
@@ -204,16 +303,47 @@ export default function DuelSession() {
     setSession({ mode: 'hub', summary: { ...summary, estimated: state.estimated } })
   }
 
+  // ---- undo ----
+
+  function pushHistory() {
+    setHistory((h) => [...h, { session, list }].slice(-UNDO_LIMIT))
+  }
+
+  async function undo() {
+    if (busy.current || history.length === 0) return
+    busy.current = true
+    try {
+      const prev = history[history.length - 1]
+      setHistory(history.slice(0, -1))
+      setSession(prev.session)
+      setList(prev.list)
+      await getStorage().saveList(prev.list)
+    } finally {
+      busy.current = false
+    }
+  }
+
+  async function pick(leftWins) {
+    if (busy.current) return
+    busy.current = true
+    try {
+      if (session.mode === 'place') await pickPlace(leftWins)
+      else if (session.mode === 'ladder') await pickLadder(leftWins)
+    } finally {
+      busy.current = false
+    }
+  }
+
   async function pickPlace(winnerIsNew) {
     const before = session.state
+    pushHistory()
+    const itemId = before.current.id
+    const oppId = before.order[before.current.pivot]
     const { state, placement } = applyPick(before, winnerIsNew)
-    let l = list
-    if (placement) {
-      const entries = paintPlacements(list.entries, before.order, [placement])
-      l = { ...list, entries }
-      await getStorage().saveList(l)
-      setList(l)
-    }
+    let l = withDuel(list, itemId, oppId, winnerIsNew ? itemId : oppId, 'place')
+    if (placement) l = { ...l, entries: paintPlacements(l.entries, before.order, [placement]) }
+    await getStorage().saveList(l)
+    setList(l)
     if (!state.current) {
       await finishPass(l, state, {
         kind: 'placement',
@@ -227,6 +357,8 @@ export default function DuelSession() {
   }
 
   async function endSessionEarly() {
+    if (busy.current) return
+    pushHistory()
     const before = session.state
     const { state, placements } = endEarly(before)
     const entries = paintPlacements(list.entries, before.order, placements)
@@ -248,10 +380,17 @@ export default function DuelSession() {
     const order = rankedEntries(list.entries).map((e) => e.id)
     const pos = order.indexOf(entryId)
     if (pos <= 0) return
+    pushHistory()
     setSession({ mode: 'ladder', itemId: entryId, order, pos, startPos: pos, picks: 0 })
   }
 
   async function pickLadder(challengerWins) {
+    pushHistory()
+    const itemId = session.itemId
+    const oppId = session.order[session.pos - 1]
+    const logged = withDuel(list, itemId, oppId, challengerWins ? itemId : oppId, 'ladder')
+    await getStorage().saveList(logged)
+    setList(logged)
     const s = { ...session, picks: session.picks + 1 }
     if (challengerWins) {
       const order = s.order.slice()
@@ -263,10 +402,12 @@ export default function DuelSession() {
         return
       }
     }
-    await finishLadder(s)
+    await finishLadder(s, logged)
   }
 
-  async function finishLadder(s) {
+  // Takes the list explicitly: the pick that ended the run has just been
+  // logged, and component state has not caught up yet.
+  async function finishLadder(s, list) {
     if (s.pos === s.startPos) {
       setSession({ mode: 'hub', summary: { kind: 'ladder-hold', name: byId(s.itemId).name, rank: s.pos + 1 } })
       return
@@ -291,9 +432,8 @@ export default function DuelSession() {
   // so every layout below takes the same two objects and knows nothing about
   // placement versus ladder.
   const raw = duelPair(session, byId)
-  const onPick = session.mode === 'place' ? pickPlace : pickLadder
   const pair = raw
-    ? { a: { ...raw.a, onPick: () => onPick(true) }, b: { ...raw.b, onPick: () => onPick(false) } }
+    ? { a: { ...raw.a, onPick: () => pick(true) }, b: { ...raw.b, onPick: () => pick(false) } }
     : null
 
   const stripEl = (
@@ -341,6 +481,9 @@ export default function DuelSession() {
       {session.mode === 'oversized' && <Oversized list={list} count={session.count} />}
 
       {duelling && pair && <Duel accent={accent} a={pair.a} b={pair.b} />}
+      {(duelling || (session.mode === 'hub' && history.length > 0)) && (
+        <UndoBar canUndo={history.length > 0} onUndo={undo} duelling={duelling} />
+      )}
       {showEnd && (
         <EndSession
           count={session.state.open.length}
@@ -534,6 +677,29 @@ function DuelCard({ entry, tag, accent, onPick }) {
       <h3 className="mt-2 font-display text-[1.05rem] font-semibold leading-[1.15]">{entry.name}</h3>
       <p className="mt-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-on-surface-variant">Tap if better</p>
     </button>
+  )
+}
+
+// ---- undo ----
+
+// Sits under the duel. Undo stays reachable in the hub right after a session
+// ends, so the pick that finished it can still be taken back.
+function UndoBar({ canUndo, onUndo, duelling }) {
+  return (
+    <div className="mx-auto mt-4 flex max-w-[720px] items-center justify-between gap-3">
+      <button
+        onClick={onUndo}
+        disabled={!canUndo}
+        className="focus-ring font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant hover:text-on-surface disabled:opacity-30 disabled:hover:text-on-surface-variant"
+      >
+        ← Undo last pick
+      </button>
+      {duelling && (
+        <span className="hidden font-mono text-[10px] uppercase tracking-[0.1em] text-outline sm:inline">
+          Keys: 1 / ← left, 2 / → right, Z undo
+        </span>
+      )}
+    </div>
   )
 }
 

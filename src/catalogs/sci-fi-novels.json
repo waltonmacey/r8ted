@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "dune",
       "name": "Dune",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "ender-s-game",
       "name": "Ender's Game",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "neuromancer",
       "name": "Neuromancer",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "foundation",
       "name": "Foundation",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "snow-crash",
       "name": "Snow Crash",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "hyperion",
       "name": "Hyperion",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "the-left-hand-of-darkness",
       "name": "The Left Hand of Darkness",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "the-three-body-problem",
       "name": "The Three-Body Problem",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "do-androids-dream-of-electric-sheep",
       "name": "Do Androids Dream of Electric Sheep?",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "the-martian",
       "name": "The Martian",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "a-fire-upon-the-deep",
       "name": "A Fire Upon the Deep",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "blindsight",
       "name": "Blindsight",
       "imageUrl": "",
       "meta": {

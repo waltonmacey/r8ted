@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "bill-belichick",
       "name": "Bill Belichick",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "vince-lombardi",
       "name": "Vince Lombardi",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "phil-jackson",
       "name": "Phil Jackson",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "gregg-popovich",
       "name": "Gregg Popovich",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "nick-saban",
       "name": "Nick Saban",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "john-wooden",
       "name": "John Wooden",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "red-auerbach",
       "name": "Red Auerbach",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "bear-bryant",
       "name": "Bear Bryant",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "don-shula",
       "name": "Don Shula",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "mike-krzyzewski",
       "name": "Mike Krzyzewski",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "chuck-noll",
       "name": "Chuck Noll",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "bill-walsh",
       "name": "Bill Walsh",
       "imageUrl": "",
       "meta": {

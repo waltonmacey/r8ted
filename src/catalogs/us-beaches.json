@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "siesta-key",
       "name": "Siesta Key",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "cannon-beach",
       "name": "Cannon Beach",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "coronado-beach",
       "name": "Coronado Beach",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "kaanapali-beach",
       "name": "Kaanapali Beach",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "cape-hatteras",
       "name": "Cape Hatteras",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "gulf-shores",
       "name": "Gulf Shores",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "30a-seaside",
       "name": "30A / Seaside",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "myrtle-beach",
       "name": "Myrtle Beach",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "hilton-head",
       "name": "Hilton Head",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "pfeiffer-beach",
       "name": "Pfeiffer Beach",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "nantucket",
       "name": "Nantucket",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "padre-island",
       "name": "Padre Island",
       "imageUrl": "",
       "meta": {

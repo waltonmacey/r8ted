@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "ford-bronco-1966-1977",
       "name": "Ford Bronco (1966-1977)",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "toyota-land-cruiser-fj40",
       "name": "Toyota Land Cruiser FJ40",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "jeep-wrangler",
       "name": "Jeep Wrangler",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "ford-f-150",
       "name": "Ford F-150",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "porsche-911",
       "name": "Porsche 911",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "chevrolet-corvette-c2",
       "name": "Chevrolet Corvette C2",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "ford-mustang-1965",
       "name": "Ford Mustang (1965)",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "toyota-tacoma",
       "name": "Toyota Tacoma",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "honda-civic",
       "name": "Honda Civic",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "tesla-model-3",
       "name": "Tesla Model 3",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "land-rover-defender",
       "name": "Land Rover Defender",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "subaru-outback",
       "name": "Subaru Outback",
       "imageUrl": "",
       "meta": {

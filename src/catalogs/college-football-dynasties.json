@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "2009-2020-alabama",
       "name": "2009-2020 Alabama",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "1983-2001-miami",
       "name": "1983-2001 Miami",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "1990s-nebraska",
       "name": "1990s Nebraska",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "2000s-usc",
       "name": "2000s USC",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "1940s-notre-dame",
       "name": "1940s Notre Dame",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "1960s-alabama-bryant",
       "name": "1960s Alabama (Bryant)",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "1970s-oklahoma",
       "name": "1970s Oklahoma",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "1990s-florida-state",
       "name": "1990s Florida State",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "1930s-minnesota",
       "name": "1930s Minnesota",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "2010s-clemson",
       "name": "2010s Clemson",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "1970s-pittsburgh-dorsett",
       "name": "1970s Pittsburgh (Dorsett)",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "1950s-oklahoma",
       "name": "1950s Oklahoma",
       "imageUrl": "",
       "meta": {

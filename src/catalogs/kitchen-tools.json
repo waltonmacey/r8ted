@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "cast-iron-skillet",
       "name": "Cast Iron Skillet",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "chef-s-knife",
       "name": "Chef's Knife",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "instant-pot",
       "name": "Instant Pot",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "dutch-oven",
       "name": "Dutch Oven",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "stand-mixer",
       "name": "Stand Mixer",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "immersion-blender",
       "name": "Immersion Blender",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "digital-thermometer",
       "name": "Digital Thermometer",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "sheet-pan",
       "name": "Sheet Pan",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "microplane",
       "name": "Microplane",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "food-processor",
       "name": "Food Processor",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "kitchen-scale",
       "name": "Kitchen Scale",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "wooden-spoon",
       "name": "Wooden Spoon",
       "imageUrl": "",
       "meta": {

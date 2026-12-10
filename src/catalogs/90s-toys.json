@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "super-soaker-50",
       "name": "Super Soaker 50",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "tamagotchi",
       "name": "Tamagotchi",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "beanie-babies",
       "name": "Beanie Babies",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "furby",
       "name": "Furby",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "pokemon-trading-cards",
       "name": "Pokemon Trading Cards",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "nerf-blasters",
       "name": "Nerf Blasters",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "game-boy-pocket",
       "name": "Game Boy Pocket",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "bop-it",
       "name": "Bop It",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "skip-it",
       "name": "Skip-It",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "polly-pocket",
       "name": "Polly Pocket",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "sky-dancers",
       "name": "Sky Dancers",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "yo-yo-yomega-brain",
       "name": "Yo-Yo (Yomega Brain)",
       "imageUrl": "",
       "meta": {

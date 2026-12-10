@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "rolex",
       "name": "Rolex",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "omega",
       "name": "Omega",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "seiko",
       "name": "Seiko",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "patek-philippe",
       "name": "Patek Philippe",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "audemars-piguet",
       "name": "Audemars Piguet",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "tudor",
       "name": "Tudor",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "grand-seiko",
       "name": "Grand Seiko",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "cartier",
       "name": "Cartier",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "casio",
       "name": "Casio",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "tag-heuer",
       "name": "Tag Heuer",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "iwc",
       "name": "IWC",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "timex",
       "name": "Timex",
       "imageUrl": "",
       "meta": {

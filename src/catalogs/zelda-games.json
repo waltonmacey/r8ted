@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "the-legend-of-zelda",
       "name": "The Legend of Zelda",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "zelda-ii-the-adventure-of-link",
       "name": "Zelda II: The Adventure of Link",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "a-link-to-the-past",
       "name": "A Link to the Past",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "link-s-awakening",
       "name": "Link's Awakening",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "ocarina-of-time",
       "name": "Ocarina of Time",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "majora-s-mask",
       "name": "Majora's Mask",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "the-wind-waker",
       "name": "The Wind Waker",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "twilight-princess",
       "name": "Twilight Princess",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "skyward-sword",
       "name": "Skyward Sword",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "a-link-between-worlds",
       "name": "A Link Between Worlds",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "breath-of-the-wild",
       "name": "Breath of the Wild",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "tears-of-the-kingdom",
       "name": "Tears of the Kingdom",
       "imageUrl": "",
       "meta": {

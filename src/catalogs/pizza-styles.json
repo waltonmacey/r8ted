@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "new-york-slice",
       "name": "New York Slice",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "chicago-deep-dish",
       "name": "Chicago Deep Dish",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "detroit-style",
       "name": "Detroit Style",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "neapolitan",
       "name": "Neapolitan",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "sicilian",
       "name": "Sicilian",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "st-louis-style",
       "name": "St. Louis Style",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "new-haven-apizza",
       "name": "New Haven Apizza",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "california-style",
       "name": "California Style",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "grandma-pie",
       "name": "Grandma Pie",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "tavern-style",
       "name": "Tavern Style",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "roman-al-taglio",
       "name": "Roman Al Taglio",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "greek-style",
       "name": "Greek Style",
       "imageUrl": "",
       "meta": {

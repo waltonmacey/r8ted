@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "mrbeast",
       "name": "MrBeast",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "mark-rober",
       "name": "Mark Rober",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "veritasium",
       "name": "Veritasium",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "kurzgesagt",
       "name": "Kurzgesagt",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "marques-brownlee",
       "name": "Marques Brownlee",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "dude-perfect",
       "name": "Dude Perfect",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "smarter-every-day",
       "name": "Smarter Every Day",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "tom-scott",
       "name": "Tom Scott",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "binging-with-babish",
       "name": "Binging with Babish",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "linus-tech-tips",
       "name": "Linus Tech Tips",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "practical-engineering",
       "name": "Practical Engineering",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "defunctland",
       "name": "Defunctland",
       "imageUrl": "",
       "meta": {

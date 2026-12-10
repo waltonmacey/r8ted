@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "mario-kart-64",
       "name": "Mario Kart 64",
       "imageUrl": "https://assets-prd.ignimgs.com/2024/04/10/mario-kart-64-object-1712717134928.jpg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "goldeneye-007",
       "name": "GoldenEye 007",
       "imageUrl": "https://assets-prd.ignimgs.com/2021/12/06/goldeneye-rare-1638823499676.jpg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "mario-golf",
       "name": "Mario Golf",
       "imageUrl": "https://assets1.ignimgs.com/2019/05/31/mario-golf-64---button-1559263987465.jpg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "super-smash-bros",
       "name": "Super Smash Bros.",
       "imageUrl": "https://assets-prd.ignimgs.com/2022/02/28/ssb-ignedit-dontsteal-1646008911034.jpg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "banjo-kazooie",
       "name": "Banjo-Kazooie",
       "imageUrl": "https://assets-prd.ignimgs.com/2021/12/07/bk1-1638903458812.jpeg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "super-mario-64",
       "name": "Super Mario 64",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "perfect-dark",
       "name": "Perfect Dark",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "star-fox-64",
       "name": "Star Fox 64",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "donkey-kong-64",
       "name": "Donkey Kong 64",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "paper-mario",
       "name": "Paper Mario",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "diddy-kong-racing",
       "name": "Diddy Kong Racing",
       "imageUrl": "",
       "meta": {

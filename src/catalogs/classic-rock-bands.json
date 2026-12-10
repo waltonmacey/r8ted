@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "the-beatles",
       "name": "The Beatles",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "led-zeppelin",
       "name": "Led Zeppelin",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "pink-floyd",
       "name": "Pink Floyd",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "the-rolling-stones",
       "name": "The Rolling Stones",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "queen",
       "name": "Queen",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "the-who",
       "name": "The Who",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "ac-dc",
       "name": "AC/DC",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "fleetwood-mac",
       "name": "Fleetwood Mac",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "creedence-clearwater-revival",
       "name": "Creedence Clearwater Revival",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "lynyrd-skynyrd",
       "name": "Lynyrd Skynyrd",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "the-eagles",
       "name": "The Eagles",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "aerosmith",
       "name": "Aerosmith",
       "imageUrl": "",
       "meta": {

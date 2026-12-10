@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "appalachian-trail",
       "name": "Appalachian Trail",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "pacific-crest-trail",
       "name": "Pacific Crest Trail",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "john-muir-trail",
       "name": "John Muir Trail",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "angels-landing",
       "name": "Angels Landing",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "half-dome",
       "name": "Half Dome",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "continental-divide-trail",
       "name": "Continental Divide Trail",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "alum-cave-to-mount-leconte",
       "name": "Alum Cave to Mount LeConte",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "kalalau-trail",
       "name": "Kalalau Trail",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "the-narrows",
       "name": "The Narrows",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "grinnell-glacier",
       "name": "Grinnell Glacier",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "bright-angel-trail",
       "name": "Bright Angel Trail",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "art-loeb-trail",
       "name": "Art Loeb Trail",
       "imageUrl": "",
       "meta": {

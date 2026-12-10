@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "friends",
       "name": "Friends",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "modern-family",
       "name": "Modern Family",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "the-office",
       "name": "The Office",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "seinfeld",
       "name": "Seinfeld",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "how-i-met-your-mother",
       "name": "How I Met Your Mother",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "brooklyn-nine-nine",
       "name": "Brooklyn Nine-Nine",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "it-s-always-sunny-in-philadelphia",
       "name": "It's Always Sunny in Philadelphia",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "new-girl",
       "name": "New Girl",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "abbott-elementary",
       "name": "Abbott Elementary",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/nBe1e3JJEZ6veGrVXNF0fRoLu56.jpg",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "arrested-development",
       "name": "Arrested Development",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "parks-and-recreation",
       "name": "Parks and Recreation",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "the-goldbergs",
       "name": "The Goldbergs",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/3aQipkhSCHUmaHjImqEqT80k6GP.jpg",
       "meta": {
@@ -102,6 +114,7 @@
       }
     },
     {
+      "id": "community",
       "name": "Community",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
       "meta": {
@@ -110,6 +123,7 @@
       }
     },
     {
+      "id": "malcolm-in-the-middle",
       "name": "Malcolm in the Middle",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/uftxEWbn3OSykTy4DX4BrdVeiuv.jpg",
       "meta": {
@@ -118,6 +132,7 @@
       }
     },
     {
+      "id": "30-rock",
       "name": "30 Rock",
       "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
       "meta": {

@@ -12,7 +12,7 @@
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
-import { catalogsForSubcategory, suggestKeyStat } from '../lib/catalogLoader'
+import { catalogsForSubcategory, suggestKeyStat, itemRef } from '../lib/catalogLoader'
 import { getStorage } from '../lib/storage'
 import { makeId } from '../lib/entries'
 import { MIN_CONTENDERS } from '../lib/placement'
@@ -52,7 +52,7 @@ export default function NewList() {
       keyStat: suggestKeyStat(item),
       imageUrl: item.imageUrl || '',
       scores: null, // Bench until scored in the duel
-      catalogItemRef: `${catalog.id}:${item.name}`,
+      catalogItemRef: itemRef(catalog, item),
     }))
     const list = {
       id: makeId(),

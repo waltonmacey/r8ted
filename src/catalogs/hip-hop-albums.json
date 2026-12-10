@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "illmatic",
       "name": "Illmatic",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "the-chronic",
       "name": "The Chronic",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "ready-to-die",
       "name": "Ready to Die",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "good-kid-m-a-a-d-city",
       "name": "good kid, m.A.A.d city",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "the-blueprint",
       "name": "The Blueprint",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "enter-the-wu-tang-36-chambers",
       "name": "Enter the Wu-Tang (36 Chambers)",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "the-marshall-mathers-lp",
       "name": "The Marshall Mathers LP",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "aquemini",
       "name": "Aquemini",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "my-beautiful-dark-twisted-fantasy",
       "name": "My Beautiful Dark Twisted Fantasy",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "paid-in-full",
       "name": "Paid in Full",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "all-eyez-on-me",
       "name": "All Eyez on Me",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "to-pimp-a-butterfly",
       "name": "To Pimp a Butterfly",
       "imageUrl": "",
       "meta": {

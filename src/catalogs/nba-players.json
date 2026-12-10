@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "michael-jordan",
       "name": "Michael Jordan",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "lebron-james",
       "name": "LeBron James",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "kareem-abdul-jabbar",
       "name": "Kareem Abdul-Jabbar",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "magic-johnson",
       "name": "Magic Johnson",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "larry-bird",
       "name": "Larry Bird",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "bill-russell",
       "name": "Bill Russell",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "wilt-chamberlain",
       "name": "Wilt Chamberlain",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "tim-duncan",
       "name": "Tim Duncan",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "shaquille-o-neal",
       "name": "Shaquille O'Neal",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "kobe-bryant",
       "name": "Kobe Bryant",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "stephen-curry",
       "name": "Stephen Curry",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "hakeem-olajuwon",
       "name": "Hakeem Olajuwon",
       "imageUrl": "",
       "meta": {

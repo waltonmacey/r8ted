@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "batman",
       "name": "Batman",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "superman",
       "name": "Superman",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "spider-man",
       "name": "Spider-Man",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "iron-man",
       "name": "Iron Man",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "wolverine",
       "name": "Wolverine",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "wonder-woman",
       "name": "Wonder Woman",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "captain-america",
       "name": "Captain America",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "the-hulk",
       "name": "The Hulk",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "black-panther",
       "name": "Black Panther",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "the-flash",
       "name": "The Flash",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "deadpool",
       "name": "Deadpool",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "invincible",
       "name": "Invincible",
       "imageUrl": "",
       "meta": {

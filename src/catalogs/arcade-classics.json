@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "pac-man",
       "name": "Pac-Man",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "donkey-kong",
       "name": "Donkey Kong",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "street-fighter-ii",
       "name": "Street Fighter II",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "space-invaders",
       "name": "Space Invaders",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "galaga",
       "name": "Galaga",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "mortal-kombat",
       "name": "Mortal Kombat",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "nba-jam",
       "name": "NBA Jam",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "ms-pac-man",
       "name": "Ms. Pac-Man",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "asteroids",
       "name": "Asteroids",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "frogger",
       "name": "Frogger",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "centipede",
       "name": "Centipede",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "dance-dance-revolution",
       "name": "Dance Dance Revolution",
       "imageUrl": "",
       "meta": {

@@ -62,6 +62,28 @@ for (const r of catRows.slice(1)) {
   catalogs.set(id, { id, name, subcategories: [sub], labels: [label1, label2], items: [] });
 }
 
+// Item ids are permanent: lists point at `${catalogId}:${itemId}`, so a
+// renamed item has to keep its id. When the catalog file already exists, an
+// item whose name is unchanged reuses its id; a new item gets a slug of its
+// name. To rename an item, edit the JSON by hand (change name, keep id).
+const slugify = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'item';
+function existingIds(catId) {
+  try {
+    const old = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src', 'catalogs', `${catId}.json`), 'utf8'));
+    return new Map(old.items.filter(i => i.id).map(i => [i.name, i.id]));
+  } catch { return new Map(); }
+}
+function itemId(cat, name) {
+  cat.oldIds ??= existingIds(cat.id);
+  cat.usedIds ??= new Set();
+  const base = cat.oldIds.get(name) || slugify(name);
+  let id = base, n = 2;
+  while (cat.usedIds.has(id)) id = `${base}-${n++}`;
+  cat.usedIds.add(id);
+  return id;
+}
+
 // Items sheet: catalog_id, item_name, image_url, meta_1, meta_2
 let unlabelled = 0;
 for (const r of itemRows.slice(1)) {
@@ -72,7 +94,7 @@ for (const r of itemRows.slice(1)) {
     console.warn(`skipped item "${itemName}": unknown catalog_id "${id}"`);
     continue;
   }
-  const item = { name: itemName, imageUrl: imageUrl || '' };
+  const item = { id: itemId(cat, itemName), name: itemName, imageUrl: imageUrl || '' };
   const meta = {};
   for (const [label, value] of [[cat.labels[0], meta1], [cat.labels[1], meta2]]) {
     if (!value) continue;
@@ -92,8 +114,8 @@ fs.mkdirSync(outDir, { recursive: true });
 let written = 0, skipped = 0, withMeta = 0;
 for (const cat of catalogs.values()) {
   if (cat.items.length === 0) { skipped++; continue; }
-  // `labels` is converter scaffolding, not part of the catalog format.
-  const { labels, ...out } = cat;
+  // `labels`, `oldIds` and `usedIds` are converter scaffolding, not part of the catalog format.
+  const { labels, oldIds, usedIds, ...out } = cat;
   const file = path.join(outDir, `${cat.id}.json`);
   fs.writeFileSync(file, JSON.stringify(out, null, 2) + '\n');
   const metaCount = cat.items.filter(i => i.meta).length;

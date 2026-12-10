@@ -21,10 +21,23 @@ Runs on localStorage until Firebase env vars exist. Data model, taxonomy, and de
 
 3. In firestore.rules, replace OWNER_EMAIL with the same email, then publish the rules from the Firebase console (or `firebase deploy --only firestore:rules`).
 
-## Deploy
-One command, after the GitHub repo exists and Pages is set to the gh-pages branch:
+## Shipping changes
+Day to day, from a normal WSL terminal in this folder:
 
-    npm run deploy
+    git checkout -b my-change        # 1. start a branch
+    npm run dev                      # 2. try it at http://localhost:5173/r8ted/
+    git add -A && git commit -m "what changed"
+    git checkout main && git merge my-change
+    npm run ship                     # 3. checks, pushes to GitHub, deploys
+
+`npm run ship` refuses to run off main or with uncommitted work. Pushing alone
+only saves code to GitHub; the live site changes when `npm run deploy` runs,
+which `ship` does for you. Live at https://waltonmacey.github.io/r8ted/.
+
+Note: `.env.local` points `npm run dev` at the real Firestore. To test without
+touching live data:
+
+    VITE_FIREBASE_API_KEY= VITE_FIREBASE_PROJECT_ID= npm run dev
 
 If the repo name is not `r8ted`, update `base` in vite.config.js to match.
 

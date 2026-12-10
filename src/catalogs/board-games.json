@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "settlers-of-catan",
       "name": "Settlers of Catan",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "ticket-to-ride",
       "name": "Ticket to Ride",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "monopoly",
       "name": "Monopoly",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "risk",
       "name": "Risk",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "scrabble",
       "name": "Scrabble",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "clue",
       "name": "Clue",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "chess",
       "name": "Chess",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "carcassonne",
       "name": "Carcassonne",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "pandemic",
       "name": "Pandemic",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "wingspan",
       "name": "Wingspan",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "axis-and-allies",
       "name": "Axis & Allies",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "codenames",
       "name": "Codenames",
       "imageUrl": "",
       "meta": {

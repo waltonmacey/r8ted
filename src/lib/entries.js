@@ -151,9 +151,38 @@ export function onImageError(entry) {
 const toEighths = (v) => Math.round(v * 8)
 const fromEighths = (e) => e / 8
 
+// STABLE PLACEHOLDERS (Step 1, 2026-12). Every random choice below draws from
+// a generator seeded by the entry's own id, so repainting the chain is a pure
+// function of the order. Before this, any change (finishing a session, a drag,
+// a nudge) re-rolled every placeholder in the list, even for entries whose
+// rank never moved. Now an entry above a change keeps its exact scores, and an
+// entry below shifts only because its anchor moved. Its own step and subscore
+// spread are the same every time.
+
+// FNV-1a string hash to a 32 bit seed.
+function hashSeed(str) {
+  let h = 2166136261
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i)
+    h = Math.imul(h, 16777619)
+  }
+  return h >>> 0
+}
+
+// mulberry32: small, fast, good enough for picking among a handful of options.
+export function seededRng(key) {
+  let a = hashSeed(String(key))
+  return () => {
+    a = (a + 0x6d2b79f5) | 0
+    let t = Math.imul(a ^ (a >>> 15), 1 | a)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+
 // Steps of 1, 2 or 3 eighths: 0.125, 0.25, 0.375, mean 0.25.
-function stepDownEighths() {
-  return 1 + Math.floor(Math.random() * 3)
+function stepDownEighths(rng) {
+  return 1 + Math.floor(rng() * 3)
 }
 
 // Four half point subscores whose mean is exactly the composite, spread so the
@@ -162,14 +191,14 @@ function stepDownEighths() {
 // goes, then move one half point from one row to another so the rows are not
 // all identical. The move preserves the sum, so the mean is untouched, and it
 // is skipped when either row is against the 0 or 10 rail.
-export function scoresFromComposite(c) {
+export function scoresFromComposite(c, rng = Math.random) {
   const total = Math.max(0, Math.min(80, toEighths(c))) // sum of the four half units
   const base = Math.floor(total / 4)
   const extra = total - base * 4 // 0 to 3 rows get one more half point
   const u = [0, 1, 2, 3].map((i) => base + (i < extra ? 1 : 0))
   // Shuffle so the extra half points are not always on the first rows.
   for (let i = u.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
+    const j = Math.floor(rng() * (i + 1))
     ;[u[i], u[j]] = [u[j], u[i]]
   }
   // Offsetting move, +0.5 to one row and -0.5 to a different one, so an evenly
@@ -178,8 +207,8 @@ export function scoresFromComposite(c) {
   // [19,19,19,18] would just swap two rows and change nothing. Skipped when
   // either row is against the 0 or 10 rail, since clamping there would break
   // the sum and with it the mean.
-  const a = Math.floor(Math.random() * 4)
-  const b = (a + 1 + Math.floor(Math.random() * 3)) % 4
+  const a = Math.floor(rng() * 4)
+  const b = (a + 1 + Math.floor(rng() * 3)) % 4
   if (u[a] + 1 <= 20 && u[b] - 1 >= 0) {
     u[a] += 1
     u[b] -= 1
@@ -215,13 +244,17 @@ export function regenerateFromOrder(entries, orderIds) {
       prev = composite(e.scores)
       continue
     }
+    // One generator per entry: the step is drawn first, then the subscore
+    // spread, so both are fixed for this entry wherever it sits.
+    const rng = seededRng(id)
+    const step = stepDownEighths(rng)
     let c
     if (prev === null) c = 9.5
     else {
-      const stepped = toEighths(prev) - stepDownEighths()
+      const stepped = toEighths(prev) - step
       c = fromEighths(stepped > 0 ? stepped : Math.floor(toEighths(prev) / 2))
     }
-    next.set(id, { ...e, scores: scoresFromComposite(c) })
+    next.set(id, { ...e, scores: scoresFromComposite(c, rng) })
     prev = c
   }
   return entries.map((e) => next.get(e.id) || e)

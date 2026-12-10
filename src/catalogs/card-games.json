@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "texas-hold-em",
       "name": "Texas Hold'em",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "spades",
       "name": "Spades",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "uno",
       "name": "Uno",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "hearts",
       "name": "Hearts",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "rummy",
       "name": "Rummy",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "euchre",
       "name": "Euchre",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "blackjack",
       "name": "Blackjack",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "solitaire",
       "name": "Solitaire",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "magic-the-gathering",
       "name": "Magic: The Gathering",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "cards-against-humanity",
       "name": "Cards Against Humanity",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "go-fish",
       "name": "Go Fish",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "bridge",
       "name": "Bridge",
       "imageUrl": "",
       "meta": {

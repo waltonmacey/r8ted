@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "michael-scott",
       "name": "Michael Scott",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "dwight-schrute",
       "name": "Dwight Schrute",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "cosmo-kramer",
       "name": "Cosmo Kramer",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "george-costanza",
       "name": "George Costanza",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "barney-stinson",
       "name": "Barney Stinson",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "ron-swanson",
       "name": "Ron Swanson",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "leslie-knope",
       "name": "Leslie Knope",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "charlie-kelly",
       "name": "Charlie Kelly",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "phoebe-buffay",
       "name": "Phoebe Buffay",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "jack-donaghy",
       "name": "Jack Donaghy",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "abed-nadir",
       "name": "Abed Nadir",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "gob-bluth",
       "name": "Gob Bluth",
       "imageUrl": "",
       "meta": {

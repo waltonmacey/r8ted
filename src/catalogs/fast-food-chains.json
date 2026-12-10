@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "chick-fil-a",
       "name": "Chick-fil-A",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "mcdonald-s",
       "name": "McDonald's",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "taco-bell",
       "name": "Taco Bell",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "wendy-s",
       "name": "Wendy's",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "chipotle",
       "name": "Chipotle",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "popeyes",
       "name": "Popeyes",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "raising-cane-s",
       "name": "Raising Cane's",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "in-n-out-burger",
       "name": "In-N-Out Burger",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "zaxby-s",
       "name": "Zaxby's",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "culver-s",
       "name": "Culver's",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "arby-s",
       "name": "Arby's",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "whataburger",
       "name": "Whataburger",
       "imageUrl": "",
       "meta": {

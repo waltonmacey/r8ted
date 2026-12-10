@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "iphone-original",
       "name": "iPhone (original)",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "iphone-4",
       "name": "iPhone 4",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "iphone-x",
       "name": "iPhone X",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "iphone-15-pro",
       "name": "iPhone 15 Pro",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "google-pixel-8-pro",
       "name": "Google Pixel 8 Pro",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "samsung-galaxy-s24-ultra",
       "name": "Samsung Galaxy S24 Ultra",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "samsung-galaxy-note-4",
       "name": "Samsung Galaxy Note 4",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "blackberry-bold-9000",
       "name": "BlackBerry Bold 9000",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "motorola-razr-v3",
       "name": "Motorola Razr V3",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "google-nexus-5",
       "name": "Google Nexus 5",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "htc-one-m8",
       "name": "HTC One M8",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "palm-treo-650",
       "name": "Palm Treo 650",
       "imageUrl": "",
       "meta": {

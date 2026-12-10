@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "1949-1953-new-york-yankees",
       "name": "1949-1953 New York Yankees",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "1927-1932-new-york-yankees",
       "name": "1927-1932 New York Yankees",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "1996-2000-new-york-yankees",
       "name": "1996-2000 New York Yankees",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "1972-1974-oakland-athletics",
       "name": "1972-1974 Oakland Athletics",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "1975-1976-cincinnati-reds",
       "name": "1975-1976 Cincinnati Reds",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "1955-1966-los-angeles-dodgers",
       "name": "1955-1966 Los Angeles Dodgers",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "1910-1914-philadelphia-athletics",
       "name": "1910-1914 Philadelphia Athletics",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "1990s-atlanta-braves",
       "name": "1990s Atlanta Braves",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "2004-2018-boston-red-sox",
       "name": "2004-2018 Boston Red Sox",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "2010-2014-san-francisco-giants",
       "name": "2010-2014 San Francisco Giants",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "1906-1908-chicago-cubs",
       "name": "1906-1908 Chicago Cubs",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "2017-2022-houston-astros",
       "name": "2017-2022 Houston Astros",
       "imageUrl": "",
       "meta": {

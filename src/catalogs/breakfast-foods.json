@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "biscuits-and-gravy",
       "name": "Biscuits and Gravy",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "pancakes",
       "name": "Pancakes",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "bacon",
       "name": "Bacon",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "waffles",
       "name": "Waffles",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "breakfast-burrito",
       "name": "Breakfast Burrito",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "french-toast",
       "name": "French Toast",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "eggs-benedict",
       "name": "Eggs Benedict",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "omelette",
       "name": "Omelette",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "cinnamon-roll",
       "name": "Cinnamon Roll",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "bagel-and-cream-cheese",
       "name": "Bagel and Cream Cheese",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "chicken-and-waffles",
       "name": "Chicken and Waffles",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "cereal",
       "name": "Cereal",
       "imageUrl": "",
       "meta": {

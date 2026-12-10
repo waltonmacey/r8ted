@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "central-bbq",
       "name": "Central BBQ",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "charlie-vergos-rendezvous",
       "name": "Charlie Vergos Rendezvous",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "cozy-corner",
       "name": "Cozy Corner",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "payne-s-bar-b-que",
       "name": "Payne's Bar-B-Que",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "franklin-barbecue",
       "name": "Franklin Barbecue",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "snow-s-bbq",
       "name": "Snow's BBQ",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "skylight-inn",
       "name": "Skylight Inn",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "rodney-scott-s-bbq",
       "name": "Rodney Scott's BBQ",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "arthur-bryant-s",
       "name": "Arthur Bryant's",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "joe-s-kansas-city",
       "name": "Joe's Kansas City",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "lexington-barbecue",
       "name": "Lexington Barbecue",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "martin-s-bar-b-que",
       "name": "Martin's Bar-B-Que",
       "imageUrl": "",
       "meta": {

@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "goku",
       "name": "Goku",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "naruto-uzumaki",
       "name": "Naruto Uzumaki",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "monkey-d-luffy",
       "name": "Monkey D. Luffy",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "edward-elric",
       "name": "Edward Elric",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "ichigo-kurosaki",
       "name": "Ichigo Kurosaki",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "gon-freecss",
       "name": "Gon Freecss",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "eren-yeager",
       "name": "Eren Yeager",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "tanjiro-kamado",
       "name": "Tanjiro Kamado",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "yusuke-urameshi",
       "name": "Yusuke Urameshi",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "izuku-midoriya",
       "name": "Izuku Midoriya",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "yuji-itadori",
       "name": "Yuji Itadori",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "spike-spiegel",
       "name": "Spike Spiegel",
       "imageUrl": "",
       "meta": {

@@ -59,12 +59,21 @@ for (const f of files) {
   if (cat.items.length < 10) warn(f, `only ${cat.items.length} items (guide says 10 to 20)`);
   if (cat.items.length > 25) err(f, `${cat.items.length} items exceeds hard ceiling of 25`);
   const names = new Set();
+  const itemIds = new Set();
   let withMeta = 0;
   const metaKeys = new Set();
   for (const it of cat.items) {
     if (!it.name) { err(f, 'item missing name'); continue; }
     if (names.has(it.name)) err(f, `duplicate item name "${it.name}"`);
     names.add(it.name);
+    // Item ids are permanent references (lists store `${catalogId}:${itemId}`),
+    // so they are required, kebab-case, and unique within the catalog.
+    if (!it.id) err(f, `item "${it.name}" missing id`);
+    else {
+      if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(it.id)) err(f, `item "${it.name}" id "${it.id}" is not kebab-case`);
+      if (itemIds.has(it.id)) err(f, `duplicate item id "${it.id}"`);
+      itemIds.add(it.id);
+    }
     if (it.imageUrl === undefined) err(f, `item "${it.name}" missing imageUrl field`);
     else if (it.imageUrl === '') missingImages++;
     else if (!/^https:\/\//.test(it.imageUrl)) err(f, `item "${it.name}" imageUrl is not https`);

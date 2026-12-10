@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "downtown",
       "name": "Downtown",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "cooper-young",
       "name": "Cooper-Young",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "overton-square",
       "name": "Overton Square",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "central-gardens",
       "name": "Central Gardens",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "harbor-town",
       "name": "Harbor Town",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "east-memphis",
       "name": "East Memphis",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "germantown",
       "name": "Germantown",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "collierville",
       "name": "Collierville",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "binghampton",
       "name": "Binghampton",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "chickasaw-gardens",
       "name": "Chickasaw Gardens",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "south-main",
       "name": "South Main",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "bartlett",
       "name": "Bartlett",
       "imageUrl": "",
       "meta": {

@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "sony-wh-1000xm5",
       "name": "Sony WH-1000XM5",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "apple-airpods-pro",
       "name": "Apple AirPods Pro",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "bose-quietcomfort",
       "name": "Bose QuietComfort",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "sennheiser-hd-600",
       "name": "Sennheiser HD 600",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "audio-technica-ath-m50x",
       "name": "Audio-Technica ATH-M50x",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "beats-studio-pro",
       "name": "Beats Studio Pro",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "airpods-max",
       "name": "AirPods Max",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "sennheiser-hd-800s",
       "name": "Sennheiser HD 800S",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "shure-se535",
       "name": "Shure SE535",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "beyerdynamic-dt-770",
       "name": "Beyerdynamic DT 770",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "jabra-elite-85t",
       "name": "Jabra Elite 85t",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "koss-porta-pro",
       "name": "Koss Porta Pro",
       "imageUrl": "",
       "meta": {

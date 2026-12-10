@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "dragon-ball-z",
       "name": "Dragon Ball Z",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "naruto",
       "name": "Naruto",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "one-piece",
       "name": "One Piece",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "bleach",
       "name": "Bleach",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "hunter-x-hunter",
       "name": "Hunter x Hunter",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "fullmetal-alchemist-brotherhood",
       "name": "Fullmetal Alchemist: Brotherhood",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "my-hero-academia",
       "name": "My Hero Academia",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "attack-on-titan",
       "name": "Attack on Titan",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "demon-slayer",
       "name": "Demon Slayer",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "jujutsu-kaisen",
       "name": "Jujutsu Kaisen",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "yu-yu-hakusho",
       "name": "Yu Yu Hakusho",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "chainsaw-man",
       "name": "Chainsaw Man",
       "imageUrl": "",
       "meta": {

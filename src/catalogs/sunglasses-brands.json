@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "ray-ban",
       "name": "Ray-Ban",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "oakley",
       "name": "Oakley",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "persol",
       "name": "Persol",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "costa-del-mar",
       "name": "Costa Del Mar",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "maui-jim",
       "name": "Maui Jim",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "warby-parker",
       "name": "Warby Parker",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "goodr",
       "name": "Goodr",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "knockaround",
       "name": "Knockaround",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "smith-optics",
       "name": "Smith Optics",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "native-eyewear",
       "name": "Native Eyewear",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "electric",
       "name": "Electric",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "vuarnet",
       "name": "Vuarnet",
       "imageUrl": "",
       "meta": {

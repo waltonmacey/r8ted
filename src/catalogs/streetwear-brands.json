@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "supreme",
       "name": "Supreme",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "stussy",
       "name": "Stussy",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "a-bathing-ape",
       "name": "A Bathing Ape",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "palace",
       "name": "Palace",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "off-white",
       "name": "Off-White",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "kith",
       "name": "Kith",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "fear-of-god",
       "name": "Fear of God",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "the-hundreds",
       "name": "The Hundreds",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "undefeated",
       "name": "Undefeated",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "aime-leon-dore",
       "name": "Aime Leon Dore",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "carhartt-wip",
       "name": "Carhartt WIP",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "noah",
       "name": "Noah",
       "imageUrl": "",
       "meta": {

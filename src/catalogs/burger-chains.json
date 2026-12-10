@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "in-n-out-burger",
       "name": "In-N-Out Burger",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "whataburger",
       "name": "Whataburger",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "five-guys",
       "name": "Five Guys",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "shake-shack",
       "name": "Shake Shack",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "culver-s",
       "name": "Culver's",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "steak-n-shake",
       "name": "Steak 'n Shake",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "wendy-s",
       "name": "Wendy's",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "mcdonald-s",
       "name": "McDonald's",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "burger-king",
       "name": "Burger King",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "smashburger",
       "name": "Smashburger",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "freddy-s",
       "name": "Freddy's",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "krystal",
       "name": "Krystal",
       "imageUrl": "",
       "meta": {

@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "athens",
       "name": "Athens",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "ann-arbor",
       "name": "Ann Arbor",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "madison",
       "name": "Madison",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "austin",
       "name": "Austin",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "chapel-hill",
       "name": "Chapel Hill",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "boulder",
       "name": "Boulder",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "oxford",
       "name": "Oxford",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "knoxville",
       "name": "Knoxville",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "charlottesville",
       "name": "Charlottesville",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "tuscaloosa",
       "name": "Tuscaloosa",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "bloomington",
       "name": "Bloomington",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "state-college",
       "name": "State College",
       "imageUrl": "",
       "meta": {

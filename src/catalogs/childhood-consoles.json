@@ -6,6 +6,7 @@
   ],
   "items": [
     {
+      "id": "nintendo-64",
       "name": "Nintendo 64",
       "imageUrl": "",
       "meta": {
@@ -14,6 +15,7 @@
       }
     },
     {
+      "id": "super-nintendo",
       "name": "Super Nintendo",
       "imageUrl": "",
       "meta": {
@@ -22,6 +24,7 @@
       }
     },
     {
+      "id": "sega-genesis",
       "name": "Sega Genesis",
       "imageUrl": "",
       "meta": {
@@ -30,6 +33,7 @@
       }
     },
     {
+      "id": "playstation",
       "name": "PlayStation",
       "imageUrl": "",
       "meta": {
@@ -38,6 +42,7 @@
       }
     },
     {
+      "id": "playstation-2",
       "name": "PlayStation 2",
       "imageUrl": "",
       "meta": {
@@ -46,6 +51,7 @@
       }
     },
     {
+      "id": "nintendo-entertainment-system",
       "name": "Nintendo Entertainment System",
       "imageUrl": "",
       "meta": {
@@ -54,6 +60,7 @@
       }
     },
     {
+      "id": "gamecube",
       "name": "GameCube",
       "imageUrl": "",
       "meta": {
@@ -62,6 +69,7 @@
       }
     },
     {
+      "id": "xbox",
       "name": "Xbox",
       "imageUrl": "",
       "meta": {
@@ -70,6 +78,7 @@
       }
     },
     {
+      "id": "game-boy",
       "name": "Game Boy",
       "imageUrl": "",
       "meta": {
@@ -78,6 +87,7 @@
       }
     },
     {
+      "id": "game-boy-advance",
       "name": "Game Boy Advance",
       "imageUrl": "",
       "meta": {
@@ -86,6 +96,7 @@
       }
     },
     {
+      "id": "sega-dreamcast",
       "name": "Sega Dreamcast",
       "imageUrl": "",
       "meta": {
@@ -94,6 +105,7 @@
       }
     },
     {
+      "id": "nintendo-wii",
       "name": "Nintendo Wii",
       "imageUrl": "",
       "meta": {
