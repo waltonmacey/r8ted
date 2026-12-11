@@ -10,10 +10,10 @@
       "id": "magic-johnson",
       "name": "Magic Johnson",
       "wiki": "Magic Johnson",
-      "imageFile": "Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg",
+      "imageFile": "https://r2.thesportsdb.com/images/media/player/thumb/36r59s1526725634.jpg",
       "imageUrl": "img/c/point-guards/magic-johnson.webp",
-      "imageCredit": "Daniel Benavides from Austin, TX / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg",
+      "imageCredit": "Magic Johnson photo / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/player/34161114",
       "meta": {
         "years": "1979-1996",
         "team": "Lakers"
@@ -23,10 +23,10 @@
       "id": "stephen-curry",
       "name": "Stephen Curry",
       "wiki": "Stephen Curry",
-      "imageFile": "Stephen_Curry,_Olympic_Games_2024_(cropped).jpg",
+      "imageFile": "https://r2.thesportsdb.com/images/media/player/thumb/z8zjkl1770406863.jpg",
       "imageUrl": "img/c/point-guards/stephen-curry.webp",
-      "imageCredit": "Clément Bardot / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg",
+      "imageCredit": "Stephen Curry photo / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/player/34160611",
       "meta": {
         "years": "2009-",
         "team": "Warriors"
@@ -36,10 +36,10 @@
       "id": "oscar-robertson",
       "name": "Oscar Robertson",
       "wiki": "Oscar Robertson",
-      "imageFile": "Oscar_Robertson_2024.jpg",
+      "imageFile": "Oscar_Robertson1971.jpg",
       "imageUrl": "img/c/point-guards/oscar-robertson.webp",
-      "imageCredit": "Governor Eric Holcomb / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson_2024.jpg",
+      "imageCredit": "Walter Iooss Jr. for Sports Illustrated / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson1971.jpg",
       "meta": {
         "years": "1960-1974",
         "team": "Royals / Bucks"
@@ -49,10 +49,10 @@
       "id": "allen-iverson",
       "name": "Allen Iverson",
       "wiki": "Allen Iverson",
-      "imageFile": "Allen_Iverson_08_B.jpg",
+      "imageFile": "Allen_Iverson_Lipofsky.jpg",
       "imageUrl": "img/c/point-guards/allen-iverson.webp",
-      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Allen_Iverson_08_B.jpg",
+      "imageCredit": "Steve Lipofsky http://www.basketballphoto.com/NBA_Basketball_Photographs.htm / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Allen_Iverson_Lipofsky.jpg",
       "meta": {
         "years": "1996-2010",
         "team": "76ers"
@@ -62,10 +62,10 @@
       "id": "isiah-thomas",
       "name": "Isiah Thomas",
       "wiki": "Isiah Thomas",
-      "imageFile": "Isiah_Thomas_2007_(cropped).jpg",
+      "imageFile": "https://r2.thesportsdb.com/images/media/player/thumb/omlffx1515099635.jpg",
       "imageUrl": "img/c/point-guards/isiah-thomas.webp",
-      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Isiah_Thomas_2007_(cropped).jpg",
+      "imageCredit": "Isiah Thomas photo / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/player/34162045",
       "meta": {
         "years": "1981-1994",
         "team": "Pistons"
@@ -75,10 +75,10 @@
       "id": "chris-paul",
       "name": "Chris Paul",
       "wiki": "Chris Paul",
-      "imageFile": "Chris_Paul_(2022_All-Star_Weekend)_(cropped).jpg",
+      "imageFile": "Chris_Paul_crop.jpg",
       "imageUrl": "img/c/point-guards/chris-paul.webp",
-      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Chris_Paul_(2022_All-Star_Weekend)_(cropped).jpg",
+      "imageCredit": "Verse Photography / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chris_Paul_crop.jpg",
       "meta": {
         "years": "2005-",
         "team": "Hornets / Clippers"
@@ -88,10 +88,10 @@
       "id": "john-stockton",
       "name": "John Stockton",
       "wiki": "John Stockton",
-      "imageFile": "John_Stockton_2022.jpg",
+      "imageFile": "John_Stockton_1988-89.jpg",
       "imageUrl": "img/c/point-guards/john-stockton.webp",
-      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:John_Stockton_2022.jpg",
+      "imageCredit": "United States Forest Service / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:John_Stockton_1988-89.jpg",
       "meta": {
         "years": "1984-2003",
         "team": "Jazz"
@@ -101,10 +101,10 @@
       "id": "jason-kidd",
       "name": "Jason Kidd",
       "wiki": "Jason Kidd",
-      "imageFile": "Jason_Kidd_Nets_coach_cropped.jpg",
+      "imageFile": "Jason_Kidd.jpg",
       "imageUrl": "img/c/point-guards/jason-kidd.webp",
-      "imageCredit": "File:Jason Kidd Nets coach.jpg: Keith Allison derivative work: Chrishmt0423 / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Jason_Kidd_Nets_coach_cropped.jpg",
+      "imageCredit": "Keith Allison from Owings Mills, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jason_Kidd.jpg",
       "meta": {
         "years": "1994-2013",
         "team": "Nets / Mavericks"
@@ -114,10 +114,10 @@
       "id": "steve-nash",
       "name": "Steve Nash",
       "wiki": "Steve Nash",
-      "imageFile": "SteveNash2014.jpg",
+      "imageFile": "Steve_Nash_00054544.jpg",
       "imageUrl": "img/c/point-guards/steve-nash.webp",
-      "imageCredit": "Scott L from Los Angeles, United States of America / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:SteveNash2014.jpg",
+      "imageCredit": "Keith Allison from Baltimore, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Steve_Nash_00054544.jpg",
       "meta": {
         "years": "1996-2014",
         "team": "Suns"
@@ -127,10 +127,10 @@
       "id": "russell-westbrook",
       "name": "Russell Westbrook",
       "wiki": "Russell Westbrook",
-      "imageFile": "Russell_Westbrook_(March_21,_2022)_(cropped).jpg",
+      "imageFile": "Russell_Westbrook_dribbling_vs_Cavs_(cropped).jpg",
       "imageUrl": "img/c/point-guards/russell-westbrook.webp",
-      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Russell_Westbrook_(March_21,_2022)_(cropped).jpg",
+      "imageCredit": "Erik Drost from United States / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Russell_Westbrook_dribbling_vs_Cavs_(cropped).jpg",
       "meta": {
         "years": "2008-",
         "team": "Thunder"
@@ -140,10 +140,10 @@
       "id": "walt-frazier",
       "name": "Walt Frazier",
       "wiki": "Walt Frazier",
-      "imageFile": "Walt_Frazier_(cropped).jpg",
+      "imageFile": "Walt_Frazier_and_Lucius_Allen.jpeg",
       "imageUrl": "img/c/point-guards/walt-frazier.webp",
-      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Walt_Frazier_(cropped).jpg",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Walt_Frazier_and_Lucius_Allen.jpeg",
       "meta": {
         "years": "1967-1980",
         "team": "Knicks"
