@@ -10,7 +10,7 @@
 
 import NoteButton from '../components/NoteButton'
 import { catalogTarget, subTarget } from '../lib/notes'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { catalogsForSubcategory, suggestKeyStat, itemRef, imageFields } from '../lib/catalogLoader'
@@ -27,11 +27,14 @@ export default function NewList() {
   const domain = getDomain(domainId)
   const sub = getSubcategory(domainId, subId)
   const catalogs = catalogsForSubcategory(subId)
+  // "Rank it" links on the subcategory page arrive with ?catalog=<id>.
+  const [params] = useSearchParams()
+  const wanted = catalogs.find((c) => c.id === params.get('catalog'))
 
-  const [title, setTitle] = useState('')
+  const [title, setTitle] = useState(wanted?.name ?? '')
   const [tagline, setTagline] = useState('')
   const [labels, setLabels] = useState(sub ? sub.defaultScoreLabels.slice() : ['', '', '', ''])
-  const [catalogId, setCatalogId] = useState(catalogs[0]?.id ?? '')
+  const [catalogId, setCatalogId] = useState(wanted?.id ?? catalogs[0]?.id ?? '')
   const [busy, setBusy] = useState(false)
 
   if (!domain || !sub) return <NotFound label="subcategory" />
