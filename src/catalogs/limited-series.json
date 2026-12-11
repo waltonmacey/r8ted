@@ -4,17 +4,17 @@
   "subcategories": [
     "tv-anime"
   ],
-  "grade": "F",
+  "grade": "A",
   "items": [
     {
       "id": "chernobyl",
       "name": "Chernobyl",
       "wiki": "Chernobyl (miniseries)",
       "search": "chernobyl tv",
-      "imageFile": "Craig_Mazin,_MovieZine_interview_(cropped).png",
+      "imageFile": "https://image.tmdb.org/t/p/original/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
       "imageUrl": "img/c/limited-series/chernobyl.webp",
-      "imageCredit": "Jonatan Blomberg / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Craig_Mazin,_MovieZine_interview_(cropped).png",
+      "imageCredit": "Chernobyl (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/87108",
       "meta": {
         "year": "2019",
         "network": "HBO"
@@ -25,10 +25,10 @@
       "name": "Band of Brothers",
       "wiki": "Band of Brothers (miniseries)",
       "search": "band of brothers",
-      "imageFile": "Band_of_Brothers_–_Wir_waren_wie_Brüder.svg",
+      "imageFile": "https://image.tmdb.org/t/p/original/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
       "imageUrl": "img/c/limited-series/band-of-brothers.webp",
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Band_of_Brothers_%E2%80%93_Wir_waren_wie_Br%C3%BCder.svg",
+      "imageCredit": "Band of Brothers (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4613",
       "meta": {
         "year": "2001",
         "network": "HBO"
@@ -39,10 +39,10 @@
       "name": "True Detective: Season 1",
       "wiki": "True Detective",
       "search": "true detective",
-      "imageFile": "Woody_Harrelson_and_Matthew_McConaughey_at_the_66th_Primetime_Emmy_Awards.jpg",
+      "imageFile": "own:e0b8f44bc371.jpeg",
       "imageUrl": "img/c/limited-series/true-detective-season-1.webp",
-      "imageCredit": "VOA News / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Woody_Harrelson_and_Matthew_McConaughey_at_the_66th_Primetime_Emmy_Awards.jpg",
+      "imageCredit": "via image.tmdb.org",
+      "imageSource": "https://image.tmdb.org/t/p/original/mV16EBXQ6kDWpj31P6BEhmzTTkd.jpg",
       "meta": {
         "year": "2014",
         "network": "HBO"
@@ -52,10 +52,10 @@
       "id": "the-night-of",
       "name": "The Night Of",
       "search": "the night of tv",
-      "imageFile": "Saturday_Night_Live_2024.svg",
+      "imageFile": "https://image.tmdb.org/t/p/original/q13XJHdnsmxQL9rXRcnNDrZGHjO.jpg",
       "imageUrl": "img/c/limited-series/the-night-of.webp",
-      "imageCredit": "TheOffShoot / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Saturday_Night_Live_2024.svg",
+      "imageCredit": "The Night Of (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/66276",
       "meta": {
         "year": "2016",
         "network": "HBO"
@@ -65,31 +65,37 @@
       "id": "task",
       "name": "Task",
       "search": "task",
+      "imageFile": "https://image.tmdb.org/t/p/original/9JdL1aQdAQiyYYQ2xCqbHaEcZt8.jpg",
+      "imageUrl": "img/c/limited-series/task.webp",
+      "imageCredit": "Task (2025) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/228305",
       "meta": {
         "year": "2025",
         "network": "HBO"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "mare-of-easttown",
       "name": "Mare of Easttown",
       "search": "mare of easttown",
+      "imageFile": "https://image.tmdb.org/t/p/original/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
+      "imageUrl": "img/c/limited-series/mare-of-easttown.webp",
+      "imageCredit": "Mare of Easttown (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/115004",
       "meta": {
         "year": "2021",
         "network": "HBO"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-queen-s-gambit",
       "name": "The Queen's Gambit",
       "wiki": "The Queen's Gambit (miniseries)",
       "search": "queen's gambit",
-      "imageFile": "TheQueensGambitCropped.png",
+      "imageFile": "https://image.tmdb.org/t/p/original/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
       "imageUrl": "img/c/limited-series/the-queen-s-gambit.webp",
-      "imageCredit": "Flitcraft Ltd, Wonderful Films / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:TheQueensGambitCropped.png",
+      "imageCredit": "The Queen's Gambit (2020) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/87739",
       "meta": {
         "year": "2020",
         "network": "Netflix"
@@ -99,21 +105,24 @@
       "id": "sharp-objects",
       "name": "Sharp Objects",
       "search": "sharp object",
+      "imageFile": "https://image.tmdb.org/t/p/original/1SGovj2qDdkJexvhFiXllj9EYfu.jpg",
+      "imageUrl": "img/c/limited-series/sharp-objects.webp",
+      "imageCredit": "Sharp Objects (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/70453",
       "meta": {
         "year": "2018",
         "network": "HBO"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "fargo-season-1",
       "name": "Fargo: Season 1",
       "wiki": "Fargo (TV series)",
       "search": "fargo tv",
-      "imageFile": "Fargo_(TV_logo).svg",
+      "imageFile": "https://image.tmdb.org/t/p/original/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
       "imageUrl": "img/c/limited-series/fargo-season-1.webp",
-      "imageCredit": "FX Networks / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Fargo_(TV_logo).svg",
+      "imageCredit": "Fargo (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/60622",
       "meta": {
         "year": "2014",
         "network": "FX"
@@ -122,20 +131,26 @@
     {
       "id": "when-they-see-us",
       "name": "When They See Us",
+      "imageFile": "https://image.tmdb.org/t/p/original/oPv3nNtkuc6EPEql5lgdOuQNHuG.jpg",
+      "imageUrl": "img/c/limited-series/when-they-see-us.webp",
+      "imageCredit": "When They See Us (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/81355",
       "meta": {
         "year": "2019",
         "network": "Netflix"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "godless",
       "name": "Godless",
+      "imageFile": "https://image.tmdb.org/t/p/original/ePOD0ofGWFDTbZR84QhM7kpYMPX.jpg",
+      "imageUrl": "img/c/limited-series/godless.webp",
+      "imageCredit": "Godless (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/73467",
       "meta": {
         "year": "2017",
         "network": "Netflix"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

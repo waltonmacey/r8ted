@@ -54,66 +54,91 @@
     {
       "id": "super-mario-64",
       "name": "Super Mario 64",
+      "wiki": "Super Mario 64",
+      "imageFile": "Super_Mario_64_logo.png",
+      "imageUrl": "img/c/n64-games/super-mario-64.webp",
+      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Super_Mario_64_logo.png",
       "meta": {
         "year": "1996",
         "developer": "Nintendo EAD"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
-      "noImage": true,
+      "wiki": "The Legend of Zelda",
+      "imageFile": "Zelda_Logo.svg",
+      "imageUrl": "img/c/n64-games/the-legend-of-zelda-ocarina-of-time.webp",
+      "imageCredit": "Nintendo Sonarpulse at en.wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zelda_Logo.svg",
       "meta": {
         "year": "1998",
         "developer": "Nintendo EAD"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "perfect-dark",
       "name": "Perfect Dark",
+      "wiki": "Perfect Dark",
+      "imageFile": "Perfect_Dark_logo_black.svg",
+      "imageUrl": "img/c/n64-games/perfect-dark.webp",
+      "imageCredit": "various / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Perfect_Dark_logo_black.svg",
       "meta": {
         "year": "2000",
         "developer": "Rare"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "star-fox-64",
       "name": "Star Fox 64",
+      "imageFile": "https://image.tmdb.org/t/p/original/yh2i3Mr5XkiGuXkf3yDWkbyAm9Q.jpg",
+      "imageUrl": "img/c/n64-games/star-fox-64.webp",
+      "imageCredit": "Star Fox Zero: The Battle Begins (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/393808",
       "meta": {
         "year": "1997",
         "developer": "Nintendo EAD"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "donkey-kong-64",
-      "name": "Donkey Kong 64",
+      "name": "Donkey Kong",
+      "search": "Donkey Kong",
+      "imageFile": "Donkey_Kong_arcade.jpg",
+      "imageUrl": "img/c/n64-games/donkey-kong-64.webp",
+      "imageCredit": "Joshua Driggs (ZapWizard) (take photo), bayo (remove the background) / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade.jpg",
       "meta": {
         "year": "1999",
         "developer": "Rare"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "paper-mario",
       "name": "Paper Mario",
+      "wiki": "Paper Mario",
+      "imageFile": "Paper_Mario_Logo.png",
+      "imageUrl": "img/c/n64-games/paper-mario.webp",
+      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Paper_Mario_Logo.png",
       "meta": {
         "year": "2000",
         "developer": "Intelligent Systems"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "diddy-kong-racing",
       "name": "Diddy Kong Racing",
+      "imageFile": "https://image.tmdb.org/t/p/original/wSv94x0apSyMURqKN5Fk7K8wH1Z.jpg",
+      "imageUrl": "img/c/n64-games/diddy-kong-racing.webp",
+      "imageCredit": "Diddy Kong Racing: A Wild Racing Adventure! (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/309355",
       "meta": {
         "year": "1997",
         "developer": "Rare"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }
