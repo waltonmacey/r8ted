@@ -10,6 +10,7 @@ import Domain from './pages/Domain'
 import Subcategory from './pages/Subcategory'
 import ListDetail from './pages/ListDetail'
 import NewList from './pages/NewList'
+import MyLists from './pages/MyLists'
 import ContenderPicker from './pages/ContenderPicker'
 import Arrange from './pages/Arrange'
 import AdminNotes from './pages/AdminNotes'
@@ -40,6 +41,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/sub/:domainId/:subId" element={<Subcategory />} />
             <Route path="/list/:listId" element={<ListDetail />} />
             <Route path="/new/:domainId/:subId" element={<NewList />} />
+            <Route path="/me" element={<MyLists />} />
             <Route path="/pick/:listId" element={<ContenderPicker />} />
             <Route path="/arrange/:listId" element={<Arrange />} />
             <Route path="/admin/notes" element={<AdminNotes />} />

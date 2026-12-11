@@ -1,6 +1,7 @@
 {
   "id": "nolan-films",
   "name": "Christopher Nolan Films",
+  "tagline": "Every Nolan film, ranked.",
   "subcategories": [
     "movies"
   ],

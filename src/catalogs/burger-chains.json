@@ -1,6 +1,7 @@
 {
   "id": "burger-chains",
   "name": "Burger Chains",
+  "tagline": "Every drive-thru burger, settled.",
   "subcategories": [
     "restaurants"
   ],

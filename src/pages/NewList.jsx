@@ -30,11 +30,20 @@ export default function NewList() {
   // "Rank it" links on the subcategory page arrive with ?catalog=<id>.
   const [params] = useSearchParams()
   const wanted = catalogs.find((c) => c.id === params.get('catalog'))
+  const first = wanted ?? catalogs[0]
 
-  const [title, setTitle] = useState(wanted?.name ?? '')
-  const [tagline, setTagline] = useState('')
+  // Title and tagline follow the chosen catalog until the user types their own.
+  const [title, setTitle] = useState(first?.name ?? '')
+  const [tagline, setTagline] = useState(first?.tagline ?? '')
+  const [edited, setEdited] = useState({ title: false, tagline: false })
   const [labels, setLabels] = useState(sub ? sub.defaultScoreLabels.slice() : ['', '', '', ''])
-  const [catalogId, setCatalogId] = useState(wanted?.id ?? catalogs[0]?.id ?? '')
+  const [catalogId, setCatalogId] = useState(first?.id ?? '')
+
+  function pickCatalog(c) {
+    setCatalogId(c?.id ?? '')
+    if (!edited.title) setTitle(c?.name ?? '')
+    if (!edited.tagline) setTagline(c?.tagline ?? '')
+  }
   const [busy, setBusy] = useState(false)
 
   if (!domain || !sub) return <NotFound label="subcategory" />
@@ -89,10 +98,10 @@ export default function NewList() {
 
       <div className="mt-10 max-w-xl space-y-6">
         <Field label="Title">
-          <input value={title} onChange={(e) => setTitle(e.target.value)} className={inp} placeholder="Point Guards" />
+          <input value={title} onChange={(e) => { setTitle(e.target.value); setEdited((x) => ({ ...x, title: true })) }} className={inp} placeholder="Point Guards" />
         </Field>
         <Field label="Tagline">
-          <input value={tagline} onChange={(e) => setTagline(e.target.value)} className={inp} placeholder="The floor generals, ranked." />
+          <input value={tagline} onChange={(e) => { setTagline(e.target.value); setEdited((x) => ({ ...x, tagline: true })) }} className={inp} placeholder="The floor generals, ranked." />
         </Field>
         <div>
           <span className="eyebrow">Score labels (inherited from {sub.name}, editable)</span>
@@ -126,15 +135,18 @@ export default function NewList() {
                     type="radio"
                     name="catalog"
                     checked={catalogId === c.id}
-                    onChange={() => setCatalogId(c.id)}
+                    onChange={() => pickCatalog(c)}
                   />
-                  <span className="font-ui text-sm font-medium">{c.name}</span>
-                  <span className="ml-auto font-mono text-xs text-on-surface-variant">{c.items.length} items</span>
+                  <span className="min-w-0">
+                    <span className="block font-ui text-sm font-medium">{c.name}</span>
+                    {c.tagline && <span className="block truncate font-body text-xs text-on-surface-variant">{c.tagline}</span>}
+                  </span>
+                  <span className="ml-auto shrink-0 font-mono text-xs text-on-surface-variant">{c.items.length} items</span>
                   <NoteButton target={catalogTarget(c)} variant="overlay" />
                 </label>
               ))}
               <label className="flex cursor-pointer items-center gap-3 rounded border border-outline-variant bg-surface-container px-4 py-3 hover:border-secondary-container">
-                <input type="radio" name="catalog" checked={catalogId === ''} onChange={() => setCatalogId('')} />
+                <input type="radio" name="catalog" checked={catalogId === ''} onChange={() => pickCatalog(null)} />
                 <span className="font-ui text-sm font-medium">No catalog</span>
                 <span className="ml-auto font-mono text-xs text-on-surface-variant">start empty</span>
               </label>
@@ -155,8 +167,9 @@ export default function NewList() {
   )
 }
 
+// 16px on phones: iOS zooms the page into any field smaller than that.
 const inp =
-  'focus-ring w-full border border-outline-variant bg-background px-3 py-2 font-body text-sm text-on-surface placeholder:text-on-surface-variant'
+  'focus-ring w-full min-w-0 border border-outline-variant bg-background px-3 py-2 font-body text-base text-on-surface placeholder:text-on-surface-variant sm:text-sm'
 
 function Field({ label, children }) {
   return (

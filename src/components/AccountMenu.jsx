@@ -21,6 +21,7 @@ export function Initials({ handle, size = 28 }) {
 
 export default function AccountMenu({ onSignIn }) {
   const { firebaseEnabled, user, handle, isAdmin, signOut } = useAuth()
+  const navigate = useNavigate()
   const [open, setOpen] = useState(false)
   const [confirmDelete, setConfirmDelete] = useState(false)
   const box = useRef(null)
@@ -75,6 +76,7 @@ export default function AccountMenu({ onSignIn }) {
             {handle ? `@${handle}` : 'No handle yet'}
             {isAdmin && ' / admin'}
           </p>
+          <MenuItem onClick={() => { setOpen(false); navigate('/me') }}>Your lists</MenuItem>
           <MenuItem onClick={() => { setOpen(false); signOut() }}>Sign out</MenuItem>
           <MenuItem danger onClick={() => { setOpen(false); setConfirmDelete(true) }}>Delete account</MenuItem>
         </div>

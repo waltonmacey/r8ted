@@ -1,0 +1,208 @@
+{
+  "id": "revenge-movies",
+  "name": "Revenge Movies",
+  "tagline": "Served cold, ranked.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "john-wick",
+      "name": "John Wick",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
+      "imageCredit": "John Wick (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/245891",
+      "meta": {
+        "year": "2014",
+        "director": "Chad Stahelski"
+      }
+    },
+    {
+      "id": "kill-bill-vol-1",
+      "name": "Kill Bill: Vol. 1",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "imageCredit": "Kill Bill: Vol. 1 (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/24",
+      "meta": {
+        "year": "2003",
+        "director": "Quentin Tarantino"
+      }
+    },
+    {
+      "id": "kill-bill-vol-2",
+      "name": "Kill Bill: Vol. 2",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
+      "imageCredit": "Kill Bill: Vol. 2 (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/393",
+      "meta": {
+        "year": "2004",
+        "director": "Quentin Tarantino"
+      }
+    },
+    {
+      "id": "gladiator",
+      "name": "Gladiator",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+      "imageCredit": "Gladiator (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/98",
+      "meta": {
+        "year": "2000",
+        "director": "Ridley Scott"
+      }
+    },
+    {
+      "id": "oldboy",
+      "name": "Oldboy",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+      "imageCredit": "Oldboy (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/670",
+      "meta": {
+        "year": "2003",
+        "director": "Park Chan-wook"
+      }
+    },
+    {
+      "id": "taken",
+      "name": "Taken",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg",
+      "imageCredit": "Taken (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/8681",
+      "meta": {
+        "year": "2008",
+        "director": "Pierre Morel"
+      }
+    },
+    {
+      "id": "the-revenant",
+      "name": "The Revenant",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+      "imageCredit": "The Revenant (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/281957",
+      "meta": {
+        "year": "2015",
+        "director": "Alejandro G. Iñárritu"
+      }
+    },
+    {
+      "id": "man-on-fire",
+      "name": "Man on Fire",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/grCGLCcTHv9TChibzOwzUpykcjB.jpg",
+      "imageCredit": "Man on Fire (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9509",
+      "meta": {
+        "year": "2004",
+        "director": "Tony Scott"
+      }
+    },
+    {
+      "id": "django-unchained",
+      "name": "Django Unchained",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+      "imageCredit": "Django Unchained (2012) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/68718",
+      "meta": {
+        "year": "2012",
+        "director": "Quentin Tarantino"
+      }
+    },
+    {
+      "id": "inglourious-basterds",
+      "name": "Inglourious Basterds",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+      "imageCredit": "Inglourious Basterds (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/16869",
+      "meta": {
+        "year": "2009",
+        "director": "Quentin Tarantino"
+      }
+    },
+    {
+      "id": "the-count-of-monte-cristo",
+      "name": "The Count of Monte Cristo",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/sAT1P3FGhtJ68anUyJScnMu8t1l.jpg",
+      "imageCredit": "The Count of Monte Cristo (2024) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1084736",
+      "meta": {
+        "year": "2024",
+        "director": "Alexandre de La Patellière, Matthieu Delaporte"
+      }
+    },
+    {
+      "id": "the-equalizer",
+      "name": "The Equalizer",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/9u4yW7yPA0BQ2pv9XwiNzItwvp8.jpg",
+      "imageCredit": "The Equalizer (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/156022",
+      "meta": {
+        "year": "2014",
+        "director": "Antoine Fuqua"
+      }
+    },
+    {
+      "id": "nobody",
+      "name": "Nobody",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
+      "imageCredit": "Nobody (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/615457",
+      "meta": {
+        "year": "2021",
+        "director": "Ilya Naishuller"
+      }
+    },
+    {
+      "id": "the-crow",
+      "name": "The Crow",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/rMMB3v6jYHjsvXRNJYESacoTD7j.jpg",
+      "imageCredit": "The Crow (1994) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9495",
+      "meta": {
+        "year": "1994",
+        "director": "Alex Proyas"
+      }
+    },
+    {
+      "id": "promising-young-woman",
+      "name": "Promising Young Woman",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/73QoFJFmUrJfDG2EynFjNc5gJxk.jpg",
+      "imageCredit": "Promising Young Woman (2020) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/582014",
+      "meta": {
+        "year": "2020",
+        "director": "Emerald Fennell"
+      }
+    },
+    {
+      "id": "the-northman",
+      "name": "The Northman",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg",
+      "imageCredit": "The Northman (2022) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/639933",
+      "meta": {
+        "year": "2022",
+        "director": "Robert Eggers"
+      }
+    },
+    {
+      "id": "unforgiven",
+      "name": "Unforgiven",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/54roTwbX9fltg85zjsmrooXAs12.jpg",
+      "imageCredit": "Unforgiven (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/33",
+      "meta": {
+        "year": "1992",
+        "director": "Clint Eastwood"
+      }
+    },
+    {
+      "id": "big-fat-liar",
+      "name": "Big Fat Liar",
+      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/3EjpQeyOpH8VIaWqIq6SpCQrCks.jpg",
+      "imageCredit": "Big Fat Liar (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11870",
+      "meta": {
+        "year": "2002",
+        "director": "Shawn Levy"
+      }
+    }
+  ]
+}

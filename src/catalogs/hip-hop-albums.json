@@ -1,6 +1,7 @@
 {
   "id": "hip-hop-albums",
   "name": "Hip-Hop Albums",
+  "tagline": "The records that moved the culture.",
   "subcategories": [
     "music-audio"
   ],

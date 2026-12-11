@@ -1,6 +1,7 @@
 {
   "id": "hiking-trails",
   "name": "Hiking Trails",
+  "tagline": "The trails worth the climb.",
   "subcategories": [
     "outdoors-parks"
   ],

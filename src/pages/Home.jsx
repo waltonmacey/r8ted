@@ -162,12 +162,19 @@ function YourLists({ lists, guest }) {
   return (
     <section className="mt-12">
       <div className="flex items-baseline justify-between gap-4">
-        <h2 className="font-display text-headline-md">Your lists</h2>
-        {guest && (
-          <span className="font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
-            Saved in this browser
-          </span>
-        )}
+        <h2 className="font-display text-headline-md">
+          <Link to="/me" className="focus-ring hover:text-secondary-container">Your lists</Link>
+        </h2>
+        <div className="flex items-baseline gap-4">
+          {guest && (
+            <span className="hidden font-mono text-[11px] uppercase tracking-widest text-on-surface-variant sm:inline">
+              Saved in this browser
+            </span>
+          )}
+          <Link to="/me" className="focus-ring font-mono text-xs uppercase tracking-wider text-secondary-container hover:text-secondary">
+            See all →
+          </Link>
+        </div>
       </div>
       <div className="-mx-4 mt-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 lg:mx-0 lg:px-0">
         {lists.map((l) => {

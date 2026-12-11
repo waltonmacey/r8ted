@@ -1,6 +1,7 @@
 {
   "id": "candy",
   "name": "Candy",
+  "tagline": "The checkout aisle, ranked.",
   "subcategories": [
     "food-drink"
   ],

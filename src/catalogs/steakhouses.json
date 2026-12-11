@@ -1,6 +1,7 @@
 {
   "id": "steakhouses",
   "name": "Steakhouses",
+  "tagline": "Where to order the ribeye.",
   "subcategories": [
     "restaurants"
   ],

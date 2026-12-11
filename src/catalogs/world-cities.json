@@ -1,6 +1,7 @@
 {
   "id": "world-cities",
   "name": "World Cities",
+  "tagline": "The planet's great cities.",
   "subcategories": [
     "cities-travel"
   ],

@@ -1,6 +1,7 @@
 {
   "id": "nba-title-teams",
   "name": "NBA Championship Teams",
+  "tagline": "The best teams to win it all.",
   "subcategories": [
     "teams-dynasties"
   ],

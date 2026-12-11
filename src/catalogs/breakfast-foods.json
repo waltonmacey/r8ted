@@ -1,6 +1,7 @@
 {
   "id": "breakfast-foods",
   "name": "Breakfast Foods",
+  "tagline": "The most important meal, ranked.",
   "subcategories": [
     "food-drink"
   ],

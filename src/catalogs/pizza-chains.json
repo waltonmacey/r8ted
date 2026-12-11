@@ -1,6 +1,7 @@
 {
   "id": "pizza-chains",
   "name": "Pizza Chains",
+  "tagline": "Delivery, ranked.",
   "subcategories": [
     "restaurants"
   ],

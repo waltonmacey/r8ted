@@ -1,6 +1,7 @@
 {
   "id": "websites-all-time",
   "name": "Websites of All Time",
+  "tagline": "The sites that built the internet.",
   "subcategories": [
     "internet-apps"
   ],

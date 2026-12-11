@@ -1,6 +1,7 @@
 {
   "id": "world-cuisines",
   "name": "World Cuisines",
+  "tagline": "The world, one plate at a time.",
   "subcategories": [
     "food-drink"
   ],

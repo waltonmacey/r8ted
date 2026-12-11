@@ -1,6 +1,7 @@
 {
   "id": "clothing-brands",
   "name": "Clothing Brands",
+  "tagline": "What's actually worth wearing.",
   "subcategories": [
     "style-brands"
   ],

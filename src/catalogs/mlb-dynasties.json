@@ -1,6 +1,7 @@
 {
   "id": "mlb-dynasties",
   "name": "MLB Dynasties",
+  "tagline": "Baseball's greatest runs.",
   "subcategories": [
     "teams-dynasties"
   ],

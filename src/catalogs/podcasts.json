@@ -1,6 +1,7 @@
 {
   "id": "podcasts",
   "name": "Podcasts",
+  "tagline": "The shows worth the earbuds.",
   "subcategories": [
     "music-audio"
   ],

@@ -1,6 +1,7 @@
 {
   "id": "fast-food-chains",
   "name": "Fast Food Chains",
+  "tagline": "The drive-thru, ranked.",
   "subcategories": [
     "restaurants"
   ],

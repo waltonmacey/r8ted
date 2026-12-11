@@ -1,6 +1,7 @@
 {
   "id": "countries",
   "name": "Countries",
+  "tagline": "The whole map, ranked.",
   "subcategories": [
     "cities-travel"
   ],

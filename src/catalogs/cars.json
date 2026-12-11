@@ -1,6 +1,7 @@
 {
   "id": "cars",
   "name": "Cars",
+  "tagline": "The machines worth wanting.",
   "subcategories": [
     "gear-tech"
   ],

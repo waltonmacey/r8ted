@@ -18,6 +18,16 @@
     color: theme('colors.on-surface');
     font-family: theme('fontFamily.body');
     -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+  }
+  /* iOS Safari zooms the page into any field under 16px and leaves it zoomed.
+     Every form field on the site gets 16px on phones. */
+  @media (max-width: 639px) {
+    input:not([type='radio']):not([type='checkbox']):not([type='range']),
+    textarea,
+    select {
+      font-size: 16px !important;
+    }
   }
   /* Cyan selection on dark teal, per mockup body tag (spec section 8). */
   ::selection {

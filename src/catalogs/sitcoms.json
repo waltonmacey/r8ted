@@ -1,6 +1,7 @@
 {
   "id": "sitcoms",
   "name": "Sitcoms",
+  "tagline": "The best half hours on TV.",
   "subcategories": [
     "tv-anime"
   ],

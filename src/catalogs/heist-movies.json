@@ -1,6 +1,7 @@
 {
   "id": "heist-movies",
   "name": "Heist Movies",
+  "tagline": "The best jobs ever pulled.",
   "subcategories": [
     "movies"
   ],

@@ -1,6 +1,7 @@
 {
   "id": "us-cities",
   "name": "US Cities",
+  "tagline": "Where to live, visit or eat, ranked.",
   "subcategories": [
     "cities-travel"
   ],

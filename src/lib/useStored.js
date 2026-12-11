@@ -1,16 +1,55 @@
 // Data hooks that wait for auth to settle and refetch when the signed-in user
 // changes: a private list is only readable once Firebase knows who is asking.
+//
+// Speed: every browse page needs every list, and a cold load waits on the
+// Firebase SDK, the auth check and two queries. useLists shows the last result
+// this browser saw straight away (kept per account in localStorage), then
+// swaps in the fresh one. The cache is only ever read for display: nothing
+// saves a list that came out of it.
 
 import { useCallback, useEffect, useState } from 'react'
 import { useAuth } from './auth'
 import { getStorage } from './storage'
 
+const CACHE_KEY = 'r8ted:lists-cache:v1'
+const MAX_BYTES = 2_000_000
+
+function readCache() {
+  try {
+    return JSON.parse(localStorage.getItem(CACHE_KEY)) || null
+  } catch {
+    return null
+  }
+}
+
+function writeCache(who, lists) {
+  try {
+    const text = JSON.stringify({ who, lists })
+    if (text.length > MAX_BYTES) localStorage.removeItem(CACHE_KEY)
+    else localStorage.setItem(CACHE_KEY, text)
+  } catch {
+    // Storage full or blocked: the cache is optional.
+  }
+}
+
 export function useLists() {
-  const { ready, version } = useAuth()
-  const [lists, setLists] = useState([])
+  const { ready, version, user } = useAuth()
+  const who = user?.uid ?? 'anon'
+  const [lists, setLists] = useState(() => {
+    const c = readCache()
+    // Before auth settles we don't know who is looking; the last account this
+    // browser used is the best guess. After, only that account's copy.
+    return c && (!ready || c.who === who) ? c.lists : []
+  })
   const reload = useCallback(() => {
-    if (ready) getStorage().getLists().then(setLists)
-  }, [ready])
+    if (!ready) return
+    getStorage()
+      .getLists()
+      .then((ls) => {
+        setLists(ls)
+        writeCache(who, ls)
+      })
+  }, [ready, who])
   useEffect(reload, [reload, version])
   return [lists, setLists, reload]
 }
@@ -24,4 +63,13 @@ export function useStoredList(listId) {
   }, [ready, listId])
   useEffect(reload, [reload, version])
   return [list, setList, reload]
+}
+
+// Clear the cached lists, e.g. on sign-out or account deletion.
+export function clearListCache() {
+  try {
+    localStorage.removeItem(CACHE_KEY)
+  } catch {
+    /* ignore */
+  }
 }

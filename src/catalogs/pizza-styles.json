@@ -1,6 +1,7 @@
 {
   "id": "pizza-styles",
   "name": "Pizza Styles",
+  "tagline": "Thin, thick, folded, ranked.",
   "subcategories": [
     "food-drink"
   ],

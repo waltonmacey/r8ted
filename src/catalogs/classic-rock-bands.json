@@ -1,6 +1,7 @@
 {
   "id": "classic-rock-bands",
   "name": "Classic Rock Bands",
+  "tagline": "The bands that built the radio.",
   "subcategories": [
     "music-audio"
   ],

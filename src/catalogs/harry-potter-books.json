@@ -1,6 +1,7 @@
 {
   "id": "harry-potter-books",
   "name": "Harry Potter Novels",
+  "tagline": "Seven books, one ranking.",
   "subcategories": [
     "books-comics"
   ],

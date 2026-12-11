@@ -1,6 +1,7 @@
 {
   "id": "sodas",
   "name": "Sodas",
+  "tagline": "The fountain, ranked.",
   "subcategories": [
     "food-drink"
   ],

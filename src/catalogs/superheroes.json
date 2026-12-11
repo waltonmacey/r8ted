@@ -1,6 +1,7 @@
 {
   "id": "superheroes",
   "name": "Superheroes",
+  "tagline": "Capes, ranked.",
   "subcategories": [
     "characters"
   ],

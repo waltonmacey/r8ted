@@ -16,6 +16,7 @@ import { createContext, useCallback, useContext, useEffect, useState } from 'rea
 import { firebaseEnabled, getFirebase, OWNER_EMAIL } from './firebase'
 import { getStorage, setSession, GUEST } from './storage'
 import { isProfane } from './profanity'
+import { clearListCache } from './useStored'
 
 const Ctx = createContext(null)
 
@@ -130,6 +131,7 @@ export function AuthProvider({ children }) {
     }
     const { signOut: out } = await import('firebase/auth')
     const { auth } = await getFirebase()
+    clearListCache()
     await out(auth)
   }
 
@@ -190,6 +192,7 @@ export function AuthProvider({ children }) {
       if (state.handle) await deleteDoc(doc(db, 'handles', state.handle))
       await deleteDoc(doc(db, 'users', u.uid))
       await authFns.deleteUser(u)
+      clearListCache()
       return { ok: true }
     } catch (err) {
       if (err?.code === 'auth/popup-closed-by-user') return { ok: false, error: '' }
