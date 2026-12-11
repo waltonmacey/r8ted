@@ -4,6 +4,8 @@
 // Culture pages, matching the mockup). Our score columns stand in for the
 // mockup's era column; composite is the right-aligned mono accent value.
 
+import NoteButton from './NoteButton'
+import { entryTarget } from '../lib/notes'
 import { compositeText } from '../lib/entries'
 import RankNudge from './RankNudge'
 
@@ -47,7 +49,10 @@ export default function BeyondTable({ entries, startRank, scoreLabels, accent, c
                   </span>
                 </td>
                 <td className="px-3 py-4 font-display text-body-md font-medium text-on-background transition-colors group-hover:text-[color:var(--accent)]">
-                  {e.name}
+                  <span className="flex items-center gap-2">
+                    {e.name}
+                    <NoteButton target={entryTarget(e)} variant="overlay" />
+                  </span>
                 </td>
                 {e.scores.map((s, j) => (
                   <td key={j} className="hidden px-3 py-4 font-mono text-xs text-on-surface-variant md:table-cell">

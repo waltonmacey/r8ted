@@ -12,6 +12,8 @@
 // editable in EntryEditor. The Edit affordance is retained app chrome the
 // static POCs did not carry.
 
+import NoteButton from './NoteButton'
+import { entryTarget } from '../lib/notes'
 import { compositeText, entryImage, onImageError } from '../lib/entries'
 import BarcodeRow from './BarcodeRow'
 import RankNudge from './RankNudge'
@@ -55,7 +57,8 @@ export function QuadCard({ entry, rank, accent, canEdit, onEdit, dragProps = {},
       >
         {String(rank).padStart(2, '0')}
       </span>
-      <div className="aspect-[4/5] w-[76px] shrink-0 overflow-hidden rounded-sm bg-surface-container-highest">
+      <div className="relative aspect-[4/5] w-[76px] shrink-0 overflow-hidden rounded-sm bg-surface-container-highest">
+        <NoteButton target={entryTarget(entry)} variant="overlay" className="absolute left-1 top-1 z-10" />
         <img
           src={entryImage(entry)}
           onError={onImageError(entry)}
@@ -96,6 +99,7 @@ export function TheOneCard({ entry, scoreLabels, accent, canEdit, onEdit, dragPr
       {...dragProps}
     >
       <div className="relative aspect-[4/5] max-w-[300px] overflow-hidden rounded-sm bg-surface-variant">
+        <NoteButton target={entryTarget(entry)} variant="overlay" className="absolute left-2 top-2 z-10" />
         <img
           src={entryImage(entry)}
           onError={onImageError(entry)}
@@ -154,7 +158,8 @@ export function CompactCard({ entry, rank, accent, canEdit, onEdit, dragProps = 
       <span className="w-[34px] shrink-0 text-center font-ui text-[1.4rem] font-black" style={{ color: accent }}>
         {String(rank).padStart(2, '0')}
       </span>
-      <div className="aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-sm bg-surface-variant">
+      <div className="relative aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-sm bg-surface-variant">
+        <NoteButton target={entryTarget(entry)} variant="overlay" className="absolute left-1 top-1 z-10" />
         <img
           src={entryImage(entry)}
           onError={onImageError(entry)}

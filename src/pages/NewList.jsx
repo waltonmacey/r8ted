@@ -8,6 +8,8 @@
 // whatever its size, because the picker is also where the user chooses between
 // arranging the list by hand and dueling.
 
+import NoteButton from '../components/NoteButton'
+import { catalogTarget, subTarget } from '../lib/notes'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
@@ -101,7 +103,10 @@ export default function NewList() {
           </div>
         </div>
         <div>
-          <span className="eyebrow">Catalog</span>
+          <div className="flex items-center justify-between gap-3">
+            <span className="eyebrow">Catalog</span>
+            <NoteButton target={subTarget(domainId, sub)} />
+          </div>
           {catalogs.length === 0 ? (
             <p className="mt-2 font-body text-sm text-on-surface-variant">
               No catalog is tagged to {sub.name} yet. The list will start empty; add entries with + Custom.
@@ -118,6 +123,7 @@ export default function NewList() {
                   />
                   <span className="font-ui text-sm font-medium">{c.name}</span>
                   <span className="ml-auto font-mono text-xs text-on-surface-variant">{c.items.length} items</span>
+                  <NoteButton target={catalogTarget(c)} variant="overlay" />
                 </label>
               ))}
               <label className="flex cursor-pointer items-center gap-3 rounded border border-outline-variant bg-surface-container px-4 py-3 hover:border-secondary-container">

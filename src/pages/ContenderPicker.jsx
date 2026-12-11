@@ -46,6 +46,9 @@
 // plus meta carry it, but this is the surface that will change most when the
 // image pass lands.
 
+import NoteButton from '../components/NoteButton'
+import { catalogTarget, entryTarget } from '../lib/notes'
+import { getCatalog } from '../lib/catalogLoader'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useEffect, useMemo, useState } from 'react'
 import { getStorage } from '../lib/storage'
@@ -137,7 +140,10 @@ export default function ContenderPicker() {
         </Link>{' '}
         / Pick your contenders
       </p>
-      <h1 className="mt-3 font-display text-headline-lg-mobile sm:text-headline-lg">Pick your contenders</h1>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
+        <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">Pick your contenders</h1>
+        <NoteButton target={catalogTarget(getCatalog(list.catalogId))} />
+      </div>
       <p className="mt-2.5 max-w-2xl font-body text-[0.8125rem] leading-snug text-on-surface-variant sm:mt-3 sm:text-base sm:leading-normal">
         Tap the ones worth ranking. If you arrange the list yourself, the order you tap is the order it starts
         in. The rest stay on the Bench for later.
@@ -156,12 +162,10 @@ export default function ContenderPicker() {
           crop change. */}
       <div className="mt-8 grid grid-cols-4 gap-2 sm:grid-cols-5 sm:gap-2.5 lg:grid-cols-7 lg:gap-3">
         {bench.map((entry) => (
-          <Tile
-            key={entry.id}
-            entry={entry}
-            order={picked.indexOf(entry.id) + 1}
-            onToggle={() => toggle(entry.id)}
-          />
+          <div key={entry.id} className="relative">
+            <Tile entry={entry} order={picked.indexOf(entry.id) + 1} onToggle={() => toggle(entry.id)} />
+            <NoteButton target={entryTarget(entry)} variant="overlay" className="absolute left-1.5 top-1.5" />
+          </div>
         ))}
       </div>
 

@@ -18,20 +18,28 @@
     {
       "id": "naruto-uzumaki",
       "name": "Naruto Uzumaki",
+      "search": "Naruto Anime",
+      "imageFile": "Logo_Naruto_Shippūden.svg",
+      "imageUrl": "img/c/anime-protagonists/naruto-uzumaki.webp",
+      "imageCredit": "Masashi Kishimoto / Pierrot / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Naruto_Shipp%C5%ABden.svg",
       "meta": {
         "series": "Naruto",
         "note": "Nine-tails host"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "monkey-d-luffy",
       "name": "Monkey D. Luffy",
+      "search": "monkey d. luffy",
+      "imageFile": "Figura_Monkey_D_Luffy_A74007320250206.jpg",
+      "imageUrl": "img/c/anime-protagonists/monkey-d-luffy.webp",
+      "imageCredit": "Rjcastillo / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Figura_Monkey_D_Luffy_A74007320250206.jpg",
       "meta": {
         "series": "One Piece",
         "note": "Straw Hat captain"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "edward-elric",

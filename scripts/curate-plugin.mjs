@@ -21,6 +21,7 @@
 // swallows the reload for files this plugin just wrote; other pages pick up
 // the change on their next refresh.
 
+import fs from 'node:fs'
 import path from 'node:path'
 
 const recentWrites = new Map()
@@ -49,6 +50,15 @@ export default function curatePlugin() {
         return item
       }
       const candidateCache = new Map()
+
+      // Notes are read fresh on every request, so edits Claude makes to the
+      // file by hand (replies) show up without a restart.
+      const NOTES = path.resolve(server.config.root, 'notes/notes.json')
+      const readNotes = () => (fs.existsSync(NOTES) ? JSON.parse(fs.readFileSync(NOTES, 'utf8')) : [])
+      const writeNotes = (all) => {
+        fs.mkdirSync(path.dirname(NOTES), { recursive: true })
+        fs.writeFileSync(NOTES, JSON.stringify(all, null, 2) + '\n')
+      }
 
       const routes = {
         'GET catalogs': async () =>
@@ -165,6 +175,27 @@ export default function curatePlugin() {
           if (i < 0 || j < 0 || j >= cat.items.length) return { ok: false }
           ;[cat.items[i], cat.items[j]] = [cat.items[j], cat.items[i]]
           save(cat)
+          return { ok: true }
+        },
+
+        // ---- admin notes (src/lib/notes.js), kept in notes/notes.json ----
+        'GET notes': async () => readNotes(),
+        'POST notes-add': async ({ note }) => {
+          const all = readNotes()
+          all.unshift(note)
+          writeNotes(all)
+          return note
+        },
+        'POST notes-update': async ({ id, patch }) => {
+          const all = readNotes()
+          const n = all.find((x) => x.id === id)
+          if (!n) throw Object.assign(new Error(`no note ${id}`), { status: 404 })
+          Object.assign(n, patch)
+          writeNotes(all)
+          return n
+        },
+        'POST notes-delete': async ({ id }) => {
+          writeNotes(readNotes().filter((x) => x.id !== id))
           return { ok: true }
         },
 

@@ -6,12 +6,18 @@
 // runs behind Everything, R8ted. under heavy gradients, a small chip names
 // the list, and multiple featured lists crossfade on a timer. Fed by the
 // featured flag toggled on each list page; editorial content is owner-only,
-// nothing is seeded. Also hosts the one-time localStorage to Firestore
+// nothing is seeded.
+//
+// December 2026, from the owner's notes: dots under the chip show that the hero
+// cycles and jump between featured lists; hovering pauses it. (A poster
+// panel for portrait-only leaders was tried and rejected: the owner prefers
+// full bleed, with better wide images where they matter.) Also hosts the
+// one-time localStorage to Firestore
 // migration button (edit-mode-only, guarded, see lib/migrate.js).
 
 import DomainIcon from '../components/DomainIcon'
 import { Link } from 'react-router-dom'
-import { useEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { DOMAINS } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
 import { rankedEntries, compositeText, entryHeroImage, onImageError } from '../lib/entries'
@@ -22,6 +28,7 @@ export default function Home() {
   const { canEdit } = useEditMode()
   const [lists, setLists] = useState([])
   const [slide, setSlide] = useState(0)
+  const [paused, setPaused] = useState(false)
   useEffect(() => {
     getStorage().getLists().then(setLists)
   }, [])
@@ -29,11 +36,13 @@ export default function Home() {
   // Featured hero only works with a leader image to show.
   const featured = lists.filter((l) => l.featured && rankedEntries(l.entries).length > 0)
 
+  // A timeout per slide rather than an interval, so choosing a dot restarts
+  // the full seven seconds instead of cutting the next slide short.
   useEffect(() => {
-    if (featured.length < 2) return undefined
-    const t = setInterval(() => setSlide((s) => s + 1), 7000)
-    return () => clearInterval(t)
-  }, [featured.length])
+    if (featured.length < 2 || paused) return undefined
+    const t = setTimeout(() => setSlide((s) => s + 1), 7000)
+    return () => clearTimeout(t)
+  }, [featured.length, slide, paused])
 
   const active = featured.length ? slide % featured.length : 0
   const current = featured[active]
@@ -41,7 +50,11 @@ export default function Home() {
 
   return (
     <div>
-      <section className="relative -mx-4 overflow-hidden border-b border-outline-variant px-4 py-16 sm:py-24 lg:-mx-16 lg:px-16">
+      <section
+        className="relative -mx-4 overflow-hidden border-b border-outline-variant px-4 py-16 sm:py-24 lg:-mx-16 lg:px-16"
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+      >
         {/* Featured backdrop: leader imagery kept deliberately quiet (low
             opacity, saturation cut) so the hero type stays the subject. */}
         {featured.map((l, i) => {
@@ -105,6 +118,22 @@ export default function Home() {
               </span>
             </Link>
           )}
+          {featured.length > 1 && (
+            <div className="mt-5 flex items-center gap-2" role="group" aria-label="Featured lists">
+              {featured.map((l, i) => (
+                <button
+                  key={l.id}
+                  type="button"
+                  onClick={() => setSlide(i)}
+                  aria-label={`Show ${l.title}`}
+                  aria-current={i === active}
+                  className={`focus-ring h-2 rounded-full transition-all duration-300 ${
+                    i === active ? 'w-5 bg-secondary-container' : 'w-2 bg-on-surface/25 hover:bg-on-surface/60'
+                  }`}
+                />
+              ))}
+            </div>
+          )}
           {canEdit && featured.length === 0 && (
             <p className="mt-6 font-mono text-[11px] text-on-surface-variant">
               No featured lists yet. Feature one from its list page to put its imagery behind this hero.
@@ -115,31 +144,7 @@ export default function Home() {
 
       {canEdit && <MigrationPanel onDone={() => getStorage().getLists().then(setLists)} />}
 
-      <section className="mt-12 grid gap-6 sm:grid-cols-2">
-        {DOMAINS.map((d) => {
-          const count = lists.filter((l) => l.domainId === d.id).length
-          return (
-            <Link
-              key={d.id}
-              to={`/domain/${d.id}`}
-              className="group focus-ring relative rounded border border-outline-variant bg-surface-container p-6 transition-colors [--knock:#1e2020] hover:border-[color:var(--accent-50)] hover:bg-surface-container-high hover:[--knock:#282a2b]"
-              style={{ '--accent-50': `${d.accent}80` }}
-            >
-              <span className="absolute inset-x-0 top-0 h-0.5" style={{ background: d.accent }} />
-              <div className="flex items-center gap-4">
-                <DomainIcon domainId={d.id} size={48} style={{ color: d.accent }} />
-                <h2 className="font-ui text-2xl font-bold tracking-tight">{d.name}</h2>
-              </div>
-              <p className="mt-2 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
-                {d.subcategories.map((s) => s.name).join(' / ')}
-              </p>
-              <p className="mt-6 font-mono text-label-mono text-on-surface-variant">
-                {count} {count === 1 ? 'list' : 'lists'}
-              </p>
-            </Link>
-          )
-        })}
-      </section>
+      <DomainSection lists={lists} />
     </div>
   )
 }
@@ -187,6 +192,71 @@ function MigrationPanel({ onDone }) {
           </button>
         </>
       )}
+    </section>
+  )
+}
+
+// ---- Domain cards ----
+//
+// December 2026, owner note: "could we see a proof of concept where these
+// subcategories are displayed in a different way, sleeker, maybe vertical or
+// grouped to the side of the top level category name". Four layouts were
+// tried side by side; the owner chose this one: the two-up card grid, a larger
+// icon and name on the left, and the subcategories as a vertical column of
+// pills on the right, each a link of its own. Every chip column, across all
+// cards, takes the width of the widest chip anywhere, so the columns line up.
+function DomainSection({ lists }) {
+  const countFor = (d, s) => lists.filter((l) => l.domainId === d.id && (!s || l.subId === s.id)).length
+  const plural = (n) => `${n} ${n === 1 ? 'list' : 'lists'}`
+  const ref = useRef(null)
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return undefined
+    const measure = () => {
+      el.style.removeProperty('--chip-w')
+      const widths = [...el.querySelectorAll('[data-chips]')].map((c) => c.getBoundingClientRect().width)
+      el.style.setProperty('--chip-w', `${Math.ceil(Math.max(0, ...widths))}px`)
+    }
+    measure()
+    document.fonts?.ready.then(measure)
+    window.addEventListener('resize', measure)
+    return () => window.removeEventListener('resize', measure)
+  }, [])
+  return (
+    <section ref={ref} className="mt-12 grid gap-6 sm:grid-cols-2">
+      {DOMAINS.map((d) => (
+        <div
+          key={d.id}
+          className="relative grid grid-cols-[1fr_auto] items-center gap-4 rounded border border-outline-variant bg-surface-container p-6 [--knock:#1e2020]"
+          style={{ '--a': d.accent }}
+        >
+          <span className="absolute inset-x-0 top-0 h-0.5" style={{ background: d.accent }} />
+          <Link to={`/domain/${d.id}`} className="group focus-ring flex flex-col gap-4 self-stretch justify-center">
+            <DomainIcon domainId={d.id} size={64} style={{ color: d.accent }} />
+            <div>
+              <h2 className="font-ui text-3xl font-bold leading-tight tracking-tight transition-colors group-hover:text-[color:var(--a)]">
+                {d.name}
+              </h2>
+              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-outline">{plural(countFor(d))}</p>
+            </div>
+          </Link>
+          <div data-chips className="flex w-[var(--chip-w,auto)] flex-col items-stretch gap-2">
+            {d.subcategories.map((s) => {
+              const n = countFor(d, s)
+              return (
+                <Link
+                  key={s.id}
+                  to={`/sub/${d.id}/${s.id}`}
+                  className="focus-ring inline-flex items-center justify-between gap-3 rounded-full border border-outline-variant px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant transition-colors hover:border-[color:var(--a)] hover:text-[color:var(--a)]"
+                >
+                  {s.name}
+                  {n > 0 && <span className="text-outline">{n}</span>}
+                </Link>
+              )
+            })}
+          </div>
+        </div>
+      ))}
     </section>
   )
 }

@@ -9,6 +9,9 @@
 // opens the dimension sweep; Full reduel throws everything back into a fresh
 // breadth-first placement pass.
 
+import NoteButton from '../components/NoteButton'
+import { catalogTarget } from '../lib/notes'
+import { getCatalog } from '../lib/catalogLoader'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useCallback, useEffect, useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
@@ -158,6 +161,9 @@ export default function ListDetail() {
           <p className="mt-3 font-mono text-[11px] uppercase tracking-widest" style={{ color: accent }}>
             {list.scoreLabels.join(' / ')}
           </p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <NoteButton target={catalogTarget(getCatalog(list.catalogId))} />
+          </div>
         </div>
       </section>
 

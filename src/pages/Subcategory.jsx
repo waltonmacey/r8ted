@@ -1,4 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
+import NoteButton from '../components/NoteButton'
+import { subTarget } from '../lib/notes'
 import { useEffect, useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
@@ -26,7 +28,10 @@ export default function Subcategory() {
         <Link to={`/domain/${domainId}`} className="focus-ring hover:text-on-surface">{domain.name}</Link> / {sub.name}
       </p>
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-        <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">{sub.name}</h1>
+        <div className="flex flex-wrap items-center gap-3">
+          <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">{sub.name}</h1>
+          <NoteButton target={subTarget(domainId, sub)} />
+        </div>
         {canEdit && (
           <Link
             to={`/new/${domainId}/${subId}`}

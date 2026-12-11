@@ -12,6 +12,7 @@
 // of the screen at both widths. The gate now renders as a sibling of the header,
 // which is the whole fix. Do not move it back inside.
 
+import { notesEnabled, useNotes } from '../lib/notes'
 import { Link, NavLink } from 'react-router-dom'
 import { useState } from 'react'
 import { DOMAINS } from '../lib/taxonomy'
@@ -68,6 +69,7 @@ export default function Nav() {
               Images
             </NavLink>
           )}
+          {canEdit && notesEnabled && <NotesLink />}
           {canEdit ? (
             <button
               onClick={lock}
@@ -88,5 +90,22 @@ export default function Nav() {
     </header>
       {gateOpen && <PasswordGate onClose={() => setGateOpen(false)} />}
     </>
+  )
+}
+
+// Open notes, counted, so the punch list is always one tap away.
+function NotesLink() {
+  const open = useNotes().filter((n) => n.status === 'open').length
+  return (
+    <NavLink
+      to="/admin/notes"
+      className={({ isActive }) =>
+        `focus-ring font-mono text-label-mono uppercase tracking-widest ${
+          isActive ? 'text-secondary-container' : 'text-on-surface-variant hover:text-secondary-container'
+        }`
+      }
+    >
+      Notes{open > 0 && <span className="ml-1 text-tertiary">{open}</span>}
+    </NavLink>
   )
 }

@@ -12,6 +12,8 @@ import ListDetail from './pages/ListDetail'
 import NewList from './pages/NewList'
 import ContenderPicker from './pages/ContenderPicker'
 import Arrange from './pages/Arrange'
+import AdminNotes from './pages/AdminNotes'
+import NoteAnywhere from './components/NoteAnywhere'
 import DuelSession from './pages/DuelSession'
 import ScorePass from './pages/ScorePass'
 import Credits from './pages/Credits'
@@ -28,6 +30,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <EditModeProvider>
       <HashRouter>
         <Nav />
+        <NoteAnywhere />
         {/* pt-16 offsets the fixed h-16 nav; 1440px container with 16px/64px
             margins per spec section 5. */}
         <main className="mx-auto max-w-[1440px] px-4 pb-24 pt-16 lg:px-16">
@@ -39,6 +42,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/new/:domainId/:subId" element={<NewList />} />
             <Route path="/pick/:listId" element={<ContenderPicker />} />
             <Route path="/arrange/:listId" element={<Arrange />} />
+            <Route path="/admin/notes" element={<AdminNotes />} />
             <Route path="/session/:listId" element={<DuelSession />} />
             <Route path="/score/:listId" element={<ScorePass />} />
             <Route path="/credits" element={<Credits />} />

@@ -12,6 +12,8 @@
 // primary image, mark it as having no image, reorder, delete. New items can be
 // added at the bottom. Nothing goes live until it is committed and shipped.
 
+import NoteButton from '../components/NoteButton'
+import { catalogTarget, useNotes } from '../lib/notes'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useEditMode } from '../lib/EditMode'
@@ -192,6 +194,7 @@ function CatalogStudio({ catalogId }) {
         / {cat.id}
       </p>
       <SaveBar status={status} />
+      <OpenNotes catalog={cat} />
       <input
         defaultValue={cat.name}
         onBlur={(e) => e.target.value.trim() !== cat.name && patchCatalog({ name: e.target.value })}
@@ -595,6 +598,33 @@ function ArticleList({ articles, onPick }) {
           </span>
         </button>
       ))}
+    </div>
+  )
+}
+
+// The owner's open notes on this catalog and its items, so they are in view
+// while working on it here.
+function OpenNotes({ catalog }) {
+  const notes = useNotes().filter((n) => n.status === 'open' && n.kind !== 'subcategory' && n.catalogId === catalog.id)
+  return (
+    <div className="mt-3 rounded border border-outline-variant bg-surface-container px-4 py-3">
+      <div className="flex items-center justify-between gap-3">
+        <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-outline">
+          {notes.length ? `${notes.length} open note${notes.length > 1 ? 's' : ''}` : 'No open notes'}
+        </p>
+        <NoteButton target={catalogTarget(catalog)} />
+      </div>
+      {notes.length > 0 && (
+        <ul className="mt-2 space-y-1">
+          {notes.map((n) => (
+            <li key={n.id} className="font-body text-sm">
+              <span className="font-semibold">{n.kind === 'item' ? n.label : 'Whole list'}</span>
+              {n.tags.length > 0 && <span className="ml-2 font-mono text-[10px] uppercase text-tertiary">{n.tags.join(' · ')}</span>}
+              {n.text && <span className="ml-2 text-on-surface-variant">{n.text}</span>}
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }
