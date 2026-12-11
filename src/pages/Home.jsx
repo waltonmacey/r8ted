@@ -11,30 +11,36 @@
 // December 2026, from the owner's notes: dots under the chip show that the hero
 // cycles and jump between featured lists; hovering pauses it. (A poster
 // panel for portrait-only leaders was tried and rejected: the owner prefers
-// full bleed, with better wide images where they matter.) Also hosts the
-// one-time localStorage to Firestore
-// migration button (edit-mode-only, guarded, see lib/migrate.js).
+// full bleed, with better wide images where they matter.)
+//
+// Accounts (December 2026): only the admin can feature a list, and a signed-in
+// user (or a guest with lists in this browser) gets a "Your lists" row. The
+// old one-time localStorage to Firestore migration panel is gone.
 
 import DomainIcon from '../components/DomainIcon'
 import { Link } from 'react-router-dom'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { DOMAINS } from '../lib/taxonomy'
-import { getStorage } from '../lib/storage'
+import { useLists } from '../lib/useStored'
 import { rankedEntries, compositeText, entryHeroImage, onImageError } from '../lib/entries'
-import { migrationCandidates, migrateLocalToFirestore } from '../lib/migrate'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
+import { GUEST } from '../lib/storage'
 
 export default function Home() {
-  const { canEdit } = useEditMode()
-  const [lists, setLists] = useState([])
+  const { isAdmin: canEdit, user, firebaseEnabled } = useAuth()
+  const [lists] = useLists()
   const [slide, setSlide] = useState(0)
   const [paused, setPaused] = useState(false)
-  useEffect(() => {
-    getStorage().getLists().then(setLists)
-  }, [])
-
-  // Featured hero only works with a leader image to show.
-  const featured = lists.filter((l) => l.featured && rankedEntries(l.entries).length > 0)
+  // Featured hero only works with a leader image to show. Private lists never
+  // feature, even for the admin who can read them.
+  const featured = lists.filter(
+    (l) => l.featured && l.visibility !== 'private' && rankedEntries(l.entries).length > 0
+  )
+  const yours = firebaseEnabled
+    ? lists
+        .filter((l) => (user ? l.ownerId === user.uid : l.ownerId === GUEST))
+        .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''))
+    : []
 
   // A timeout per slide rather than an interval, so choosing a dot restarts
   // the full seven seconds instead of cutting the next slide short.
@@ -142,56 +148,57 @@ export default function Home() {
         </div>
       </section>
 
-      {canEdit && <MigrationPanel onDone={() => getStorage().getLists().then(setLists)} />}
+      {yours.length > 0 && <YourLists lists={yours} guest={!user} />}
 
       <DomainSection lists={lists} />
     </div>
   )
 }
 
-// One-time localStorage to Firestore migration (Phase 3 remainder). Renders
-// only in edit mode, only when the Firestore adapter is live, only while
-// unmigrated localStorage lists exist. Never overwrites a Firestore doc.
-function MigrationPanel({ onDone }) {
-  const [candidates, setCandidates] = useState(null)
-  const [busy, setBusy] = useState(false)
-  const [result, setResult] = useState(null)
-
-  useEffect(() => {
-    setCandidates(migrationCandidates())
-  }, [])
-
-  if (!candidates && !result) return null
-
-  async function run() {
-    setBusy(true)
-    const r = await migrateLocalToFirestore()
-    setBusy(false)
-    setResult(r)
-    setCandidates(null)
-    onDone()
-  }
-
+// ---- Your lists ----
+// A horizontal row of the viewer's own lists, newest first: leader image,
+// title, and a private / guest marker.
+function YourLists({ lists, guest }) {
   return (
-    <section className="mt-12 rounded border border-outline-variant bg-surface-container-low p-5">
-      <p className="eyebrow">One-time migration</p>
-      {result ? (
-        <p className="mt-2 font-body text-sm text-on-surface-variant">
-          Done. {result.migrated} {result.migrated === 1 ? 'list' : 'lists'} migrated to Firestore,{' '}
-          {result.skipped} skipped (already there). This button will not appear again on this browser.
-        </p>
-      ) : (
-        <>
-          <p className="mt-2 max-w-xl font-body text-sm text-on-surface-variant">
-            Found {candidates.length} {candidates.length === 1 ? 'list' : 'lists'} in this browser's
-            localStorage from before Firestore. Copy them in? Lists already in Firestore are never
-            overwritten.
-          </p>
-          <button onClick={run} disabled={busy} className="focus-ring btn-primary mt-4 disabled:opacity-40">
-            {busy ? 'Migrating' : 'Migrate to Firestore'}
-          </button>
-        </>
-      )}
+    <section className="mt-12">
+      <div className="flex items-baseline justify-between gap-4">
+        <h2 className="font-display text-headline-md">Your lists</h2>
+        {guest && (
+          <span className="font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
+            Saved in this browser
+          </span>
+        )}
+      </div>
+      <div className="-mx-4 mt-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 lg:mx-0 lg:px-0">
+        {lists.map((l) => {
+          const top = rankedEntries(l.entries)[0]
+          return (
+            <Link
+              key={l.id}
+              to={`/list/${l.id}`}
+              className="focus-ring group relative flex h-40 w-64 shrink-0 snap-start flex-col justify-end overflow-hidden rounded border border-outline-variant bg-surface-container p-4 transition-colors hover:border-secondary-container"
+            >
+              {top && (
+                <img
+                  src={entryHeroImage(top)}
+                  onError={onImageError(top)}
+                  alt=""
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover opacity-40 saturate-50 transition-opacity group-hover:opacity-60"
+                />
+              )}
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" aria-hidden="true" />
+              <div className="relative">
+                <p className="font-ui text-base font-bold leading-tight">{l.title}</p>
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
+                  {rankedEntries(l.entries).length} ranked
+                  {l.visibility === 'private' ? ' / private' : ''}
+                </p>
+              </div>
+            </Link>
+          )
+        })}
+      </div>
     </section>
   )
 }

@@ -33,6 +33,16 @@ export async function getFirebase() {
       appId: env.VITE_FIREBASE_APP_ID,
     })
     cached = { app, db: getFirestore(app), auth: getAuth(app) }
+    // Local testing against the Firebase emulators (never set in a deploy):
+    //   VITE_FIREBASE_EMULATOR=1 VITE_FIREBASE_API_KEY=x VITE_FIREBASE_PROJECT_ID=demo-r8ted npm run dev
+    if (env.VITE_FIREBASE_EMULATOR) {
+      const [{ connectFirestoreEmulator }, { connectAuthEmulator }] = await Promise.all([
+        import('firebase/firestore'),
+        import('firebase/auth'),
+      ])
+      connectFirestoreEmulator(cached.db, '127.0.0.1', 8080)
+      connectAuthEmulator(cached.auth, 'http://127.0.0.1:9099', { disableWarnings: true })
+    }
   }
   return cached
 }

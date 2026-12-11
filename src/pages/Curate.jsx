@@ -16,7 +16,7 @@ import NoteButton from '../components/NoteButton'
 import { catalogTarget, useNotes } from '../lib/notes'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
 import { DOMAINS } from '../lib/taxonomy'
 import { placeholderImage } from '../lib/entries'
 
@@ -38,7 +38,7 @@ const chip = `focus-ring rounded-sm border border-outline-variant px-2.5 py-1 ${
 
 export default function Curate() {
   const { catalogId } = useParams()
-  const { canEdit } = useEditMode()
+  const { isAdmin: canEdit } = useAuth()
   if (!import.meta.env.DEV)
     return (
       <div className="py-20">
@@ -52,8 +52,8 @@ export default function Curate() {
   if (!canEdit)
     return (
       <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to curate.</p>
+        <h1 className="font-display text-headline-md">Admin only.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Sign in as the admin to curate.</p>
       </div>
     )
   return catalogId ? <CatalogStudio key={catalogId} catalogId={catalogId} /> : <CatalogIndex />

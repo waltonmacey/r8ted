@@ -16,13 +16,14 @@ import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { catalogsForSubcategory, suggestKeyStat, itemRef, imageFields } from '../lib/catalogLoader'
 import { getStorage } from '../lib/storage'
 import { makeId } from '../lib/entries'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
+import { openSignIn } from '../components/Nav'
 import { NotFound } from './Domain'
 
 export default function NewList() {
   const { domainId, subId } = useParams()
   const navigate = useNavigate()
-  const { canEdit } = useEditMode()
+  const { firebaseEnabled, user, ready } = useAuth()
   const domain = getDomain(domainId)
   const sub = getSubcategory(domainId, subId)
   const catalogs = catalogsForSubcategory(subId)
@@ -34,13 +35,7 @@ export default function NewList() {
   const [busy, setBusy] = useState(false)
 
   if (!domain || !sub) return <NotFound label="subcategory" />
-  if (!canEdit)
-    return (
-      <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to create a list.</p>
-      </div>
-    )
+  const guest = firebaseEnabled && ready && !user
 
   async function create() {
     setBusy(true)
@@ -79,6 +74,15 @@ export default function NewList() {
         / New list
       </p>
       <h1 className="mt-3 font-display text-headline-lg-mobile sm:text-headline-lg">New list</h1>
+      {guest && (
+        <p className="mt-3 max-w-xl font-body text-sm text-on-surface-variant">
+          You're not signed in, so this list will be saved in this browser.{' '}
+          <button onClick={() => openSignIn()} className="focus-ring underline underline-offset-4 hover:text-on-surface">
+            Sign in
+          </button>{' '}
+          to keep it on your account. Lists you make now move over when you do.
+        </p>
+      )}
 
       <div className="mt-10 max-w-xl space-y-6">
         <Field label="Title">
@@ -136,7 +140,7 @@ export default function NewList() {
         </div>
         <button
           onClick={create}
-          disabled={busy || !title.trim()}
+          disabled={busy || !title.trim() || !ready}
           className="focus-ring btn-primary disabled:opacity-40"
         >
           {!catalogId

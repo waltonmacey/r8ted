@@ -54,7 +54,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { getStorage } from '../lib/storage'
 import { benchEntries, entryImage, onImageError } from '../lib/entries'
 import { MIN_CONTENDERS, MAX_CONTENDERS, sessionEstimate } from '../lib/placement'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
+import { useStoredList } from '../lib/useStored'
 import { NotFound } from './Domain'
 
 // Fisher Yates. The queue handed to the session is shuffled, never the display
@@ -71,15 +72,13 @@ function shuffled(ids) {
 export default function ContenderPicker() {
   const { listId } = useParams()
   const navigate = useNavigate()
-  const { canEdit } = useEditMode()
-  const [list, setList] = useState(undefined)
+  const { canEditList } = useAuth()
+  const [list, setList] = useStoredList(listId)
+  const canEdit = canEditList(list)
   // In tap order: Arrange starts from it, Duel shuffles it.
   const [picked, setPicked] = useState([])
   const [choosing, setChoosing] = useState(false)
 
-  useEffect(() => {
-    getStorage().getList(listId).then(setList)
-  }, [listId])
 
   const bench = useMemo(() => (list ? benchEntries(list.entries) : []), [list])
 
@@ -88,8 +87,8 @@ export default function ContenderPicker() {
   if (!canEdit)
     return (
       <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to run a session.</p>
+        <h1 className="font-display text-headline-md">Not your list.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Only the list's owner can run a session.</p>
       </div>
     )
   if (bench.length === 0)

@@ -9,7 +9,7 @@
 import { useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Link } from 'react-router-dom'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
 import { NOTE_TAGS, addNote, matches, notesEnabled, updateNote, useNotes } from '../lib/notes'
 
 const KIND_NAME = { item: 'item', catalog: 'list', subcategory: 'subcategory', page: 'page' }
@@ -30,7 +30,7 @@ function PinIcon({ className }) {
 }
 
 export default function NoteButton({ target, variant = 'pill', className = '' }) {
-  const { canEdit } = useEditMode()
+  const { isAdmin: canEdit } = useAuth()
   const notes = useNotes()
   const [open, setOpen] = useState(false)
   if (!notesEnabled || !canEdit || !target) return null

@@ -2,7 +2,7 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { HashRouter, Routes, Route } from 'react-router-dom'
 import './index.css'
-import { EditModeProvider } from './lib/EditMode'
+import { AuthProvider } from './lib/auth'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
 import Home from './pages/Home'
@@ -27,7 +27,7 @@ import Curate from './pages/Curate'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <EditModeProvider>
+    <AuthProvider>
       <HashRouter>
         <Nav />
         <NoteAnywhere />
@@ -53,6 +53,6 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         </main>
         <Footer />
       </HashRouter>
-    </EditModeProvider>
+    </AuthProvider>
   </React.StrictMode>
 )

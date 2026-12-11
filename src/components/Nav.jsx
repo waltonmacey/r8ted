@@ -3,7 +3,7 @@
 // icons in their accent color (dimmed until hovered); the active one gets a
 // 2px accent bottom border. Other links are label-mono uppercase.
 //
-// PHASE 9 BUG FIX, and the cause is not obvious. PasswordGate used to render
+// PHASE 9 BUG FIX, and the cause is not obvious. The sign-in dialog (once PasswordGate) used to render
 // INSIDE this header. The header carries backdrop-blur-md, and a backdrop-filter
 // establishes a containing block for position: fixed descendants, so the gate's
 // `fixed inset-0` resolved to the header's 64px tall box rather than to the
@@ -14,15 +14,29 @@
 
 import { notesEnabled, useNotes } from '../lib/notes'
 import { Link, NavLink } from 'react-router-dom'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { DOMAINS } from '../lib/taxonomy'
-import { useEditMode } from '../lib/EditMode'
-import PasswordGate from './PasswordGate'
+import { useAuth } from '../lib/auth'
+import SignInDialog from './SignInDialog'
+import HandleDialog from './HandleDialog'
+import AccountMenu from './AccountMenu'
 import DomainIcon from './DomainIcon'
 
+// Any page can ask for the sign-in dialog (for example a guest's "sign in to
+// keep this list"); the nav owns it so it renders outside the header.
+export function openSignIn(reason) {
+  window.dispatchEvent(new CustomEvent('r8ted:signin', { detail: { reason } }))
+}
+
 export default function Nav() {
-  const { canEdit, lock } = useEditMode()
-  const [gateOpen, setGateOpen] = useState(false)
+  const { isAdmin, needsHandle } = useAuth()
+  const canEdit = isAdmin
+  const [gate, setGate] = useState(null) // null | { reason }
+  useEffect(() => {
+    const open = (e) => setGate({ reason: e.detail?.reason })
+    window.addEventListener('r8ted:signin', open)
+    return () => window.removeEventListener('r8ted:signin', open)
+  }, [])
 
   return (
     <>
@@ -70,25 +84,12 @@ export default function Nav() {
             </NavLink>
           )}
           {canEdit && notesEnabled && <NotesLink />}
-          {canEdit ? (
-            <button
-              onClick={lock}
-              className="focus-ring font-mono text-label-mono uppercase tracking-widest text-on-surface-variant hover:text-secondary-container"
-            >
-              Lock edit mode
-            </button>
-          ) : (
-            <button
-              onClick={() => setGateOpen(true)}
-              className="focus-ring font-mono text-label-mono uppercase tracking-widest text-on-surface-variant hover:text-secondary-container"
-            >
-              Edit
-            </button>
-          )}
+          <AccountMenu onSignIn={() => setGate({})} />
         </div>
       </div>
     </header>
-      {gateOpen && <PasswordGate onClose={() => setGateOpen(false)} />}
+      {gate && !needsHandle && <SignInDialog reason={gate.reason} onClose={() => setGate(null)} />}
+      {needsHandle && <HandleDialog />}
     </>
   )
 }

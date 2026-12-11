@@ -7,7 +7,7 @@
 
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
 import { deleteNote, notesEnabled, updateNote, useNotes } from '../lib/notes'
 import { getCatalog } from '../lib/catalogLoader'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
@@ -27,7 +27,7 @@ function stage(n) {
 const day = (iso) => new Date(iso).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
 
 export default function AdminNotes() {
-  const { canEdit } = useEditMode()
+  const { isAdmin: canEdit } = useAuth()
   const notes = useNotes()
   const [tab, setTab] = useState('open')
 
@@ -43,8 +43,8 @@ export default function AdminNotes() {
   if (!canEdit)
     return (
       <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to see notes.</p>
+        <h1 className="font-display text-headline-md">Admin only.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Sign in as the admin to see notes.</p>
       </div>
     )
 

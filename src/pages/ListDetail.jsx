@@ -13,11 +13,14 @@ import NoteButton from '../components/NoteButton'
 import { catalogTarget } from '../lib/notes'
 import { getCatalog } from '../lib/catalogLoader'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { useCallback, useEffect, useState } from 'react'
+import { useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
-import { getStorage } from '../lib/storage'
+import { getStorage, GUEST } from '../lib/storage'
+import { openSignIn } from '../components/Nav'
+import { Initials } from '../components/AccountMenu'
 import { rankedEntries, benchEntries, makeId, entryImage, entryHeroImage, moveAndRefit, onImageError } from '../lib/entries'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
+import { useStoredList } from '../lib/useStored'
 import { QuadCard, CompactCard } from '../components/Podium'
 import RankNudge from '../components/RankNudge'
 import BeyondTable from '../components/BeyondTable'
@@ -27,17 +30,13 @@ import { NotFound } from './Domain'
 export default function ListDetail() {
   const { listId } = useParams()
   const navigate = useNavigate()
-  const { canEdit } = useEditMode()
-  const [list, setList] = useState(undefined)
+  const { canEditList, isAdmin, firebaseEnabled } = useAuth()
+  const [list, setList] = useStoredList(listId)
+  const canEdit = canEditList(list)
   const [editing, setEditing] = useState(null)
   const [armed, setArmed] = useState(false)
   const [reduelArmed, setReduelArmed] = useState(false)
   const [dragIdx, setDragIdx] = useState(null)
-
-  const reload = useCallback(() => {
-    getStorage().getList(listId).then(setList)
-  }, [listId])
-  useEffect(reload, [reload])
 
   if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
@@ -76,6 +75,18 @@ export default function ListDetail() {
     await getStorage().saveList(next)
     setList(next)
   }
+
+  // Private lists are readable only by their owner (and the admin). A private
+  // list cannot stay featured.
+  async function toggleVisibility() {
+    const priv = list.visibility !== 'private'
+    const next = { ...list, visibility: priv ? 'private' : 'public', ...(priv ? { featured: false } : {}) }
+    await getStorage().saveList(next)
+    setList(next)
+  }
+
+  const isGuestList = firebaseEnabled && list.ownerId === GUEST
+  const isPrivate = list.visibility === 'private'
 
   // Drag reorder: drop on a slot to take that rank. The placeholder chain is
   // repainted from the new order, so the composite sort invariant produces it.
@@ -161,13 +172,67 @@ export default function ListDetail() {
           <p className="mt-3 font-mono text-[11px] uppercase tracking-widest" style={{ color: accent }}>
             {list.scoreLabels.join(' / ')}
           </p>
+          {firebaseEnabled && (
+            <p className="mt-3 flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
+              {list.editorial ? (
+                <span>R8ted official</span>
+              ) : isGuestList ? (
+                <span>Guest list / this browser only</span>
+              ) : (
+                <>
+                  <Initials handle={list.ownerHandle} size={20} />
+                  <span className="normal-case tracking-normal">by @{list.ownerHandle || 'unknown'}</span>
+                </>
+              )}
+              {isPrivate && (
+                <span className="rounded-sm border border-outline-variant px-1.5 py-0.5 text-outline">Private</span>
+              )}
+            </p>
+          )}
           <div className="mt-4 flex flex-wrap gap-2">
             <NoteButton target={catalogTarget(getCatalog(list.catalogId))} />
           </div>
         </div>
       </section>
 
+      {isGuestList && (
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded border border-secondary-container/40 bg-surface-container-low px-5 py-4">
+          <p className="font-body text-sm text-on-surface-variant">
+            This list is saved only in this browser. Sign in to keep it, see it on any device, and share it.
+          </p>
+          <button
+            onClick={() => openSignIn('Your guest lists move into your account when you sign in.')}
+            className="focus-ring btn-primary"
+          >
+            Sign in to keep it
+          </button>
+        </div>
+      )}
+
       <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
+        {!canEdit && isAdmin && (
+          // Moderation: the admin can feature, hide or remove anyone's list.
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="eyebrow">Admin</span>
+            {!isPrivate && (
+              <button onClick={toggleFeatured} className="focus-ring btn-ghost">
+                {list.featured ? 'Unfeature' : 'Feature on home'}
+              </button>
+            )}
+            <button onClick={toggleVisibility} className="focus-ring btn-ghost">
+              {isPrivate ? 'Make public' : 'Hide (make private)'}
+            </button>
+            <button
+              onClick={deleteList}
+              onBlur={() => setArmed(false)}
+              className={`focus-ring px-3 py-2 font-mono text-[11px] uppercase tracking-widest ${
+                armed ? 'bg-error text-primary-container' : 'text-on-surface-variant hover:text-error'
+              }`}
+            >
+              {armed ? 'Confirm delete list' : 'Delete list'}
+            </button>
+          </div>
+        )}
         {canEdit && (
           <div className="flex flex-wrap gap-3">
             <button onClick={() => setEditing({ scores: null })} className="focus-ring btn-ghost">
@@ -202,9 +267,16 @@ export default function ListDetail() {
                 {reduelArmed ? 'Confirm full reduel, scores reset' : 'Full reduel'}
               </button>
             )}
-            <button onClick={toggleFeatured} className="focus-ring btn-ghost">
-              {list.featured ? 'Unfeature' : 'Feature on home'}
-            </button>
+            {isAdmin && !isPrivate && (
+              <button onClick={toggleFeatured} className="focus-ring btn-ghost">
+                {list.featured ? 'Unfeature' : 'Feature on home'}
+              </button>
+            )}
+            {firebaseEnabled && !isGuestList && (
+              <button onClick={toggleVisibility} className="focus-ring btn-ghost">
+                {isPrivate ? 'Make public' : 'Make private'}
+              </button>
+            )}
             <button
               onClick={deleteList}
               onBlur={() => setArmed(false)}

@@ -34,7 +34,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { getDomain } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
 import { rankedEntries, compositeText, entryImage, onImageError } from '../lib/entries'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
+import { useStoredList } from '../lib/useStored'
 import { NotFound } from './Domain'
 
 // 4.0 to 10.0 in half points, 13 chips.
@@ -92,17 +93,15 @@ export function chipFor(value) {
 
 export default function ScorePass() {
   const { listId } = useParams()
-  const { canEdit } = useEditMode()
-  const [list, setList] = useState(undefined)
+  const { canEditList } = useAuth()
+  const [list, setList] = useStoredList(listId)
+  const canEdit = canEditList(list)
   const [dim, setDim] = useState(0)
   // Frozen sweep order: entry ids in the ranking as it stood when the sweep
   // began. Reset when the dimension changes.
   const [sweep, setSweep] = useState(null)
   const [taps, setTaps] = useState(0)
 
-  useEffect(() => {
-    getStorage().getList(listId).then(setList)
-  }, [listId])
 
   const ranked = useMemo(() => (list ? rankedEntries(list.entries) : []), [list])
 
@@ -117,8 +116,8 @@ export default function ScorePass() {
   if (!canEdit)
     return (
       <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to run a score pass.</p>
+        <h1 className="font-display text-headline-md">Not your list.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Only the list's owner can run a score pass.</p>
       </div>
     )
 

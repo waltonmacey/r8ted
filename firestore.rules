@@ -1,12 +1,93 @@
 rules_version = '2';
+// R8ted accounts (roadmap step 3, December 2026).
+//
+// - The admin is the owner's email (same value as VITE_OWNER_EMAIL): full
+//   access to everything, for curation and moderation.
+// - Anyone signed in may create lists they own. Only the owner of a list may
+//   change or delete it; ownership never moves.
+// - Public lists are readable by everyone, private lists only by their owner.
+// - Only the admin may mark a list editorial (official) or featured.
+// - Handles are unique (handles/{handle} -> uid) and fixed once chosen.
+//
+// PUBLISH ORDER: the admin must sign in once on the accounts build BEFORE
+// these rules go live, so the pre-accounts lists get an owner (see README).
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Public read, owner-only write. Replace OWNER_EMAIL with your account email
-    // (same value as VITE_OWNER_EMAIL in .env.local).
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isAdmin() {
+      return signedIn() && request.auth.token.email == "wwmacey@gmail.com";
+    }
+    function myHandle() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.handle;
+    }
+
+    // Shape and size limits, so one person can't flood the database.
+    function validList(d) {
+      return d.title is string && d.title.size() > 0 && d.title.size() <= 120
+        && (!('tagline' in d) || (d.tagline is string && d.tagline.size() <= 280))
+        && d.domainId is string && d.subId is string
+        && d.scoreLabels is list && d.scoreLabels.size() == 4
+        && d.entries is list && d.entries.size() <= 500
+        && (!('duels' in d) || (d.duels is list && d.duels.size() <= 10000))
+        && d.visibility in ['public', 'private'];
+    }
+
     match /lists/{listId} {
+      allow read: if resource.data.visibility == 'public'
+        || (signedIn() && resource.data.ownerId == request.auth.uid)
+        || isAdmin();
+
+      allow create: if isAdmin() || (
+        signedIn()
+        && request.resource.data.ownerId == request.auth.uid
+        && request.resource.data.ownerHandle == myHandle()
+        && validList(request.resource.data)
+        && request.resource.data.get('editorial', false) == false
+        && request.resource.data.get('featured', false) == false
+      );
+
+      allow update: if isAdmin() || (
+        signedIn()
+        && resource.data.ownerId == request.auth.uid
+        && request.resource.data.ownerId == resource.data.ownerId
+        && request.resource.data.ownerHandle == resource.data.ownerHandle
+        && validList(request.resource.data)
+        && request.resource.data.get('editorial', false) == resource.data.get('editorial', false)
+        // An owner may unfeature (making a list private does), never feature.
+        && (request.resource.data.get('featured', false) == false
+            || request.resource.data.get('featured', false) == resource.data.get('featured', false))
+      );
+
+      allow delete: if isAdmin() || (signedIn() && resource.data.ownerId == request.auth.uid);
+    }
+
+    // Public profile: just the handle.
+    match /users/{uid} {
       allow read: if true;
-      allow write: if request.auth != null
-        && request.auth.token.email == "wwmacey@gmail.com";
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['handle', 'createdAt'])
+        && request.resource.data.createdAt == request.time
+        && getAfter(/databases/$(database)/documents/handles/$(request.resource.data.handle)).data.uid == uid;
+      allow update: if false; // handles are fixed for now
+      allow delete: if (signedIn() && request.auth.uid == uid) || isAdmin();
+    }
+
+    // Handle registry. Keep the reserved list in step with src/lib/auth.jsx.
+    match /handles/{handle} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid
+        && handle.matches('^[a-z0-9_]{3,20}$')
+        && !(handle in ['admin', 'r8ted', 'rated', 'official', 'editorial', 'guest', 'root',
+                        'support', 'help', 'about', 'api', 'me', 'you', 'mod', 'moderator',
+                        'staff', 'system', 'null', 'undefined'])
+        && !exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.handle == handle;
+      allow update: if false;
+      allow delete: if (signedIn() && resource.data.uid == request.auth.uid) || isAdmin();
     }
   }
 }

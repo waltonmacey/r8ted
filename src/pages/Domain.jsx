@@ -7,19 +7,16 @@
 // fall back to a plain surface fill.
 
 import { Link, useParams } from 'react-router-dom'
-import { useEffect, useState } from 'react'
 import { getDomain } from '../lib/taxonomy'
 import DomainIcon from '../components/DomainIcon'
-import { getStorage } from '../lib/storage'
+import { isEditorial } from '../lib/storage'
+import { useLists } from '../lib/useStored'
 import { rankedEntries, entryHeroImage, onImageError } from '../lib/entries'
 
 export default function Domain() {
   const { domainId } = useParams()
   const domain = getDomain(domainId)
-  const [lists, setLists] = useState([])
-  useEffect(() => {
-    getStorage().getLists().then(setLists)
-  }, [])
+  const [lists] = useLists()
 
   if (!domain) return <NotFound label="domain" />
 
@@ -36,7 +33,9 @@ export default function Domain() {
         {domain.subcategories.map((s) => {
           const mine = lists.filter((l) => l.domainId === domain.id && l.subId === s.id)
           const count = mine.length
-          const top = mine.length ? rankedEntries(mine[mine.length - 1].entries)[0] : null
+          // Card art: the newest official list's leader, else any list's.
+          const pool = mine.filter(isEditorial).length ? mine.filter(isEditorial) : mine
+          const top = pool.length ? rankedEntries(pool[pool.length - 1].entries)[0] : null
           return (
             <Link
               key={s.id}

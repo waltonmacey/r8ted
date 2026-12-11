@@ -107,7 +107,8 @@ import {
   EARLY_EXIT_MIN_SAVING,
   MAX_CONTENDERS,
 } from '../lib/placement'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
+import { useStoredList } from '../lib/useStored'
 import { NotFound } from './Domain'
 
 // Paint a run of placements. Each index is a position in the order as it stands
@@ -158,8 +159,9 @@ export default function DuelSession() {
   const { listId } = useParams()
   const [params, setParams] = useSearchParams()
   const location = useLocation()
-  const { canEdit } = useEditMode()
-  const [list, setList] = useState(undefined)
+  const { canEditList } = useAuth()
+  const [list, setList] = useStoredList(listId)
+  const canEdit = canEditList(list)
   const [session, setSession] = useState(null)
   const [stripOpen, setStripOpen] = useState(false)
   const [history, setHistory] = useState([])
@@ -167,9 +169,6 @@ export default function DuelSession() {
   // cannot answer the next duel before it has been seen.
   const busy = useRef(false)
 
-  useEffect(() => {
-    getStorage().getList(listId).then(setList)
-  }, [listId])
 
   // Auto-start. A reduel takes every entry. Otherwise the queue is whatever
   // ContenderPicker handed over, falling back to the whole Bench.
@@ -257,8 +256,8 @@ export default function DuelSession() {
   if (!canEdit)
     return (
       <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to run a session.</p>
+        <h1 className="font-display text-headline-md">Not your list.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Only the list's owner can run a session.</p>
       </div>
     )
   if (!session) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>

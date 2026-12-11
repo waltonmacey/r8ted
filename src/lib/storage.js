@@ -1,42 +1,92 @@
-// Storage adapter pattern, carried over from the prototype so multi user stays open.
-// Interface: getLists(), getList(id), saveList(list), deleteList(id). All async.
+// Storage adapter. Interface: getLists(), getList(id), saveList(list),
+// deleteList(id), all async, plus listsOwnedBy / importGuestLists /
+// deleteAllMine / backfillLegacy for the account flows.
+//
 // A list document: { id, title, tagline, domainId, subId, scoreLabels[4],
 //   catalogId, entries: [{ id, name, blurb, keyStat, imageUrl, scores, catalogItemRef }],
-//   duels: [{ a, b, winner, mode, ts }] }   // every pick, oldest first (Step 1)
+//   duels: [{ a, b, winner, mode, ts }],
+//   ownerId, ownerHandle, visibility: 'public'|'private', editorial, featured,
+//   createdAt, updatedAt }
 // catalogItemRef is `${catalogId}:${itemId}`. Older lists stored the item name
 // in place of the id; reads upgrade those (see upgradeRefs) and the next save
 // persists the upgrade.
+//
+// ACCOUNTS (step 3, December 2026). With Firebase configured:
+//  - Signed in, lists live in Firestore under the user's uid. Reads are
+//    "every public list" plus "everything I own"; the admin reads everything.
+//  - Signed out (guest), new lists are kept in this browser under GUEST_KEY
+//    with ownerId 'guest'. Signing in moves them to the account
+//    (importGuestLists).
+//  - `editorial` marks the owner's lists: the official, curated face of the
+//    site. Only the admin may set it or `featured` (firestore.rules).
+// Without Firebase everything is localStorage, as before, and there are no
+// accounts.
+//
+// The auth layer tells this module who is signed in through setSession(), so
+// pages keep calling getStorage() without threading the user through.
 
 import { firebaseEnabled, getFirebase } from './firebase'
 import { SEED_LISTS } from './seed'
 import { upgradeRefs } from './catalogLoader'
 
 export const LS_KEY = 'r8ted:lists:v1'
+export const GUEST_KEY = 'r8ted:guest-lists:v1'
+export const GUEST = 'guest'
 const SEED_FLAG = 'r8ted:seeded:v1'
 const TAXONOMY_MIGRATION_FLAG = 'r8ted:migrated:taxonomy-4x4'
 
+let session = { uid: null, handle: null, isAdmin: false }
+export function setSession(next) {
+  session = { uid: null, handle: null, isAdmin: false, ...next }
+}
+export function getSession() {
+  return session
+}
+
+function readKey(key) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) || []
+  } catch {
+    return []
+  }
+}
+function writeKey(key, lists) {
+  localStorage.setItem(key, JSON.stringify(lists))
+}
+
+// A small keyed store on top of localStorage, used for both the no-Firebase
+// mode (LS_KEY) and guest lists (GUEST_KEY).
+function localStore(key) {
+  return {
+    all: () => readKey(key),
+    get: (id) => readKey(key).find((l) => l.id === id) || null,
+    put(list) {
+      const all = readKey(key)
+      const i = all.findIndex((l) => l.id === list.id)
+      if (i >= 0) all[i] = list
+      else all.push(list)
+      writeKey(key, all)
+      return list
+    },
+    remove(id) {
+      writeKey(key, readKey(key).filter((l) => l.id !== id))
+    },
+    clear() {
+      localStorage.removeItem(key)
+    },
+  }
+}
+
 function localAdapter() {
-  function readAll() {
-    try {
-      return JSON.parse(localStorage.getItem(LS_KEY)) || []
-    } catch {
-      return []
-    }
-  }
-  function writeAll(lists) {
-    localStorage.setItem(LS_KEY, JSON.stringify(lists))
-  }
+  const store = localStore(LS_KEY)
   // One-time seed so a fresh install shows the point guards list immediately.
   if (!localStorage.getItem(SEED_FLAG)) {
-    if (readAll().length === 0) writeAll(SEED_LISTS)
+    if (store.all().length === 0) writeKey(LS_KEY, SEED_LISTS)
     localStorage.setItem(SEED_FLAG, '1')
   }
   // One-time migration to the locked 4x4 taxonomy (2026-08-10 handoff).
-  // Owner decision: only the seeded Point Guards list ports (to Food & Sports >
-  // Athletes & Legends, per the handoff compatibility check). Other lists made
-  // under the old taxonomy keep their old refs and simply stop appearing.
   if (!localStorage.getItem(TAXONOMY_MIGRATION_FLAG)) {
-    const all = readAll()
+    const all = store.all()
     const pg = all.find(
       (l) => l.id === 'seed-point-guards' || (l.catalogId === 'point-guards' && l.domainId === 'leisure')
     )
@@ -44,63 +94,150 @@ function localAdapter() {
       pg.domainId = 'food-sports'
       pg.subId = 'athletes-legends'
       pg.scoreLabels = ['Peak', 'Longevity', 'Accolades', 'Impact']
-      writeAll(all)
+      writeKey(LS_KEY, all)
     }
     localStorage.setItem(TAXONOMY_MIGRATION_FLAG, '1')
   }
   return {
     kind: 'local',
     async getLists() {
-      return readAll()
+      return store.all()
     },
     async getList(id) {
-      return readAll().find((l) => l.id === id) || null
+      return store.get(id)
     },
     async saveList(list) {
-      const all = readAll()
-      const i = all.findIndex((l) => l.id === list.id)
-      if (i >= 0) all[i] = list
-      else all.push(list)
-      writeAll(all)
-      return list
+      return store.put(stamp(list))
     },
     async deleteList(id) {
-      writeAll(readAll().filter((l) => l.id !== id))
+      store.remove(id)
     },
   }
 }
 
 function firestoreAdapter() {
-  // Lazy: Firebase SDK loads only when this adapter is active.
+  const guest = localStore(GUEST_KEY)
   async function f() {
     const { db } = await getFirebase()
     const fns = await import('firebase/firestore')
     return { db, ...fns }
   }
   const COL = 'lists'
+  const fromSnap = (snaps) => snaps.flatMap((s) => s.docs.map((d) => ({ id: d.id, ...d.data() })))
+
+  async function remoteLists() {
+    const { db, collection, getDocs, query, where } = await f()
+    const col = collection(db, COL)
+    // The admin can read every list (moderation, and the legacy lists that
+    // have no visibility yet). Everyone else: public lists plus their own,
+    // as two queries, because Firestore rules only allow queries they can
+    // prove safe.
+    if (session.isAdmin) return fromSnap([await getDocs(col)])
+    const queries = [getDocs(query(col, where('visibility', '==', 'public')))]
+    if (session.uid) queries.push(getDocs(query(col, where('ownerId', '==', session.uid))))
+    const byId = new Map()
+    for (const l of fromSnap(await Promise.all(queries))) byId.set(l.id, l)
+    return [...byId.values()]
+  }
+
   return {
     kind: 'firestore',
     async getLists() {
-      const { db, collection, getDocs } = await f()
-      const snap = await getDocs(collection(db, COL))
-      return snap.docs.map((d) => ({ id: d.id, ...d.data() }))
+      const remote = await remoteLists().catch((err) => {
+        console.warn('Could not load lists', err)
+        return []
+      })
+      return [...remote, ...(session.uid ? [] : guest.all())]
     },
     async getList(id) {
-      const { db, doc, getDoc } = await f()
-      const snap = await getDoc(doc(db, COL, id))
-      return snap.exists() ? { id: snap.id, ...snap.data() } : null
+      const local = guest.get(id)
+      if (local) return local
+      try {
+        const { db, doc, getDoc } = await f()
+        const snap = await getDoc(doc(db, COL, id))
+        return snap.exists() ? { id: snap.id, ...snap.data() } : null
+      } catch {
+        // permission-denied: someone else's private list.
+        return null
+      }
     },
     async saveList(list) {
+      const next = stamp(list)
+      if (next.ownerId === GUEST) return guest.put(next)
       const { db, doc, setDoc } = await f()
-      const { id, ...data } = list
+      const { id, ...data } = next
       await setDoc(doc(db, COL, id), data)
-      return list
+      return next
     },
     async deleteList(id) {
+      if (guest.get(id)) return guest.remove(id)
       const { db, doc, deleteDoc } = await f()
       await deleteDoc(doc(db, COL, id))
     },
+
+    // ---- account flows ----
+
+    guestLists: () => guest.all(),
+
+    // Move this browser's guest lists into the signed-in account.
+    async importGuestLists() {
+      const lists = guest.all()
+      if (!session.uid || !session.handle || lists.length === 0) return 0
+      const { db, doc, setDoc } = await f()
+      for (const l of lists) {
+        const { id, ...data } = { ...l, ownerId: session.uid, ownerHandle: session.handle, visibility: 'public' }
+        data.updatedAt = new Date().toISOString()
+        await setDoc(doc(db, COL, id), data)
+        guest.remove(id)
+      }
+      return lists.length
+    },
+
+    // Account deletion: every list the user owns.
+    async deleteAllMine() {
+      const { db, collection, getDocs, query, where, deleteDoc } = await f()
+      const snap = await getDocs(query(collection(db, COL), where('ownerId', '==', session.uid)))
+      await Promise.all(snap.docs.map((d) => deleteDoc(d.ref)))
+      return snap.size
+    },
+
+    // Admin only, once: lists made before accounts have no owner. They are
+    // the owner's, so they become the owner's editorial, public lists. Must
+    // run before the step 3 firestore.rules are published (see README).
+    async backfillLegacy() {
+      if (!session.isAdmin || !session.uid) return 0
+      const { db, collection, getDocs, doc, updateDoc } = await f()
+      const snap = await getDocs(collection(db, COL))
+      const legacy = snap.docs.filter((d) => !d.data().ownerId)
+      for (const d of legacy) {
+        await updateDoc(doc(db, COL, d.id), {
+          ownerId: session.uid,
+          ownerHandle: session.handle || null,
+          visibility: d.data().visibility || 'public',
+          editorial: true,
+        })
+      }
+      return legacy.length
+    },
   }
+}
+
+// Fills ownership on first save and keeps updatedAt current. A list made by
+// the admin is editorial; a list made signed out belongs to the guest store.
+function stamp(list) {
+  const now = new Date().toISOString()
+  const next = { ...list, updatedAt: now }
+  if (!next.createdAt) next.createdAt = now
+  if (!next.ownerId) {
+    if (!firebaseEnabled) next.ownerId = 'local'
+    else if (session.uid) {
+      next.ownerId = session.uid
+      next.ownerHandle = session.handle
+      if (session.isAdmin) next.editorial = true
+    } else next.ownerId = GUEST
+  }
+  if (!next.visibility) next.visibility = 'public'
+  return next
 }
 
 // Every adapter's reads pass through upgradeRefs, so pages only ever see
@@ -122,4 +259,10 @@ let instance = null
 export function getStorage() {
   if (!instance) instance = withUpgrades(firebaseEnabled ? firestoreAdapter() : localAdapter())
   return instance
+}
+
+// Lists count as official when the owner made them. In local mode (no
+// accounts) every list does.
+export function isEditorial(list) {
+  return !firebaseEnabled || Boolean(list.editorial)
 }

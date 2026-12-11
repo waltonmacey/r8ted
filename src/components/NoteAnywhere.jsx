@@ -19,7 +19,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useLocation } from 'react-router-dom'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
 import { allCatalogs } from '../lib/catalogLoader'
 import { NoteSheet } from './NoteButton'
 import { notesEnabled } from '../lib/notes'
@@ -93,7 +93,7 @@ function describe(el) {
 }
 
 export default function NoteAnywhere() {
-  const { canEdit } = useEditMode()
+  const { isAdmin: canEdit } = useAuth()
   const { pathname } = useLocation()
   const index = useImageIndex()
   const [picking, setPicking] = useState(false)

@@ -12,9 +12,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { allCatalogs, catalogStatus, GRADES, MIN_IMAGE_SHARE } from '../lib/catalogLoader'
-import { getStorage } from '../lib/storage'
+import { useLists } from '../lib/useStored'
 import { entryImage, onImageError } from '../lib/entries'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
 
 const SHOW = [
   ['all', 'All catalogs'],
@@ -47,18 +47,14 @@ function kind(item) {
 }
 
 export default function AdminImages() {
-  const { canEdit } = useEditMode()
-  const [lists, setLists] = useState([])
+  const { isAdmin: canEdit } = useAuth()
+  const [lists] = useLists()
   const [filter, setFilter] = useState('all')
   const [query, setQuery] = useState('')
   const [show, setShow] = useState('all')
   // Grades set on this page since load; the bundled catalogs catch up on refresh.
   const [grades, setGrades] = useState({})
   const [gradeError, setGradeError] = useState(null)
-
-  useEffect(() => {
-    getStorage().getLists().then(setLists)
-  }, [])
 
   const catalogs = useMemo(() => allCatalogs().slice().sort((a, b) => a.name.localeCompare(b.name)), [])
   const listsByCatalog = useMemo(() => {
@@ -79,8 +75,8 @@ export default function AdminImages() {
   if (!canEdit)
     return (
       <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to review images.</p>
+        <h1 className="font-display text-headline-md">Admin only.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Sign in as the admin to review images.</p>
       </div>
     )
 

@@ -18,7 +18,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { getStorage } from '../lib/storage'
 import { accentFor } from '../lib/taxonomy'
 import { rankedEntries, benchEntries, entryImage, onImageError, regenerateFromOrder } from '../lib/entries'
-import { useEditMode } from '../lib/EditMode'
+import { useAuth } from '../lib/auth'
+import { useStoredList } from '../lib/useStored'
 import RankNudge from '../components/RankNudge'
 import { NotFound } from './Domain'
 
@@ -28,15 +29,13 @@ export default function Arrange() {
   const { listId } = useParams()
   const location = useLocation()
   const navigate = useNavigate()
-  const { canEdit } = useEditMode()
-  const [list, setList] = useState(undefined)
+  const { canEditList } = useAuth()
+  const [list, setList] = useStoredList(listId)
+  const canEdit = canEditList(list)
   const [order, setOrder] = useState(null)
   const [dragIdx, setDragIdx] = useState(null)
   const [saving, setSaving] = useState(false)
 
-  useEffect(() => {
-    getStorage().getList(listId).then(setList)
-  }, [listId])
 
   const ranked = useMemo(() => (list ? rankedEntries(list.entries) : []), [list])
   const benchIds = useMemo(() => new Set(list ? benchEntries(list.entries).map((e) => e.id) : []), [list])
@@ -69,8 +68,8 @@ export default function Arrange() {
   if (!canEdit)
     return (
       <div className="py-20">
-        <h1 className="font-display text-headline-md">Edit mode required.</h1>
-        <p className="mt-2 font-body text-on-surface-variant">Unlock edit mode from the nav to arrange a list.</p>
+        <h1 className="font-display text-headline-md">Not your list.</h1>
+        <p className="mt-2 font-body text-on-surface-variant">Only the list's owner can arrange a list.</p>
       </div>
     )
   if (!order) return null
