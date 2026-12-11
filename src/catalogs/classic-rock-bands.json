@@ -35,20 +35,24 @@
     {
       "id": "pink-floyd",
       "name": "Pink Floyd",
+      "wiki": "List of Pink Floyd band members",
+      "imageFile": "Pink_Floyd_1967_with_Syd_Barrett_(higher_quality).jpg",
+      "imageUrl": "img/c/classic-rock-bands/pink-floyd.webp",
+      "imageCredit": "Hit Parader magazine This is a retouched picture, which means that it has been digitally altered from its original versi / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pink_Floyd_1967_with_Syd_Barrett_(higher_quality).jpg",
       "meta": {
         "formed": "1965",
         "origin": "London, England"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-rolling-stones",
       "name": "The Rolling Stones",
       "wiki": "The Rolling Stones",
-      "imageFile": "RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg",
+      "imageFile": "Aankomst_van_de_Rolling_Stones_op_Schiphol,_Bestanddeelnr_916-7420.jpg",
       "imageUrl": "img/c/classic-rock-bands/the-rolling-stones.webp",
-      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg",
+      "imageCredit": "Hugo van Gelderen / Anefo / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aankomst_van_de_Rolling_Stones_op_Schiphol,_Bestanddeelnr_916-7420.jpg",
       "meta": {
         "formed": "1962",
         "origin": "London, England"
@@ -71,10 +75,10 @@
       "id": "the-who",
       "name": "The Who",
       "wiki": "The Who",
-      "imageFile": "Who_-_1975.jpg",
+      "imageFile": "https://coverartarchive.org/release-group/7b98c4a7-d5f3-487a-8e03-641ae4e4d76c/front-1200",
       "imageUrl": "img/c/classic-rock-bands/the-who.webp",
-      "imageCredit": "Jim Summaria / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Who_-_1975.jpg",
+      "imageCredit": "The Who by The Who cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/7b98c4a7-d5f3-487a-8e03-641ae4e4d76c",
       "meta": {
         "formed": "1964",
         "origin": "London, England"
@@ -84,10 +88,10 @@
       "id": "ac-dc",
       "name": "AC/DC",
       "wiki": "AC/DC",
-      "imageFile": "AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_(4238680962).jpg",
+      "imageFile": "ACDC_Let_There_Be_Rock_(1977_Atco_publicity_photo).jpg",
       "imageUrl": "img/c/classic-rock-bands/ac-dc.webp",
-      "imageCredit": "Ed Vill from Caracas, Venezuela / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_(4238680962).jpg",
+      "imageCredit": "Distributed by Atco Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ACDC_Let_There_Be_Rock_(1977_Atco_publicity_photo).jpg",
       "meta": {
         "formed": "1973",
         "origin": "Sydney, Australia"
@@ -136,10 +140,10 @@
       "id": "the-eagles",
       "name": "The Eagles",
       "wiki": "Eagles (band)",
-      "imageFile": "The_Eagles_in_performance,_2008.jpg",
+      "imageFile": "Eagles_Asylum_press_photo.jpg",
       "imageUrl": "img/c/classic-rock-bands/the-eagles.webp",
-      "imageCredit": "Steve Alexander / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Eagles_in_performance,_2008.jpg",
+      "imageCredit": "Distributed by Asylum Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eagles_Asylum_press_photo.jpg",
       "meta": {
         "formed": "1971",
         "origin": "Los Angeles, CA"

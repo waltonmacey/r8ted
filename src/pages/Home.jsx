@@ -221,7 +221,8 @@ function DomainSection({ lists }) {
     document.fonts?.ready.then(measure)
     window.addEventListener('resize', measure)
     return () => window.removeEventListener('resize', measure)
-  }, [])
+    // Again when the lists arrive: the counts they add widen the chips.
+  }, [lists])
   return (
     <section ref={ref} className="mt-12 grid gap-6 sm:grid-cols-2">
       {DOMAINS.map((d) => (
@@ -247,7 +248,7 @@ function DomainSection({ lists }) {
                 <Link
                   key={s.id}
                   to={`/sub/${d.id}/${s.id}`}
-                  className="focus-ring inline-flex items-center justify-between gap-3 rounded-full border border-outline-variant px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant transition-colors hover:border-[color:var(--a)] hover:text-[color:var(--a)]"
+                  className="focus-ring inline-flex items-center justify-between gap-3 whitespace-nowrap rounded-full border border-outline-variant px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant transition-colors hover:border-[color:var(--a)] hover:text-[color:var(--a)]"
                 >
                   {s.name}
                   {n > 0 && <span className="text-outline">{n}</span>}

@@ -162,7 +162,9 @@ export default function ContenderPicker() {
           crop change. */}
       <div className="mt-8 grid grid-cols-4 gap-2 sm:grid-cols-5 sm:gap-2.5 lg:grid-cols-7 lg:gap-3">
         {bench.map((entry) => (
-          <div key={entry.id} className="relative">
+          // min-w-0: a grid item will not shrink below its content by default,
+          // and the one-line key stat would stretch the tile past its column.
+          <div key={entry.id} className="relative min-w-0">
             <Tile entry={entry} order={picked.indexOf(entry.id) + 1} onToggle={() => toggle(entry.id)} />
             <NoteButton target={entryTarget(entry)} variant="overlay" className="absolute left-1.5 top-1.5" />
           </div>
@@ -206,7 +208,7 @@ function Tile({ entry, order, onToggle }) {
       onClick={onToggle}
       aria-pressed={picked}
       title={entry.name}
-      className={`focus-ring group relative flex flex-col overflow-hidden rounded-lg border text-left transition-colors ${
+      className={`focus-ring group relative flex w-full min-w-0 flex-col overflow-hidden rounded-lg border text-left transition-colors ${
         picked
           ? 'border-secondary-container bg-surface-container'
           : 'border-outline-variant bg-surface-container-low hover:border-outline'

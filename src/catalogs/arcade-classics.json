@@ -111,20 +111,24 @@
     {
       "id": "asteroids",
       "name": "Asteroids",
+      "wiki": "Asteroids (video game)",
+      "imageFile": "Del_Tilt_al_Byte_-_8.jpeg",
+      "imageUrl": "img/c/arcade-classics/asteroids.webp",
+      "imageCredit": "Coentor / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Del_Tilt_al_Byte_-_8.jpeg",
       "meta": {
         "year": "1979",
         "maker": "Atari"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "frogger",
       "name": "Frogger",
       "wiki": "Frogger",
-      "imageFile": "Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/mL7ycBMelDQV1lG8cIIM15P7eX4.jpg",
       "imageUrl": "img/c/arcade-classics/frogger.webp",
-      "imageCredit": "Sega/Gremlin / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg",
+      "imageCredit": "Frogger (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/102392",
       "meta": {
         "year": "1981",
         "maker": "Konami"
@@ -133,11 +137,15 @@
     {
       "id": "centipede",
       "name": "Centipede",
+      "wiki": "Centipede (video game)",
+      "imageFile": "Centipede_Cabaret_Arcade_Game.jpg",
+      "imageUrl": "img/c/arcade-classics/centipede.webp",
+      "imageCredit": "Rob Boudon / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Centipede_Cabaret_Arcade_Game.jpg",
       "meta": {
         "year": "1981",
         "maker": "Atari"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "dance-dance-revolution",

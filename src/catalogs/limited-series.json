@@ -9,12 +9,16 @@
     {
       "id": "chernobyl",
       "name": "Chernobyl",
+      "wiki": "Chernobyl (miniseries)",
       "search": "chernobyl tv",
+      "imageFile": "Craig_Mazin,_MovieZine_interview_(cropped).png",
+      "imageUrl": "img/c/limited-series/chernobyl.webp",
+      "imageCredit": "Jonatan Blomberg / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Craig_Mazin,_MovieZine_interview_(cropped).png",
       "meta": {
         "year": "2019",
         "network": "HBO"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "band-of-brothers",

@@ -27,7 +27,10 @@
     {
       "id": "the-dark-knight",
       "name": "The Dark Knight",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "imageUrl": "img/c/nolan-films/the-dark-knight.webp",
+      "imageCredit": "The Dark Knight (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/155",
       "meta": {
         "year": "2008",
         "note": "Ledger Oscar"
@@ -36,7 +39,10 @@
     {
       "id": "the-dark-knight-rises",
       "name": "The Dark Knight Rises",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+      "imageUrl": "img/c/nolan-films/the-dark-knight-rises.webp",
+      "imageCredit": "The Dark Knight Rises (2012) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/49026",
       "meta": {
         "year": "2012",
         "note": "Trilogy close"
@@ -45,7 +51,10 @@
     {
       "id": "batman-begins",
       "name": "Batman Begins",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+      "imageUrl": "img/c/nolan-films/batman-begins.webp",
+      "imageCredit": "Batman Begins (2005) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/272",
       "meta": {
         "year": "2005",
         "note": "Origin reboot"

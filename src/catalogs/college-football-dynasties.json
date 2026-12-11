@@ -74,12 +74,16 @@
     {
       "id": "1960s-alabama-bryant",
       "name": "1960s Alabama (Bryant)",
+      "wiki": "Bear Bryant",
       "search": "bear bryant",
+      "imageFile": "Bear_Bryant_1977.jpg",
+      "imageUrl": "img/c/college-football-dynasties/1960s-alabama-bryant.webp",
+      "imageCredit": "Photographer: Malcolm W. Emmons Scanning auction house: Heritage Auctions / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bear_Bryant_1977.jpg",
       "meta": {
         "span": "1961-1965",
         "titles": "3 national titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1970s-oklahoma",
