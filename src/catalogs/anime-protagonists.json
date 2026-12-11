@@ -19,10 +19,10 @@
       "id": "naruto-uzumaki",
       "name": "Naruto Uzumaki",
       "search": "Naruto Anime",
-      "imageFile": "Logo_Naruto_Shippūden.svg",
+      "imageFile": "https://image.tmdb.org/t/p/original/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
       "imageUrl": "img/c/anime-protagonists/naruto-uzumaki.webp",
-      "imageCredit": "Masashi Kishimoto / Pierrot / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Naruto_Shipp%C5%ABden.svg",
+      "imageCredit": "Naruto Shippūden (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/31910",
       "meta": {
         "series": "Naruto",
         "note": "Nine-tails host"
@@ -32,10 +32,10 @@
       "id": "monkey-d-luffy",
       "name": "Monkey D. Luffy",
       "search": "monkey d. luffy",
-      "imageFile": "Figura_Monkey_D_Luffy_A74007320250206.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg",
       "imageUrl": "img/c/anime-protagonists/monkey-d-luffy.webp",
-      "imageCredit": "Rjcastillo / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Figura_Monkey_D_Luffy_A74007320250206.jpg",
+      "imageCredit": "THE ONE PIECE (2027) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/241709",
       "meta": {
         "series": "One Piece",
         "note": "Straw Hat captain"

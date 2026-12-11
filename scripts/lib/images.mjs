@@ -12,7 +12,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import sharp from 'sharp'
-import { download, fileCandidates, renditionUrl } from './wiki.mjs'
+import crypto from 'node:crypto'
+import { download, fileCandidates, renditionUrl, renditionFromThumb } from './wiki.mjs'
 
 export const ROOT = process.cwd()
 export const CAT_DIR = path.join(ROOT, 'src', 'catalogs')
@@ -22,7 +23,9 @@ const H = 600
 const WW = 1200
 const WH = 675
 
-export const isLogo = (file) => /\.svg$/i.test(file) || /logo|wordmark|icon|emblem|symbol|badge|flag_of/i.test(file)
+// Logos, badges and cutouts (transparent PNGs of a player) are fitted whole
+// on a plain ground rather than cropped.
+export const isLogo = (file) => /\.svg$/i.test(file) || /logo|wordmark|icon|emblem|symbol|badge|flag_of|cutout|\/render\//i.test(file)
 
 async function logoOnGround(buf, width, height) {
   const inner = await sharp(buf, { density: 300 })
@@ -48,19 +51,29 @@ async function logoOnGround(buf, width, height) {
 export const relPath = (catId, itemId) => `img/c/${catId}/${itemId}.webp`
 const wideOf = (p) => p.replace(/\.webp$/, '-wide.webp')
 
-async function writeImage(buf, file, dest) {
+async function writeImage(buf, file, dest, logo = isLogo(file)) {
   fs.mkdirSync(path.dirname(dest), { recursive: true })
-  const logo = isLogo(file)
   const card = logo ? await logoOnGround(buf, W, H) : sharp(buf).resize(W, H, { fit: 'cover', position: sharp.strategy.attention })
   await card.webp({ quality: 78 }).toFile(dest)
   const wide = logo ? await logoOnGround(buf, WW, WH) : sharp(buf).resize(WW, WH, { fit: 'cover', position: sharp.strategy.attention })
   await wide.webp({ quality: 64 }).toFile(wideOf(dest))
 }
 
-async function original(catId, itemId, file) {
-  const cached = path.join(ORIG_DIR, catId, `${itemId}--${file.replace(/[^A-Za-z0-9._-]/g, '_')}`)
+const originalPath = (catId, itemId, file) => path.join(ORIG_DIR, catId, `${itemId}--${file.replace(/[^A-Za-z0-9._-]/g, '_')}`)
+
+// `thumb`, the candidate's 320px thumbnail URL, lets the 800px rendition be
+// fetched without first asking the API for its URL.
+async function original(catId, itemId, file, thumb) {
+  const cached = originalPath(catId, itemId, file)
   if (fs.existsSync(cached)) return fs.readFileSync(cached)
-  const buf = await download(await renditionUrl(file))
+  if (file.startsWith('own:')) throw new Error(`the original of ${file} is no longer cached; paste the image again`)
+  let buf = null
+  // Other sources (TMDB, TheSportsDB, Cover Art Archive) record the image's
+  // full URL as the file.
+  if (/^https:\/\//.test(file)) buf = await download(file)
+  const derived = renditionFromThumb(thumb)
+  if (!buf && derived) buf = await download(derived).catch(() => null)
+  if (!buf) buf = await download(await renditionUrl(file))
   fs.mkdirSync(path.dirname(cached), { recursive: true })
   fs.writeFileSync(cached, buf)
   return buf
@@ -73,13 +86,38 @@ export async function applyImage(catId, item, file, info = null) {
   const rel = relPath(catId, item.id)
   const dest = path.join(ROOT, 'public', rel)
   const current = item.imageFile === file && item.imageUrl === rel && fs.existsSync(dest) && fs.existsSync(wideOf(dest))
-  if (!current) await writeImage(await original(catId, item.id, file), file, dest)
+  if (!current) await writeImage(await original(catId, item.id, file, info?.thumb), file, dest)
+  if ((!info || !info.credit) && /^https:\/\//.test(file)) info = { credit: item.imageCredit, source: item.imageSource }
   if (!info || !info.credit) info = (await fileCandidates([file])).get(file)
   if (!info) throw new Error(`no file info for ${file}`)
   item.imageFile = file
   item.imageUrl = rel
   item.imageCredit = info.credit
   item.imageSource = info.source
+  delete item.noImage
+  return item
+}
+
+// Make an image the owner supplied (pasted URL or dropped file) the item's
+// primary image. `buf` is the raw image; `credit` is required (the validator
+// insists every self-hosted image has one); `source` is where it came from.
+// imageFile becomes own:<hash>.<ext>, and the original is kept in the cache
+// under that name so enrich-images can rebuild the outputs later.
+export async function applyOwnImage(catId, item, { buf, credit, source, logo = false }) {
+  if (!credit || !String(credit).trim()) throw Object.assign(new Error('a credit is required'), { status: 400 })
+  const meta = await sharp(buf).metadata().catch(() => null)
+  if (!meta?.format) throw Object.assign(new Error('that is not an image sharp can read'), { status: 400 })
+  const file = `own:${crypto.createHash('sha1').update(buf).digest('hex').slice(0, 12)}${logo ? '-logo' : ''}.${meta.format}`
+  const cached = originalPath(catId, item.id, file)
+  fs.mkdirSync(path.dirname(cached), { recursive: true })
+  fs.writeFileSync(cached, buf)
+  const rel = relPath(catId, item.id)
+  await writeImage(buf, file, path.join(ROOT, 'public', rel), logo)
+  item.imageFile = file
+  item.imageUrl = rel
+  item.imageCredit = String(credit).trim()
+  if (source) item.imageSource = String(source).trim()
+  else delete item.imageSource
   delete item.noImage
   return item
 }

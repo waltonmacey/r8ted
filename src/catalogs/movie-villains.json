@@ -72,43 +72,62 @@
     {
       "id": "darth-vader",
       "name": "Darth Vader",
-      "noImage": true,
+      "search": "darth vader",
+      "imageFile": "Star_Wars_-_Darth_Vader.jpg",
+      "imageUrl": "img/c/movie-villains/darth-vader.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Star_Wars_-_Darth_Vader.jpg",
       "meta": {
         "film": "Star Wars",
         "actor": "James Earl Jones"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-joker",
       "name": "The Joker",
+      "wiki": "Joker (character)",
+      "search": "the joker",
+      "imageFile": "The_Dark_NIght_trilogy_Joker.jpg",
+      "imageUrl": "img/c/movie-villains/the-joker.webp",
+      "imageCredit": "DC / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Dark_NIght_trilogy_Joker.jpg",
       "meta": {
         "film": "The Dark Knight",
         "actor": "Heath Ledger"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "hannibal-lecter",
       "name": "Hannibal Lecter",
+      "wiki": "Hannibal Lecter",
+      "search": "hannibal lecter",
+      "imageFile": "Mads_Mikkelsen_Cannes_2013_2.jpg",
+      "imageUrl": "img/c/movie-villains/hannibal-lecter.webp",
+      "imageCredit": "Georges Biard / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mads_Mikkelsen_Cannes_2013_2.jpg",
       "meta": {
         "film": "The Silence of the Lambs",
         "actor": "Anthony Hopkins"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "anton-chigurh",
       "name": "Anton Chigurh",
+      "wiki": "No Country for Old Men",
+      "search": "no country for old men",
+      "imageFile": "JavierBardemHWOFNov2012_cropped.jpg",
+      "imageUrl": "img/c/movie-villains/anton-chigurh.webp",
+      "imageCredit": "Angela George / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JavierBardemHWOFNov2012_cropped.jpg",
       "meta": {
         "film": "No Country for Old Men",
         "actor": "Javier Bardem"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "nurse-ratched",
       "name": "Nurse Ratched",
+      "search": "nurse ratched",
       "meta": {
         "film": "One Flew Over the Cuckoo's Nest",
         "actor": "Louise Fletcher"

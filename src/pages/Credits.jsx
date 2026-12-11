@@ -2,6 +2,9 @@
 // licenses, most of which (CC BY, CC BY-SA) require crediting the author and
 // naming the license. This page lists every self-hosted catalog image with its
 // author, license, and a link to the file's Commons page, grouped by catalog.
+// Since December 2026 some images also come from TMDB, TheSportsDB, the Cover
+// Art Archive, or the owner; those are copyrighted and credited the same way.
+// TMDB's API terms require the notice shown here.
 
 import { Link } from 'react-router-dom'
 import { allCatalogs } from '../lib/catalogLoader'
@@ -24,8 +27,17 @@ export default function Credits() {
       </p>
       <h1 className="mt-3 font-display text-headline-lg-mobile sm:text-headline-lg">Image credits</h1>
       <p className="mt-3 max-w-2xl font-body text-on-surface-variant">
-        {total} catalog images come from Wikimedia Commons and are used under their free licenses. Each is
-        cropped and resized for R8ted. Follow a link for the original file and full license terms.
+        {total} catalog images are credited below. Most come from Wikimedia Commons and are used under
+        their free licenses; others come from TMDB, TheSportsDB and the Cover Art Archive, and remain the
+        property of their owners. Each is cropped and resized for R8ted. Follow a link for the original
+        and its terms.
+      </p>
+      <p className="mt-3 max-w-2xl font-body text-sm text-outline">
+        This product uses the TMDB API but is not endorsed or certified by{' '}
+        <a href="https://www.themoviedb.org/" target="_blank" rel="noreferrer" className="underline underline-offset-2">
+          TMDB
+        </a>
+        .
       </p>
 
       {groups.map(({ catalog, items }) => (

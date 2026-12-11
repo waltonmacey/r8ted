@@ -6,17 +6,48 @@
 // returns fair-use files, and every other path here keeps only files hosted on
 // Commons (imagerepository "shared"), which accepts free licenses only.
 //
-// Wikipedia rate limits anonymous scripts hard, so every request is paced and
-// a 429 waits out its Retry-After.
+// Wikipedia rate limits anonymous scripts hard, so every request is paced, a
+// 429 waits out its Retry-After, and the User-Agent carries a contact URL as
+// Wikimedia's policy asks (unidentified clients are throttled far harder).
+// API answers are also kept on disk for a month (scripts/.image-cache, which
+// is gitignored), so looking at an item twice, even across restarts, costs no
+// requests.
 
-const UA = { 'User-Agent': 'r8ted-catalog-images/0.3 (personal project; node fetch)' }
+import fs from 'node:fs'
+import path from 'node:path'
+
+const UA = { 'User-Agent': 'r8ted-catalog-images/0.4 (https://waltonmacey.github.io/r8ted/; personal catalog curation)' }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+
+const CACHE_FILE = path.join(process.cwd(), 'scripts', '.image-cache', 'api.json')
+const CACHE_TTL = 30 * 24 * 3600 * 1000
+let apiCache = null
+let cacheTimer = null
+function cache() {
+  if (!apiCache) {
+    apiCache = new Map()
+    try {
+      const now = Date.now()
+      for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')))) if (now - v.at < CACHE_TTL) apiCache.set(k, v)
+    } catch {
+      // no cache yet
+    }
+  }
+  return apiCache
+}
+function persist() {
+  clearTimeout(cacheTimer)
+  cacheTimer = setTimeout(() => {
+    fs.mkdirSync(path.dirname(CACHE_FILE), { recursive: true })
+    fs.writeFileSync(CACHE_FILE, JSON.stringify(Object.fromEntries(apiCache)))
+  }, 1000)
+}
 
 export const norm = (s) =>
   s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim()
 
 // One request at a time across the whole process, at least GAP ms apart.
-const GAP = 1300
+const GAP = 500
 let chain = Promise.resolve()
 let last = 0
 function paced(fn) {
@@ -36,6 +67,9 @@ function paced(fn) {
 async function getJson(host, params) {
   const u = new URL(`https://${host}/w/api.php`)
   for (const [k, v] of Object.entries({ format: 'json', formatversion: '2', ...params })) u.searchParams.set(k, v)
+  const key = u.toString()
+  const hit = cache().get(key)
+  if (hit) return hit.data
   for (let attempt = 0; attempt < 8; attempt++) {
     const r = await paced(() => fetch(u, { headers: UA }))
     if (r.status === 429) {
@@ -45,7 +79,10 @@ async function getJson(host, params) {
       continue
     }
     if (!r.ok) throw new Error(`${host} ${r.status}`)
-    return r.json()
+    const data = await r.json()
+    cache().set(key, { at: Date.now(), data })
+    persist()
+    return data
   }
   throw new Error(`${host} kept rate limiting`)
 }
@@ -106,6 +143,7 @@ function article(p) {
     qid: p.pageprops?.wikibase_item || null,
     lead: p.pageimage ? p.pageimage.replace(/ /g, '_') : null,
     thumb: p.thumbnail?.source || null,
+    images: (p.images || []).map((i) => i.title.replace(/^File:/, '').replace(/ /g, '_')),
   }
 }
 
@@ -139,8 +177,17 @@ export async function lookupArticles(titles) {
 }
 
 // Articles matching a free-text phrase, best first.
-export async function searchArticles(phrase, limit = 8) {
-  const j = await wp({ action: 'query', generator: 'search', gsrsearch: phrase, gsrlimit: String(limit), ...PAGE_PROPS })
+// With `images`, each article also lists the files it uses, so the curation
+// studio can go from a search straight to candidates without another lookup.
+export async function searchArticles(phrase, limit = 8, { images = false } = {}) {
+  const j = await wp({
+    action: 'query',
+    generator: 'search',
+    gsrsearch: phrase,
+    gsrlimit: String(limit),
+    ...PAGE_PROPS,
+    ...(images ? { prop: `${PAGE_PROPS.prop}|images`, imlimit: 'max' } : {}),
+  })
   return (j.query?.pages || [])
     .filter(isArticle)
     .sort((a, b) => a.index - b.index)
@@ -228,26 +275,24 @@ function pick(a) {
 
 // Free files used in an article, plus its Wikidata image and logo, each with
 // a 320px thumbnail and credit. Lead image first, then Wikidata, then the rest.
-export async function articleCandidates(title, max = 12) {
-  const a = (await lookupArticles([title])).get(title)
+// Takes a title, or an article already fetched with its image list (from
+// searchArticles with images), which saves a request. At most three requests:
+// the article and its file names, Wikidata, then info for the chosen files.
+export async function articleCandidates(titleOrArticle, max = 12) {
+  let a = titleOrArticle
+  if (typeof a === 'string') {
+    const j = await wp({ action: 'query', titles: a, ...PAGE_PROPS, prop: `${PAGE_PROPS.prop}|images`, imlimit: 'max' })
+    const hop = new Map()
+    for (const k of ['normalized', 'redirects']) for (const r of j.query?.[k] || []) hop.set(r.from, r.to)
+    let t = a
+    for (let guard = 0; hop.has(t) && guard < 5; guard++) t = hop.get(t)
+    const p = (j.query?.pages || []).find((x) => x.title === t)
+    a = isArticle(p) ? article(p) : null
+  }
   if (!a) return { article: null, candidates: [] }
   const wd = a.qid ? (await wikidataFiles([a.qid])).get(a.qid) || {} : {}
-  const j = await wp({
-    action: 'query',
-    generator: 'images',
-    titles: a.title,
-    gimlimit: '50',
-    prop: 'imageinfo',
-    iiprop: 'url|extmetadata|size',
-    iiurlwidth: '320',
-  })
-  const inArticle = (j.query?.pages || [])
-    .filter((p) => p.imagerepository === 'shared' && p.imageinfo?.[0])
-    .filter((p) => !/\.svg$/i.test(p.title) || /logo|wordmark|emblem|flag/i.test(p.title))
-    .filter((p) => !/(commons-logo|wiki|wiktionary|wikiquote|wikisource|question_book|ambox|edit-clear|padlock|symbol_|crystal_clear|nuvola|portal|red_pog|blue_pog|loudspeaker|disambig|increase|decrease|steady)/i.test(p.title))
-    .filter((p) => (p.imageinfo[0].width || 999) >= 200)
-  const byFile = new Map(inArticle.map((p) => [p.title.replace(/^File:/, '').replace(/ /g, '_'), toCandidate(p, 'article')]))
 
+  const junk = /(commons-logo|wiki|wiktionary|wikiquote|wikisource|question_book|ambox|edit-clear|padlock|symbol_|crystal_clear|nuvola|portal|red_pog|blue_pog|loudspeaker|disambig|increase|decrease|steady|OOjs|Folder_Hexagonal|Lock-|Text_document)/i
   const order = []
   const add = (file, from) => {
     if (file && !order.some((o) => o.file === file)) order.push({ file, from })
@@ -257,17 +302,22 @@ export async function articleCandidates(title, max = 12) {
   add(wd.image, 'wikidata image')
   add(wd.flag, 'flag')
   add(wd.collage, 'collage')
-  for (const f of byFile.keys()) add(f, 'in article')
+  for (const f of a.images || []) {
+    if (junk.test(f)) continue
+    if (/\.svg$/i.test(f) && !/logo|wordmark|emblem|flag/i.test(f)) continue
+    add(f, 'in article')
+  }
 
-  // Files not used in the article body (Wikidata picks often are not) need
-  // their own info lookup.
-  const missing = order.filter((o) => !byFile.has(o.file)).map((o) => o.file)
-  if (missing.length) for (const [f, c] of await fileCandidates(missing)) byFile.set(f, c)
-
+  // One info request for the first files; a few spare because some turn out
+  // not to be on Commons, or too small.
+  const info = await fileCandidates(order.slice(0, max + 8).map((o) => o.file))
   const candidates = order
-    .filter((o) => byFile.has(o.file))
+    .filter((o) => info.has(o.file))
+    // Commons files only (free licenses); local en.wikipedia files are fair use.
+    .filter((o) => info.get(o.file).shared !== false)
+    .filter((o) => o.from !== 'in article' || (info.get(o.file).width || 999) >= 200)
     .slice(0, max)
-    .map((o) => ({ ...byFile.get(o.file), from: o.from }))
+    .map((o) => ({ ...info.get(o.file), from: o.from }))
   return { article: a, candidates }
 }
 
@@ -324,8 +374,18 @@ function toCandidate(p, from) {
     url: ii.url,
     credit: `${artist.slice(0, 120)} / ${license} / via Wikimedia Commons`,
     source: ii.descriptionurl,
+    width: ii.width,
+    shared: p.imagerepository ? p.imagerepository === 'shared' : undefined,
     from,
   }
+}
+
+// A large rendition of a candidate, derived from its thumbnail URL so saving
+// a pick needs no extra request. Wikimedia only serves standard widths (330,
+// 500, 960, ...; 800 is refused), so this asks for 960. Null when it cannot be
+// derived; a source narrower than 960 fails and the caller falls back.
+export function renditionFromThumb(thumb) {
+  return thumb && /\/thumb\/.*\/\d+px-/.test(thumb) ? thumb.replace(/\/\d+px-/, '/960px-').replace(/\?.*$/, '') : null
 }
 
 // Full-size-ish rendition (800px wide) of a file, for downloading.

@@ -9,56 +9,75 @@
     {
       "id": "pac-man",
       "name": "Pac-Man",
+      "wiki": "Pac-Man",
+      "imageFile": "https://image.tmdb.org/t/p/original/y3Qu5HIv1YzSQbF1YuEXmtAG1PW.jpg",
+      "imageUrl": "img/c/arcade-classics/pac-man.webp",
+      "imageCredit": "Pac-Man and the Ghostly Adventures (2013) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/44593",
       "meta": {
         "year": "1980",
         "maker": "Namco"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "donkey-kong",
       "name": "Donkey Kong",
+      "wiki": "Donkey Kong Country",
+      "imageFile": "https://image.tmdb.org/t/p/original/fx73hG6vO9406fjQ44t4a6V3NNz.jpg",
+      "imageUrl": "img/c/arcade-classics/donkey-kong.webp",
+      "imageCredit": "Donkey Kong (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/107449",
       "meta": {
         "year": "1981",
         "maker": "Nintendo"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "street-fighter-ii",
       "name": "Street Fighter II",
+      "imageFile": "https://image.tmdb.org/t/p/original/jwhr0Cttec7FgDDZqz19EIqNETK.jpg",
+      "imageUrl": "img/c/arcade-classics/street-fighter-ii.webp",
+      "imageCredit": "Street Fighter II: V (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/31713",
       "meta": {
         "year": "1991",
         "maker": "Capcom"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "space-invaders",
       "name": "Space Invaders",
+      "wiki": "Space Invaders",
+      "imageFile": "Space_Invaders_-_Midway's.JPG",
+      "imageUrl": "img/c/arcade-classics/space-invaders.webp",
+      "imageCredit": "Jordiferrer / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Space_Invaders_-_Midway%27s.JPG",
       "meta": {
         "year": "1978",
         "maker": "Taito"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "galaga",
       "name": "Galaga",
+      "wiki": "Galaga",
+      "imageFile": "Galaga_arcade_gameplay.png",
+      "imageUrl": "img/c/arcade-classics/galaga.webp",
+      "imageCredit": "Bandai Namco Entertainment America / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Galaga_arcade_gameplay.png",
       "meta": {
         "year": "1981",
         "maker": "Namco"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "mortal-kombat",
       "name": "Mortal Kombat",
       "wiki": "Mortal Kombat",
-      "imageFile": "Mortal_Kombat_franchise_logo.svg",
+      "imageFile": "https://image.tmdb.org/t/p/original/9YhpvhhvLrtL1wlwEfpVL16GI9d.jpg",
       "imageUrl": "img/c/arcade-classics/mortal-kombat.webp",
-      "imageCredit": "Unknown author / Fair use / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_franchise_logo.svg",
+      "imageCredit": "Mortal Kombat (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9312",
       "meta": {
         "year": "1992",
         "maker": "Midway"
@@ -67,20 +86,27 @@
     {
       "id": "nba-jam",
       "name": "NBA Jam",
+      "imageFile": "https://image.tmdb.org/t/p/original/dEFmxXX71xTUEmqarnE04Dij4BN.jpg",
+      "imageUrl": "img/c/arcade-classics/nba-jam.webp",
+      "imageCredit": "NBA Jam: The Music Videos poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1016697",
       "meta": {
         "year": "1993",
         "maker": "Midway"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "ms-pac-man",
       "name": "Ms. Pac-Man",
+      "wiki": "Ms. Pac-Man",
+      "imageFile": "Ms._Pac-Man_gameplay_Screenshot.png",
+      "imageUrl": "img/c/arcade-classics/ms-pac-man.webp",
+      "imageCredit": "Bandai Namco Entertainment America / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png",
       "meta": {
         "year": "1982",
         "maker": "Midway"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "asteroids",

@@ -129,6 +129,12 @@ function CatalogStudio({ catalogId }) {
   }
 
   const reload = () => api(`catalog?id=${encodeURIComponent(catalogId)}`).then(setCat, (e) => setError(e.message))
+  // Image sources beyond Wikimedia (TMDB, TheSportsDB, Cover Art Archive):
+  // the ones that suit this catalog are searched automatically.
+  const [sources, setSources] = useState({ suggested: [], all: [] })
+  useEffect(() => {
+    api(`sources?catalog=${encodeURIComponent(catalogId)}`).then(setSources, () => {})
+  }, [catalogId, cat?.subcategories?.join()])
   useEffect(() => {
     subsSeq.current = 0
     reload()
@@ -255,6 +261,7 @@ function CatalogStudio({ catalogId }) {
             index={cat.items.indexOf(item)}
             count={cat.items.length}
             onChange={replaceItem}
+            sources={sources}
             track={track}
             onMove={move}
             onDelete={remove}
@@ -298,7 +305,16 @@ function SaveBar({ status }) {
   )
 }
 
-function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, track }) {
+function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, track, sources }) {
+  const [extra, setExtra] = useState({}) // source id -> { files, error, loading }
+  const loadExtra = (p, ids) =>
+    ids.forEach((id) => {
+      setExtra((x) => ({ ...x, [id]: { ...x[id], loading: true, error: null } }))
+      api('source', { catalog: catalog.id, source: id, phrase: p }).then(
+        (r) => setExtra((x) => ({ ...x, [id]: { files: r.files, phrase: p } })),
+        (e) => setExtra((x) => ({ ...x, [id]: { error: e.message, phrase: p } })),
+      )
+    })
   const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(null)
   const [error, setError] = useState(null)
@@ -336,7 +352,10 @@ function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, trac
   function toggle() {
     const next = !open
     setOpen(next)
-    if (next && !options) loadOptions()
+    if (next && !options) {
+      loadOptions()
+      loadExtra(item.search || item.name, sources.suggested)
+    }
   }
 
   const search = () => searchFor(phrase)
@@ -346,6 +365,7 @@ function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, trac
     run('Searching', async () => {
       setPhrase(p)
       setOpen(true)
+      loadExtra(p, sources.suggested)
       setFound(await api('search', { catalog: catalog.id, phrase: p }))
     })
 
@@ -357,10 +377,17 @@ function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, trac
         file: cand.file,
         credit: cand.credit,
         source: cand.source,
+        thumb: cand.thumb,
         wiki,
         search: phraseUsed,
       })
       onChange(next)
+      setBust(Date.now())
+    })
+
+  const saveOwn = (body) =>
+    run('Saving image', async () => {
+      onChange(await api('own-image', { catalog: catalog.id, item: item.id, ...body }))
       setBust(Date.now())
     })
 
@@ -538,6 +565,33 @@ function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, trac
               Search
             </button>
           </div>
+          {sources.all.map(({ id, name }) => {
+            const r = extra[id]
+            const suggested = sources.suggested.includes(id)
+            if (!r && !suggested) return null
+            return (
+              <div key={id} className="mt-4">
+                <p className={`${small} text-outline`}>
+                  {name}
+                  {r?.phrase && ` / "${r.phrase}"`}
+                  {r?.loading && ' / loading…'}
+                  {r?.files && r.files.length === 0 && ' / nothing found'}
+                </p>
+                {r?.error && <p className={`${small} text-error`}>{r.error}</p>}
+                <Grid items={r?.files || []} current={item.imageFile} onPick={(c) => choose(c)} />
+              </div>
+            )
+          })}
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <span className={`${small} text-outline`}>Also search "{phrase}" on</span>
+            {sources.all.map(({ id, name }) => (
+              <button key={id} onClick={() => loadExtra(phrase, [id])} className={chip}>
+                {name}
+              </button>
+            ))}
+          </div>
+
+          <OwnImage onSave={saveOwn} disabled={!!busy} />
           {found && (
             <div className="mt-3 space-y-3">
               {found.articles.length > 0 && (
@@ -559,6 +613,103 @@ function ItemRow({ catalog, item, index, count, onChange, onMove, onDelete, trac
   )
 }
 
+// Your own image: paste an image URL, paste a copied image (Ctrl+V), or drop
+// or choose a file. A credit is required, as for every self-hosted image.
+function OwnImage({ onSave, disabled }) {
+  const [url, setUrl] = useState('')
+  const [data, setData] = useState(null) // { name, dataUrl }
+  const [credit, setCredit] = useState('')
+  const [logo, setLogo] = useState(false)
+  const [over, setOver] = useState(false)
+
+  function takeFile(file) {
+    if (!file || !file.type.startsWith('image/')) return
+    const r = new FileReader()
+    r.onload = () => {
+      setData({ name: file.name || 'pasted image', dataUrl: r.result })
+      setUrl('')
+    }
+    r.readAsDataURL(file)
+  }
+  function onPaste(e) {
+    const file = [...(e.clipboardData?.files || [])].find((f) => f.type.startsWith('image/'))
+    if (file) {
+      e.preventDefault()
+      takeFile(file)
+    }
+  }
+  function urlChange(v) {
+    setUrl(v)
+    setData(null)
+    if (!credit) {
+      try {
+        setCredit(`via ${new URL(v).hostname.replace(/^www\./, '')}`)
+      } catch {
+        // not a URL yet
+      }
+    }
+  }
+  const preview = data?.dataUrl || (/^https?:\/\//.test(url) ? url : null)
+  const ready = (data || preview) && credit.trim()
+  async function save() {
+    await onSave(data ? { data: data.dataUrl, credit, logo } : { url, credit, logo })
+    setUrl('')
+    setData(null)
+    setCredit('')
+    setLogo(false)
+  }
+
+  return (
+    <div
+      onPaste={onPaste}
+      onDragOver={(e) => {
+        e.preventDefault()
+        setOver(true)
+      }}
+      onDragLeave={() => setOver(false)}
+      onDrop={(e) => {
+        e.preventDefault()
+        setOver(false)
+        takeFile(e.dataTransfer.files?.[0])
+      }}
+      className={`mt-4 flex max-w-2xl gap-3 rounded border border-dashed p-3 ${over ? 'border-on-surface bg-surface-container-high' : 'border-outline-variant'}`}
+    >
+      <div className="aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-sm border border-outline-variant bg-surface">
+        {preview && <img src={preview} alt="" className="h-full w-full object-cover" />}
+      </div>
+      <div className="min-w-0 flex-1 space-y-2">
+        <p className={`${small} text-outline`}>Your own image: paste a URL, paste a copied image, or drop / choose a file</p>
+        <div className="flex gap-2">
+          <input
+            value={data ? data.name : url}
+            onChange={(e) => urlChange(e.target.value)}
+            placeholder="https://… image URL"
+            className={input}
+          />
+          <label className={`${chip} shrink-0 cursor-pointer`}>
+            File
+            <input type="file" accept="image/*" className="hidden" onChange={(e) => takeFile(e.target.files?.[0])} />
+          </label>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <input
+            value={credit}
+            onChange={(e) => setCredit(e.target.value)}
+            placeholder="Credit (required), e.g. Photo: Jane Doe / via example.com"
+            className={`${input} min-w-0 flex-1`}
+          />
+          <label className={`${small} flex items-center gap-1 text-on-surface-variant`} title="Fit the whole image on a plain ground instead of cropping">
+            <input type="checkbox" checked={logo} onChange={(e) => setLogo(e.target.checked)} /> logo
+          </label>
+          <button onClick={save} disabled={!ready || disabled} className="focus-ring btn-ghost shrink-0 disabled:opacity-40">
+            Use this image
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function Grid({ items, current, onPick }) {
   if (!items.length) return null
   return (
@@ -571,7 +722,16 @@ function Grid({ items, current, onPick }) {
           className={`focus-ring group text-left ${c.file === current ? 'ring-2 ring-secondary-container' : ''} rounded-sm`}
         >
           <div className="aspect-[4/5] overflow-hidden rounded-sm border border-outline-variant bg-surface-variant">
-            <img src={c.thumb} alt="" loading="lazy" className="h-full w-full object-cover group-hover:opacity-80" />
+            <img
+              src={c.thumb}
+              alt=""
+              loading="lazy"
+              // Cover Art Archive has no art for some releases; hide those.
+              onError={(e) => (e.currentTarget.closest('button').style.display = 'none')}
+              className={`h-full w-full group-hover:opacity-80 ${
+                /^(badge|logo|cutout|render|jersey|banner|backdrop)/.test(c.from || '') ? 'object-contain' : 'object-cover'
+              }`}
+            />
           </div>
           <span className={`mt-0.5 block truncate ${small} text-outline`}>
             {c.file === current ? 'primary' : c.from || 'option'}

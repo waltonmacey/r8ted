@@ -8,7 +8,10 @@
 //   GET  catalog?id=                            one catalog, in full
 //   POST candidates  { catalog, item, title? }  image options for an item
 //   POST search      { catalog, phrase }        articles + Commons files for a phrase
-//   POST select      { catalog, item, file, credit?, source?, wiki?, search? }
+//   POST select      { catalog, item, file, credit?, source?, thumb?, wiki?, search? }
+//   POST source      { catalog, source, phrase }  tmdb | sportsdb | music results
+//   GET  sources?catalog=                       the extra sources that suit a catalog
+//   POST own-image   { catalog, item, url? | data? (base64), credit, source?, logo? }
 //   POST no-image    { catalog, item }
 //   POST item        { catalog, item, patch }   name, meta, wiki, search
 //   POST add-item    { catalog, name }
@@ -23,6 +26,7 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
+import { loadEnv } from 'vite'
 
 const recentWrites = new Map()
 
@@ -38,7 +42,10 @@ export default function curatePlugin() {
       // Loaded lazily so a production build never touches sharp.
       const wiki = await import('./lib/wiki.mjs')
       const images = await import('./lib/images.mjs')
-      const { readCatalog, catalogIds, applyImage, clearImage, CAT_DIR } = images
+      const sources = await import('./lib/sources.mjs')
+      const { readCatalog, catalogIds, applyImage, applyOwnImage, clearImage, CAT_DIR } = images
+      // Read on every use, so a key added to .env.local works without a restart.
+      const secrets = () => loadEnv(server.config.mode, server.config.root, 'TMDB_')
 
       function save(cat) {
         recentWrites.set(path.resolve(path.join(CAT_DIR, `${cat.id}.json`)), Date.now())
@@ -81,14 +88,27 @@ export default function curatePlugin() {
           let target = title || item.wiki
           let articles = []
           if (!target) {
+            // The search also brings back each article's file names, so the
+            // top hit needs no second lookup.
             const { hint } = wiki.hintsFor(cat)
-            articles = await wiki.searchArticles(item.search || `${item.name} ${hint}`.trim(), 6)
-            target = articles[0]?.title
+            articles = await wiki.searchArticles(item.search || `${item.name} ${hint}`.trim(), 6, { images: true })
+            target = articles[0]
           }
           if (!target) return { article: null, candidates: [], articles }
-          if (!candidateCache.has(target)) candidateCache.set(target, await wiki.articleCandidates(target))
-          return { ...candidateCache.get(target), articles }
+          const key = typeof target === 'string' ? target : target.title
+          if (!candidateCache.has(key)) candidateCache.set(key, await wiki.articleCandidates(target))
+          const strip = ({ images: _i, ...a }) => a
+          const out = candidateCache.get(key)
+          return { ...out, article: out.article && strip(out.article), articles: articles.map(strip) }
         },
+
+        'GET sources': async (q) => {
+          const cat = readCatalog(q.get('catalog'))
+          const ids = [...new Set((cat.subcategories || []).flatMap((s) => sources.SOURCES_FOR[s] || []))]
+          return { suggested: ids, all: Object.entries(sources.SOURCE_NAMES).map(([id, name]) => ({ id, name })) }
+        },
+
+        'POST source': async ({ source, phrase }) => ({ files: await sources.searchSource(source, phrase, secrets()) }),
 
         'POST search': async ({ phrase }) => {
           const articles = await wiki.searchArticles(phrase, 8)
@@ -96,12 +116,35 @@ export default function curatePlugin() {
           return { articles, files }
         },
 
-        'POST select': async ({ catalog, item: itemId, file, credit, source, wiki: pin, search }) => {
+        'POST select': async ({ catalog, item: itemId, file, credit, source, thumb, wiki: pin, search }) => {
           const cat = readCatalog(catalog)
           const item = findItem(cat, itemId)
           if (pin !== undefined) item.wiki = pin || undefined
           if (search !== undefined) item.search = search || undefined
-          await applyImage(catalog, item, file, credit ? { credit, source } : null)
+          await applyImage(catalog, item, file, credit ? { credit, source, thumb } : { thumb })
+          save(cat)
+          return item
+        },
+
+        // An image the owner supplies: a pasted URL (fetched here) or a file
+        // dropped in the browser (sent as base64).
+        'POST own-image': async ({ catalog, item: itemId, url, data, credit, source, logo }) => {
+          const cat = readCatalog(catalog)
+          const item = findItem(cat, itemId)
+          let buf
+          if (data) buf = Buffer.from(String(data).replace(/^data:[^,]*,/, ''), 'base64')
+          else if (url && /^https?:\/\//.test(url)) {
+            // Wikimedia wants the identified agent; other sites often refuse
+            // anything that does not look like a browser.
+            const ua = /(^|\.)(wikimedia|wikipedia)\.org$/.test(new URL(url).hostname)
+              ? 'r8ted-catalog-images/0.4 (https://waltonmacey.github.io/r8ted/; personal catalog curation)'
+              : 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+            const r = await fetch(url, { headers: { 'User-Agent': ua } })
+            if (!r.ok) throw Object.assign(new Error(`fetching that URL failed (${r.status})`), { status: 400 })
+            buf = Buffer.from(await r.arrayBuffer())
+          } else throw Object.assign(new Error('paste an http(s) image URL or drop a file'), { status: 400 })
+          if (buf.length > 25e6) throw Object.assign(new Error('image is over 25 MB'), { status: 400 })
+          await applyOwnImage(catalog, item, { buf, credit, source: source || (data ? '' : url), logo: !!logo })
           save(cat)
           return item
         },

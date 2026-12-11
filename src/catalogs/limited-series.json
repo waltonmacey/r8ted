@@ -9,6 +9,7 @@
     {
       "id": "chernobyl",
       "name": "Chernobyl",
+      "search": "chernobyl tv",
       "meta": {
         "year": "2019",
         "network": "HBO"
@@ -18,33 +19,48 @@
     {
       "id": "band-of-brothers",
       "name": "Band of Brothers",
+      "wiki": "Band of Brothers (miniseries)",
+      "search": "band of brothers",
+      "imageFile": "Band_of_Brothers_–_Wir_waren_wie_Brüder.svg",
+      "imageUrl": "img/c/limited-series/band-of-brothers.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Band_of_Brothers_%E2%80%93_Wir_waren_wie_Br%C3%BCder.svg",
       "meta": {
         "year": "2001",
         "network": "HBO"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "true-detective-season-1",
       "name": "True Detective: Season 1",
+      "wiki": "True Detective",
+      "search": "true detective",
+      "imageFile": "Woody_Harrelson_and_Matthew_McConaughey_at_the_66th_Primetime_Emmy_Awards.jpg",
+      "imageUrl": "img/c/limited-series/true-detective-season-1.webp",
+      "imageCredit": "VOA News / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Woody_Harrelson_and_Matthew_McConaughey_at_the_66th_Primetime_Emmy_Awards.jpg",
       "meta": {
         "year": "2014",
         "network": "HBO"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-night-of",
       "name": "The Night Of",
+      "search": "the night of tv",
+      "imageFile": "Saturday_Night_Live_2024.svg",
+      "imageUrl": "img/c/limited-series/the-night-of.webp",
+      "imageCredit": "TheOffShoot / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saturday_Night_Live_2024.svg",
       "meta": {
         "year": "2016",
         "network": "HBO"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "task",
       "name": "Task",
+      "search": "task",
       "meta": {
         "year": "2025",
         "network": "HBO"
@@ -54,6 +70,7 @@
     {
       "id": "mare-of-easttown",
       "name": "Mare of Easttown",
+      "search": "mare of easttown",
       "meta": {
         "year": "2021",
         "network": "HBO"
@@ -63,15 +80,21 @@
     {
       "id": "the-queen-s-gambit",
       "name": "The Queen's Gambit",
+      "wiki": "The Queen's Gambit (miniseries)",
+      "search": "queen's gambit",
+      "imageFile": "TheQueensGambitCropped.png",
+      "imageUrl": "img/c/limited-series/the-queen-s-gambit.webp",
+      "imageCredit": "Flitcraft Ltd, Wonderful Films / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TheQueensGambitCropped.png",
       "meta": {
         "year": "2020",
         "network": "Netflix"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "sharp-objects",
       "name": "Sharp Objects",
+      "search": "sharp object",
       "meta": {
         "year": "2018",
         "network": "HBO"
@@ -82,6 +105,7 @@
       "id": "fargo-season-1",
       "name": "Fargo: Season 1",
       "wiki": "Fargo (TV series)",
+      "search": "fargo tv",
       "imageFile": "Fargo_(TV_logo).svg",
       "imageUrl": "img/c/limited-series/fargo-season-1.webp",
       "imageCredit": "FX Networks / Public domain / via Wikimedia Commons",
@@ -90,15 +114,6 @@
         "year": "2014",
         "network": "FX"
       }
-    },
-    {
-      "id": "the-jinx",
-      "name": "The Jinx",
-      "meta": {
-        "year": "2015",
-        "network": "HBO"
-      },
-      "imageUrl": ""
     },
     {
       "id": "when-they-see-us",

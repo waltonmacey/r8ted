@@ -4,49 +4,67 @@
   "subcategories": [
     "teams-dynasties"
   ],
-  "grade": "F",
+  "grade": "C",
   "items": [
     {
       "id": "2009-2020-alabama",
       "name": "2009-2020 Alabama",
-      "search": "Derrick Henry Alabama",
+      "wiki": "Iron Bowl",
+      "search": "alabama football",
+      "imageFile": "Nick_Saban.jpg",
+      "imageUrl": "img/c/college-football-dynasties/2009-2020-alabama.webp",
+      "imageCredit": "Gdsdwaslik13343 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nick_Saban.jpg",
       "meta": {
         "span": "2009-2020",
         "titles": "6 national titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1983-2001-miami",
       "name": "1983-2001 Miami",
+      "wiki": "Miami Hurricanes football",
       "search": "Miami F",
+      "imageFile": "University_of_Miami_quarterback_Scott_Covington_passing_against_FSU's_defense_at_Doak_Campbell_Stadium_-_Tallahassee,_Florida.jpg",
+      "imageUrl": "img/c/college-football-dynasties/1983-2001-miami.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:University_of_Miami_quarterback_Scott_Covington_passing_against_FSU%27s_defense_at_Doak_Campbell_Stadium_-_Tallahassee,_Florida.jpg",
       "meta": {
         "span": "1983-2001",
         "titles": "5 national titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1990s-nebraska",
       "name": "1990s Nebraska",
+      "search": "nebraska football",
+      "imageFile": "155th_Air_Refueling_Wing_performs_flyover_for_Huskers_opening_football_game_(8646379).jpg",
+      "imageUrl": "img/c/college-football-dynasties/1990s-nebraska.webp",
+      "imageCredit": "Staff Sgt. Alexander D. Schriner / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:155th_Air_Refueling_Wing_performs_flyover_for_Huskers_opening_football_game_(8646379).jpg",
       "meta": {
         "span": "1994-1997",
         "titles": "3 national titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "2000s-usc",
       "name": "2000s USC",
+      "wiki": "USC Trojans football",
+      "search": "reggie bush usc",
+      "imageFile": "USC_vs_University_of_Oregon_November_2019.png",
+      "imageUrl": "img/c/college-football-dynasties/2000s-usc.webp",
+      "imageCredit": "CanonStarGal / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:USC_vs_University_of_Oregon_November_2019.png",
       "meta": {
         "span": "2003-2005",
         "titles": "2 national titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1940s-notre-dame",
       "name": "1940s Notre Dame",
+      "search": "notre dame football 1940",
       "meta": {
         "span": "1943-1949",
         "titles": "4 national titles"
@@ -56,6 +74,7 @@
     {
       "id": "1960s-alabama-bryant",
       "name": "1960s Alabama (Bryant)",
+      "search": "bear bryant",
       "meta": {
         "span": "1961-1965",
         "titles": "3 national titles"
@@ -65,56 +84,44 @@
     {
       "id": "1970s-oklahoma",
       "name": "1970s Oklahoma",
+      "wiki": "Oklahoma Sooners football",
+      "search": "oklahoma football",
+      "imageFile": "SoonerSchooner.jpg",
+      "imageUrl": "img/c/college-football-dynasties/1970s-oklahoma.webp",
+      "imageCredit": "User:Nmajdan / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SoonerSchooner.jpg",
       "meta": {
         "span": "1974-1975",
         "titles": "2 national titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1990s-florida-state",
       "name": "1990s Florida State",
+      "wiki": "Florida State–Miami football rivalry",
+      "search": "florida state football",
+      "imageFile": "Florida_State_University_versus_the_University_of_Miami_at_Doak_Campbell_Stadium-_Tallahassee,_Florida.jpg",
+      "imageUrl": "img/c/college-football-dynasties/1990s-florida-state.webp",
+      "imageCredit": "Florida Memory / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Florida_State_University_versus_the_University_of_Miami_at_Doak_Campbell_Stadium-_Tallahassee,_Florida.jpg",
       "meta": {
         "span": "1987-2000",
         "titles": "2 titles, 14 top-5 finishes"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "1930s-minnesota",
-      "name": "1930s Minnesota",
-      "meta": {
-        "span": "1934-1941",
-        "titles": "5 national titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "2010s-clemson",
       "name": "2010s Clemson",
+      "wiki": "Dabo Swinney",
+      "search": "dabo swinney",
+      "imageFile": "Dabo_Swinney_2008_01.jpg",
+      "imageUrl": "img/c/college-football-dynasties/2010s-clemson.webp",
+      "imageCredit": "Lauren Nelson from Atlanta, GA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dabo_Swinney_2008_01.jpg",
       "meta": {
         "span": "2015-2019",
         "titles": "2 national titles"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "1970s-pittsburgh-dorsett",
-      "name": "1970s Pittsburgh (Dorsett)",
-      "meta": {
-        "span": "1976",
-        "titles": "1 national title"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "1950s-oklahoma",
-      "name": "1950s Oklahoma",
-      "meta": {
-        "span": "1953-1957",
-        "titles": "47-game win streak"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }
