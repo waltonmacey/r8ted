@@ -15,9 +15,11 @@
 //   POST no-image    { catalog, item }
 //   POST item        { catalog, item, patch }   name, meta, wiki, search
 //   POST add-item    { catalog, name }
+//   POST auto-add    { catalog, line }      add one pasted name, image picked automatically
 //   POST delete-item { catalog, item }
 //   POST move-item   { catalog, item, dir }     dir -1 up, 1 down
-//   POST catalog     { catalog, patch }         name, subcategories, grade (A-F, null clears)
+//   POST catalog     { catalog, patch }         name, tagline, subcategories, grade (A-F, null clears)
+//   POST new-catalog { name, subcategory, tagline? }  an empty catalog file
 //
 // Writes made here would normally make Vite reload every open page, which
 // would throw away the studio's state after each click. handleHotUpdate
@@ -43,6 +45,7 @@ export default function curatePlugin() {
       const wiki = await import('./lib/wiki.mjs')
       const images = await import('./lib/images.mjs')
       const sources = await import('./lib/sources.mjs')
+      const autoadd = await import('./lib/autoadd.mjs')
       const { readCatalog, catalogIds, applyImage, applyOwnImage, clearImage, CAT_DIR } = images
       // Read on every use, so a key added to .env.local works without a restart.
       const secrets = () => loadEnv(server.config.mode, server.config.root, 'TMDB_')
@@ -65,6 +68,23 @@ export default function curatePlugin() {
       const writeNotes = (all) => {
         fs.mkdirSync(path.dirname(NOTES), { recursive: true })
         fs.writeFileSync(NOTES, JSON.stringify(all, null, 2) + '\n')
+      }
+
+      // A new item with an id unique in the catalog.
+      function newItem(cat, name) {
+        const clean = String(name || '').trim()
+        if (!clean) throw Object.assign(new Error('name required'), { status: 400 })
+        const base =
+          clean
+            .normalize('NFKD')
+            .replace(/[̀-ͯ]/g, '')
+            .toLowerCase()
+            .replace(/&/g, ' and ')
+            .replace(/[^a-z0-9]+/g, '-')
+            .replace(/^-|-$/g, '') || 'item'
+        let id = base
+        for (let n = 2; cat.items.some((i) => i.id === id); n++) id = `${base}-${n}`
+        return { id, name: clean, imageUrl: '' }
       }
 
       const routes = {
@@ -184,22 +204,37 @@ export default function curatePlugin() {
 
         'POST add-item': async ({ catalog, name }) => {
           const cat = readCatalog(catalog)
-          const clean = String(name || '').trim()
-          if (!clean) throw Object.assign(new Error('name required'), { status: 400 })
-          const base =
-            clean
-              .normalize('NFKD')
-              .replace(/[̀-ͯ]/g, '')
-              .toLowerCase()
-              .replace(/&/g, ' and ')
-              .replace(/[^a-z0-9]+/g, '-')
-              .replace(/^-|-$/g, '') || 'item'
-          let id = base
-          for (let n = 2; cat.items.some((i) => i.id === id); n++) id = `${base}-${n}`
-          const item = { id, name: clean, imageUrl: '' }
+          const item = newItem(cat, name)
           cat.items.push(item)
           save(cat)
           return item
+        },
+
+        // Bulk add, one line per call so the studio can show progress. A name
+        // already in the catalog is skipped. A best-guess image is applied
+        // even when unsure, with the options returned for a one-click swap.
+        'POST auto-add': async ({ catalog, line }) => {
+          const { name, year } = autoadd.parseLine(line)
+          if (!name) throw Object.assign(new Error('empty line'), { status: 400 })
+          let cat = readCatalog(catalog)
+          const dupe = cat.items.find((i) => wiki.norm(i.name) === wiki.norm(name))
+          if (dupe) return { status: 'duplicate', item: dupe, options: [] }
+          const m = await autoadd.autoMatch(cat, name, year, secrets())
+          cat = readCatalog(catalog)
+          const item = newItem(cat, name)
+          if (m.wiki) item.wiki = m.wiki
+          if (m.meta && Object.keys(m.meta).length) item.meta = m.meta
+          cat.items.push(item)
+          let note = m.note || ''
+          if (m.pick) {
+            try {
+              await applyImage(catalog, item, m.pick.file, { credit: m.pick.credit, source: m.pick.source, thumb: m.pick.thumb })
+            } catch (e) {
+              note = `image failed: ${e.message}`
+            }
+          }
+          save(cat)
+          return { status: item.imageUrl ? m.status : 'none', item, options: m.options || [], note }
         },
 
         'POST delete-item': async ({ catalog, item: itemId }) => {
@@ -242,11 +277,27 @@ export default function curatePlugin() {
           return { ok: true }
         },
 
+        'POST new-catalog': async ({ name, subcategory, tagline }) => {
+          const clean = String(name || '').trim()
+          if (!clean || !subcategory) throw Object.assign(new Error('name and subcategory required'), { status: 400 })
+          const id = newItem({ items: [] }, clean).id
+          if (catalogIds().includes(id)) throw Object.assign(new Error(`a catalog "${id}" already exists`), { status: 400 })
+          const cat = { id, name: clean, subcategories: [subcategory], items: [] }
+          if (tagline && String(tagline).trim()) cat.tagline = String(tagline).trim()
+          save(cat)
+          return cat
+        },
+
         'POST catalog': async ({ catalog, patch }) => {
           const cat = readCatalog(catalog)
           if (patch.name !== undefined) {
             const v = String(patch.name).trim()
             if (v) cat.name = v
+          }
+          if (patch.tagline !== undefined) {
+            const v = String(patch.tagline ?? '').trim()
+            if (v) cat.tagline = v
+            else delete cat.tagline
           }
           if (Array.isArray(patch.subcategories) && patch.subcategories.length) cat.subcategories = patch.subcategories
           if (patch.grade !== undefined) {

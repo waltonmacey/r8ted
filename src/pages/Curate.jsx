@@ -15,7 +15,7 @@
 import NoteButton from '../components/NoteButton'
 import { catalogTarget, useNotes } from '../lib/notes'
 import { useEffect, useRef, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useAuth } from '../lib/auth'
 import { DOMAINS } from '../lib/taxonomy'
 import { placeholderImage } from '../lib/entries'
@@ -80,6 +80,7 @@ function CatalogIndex() {
         Pick a catalog to edit its items and choose their images. Saves go straight into the catalog files; commit and
         ship to publish.
       </p>
+      <NewCatalog />
       {error && <p className="mt-6 font-body text-sm text-error">{error}</p>}
       {!cats && !error && <p className={`mt-6 ${small} text-on-surface-variant`}>Loading</p>}
       {cats && (
@@ -207,6 +208,14 @@ function CatalogStudio({ catalogId }) {
         className="focus-ring mt-3 w-full bg-transparent font-display text-headline-lg-mobile outline-none sm:text-headline-lg"
         aria-label="Catalog name"
       />
+      <input
+        key={`tagline-${cat.id}`}
+        defaultValue={cat.tagline || ''}
+        onBlur={(e) => e.target.value.trim() !== (cat.tagline || '') && patchCatalog({ tagline: e.target.value })}
+        placeholder="Tagline, e.g. Served cold, ranked."
+        className="focus-ring mt-1 w-full bg-transparent font-body text-base text-on-surface-variant outline-none placeholder:text-outline"
+        aria-label="Catalog tagline"
+      />
       {/* Subcategories decide which New List pages offer this catalog. A click
           flips the chip at once and saves the whole set; saves go out in
           order and the latest set always wins, so quick clicks cannot undo
@@ -269,7 +278,14 @@ function CatalogStudio({ catalogId }) {
         ))}
       </div>
 
-      <div className="mt-6 flex max-w-xl gap-2">
+      <BulkAdd
+        catalog={cat}
+        track={track}
+        onAdded={(item) => setCat((c) => (c.items.some((i) => i.id === item.id) ? c : { ...c, items: [...c.items, item] }))}
+        onChange={replaceItem}
+      />
+
+      <div className="mt-4 flex max-w-xl gap-2">
         <input
           value={newName}
           onChange={(e) => setNewName(e.target.value)}
@@ -278,8 +294,184 @@ function CatalogStudio({ catalogId }) {
           className={input}
         />
         <button onClick={addItem} className="focus-ring btn-primary shrink-0">
-          Add item
+          Add without image
         </button>
+      </div>
+    </div>
+  )
+}
+
+// ---- bulk add ----
+//
+// Paste names, one per line ("Notting Hill (1999)" pins the year). Each goes
+// to /__curate/auto-add in turn, which adds the item and applies the best
+// image it finds: a TMDB poster for film and TV, otherwise the Wikipedia lead
+// image (TheSportsDB as a fallback for athletes and teams). Rows marked
+// unsure show the other options; a click swaps the image.
+
+const STATUS = {
+  exact: ['Matched', 'border-secondary-container text-secondary-container'],
+  unsure: ['Check this', 'border-tertiary text-tertiary'],
+  none: ['No image', 'border-error text-error'],
+  duplicate: ['Already in catalog', 'border-outline-variant text-on-surface-variant'],
+  error: ['Failed', 'border-error text-error'],
+  pending: ['Working', 'border-outline-variant text-outline'],
+}
+
+function BulkAdd({ catalog, track, onAdded, onChange }) {
+  const [text, setText] = useState('')
+  const [rows, setRows] = useState([])
+  const [busy, setBusy] = useState(false)
+  const lines = text.split('\n').map((l) => l.trim()).filter(Boolean)
+  const source = (catalog.subcategories || []).some((s) => s === 'movies' || s === 'tv-anime') ? 'TMDB' : 'Wikipedia'
+
+  async function run() {
+    if (!lines.length || busy) return
+    setBusy(true)
+    const start = rows.length
+    setRows((r) => [...r, ...lines.map((line) => ({ line, status: 'pending' }))])
+    setText('')
+    for (let i = 0; i < lines.length; i++) {
+      let row
+      try {
+        const out = await track(() => api('auto-add', { catalog: catalog.id, line: lines[i] }))
+        row = { line: lines[i], ...out }
+        if (out.status !== 'duplicate') onAdded(out.item)
+      } catch (e) {
+        row = { line: lines[i], status: 'error', note: e.message }
+      }
+      setRows((r) => r.map((x, j) => (j === start + i ? row : x)))
+    }
+    setBusy(false)
+  }
+
+  async function swap(idx, option) {
+    const row = rows[idx]
+    const item = await track(() =>
+      api('select', {
+        catalog: catalog.id,
+        item: row.item.id,
+        file: option.file,
+        credit: option.credit,
+        source: option.source,
+        thumb: option.thumb,
+      })
+    )
+    onChange(item)
+    setRows((r) => r.map((x, j) => (j === idx ? { ...x, item, status: 'exact', picked: option.file } : x)))
+  }
+
+  const counts = rows.reduce((m, r) => ({ ...m, [r.status]: (m[r.status] || 0) + 1 }), {})
+
+  return (
+    <section className="mt-10 rounded border border-outline-variant p-4">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="font-display text-headline-md">Bulk add</h2>
+        <span className={`${small} text-outline`}>Images from {source}. Add (1999) after a title to pin the year.</span>
+      </div>
+      <textarea
+        value={text}
+        onChange={(e) => setText(e.target.value)}
+        rows={6}
+        placeholder={'One per line\nNotting Hill (1999)\nWhen Harry Met Sally\nCrazy Rich Asians'}
+        className={`${input} mt-3 font-mono`}
+      />
+      <div className="mt-2 flex items-center gap-3">
+        <button onClick={run} disabled={busy || !lines.length} className="focus-ring btn-primary disabled:opacity-40">
+          {busy ? 'Adding…' : `Add ${lines.length || ''} with images`}
+        </button>
+        {rows.length > 0 && (
+          <span className={`${small} text-on-surface-variant`}>
+            {Object.entries(counts)
+              .map(([k, n]) => `${n} ${STATUS[k][0].toLowerCase()}`)
+              .join(' / ')}
+          </span>
+        )}
+        {rows.length > 0 && !busy && (
+          <button onClick={() => setRows([])} className={chip}>
+            Clear results
+          </button>
+        )}
+      </div>
+
+      {rows.length > 0 && (
+        <ul className="mt-4 divide-y divide-outline-variant border-t border-outline-variant">
+          {rows.map((r, idx) => {
+            const [label, cls] = STATUS[r.status] || STATUS.error
+            const img = r.item?.imageUrl
+            return (
+              <li key={idx} className="py-3">
+                <div className="flex items-center gap-3">
+                  <div className="h-14 w-10 shrink-0 overflow-hidden rounded-sm border border-outline-variant bg-surface-variant">
+                    {img && <img src={img.startsWith('http') ? img : `${import.meta.env.BASE_URL}${img}?v=${r.picked || ''}`} alt="" className="h-full w-full object-cover" />}
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate font-body text-sm text-on-surface">{r.item?.name || r.line}</p>
+                    <p className={`truncate ${small} text-outline`}>
+                      {[r.item?.meta && Object.values(r.item.meta).join(' / '), r.note].filter(Boolean).join(' — ')}
+                    </p>
+                  </div>
+                  <span className={`shrink-0 rounded-sm border px-2 py-0.5 ${small} ${cls}`}>{label}</span>
+                </div>
+                {r.status === 'unsure' && r.options?.length > 1 && (
+                  <Grid items={r.options} current={r.picked || r.item?.imageFile} onPick={(o) => swap(idx, o)} />
+                )}
+              </li>
+            )
+          })}
+        </ul>
+      )}
+    </section>
+  )
+}
+
+// ---- new catalog ----
+
+function NewCatalog() {
+  const navigate = useNavigate()
+  const [open, setOpen] = useState(false)
+  const [name, setName] = useState('')
+  const [sub, setSub] = useState('movies')
+  const [tagline, setTagline] = useState('')
+  const [error, setError] = useState('')
+  async function create() {
+    setError('')
+    try {
+      const cat = await api('new-catalog', { name, subcategory: sub, tagline })
+      navigate(`/admin/curate/${cat.id}`)
+    } catch (e) {
+      setError(e.message)
+    }
+  }
+  if (!open)
+    return (
+      <button onClick={() => setOpen(true)} className={`${chip} mt-6`}>
+        + New catalog
+      </button>
+    )
+  return (
+    <div className="mt-6 grid max-w-2xl gap-2 rounded border border-outline-variant p-4 sm:grid-cols-2">
+      <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Name, e.g. Rom Coms" className={input} />
+      <select value={sub} onChange={(e) => setSub(e.target.value)} className={input}>
+        {DOMAINS.map((d) => (
+          <optgroup key={d.id} label={d.name}>
+            {d.subcategories.map((s) => (
+              <option key={s.id} value={s.id}>
+                {s.name}
+              </option>
+            ))}
+          </optgroup>
+        ))}
+      </select>
+      <input value={tagline} onChange={(e) => setTagline(e.target.value)} placeholder="Tagline (optional)" className={`${input} sm:col-span-2`} />
+      <div className="flex items-center gap-3 sm:col-span-2">
+        <button onClick={create} disabled={!name.trim()} className="focus-ring btn-primary disabled:opacity-40">
+          Create and add items
+        </button>
+        <button onClick={() => setOpen(false)} className={chip}>
+          Cancel
+        </button>
+        {error && <span className="font-body text-sm text-error">{error}</span>}
       </div>
     </div>
   )

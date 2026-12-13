@@ -156,8 +156,8 @@ export function writeCatalog(cat) {
     return out
   })
   // Catalog keys in a fixed order too, items last.
-  const { id, name, subcategories, grade, items: _old, ...rest } = cat
-  const out = { id, name, subcategories, ...(grade ? { grade } : {}), ...rest, items }
+  const { id, name, tagline, subcategories, grade, items: _old, ...rest } = cat
+  const out = { id, name, ...(tagline ? { tagline } : {}), subcategories, ...(grade ? { grade } : {}), ...rest, items }
   fs.writeFileSync(path.join(CAT_DIR, `${cat.id}.json`), JSON.stringify(out, null, 2) + '\n')
 }
 
