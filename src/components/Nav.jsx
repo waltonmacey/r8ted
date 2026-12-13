@@ -41,29 +41,29 @@ export default function Nav() {
   return (
     <>
       <header className="fixed inset-x-0 top-0 z-50 border-b border-outline-variant bg-background/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-6 px-4 lg:px-16">
+      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-2 px-4 sm:gap-6 lg:px-16">
         <Link to="/" className="focus-ring font-ui text-xl font-bold tracking-tight">
           R8<span className="text-on-surface-variant">ted</span>
         </Link>
         {/* Domains are icons only; the name shows on hover or keyboard focus
             and is always the link's accessible name. */}
-        <nav className="hidden items-center gap-2 md:flex">
+        <nav className="flex items-center gap-0 sm:gap-2">
           {DOMAINS.map((d) => (
             <NavLink
               key={d.id}
               to={`/domain/${d.id}`}
               aria-label={d.name}
               className={({ isActive }) =>
-                `group focus-ring relative flex h-16 w-20 items-center justify-center border-b-2 transition-opacity ${
+                `group focus-ring relative flex h-16 w-11 items-center justify-center border-b-2 transition-opacity sm:w-20 ${
                   isActive ? '' : 'border-transparent opacity-70 hover:opacity-100 focus-visible:opacity-100'
                 }`
               }
               style={({ isActive }) => ({ color: d.accent, ...(isActive ? { borderColor: d.accent } : {}) })}
             >
-              <DomainIcon domainId={d.id} size={36} strokeWidth={2.2} />
+              <DomainIcon domainId={d.id} size={36} strokeWidth={2.2} className="h-7 w-7 sm:h-9 sm:w-9" />
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute top-full mt-1 whitespace-nowrap rounded-sm bg-on-surface px-2 py-1 font-mono text-[11px] uppercase tracking-widest text-background opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                className="pointer-events-none absolute top-full mt-1 hidden whitespace-nowrap sm:block rounded-sm bg-on-surface px-2 py-1 font-mono text-[11px] uppercase tracking-widest text-background opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
               >
                 {d.name}
               </span>
@@ -71,11 +71,12 @@ export default function Nav() {
           ))}
         </nav>
         <div className="flex items-center gap-4">
+          {/* Admin links make way for the domain icons on phones. */}
           {canEdit && (
             <NavLink
               to="/admin/images"
               className={({ isActive }) =>
-                `focus-ring font-mono text-label-mono uppercase tracking-widest ${
+                `focus-ring hidden font-mono text-label-mono uppercase tracking-widest sm:inline ${
                   isActive ? 'text-secondary-container' : 'text-on-surface-variant hover:text-secondary-container'
                 }`
               }
@@ -101,7 +102,7 @@ function NotesLink() {
     <NavLink
       to="/admin/notes"
       className={({ isActive }) =>
-        `focus-ring font-mono text-label-mono uppercase tracking-widest ${
+        `focus-ring hidden font-mono text-label-mono uppercase tracking-widest sm:inline ${
           isActive ? 'text-secondary-container' : 'text-on-surface-variant hover:text-secondary-container'
         }`
       }

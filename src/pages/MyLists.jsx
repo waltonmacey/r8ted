@@ -15,6 +15,7 @@ import { getCatalog } from '../lib/catalogLoader'
 import { Initials } from '../components/AccountMenu'
 import { openSignIn } from '../components/Nav'
 import DomainIcon from '../components/DomainIcon'
+import SubIcon from '../components/SubIcon'
 
 const FILTERS = [
   ['all', 'All'],
@@ -259,8 +260,9 @@ function ListSummary({ list, accent, official }) {
         </div>
         <div className="absolute bottom-2 left-4 right-4">
           <p className="truncate font-ui text-lg font-bold leading-tight">{list.title}</p>
-          <p className="truncate font-mono text-[10px] uppercase tracking-widest text-on-surface-variant">
-            {[sub?.name, catalog?.name].filter(Boolean).join(' / ') || 'Custom'}
+          <p className="flex items-center gap-1.5 truncate font-mono text-[10px] uppercase tracking-widest text-on-surface-variant">
+            {sub && <SubIcon subId={sub.id} size={14} style={{ color: accent }} className="shrink-0" />}
+            <span className="truncate">{[sub?.name, catalog?.name].filter(Boolean).join(' / ') || 'Custom'}</span>
           </p>
         </div>
       </div>

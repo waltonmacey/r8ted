@@ -18,11 +18,12 @@
 // old one-time localStorage to Firestore migration panel is gone.
 
 import DomainIcon from '../components/DomainIcon'
+import SubIcon from '../components/SubIcon'
 import { Link } from 'react-router-dom'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { DOMAINS } from '../lib/taxonomy'
+import { DOMAINS, getDomain } from '../lib/taxonomy'
 import { useLists } from '../lib/useStored'
-import { rankedEntries, compositeText, entryHeroImage, onImageError } from '../lib/entries'
+import { rankedEntries, compositeText, entryImage, entryHeroImage, onImageError } from '../lib/entries'
 import { useAuth } from '../lib/auth'
 import { GUEST } from '../lib/storage'
 
@@ -148,19 +149,20 @@ export default function Home() {
         </div>
       </section>
 
-      {yours.length > 0 && <YourLists lists={yours} guest={!user} />}
-
       <DomainSection lists={lists} />
+
+      {yours.length > 0 && <YourLists lists={yours} guest={!user} />}
     </div>
   )
 }
 
 // ---- Your lists ----
-// A horizontal row of the viewer's own lists, newest first: leader image,
-// title, and a private / guest marker.
+// The viewer's newest lists, below the categories: each a row with the
+// subcategory's icon in its domain color, the #1 pick's image beside it, then
+// title, #1 and count. Six at most; See all opens #/me.
 function YourLists({ lists, guest }) {
   return (
-    <section className="mt-12">
+    <section className="mt-16">
       <div className="flex items-baseline justify-between gap-4">
         <h2 className="font-display text-headline-md">
           <Link to="/me" className="focus-ring hover:text-secondary-container">Your lists</Link>
@@ -172,36 +174,52 @@ function YourLists({ lists, guest }) {
             </span>
           )}
           <Link to="/me" className="focus-ring font-mono text-xs uppercase tracking-wider text-secondary-container hover:text-secondary">
-            See all →
+            See all{lists.length > 6 ? ` ${lists.length}` : ''} →
           </Link>
         </div>
       </div>
-      <div className="-mx-4 mt-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 lg:mx-0 lg:px-0">
-        {lists.map((l) => {
-          const top = rankedEntries(l.entries)[0]
+      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {lists.slice(0, 6).map((l) => {
+          const ranked = rankedEntries(l.entries)
+          const top = ranked[0]
+          const domain = getDomain(l.domainId)
+          const accent = domain?.accent ?? '#ffffff'
           return (
             <Link
               key={l.id}
               to={`/list/${l.id}`}
-              className="focus-ring group relative flex h-40 w-64 shrink-0 snap-start flex-col justify-end overflow-hidden rounded border border-outline-variant bg-surface-container p-4 transition-colors hover:border-secondary-container"
+              className="focus-ring group flex items-center gap-3 rounded border border-outline-variant bg-surface-container p-3 transition-colors hover:border-[color:var(--a)]"
+              style={{ '--a': accent }}
             >
-              {top && (
-                <img
-                  src={entryHeroImage(top)}
-                  onError={onImageError(top)}
-                  alt=""
-                  loading="lazy"
-                  className="absolute inset-0 h-full w-full object-cover opacity-40 saturate-50 transition-opacity group-hover:opacity-60"
-                />
-              )}
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" aria-hidden="true" />
-              <div className="relative">
-                <p className="font-ui text-base font-bold leading-tight">{l.title}</p>
-                <p className="mt-1 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
-                  {rankedEntries(l.entries).length} ranked
+              <span
+                className="flex h-14 w-14 shrink-0 items-center justify-center rounded"
+                style={{ color: accent, background: `${accent}14`, border: `1px solid ${accent}40` }}
+              >
+                <SubIcon subId={l.subId} size={30} strokeWidth={2.2} />
+              </span>
+              <span className="h-14 w-11 shrink-0 overflow-hidden rounded-sm border border-outline-variant bg-surface-variant">
+                {top && (
+                  <img
+                    src={entryImage(top)}
+                    onError={onImageError(top)}
+                    alt=""
+                    loading="lazy"
+                    className="img-muted h-full w-full object-cover"
+                  />
+                )}
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate font-ui text-base font-bold leading-tight group-hover:text-[color:var(--a)]">
+                  {l.title}
+                </span>
+                <span className="mt-0.5 block truncate font-body text-xs text-on-surface-variant">
+                  {top ? `#1 ${top.name}` : 'Nothing ranked yet'}
+                </span>
+                <span className="mt-1 block truncate font-mono text-[10px] uppercase tracking-widest text-outline">
+                  {ranked.length} ranked
                   {l.visibility === 'private' ? ' / private' : ''}
-                </p>
-              </div>
+                </span>
+              </span>
             </Link>
           )
         })}
@@ -242,20 +260,21 @@ function DomainSection({ lists }) {
       {DOMAINS.map((d) => (
         <div
           key={d.id}
-          className="relative grid grid-cols-[1fr_auto] items-center gap-4 rounded border border-outline-variant bg-surface-container p-6 [--knock:#1e2020]"
+          className="relative grid grid-cols-1 items-center gap-5 rounded border border-outline-variant bg-surface-container p-5 sm:grid-cols-[1fr_auto] sm:p-6 [--knock:#1e2020]"
           style={{ '--a': d.accent }}
         >
           <span className="absolute inset-x-0 top-0 h-0.5" style={{ background: d.accent }} />
-          <Link to={`/domain/${d.id}`} className="group focus-ring flex flex-col gap-4 self-stretch justify-center">
-            <DomainIcon domainId={d.id} size={64} style={{ color: d.accent }} />
+          <Link to={`/domain/${d.id}`} className="group focus-ring flex items-center gap-4 self-stretch sm:flex-col sm:items-start sm:justify-center">
+            {/* Phones: icon beside the name, chips full width underneath. */}
+            <DomainIcon domainId={d.id} size={64} className="h-12 w-12 shrink-0 sm:h-16 sm:w-16" style={{ color: d.accent }} />
             <div>
-              <h2 className="font-ui text-3xl font-bold leading-tight tracking-tight transition-colors group-hover:text-[color:var(--a)]">
+              <h2 className="font-ui text-2xl font-bold leading-tight sm:text-3xl tracking-tight transition-colors group-hover:text-[color:var(--a)]">
                 {d.name}
               </h2>
               <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-outline">{plural(countFor(d))}</p>
             </div>
           </Link>
-          <div data-chips className="flex w-[var(--chip-w,auto)] flex-col items-stretch gap-2">
+          <div data-chips className="flex w-full flex-col items-stretch gap-2 sm:w-[var(--chip-w,auto)]">
             {d.subcategories.map((s) => {
               const n = countFor(d, s)
               return (
@@ -264,7 +283,10 @@ function DomainSection({ lists }) {
                   to={`/sub/${d.id}/${s.id}`}
                   className="focus-ring inline-flex items-center justify-between gap-3 whitespace-nowrap rounded-full border border-outline-variant px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant transition-colors hover:border-[color:var(--a)] hover:text-[color:var(--a)]"
                 >
-                  {s.name}
+                  <span className="inline-flex items-center gap-2">
+                    <SubIcon subId={s.id} size={16} />
+                    {s.name}
+                  </span>
                   {n > 0 && <span className="text-outline">{n}</span>}
                 </Link>
               )

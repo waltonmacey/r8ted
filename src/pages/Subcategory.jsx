@@ -19,6 +19,7 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import NoteButton from '../components/NoteButton'
+import SubIcon from '../components/SubIcon'
 import { Initials } from '../components/AccountMenu'
 import { subTarget } from '../lib/notes'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
@@ -91,6 +92,7 @@ export default function Subcategory() {
       </p>
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div className="flex flex-wrap items-center gap-3">
+          <SubIcon subId={sub.id} size={52} strokeWidth={2.2} className="shrink-0" style={{ color: domain.accent }} />
           <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">{sub.name}</h1>
           <NoteButton target={subTarget(domainId, sub)} />
         </div>

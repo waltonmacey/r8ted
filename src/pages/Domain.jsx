@@ -9,6 +9,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { getDomain } from '../lib/taxonomy'
 import DomainIcon from '../components/DomainIcon'
+import SubIcon from '../components/SubIcon'
 import { isEditorial } from '../lib/storage'
 import { useLists } from '../lib/useStored'
 import { rankedEntries, entryHeroImage, onImageError } from '../lib/entries'
@@ -54,6 +55,7 @@ export default function Domain() {
               )}
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" aria-hidden="true" />
               <div className="relative p-6">
+                <SubIcon subId={s.id} size={44} strokeWidth={2.2} className="mb-3" style={{ color: domain.accent }} />
                 <h2 className="font-display text-headline-lg-mobile transition-colors group-hover:text-[color:var(--accent)] sm:text-headline-lg">
                   {s.name}
                 </h2>
