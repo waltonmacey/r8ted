@@ -1,0 +1,190 @@
+{
+  "id": "prestige-dramas",
+  "name": "Prestige Dramas",
+  "tagline": "Peak TV, ranked.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "items": [
+    {
+      "id": "breaking-bad",
+      "name": "Breaking Bad",
+      "imageFile": "https://image.tmdb.org/t/p/original/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "imageUrl": "img/c/prestige-dramas/breaking-bad.webp",
+      "imageCredit": "Breaking Bad (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1396",
+      "meta": {
+        "years": "2008-2013",
+        "network": "AMC"
+      }
+    },
+    {
+      "id": "the-sopranos",
+      "name": "The Sopranos",
+      "imageFile": "https://image.tmdb.org/t/p/original/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
+      "imageUrl": "img/c/prestige-dramas/the-sopranos.webp",
+      "imageCredit": "The Sopranos (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1398",
+      "meta": {
+        "years": "1999-2007",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "the-wire",
+      "name": "The Wire",
+      "imageFile": "https://image.tmdb.org/t/p/original/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+      "imageUrl": "img/c/prestige-dramas/the-wire.webp",
+      "imageCredit": "The Wire (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1438",
+      "meta": {
+        "years": "2002-2008",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "mad-men",
+      "name": "Mad Men",
+      "imageFile": "https://image.tmdb.org/t/p/original/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+      "imageUrl": "img/c/prestige-dramas/mad-men.webp",
+      "imageCredit": "Mad Men (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1104",
+      "meta": {
+        "years": "2007-2015",
+        "network": "AMC"
+      }
+    },
+    {
+      "id": "game-of-thrones",
+      "name": "Game of Thrones",
+      "imageFile": "https://image.tmdb.org/t/p/original/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+      "imageUrl": "img/c/prestige-dramas/game-of-thrones.webp",
+      "imageCredit": "Game of Thrones (2011) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1399",
+      "meta": {
+        "years": "2011-2019",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "succession",
+      "name": "Succession",
+      "imageFile": "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
+      "imageUrl": "img/c/prestige-dramas/succession.webp",
+      "imageCredit": "Succession (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/76331",
+      "meta": {
+        "years": "2018-2023",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "better-call-saul",
+      "name": "Better Call Saul",
+      "imageFile": "https://image.tmdb.org/t/p/original/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+      "imageUrl": "img/c/prestige-dramas/better-call-saul.webp",
+      "imageCredit": "Better Call Saul (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/60059",
+      "meta": {
+        "years": "2015-2022",
+        "network": "AMC"
+      }
+    },
+    {
+      "id": "the-leftovers",
+      "name": "The Leftovers",
+      "imageFile": "https://image.tmdb.org/t/p/original/NKJdryIFHr245Umq6gXsf7oULW.jpg",
+      "imageUrl": "img/c/prestige-dramas/the-leftovers.webp",
+      "imageCredit": "The Leftovers (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/54344",
+      "meta": {
+        "years": "2014-2017",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "true-detective",
+      "name": "True Detective",
+      "imageFile": "https://image.tmdb.org/t/p/original/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg",
+      "imageUrl": "img/c/prestige-dramas/true-detective.webp",
+      "imageCredit": "True Detective (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/46648",
+      "meta": {
+        "years": "2014-",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "six-feet-under",
+      "name": "Six Feet Under",
+      "imageFile": "https://image.tmdb.org/t/p/original/sCgzLaVlFy8KxtxRPvt1V5MNTDb.jpg",
+      "imageUrl": "img/c/prestige-dramas/six-feet-under.webp",
+      "imageCredit": "Six Feet Under (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1274",
+      "meta": {
+        "years": "2001-2005",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "deadwood",
+      "name": "Deadwood",
+      "imageFile": "https://image.tmdb.org/t/p/original/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg",
+      "imageUrl": "img/c/prestige-dramas/deadwood.webp",
+      "imageCredit": "Deadwood (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1406",
+      "meta": {
+        "years": "2004-2006",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "the-crown",
+      "name": "The Crown",
+      "imageFile": "https://image.tmdb.org/t/p/original/1M876KPjulVwppEpldhdc8V4o68.jpg",
+      "imageUrl": "img/c/prestige-dramas/the-crown.webp",
+      "imageCredit": "The Crown (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/65494",
+      "meta": {
+        "years": "2016-2023",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "ozark",
+      "name": "Ozark",
+      "imageFile": "https://image.tmdb.org/t/p/original/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg",
+      "imageUrl": "img/c/prestige-dramas/ozark.webp",
+      "imageCredit": "Ozark (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/69740",
+      "meta": {
+        "years": "2017-2022",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "severance",
+      "name": "Severance",
+      "imageFile": "https://image.tmdb.org/t/p/original/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+      "imageUrl": "img/c/prestige-dramas/severance.webp",
+      "imageCredit": "Severance (2022) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/95396",
+      "meta": {
+        "years": "2022-",
+        "network": "Apple TV"
+      }
+    },
+    {
+      "id": "the-bear",
+      "name": "The Bear",
+      "imageFile": "https://image.tmdb.org/t/p/original/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+      "imageUrl": "img/c/prestige-dramas/the-bear.webp",
+      "imageCredit": "The Bear (2022) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/136315",
+      "meta": {
+        "years": "2022-2026",
+        "network": "Hulu"
+      }
+    }
+  ]
+}

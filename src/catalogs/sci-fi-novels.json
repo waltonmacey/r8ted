@@ -5,7 +5,6 @@
   "subcategories": [
     "books-comics"
   ],
-  "grade": "D",
   "items": [
     {
       "id": "dune",
@@ -23,66 +22,86 @@
     {
       "id": "ender-s-game",
       "name": "Ender's Game",
-      "noImage": true,
+      "imageFile": "https://covers.openlibrary.org/b/id/12996033-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/ender-s-game.webp",
+      "imageCredit": "Ender's Game cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL49488W",
       "meta": {
         "author": "Orson Scott Card",
         "year": "1985"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "neuromancer",
       "name": "Neuromancer",
+      "imageFile": "https://covers.openlibrary.org/b/id/283860-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/neuromancer.webp",
+      "imageCredit": "Neuromancer cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL27258W",
       "meta": {
         "author": "William Gibson",
         "year": "1984"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "foundation",
       "name": "Foundation",
+      "imageFile": "https://covers.openlibrary.org/b/id/14612610-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/foundation.webp",
+      "imageCredit": "Foundation cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL46125W",
       "meta": {
         "author": "Isaac Asimov",
         "year": "1951"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "snow-crash",
       "name": "Snow Crash",
+      "imageFile": "https://covers.openlibrary.org/b/id/392508-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/snow-crash.webp",
+      "imageCredit": "Snow Crash cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL38501W",
       "meta": {
         "author": "Neal Stephenson",
         "year": "1992"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "hyperion",
       "name": "Hyperion",
+      "imageFile": "https://covers.openlibrary.org/b/id/380332-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/hyperion.webp",
+      "imageCredit": "Hyperion cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1963268W",
       "meta": {
         "author": "Dan Simmons",
         "year": "1989"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-left-hand-of-darkness",
       "name": "The Left Hand of Darkness",
+      "imageFile": "https://covers.openlibrary.org/b/id/10618463-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/the-left-hand-of-darkness.webp",
+      "imageCredit": "The Left Hand of Darkness cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL59800W",
       "meta": {
         "author": "Ursula K. Le Guin",
         "year": "1969"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-three-body-problem",
       "name": "The Three-Body Problem",
+      "imageFile": "https://covers.openlibrary.org/b/id/15282926-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/the-three-body-problem.webp",
+      "imageCredit": "The Three-Body Problem cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL46515196W",
       "meta": {
         "author": "Liu Cixin",
         "year": "2008"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "do-androids-dream-of-electric-sheep",
@@ -113,20 +132,26 @@
     {
       "id": "a-fire-upon-the-deep",
       "name": "A Fire Upon the Deep",
+      "imageFile": "https://covers.openlibrary.org/b/id/9261466-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/a-fire-upon-the-deep.webp",
+      "imageCredit": "A Fire upon the Deep cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1975714W",
       "meta": {
         "author": "Vernor Vinge",
         "year": "1992"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "blindsight",
       "name": "Blindsight",
+      "imageFile": "https://covers.openlibrary.org/b/id/524560-L.jpg",
+      "imageUrl": "img/c/sci-fi-novels/blindsight.webp",
+      "imageCredit": "Blindsight cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL8514692W",
       "meta": {
         "author": "Peter Watts",
         "year": "2006"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

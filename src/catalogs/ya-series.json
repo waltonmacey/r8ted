@@ -1,0 +1,178 @@
+{
+  "id": "ya-series",
+  "name": "YA Series",
+  "tagline": "The shelf you grew up on, ranked.",
+  "subcategories": [
+    "books-comics"
+  ],
+  "items": [
+    {
+      "id": "harry-potter",
+      "name": "Harry Potter",
+      "imageFile": "https://covers.openlibrary.org/b/id/15155833-L.jpg",
+      "imageUrl": "img/c/ya-series/harry-potter.webp",
+      "imageCredit": "Harry Potter and the Philosopher's Stone cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/15155833-L.jpg",
+      "meta": {
+        "author": "J. K. Rowling",
+        "first book": "Harry Potter and the Sorcerer's Stone"
+      }
+    },
+    {
+      "id": "the-hunger-games",
+      "name": "The Hunger Games",
+      "imageFile": "https://covers.openlibrary.org/b/id/15236101-L.jpg",
+      "imageUrl": "img/c/ya-series/the-hunger-games.webp",
+      "imageCredit": "The Hunger Games cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/15236101-L.jpg",
+      "meta": {
+        "author": "Suzanne Collins",
+        "first book": "The Hunger Games"
+      }
+    },
+    {
+      "id": "percy-jackson",
+      "name": "Percy Jackson",
+      "imageFile": "https://covers.openlibrary.org/b/id/7239831-L.jpg",
+      "imageUrl": "img/c/ya-series/percy-jackson.webp",
+      "imageCredit": "The Lightning Thief cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL492658W",
+      "meta": {
+        "author": "Rick Riordan",
+        "first book": "The Lightning Thief"
+      }
+    },
+    {
+      "id": "twilight",
+      "name": "Twilight",
+      "imageFile": "https://covers.openlibrary.org/b/id/12641977-L.jpg",
+      "imageUrl": "img/c/ya-series/twilight.webp",
+      "imageCredit": "Twilight cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL5720023W",
+      "meta": {
+        "author": "Stephenie Meyer",
+        "first book": "Twilight"
+      }
+    },
+    {
+      "id": "divergent",
+      "name": "Divergent",
+      "imageFile": "https://covers.openlibrary.org/b/id/13274634-L.jpg",
+      "imageUrl": "img/c/ya-series/divergent.webp",
+      "imageCredit": "Divergent cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL15719630W",
+      "meta": {
+        "author": "Veronica Roth",
+        "first book": "Divergent"
+      }
+    },
+    {
+      "id": "his-dark-materials",
+      "name": "His Dark Materials",
+      "imageFile": "https://covers.openlibrary.org/b/id/15464715-L.jpg",
+      "imageUrl": "img/c/ya-series/his-dark-materials.webp",
+      "imageCredit": "The Golden Compass cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/15464715-L.jpg",
+      "meta": {
+        "author": "Philip Pullman",
+        "first book": "The Golden Compass"
+      }
+    },
+    {
+      "id": "the-maze-runner",
+      "name": "The Maze Runner",
+      "imageFile": "https://covers.openlibrary.org/b/id/10464801-L.jpg",
+      "imageUrl": "img/c/ya-series/the-maze-runner.webp",
+      "imageCredit": "The Maze Runner cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL6027236W",
+      "meta": {
+        "author": "James Dashner",
+        "first book": "The Maze Runner"
+      }
+    },
+    {
+      "id": "a-series-of-unfortunate-events",
+      "name": "A Series of Unfortunate Events",
+      "imageFile": "https://covers.openlibrary.org/b/id/7255974-L.jpg",
+      "imageUrl": "img/c/ya-series/a-series-of-unfortunate-events.webp",
+      "imageCredit": "The Bad Beginning cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL15104144W",
+      "meta": {
+        "author": "Lemony Snicket",
+        "first book": "The Bad Beginning"
+      }
+    },
+    {
+      "id": "the-chronicles-of-narnia",
+      "name": "The Chronicles of Narnia",
+      "imageFile": "https://covers.openlibrary.org/b/id/8441376-L.jpg",
+      "imageUrl": "img/c/ya-series/the-chronicles-of-narnia.webp",
+      "imageCredit": "The Lion, the Witch and the Wardrobe cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL71037W",
+      "meta": {
+        "author": "C. S. Lewis",
+        "first book": "The Lion, the Witch and the Wardrobe"
+      }
+    },
+    {
+      "id": "eragon",
+      "name": "Eragon",
+      "imageFile": "https://covers.openlibrary.org/b/id/13921600-L.jpg",
+      "imageUrl": "img/c/ya-series/eragon.webp",
+      "imageCredit": "Eragon cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL5819895W",
+      "meta": {
+        "author": "Christopher Paolini",
+        "first book": "Eragon"
+      }
+    },
+    {
+      "id": "artemis-fowl",
+      "name": "Artemis Fowl",
+      "imageFile": "https://covers.openlibrary.org/b/id/14080792-L.jpg",
+      "imageUrl": "img/c/ya-series/artemis-fowl.webp",
+      "imageCredit": "Artemis Fowl cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL5725956W",
+      "meta": {
+        "author": "Eoin Colfer",
+        "first book": "Artemis Fowl"
+      }
+    },
+    {
+      "id": "shadow-and-bone",
+      "name": "Shadow and Bone",
+      "imageFile": "https://covers.openlibrary.org/b/id/13816048-L.jpg",
+      "imageUrl": "img/c/ya-series/shadow-and-bone.webp",
+      "imageCredit": "Shadow and Bone cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL16239519W",
+      "meta": {
+        "author": "Leigh Bardugo",
+        "first book": "Shadow and Bone"
+      }
+    },
+    {
+      "id": "the-mortal-instruments",
+      "name": "The Mortal Instruments",
+      "imageFile": "https://covers.openlibrary.org/b/id/13151265-L.jpg",
+      "imageUrl": "img/c/ya-series/the-mortal-instruments.webp",
+      "imageCredit": "City of Bones cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/13151265-L.jpg",
+      "meta": {
+        "author": "Cassandra Clare",
+        "first book": "City of Bones"
+      }
+    },
+    {
+      "id": "throne-of-glass",
+      "name": "Throne of Glass",
+      "imageFile": "https://covers.openlibrary.org/b/id/13312488-L.jpg",
+      "imageUrl": "img/c/ya-series/throne-of-glass.webp",
+      "imageCredit": "Throne of Glass cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/13312488-L.jpg",
+      "meta": {
+        "author": "Sarah J. Maas",
+        "first book": "Throne of Glass"
+      }
+    }
+  ]
+}

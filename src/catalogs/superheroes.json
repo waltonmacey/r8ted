@@ -5,115 +5,150 @@
   "subcategories": [
     "characters"
   ],
-  "grade": "D",
   "items": [
     {
       "id": "batman",
       "name": "Batman",
+      "imageFile": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "imageUrl": "img/c/superheroes/batman.webp",
+      "imageCredit": "The Dark Knight (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/155",
       "meta": {
         "publisher": "DC",
         "debut": "1939"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "superman",
       "name": "Superman",
+      "imageFile": "https://image.tmdb.org/t/p/original/d7px1FQxW4tngdACVRsCSaZq0Xl.jpg",
+      "imageUrl": "img/c/superheroes/superman.webp",
+      "imageCredit": "Superman (1978) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1924",
       "meta": {
         "publisher": "DC",
         "debut": "1938"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "spider-man",
       "name": "Spider-Man",
+      "imageFile": "https://image.tmdb.org/t/p/original/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "imageUrl": "img/c/superheroes/spider-man.webp",
+      "imageCredit": "Spider-Man (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/557",
       "meta": {
         "publisher": "Marvel",
         "debut": "1962"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "iron-man",
       "name": "Iron Man",
+      "imageFile": "https://image.tmdb.org/t/p/original/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "imageUrl": "img/c/superheroes/iron-man.webp",
+      "imageCredit": "Iron Man (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1726",
       "meta": {
         "publisher": "Marvel",
         "debut": "1963"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "wolverine",
       "name": "Wolverine",
+      "imageFile": "https://image.tmdb.org/t/p/original/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+      "imageUrl": "img/c/superheroes/wolverine.webp",
+      "imageCredit": "Logan (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/263115",
       "meta": {
         "publisher": "Marvel",
         "debut": "1974"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "wonder-woman",
       "name": "Wonder Woman",
+      "imageFile": "https://image.tmdb.org/t/p/original/lTAmu88GzRysbbA85ib2KB1jLGg.jpg",
+      "imageUrl": "img/c/superheroes/wonder-woman.webp",
+      "imageCredit": "Wonder Woman (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/297762",
       "meta": {
         "publisher": "DC",
         "debut": "1941"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "captain-america",
       "name": "Captain America",
+      "imageFile": "https://image.tmdb.org/t/p/original/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+      "imageUrl": "img/c/superheroes/captain-america.webp",
+      "imageCredit": "Captain America: The Winter Soldier (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/100402",
       "meta": {
         "publisher": "Marvel",
         "debut": "1941"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-hulk",
       "name": "The Hulk",
+      "imageFile": "https://image.tmdb.org/t/p/original/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+      "imageUrl": "img/c/superheroes/the-hulk.webp",
+      "imageCredit": "The Incredible Hulk (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1724",
       "meta": {
         "publisher": "Marvel",
         "debut": "1962"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "black-panther",
       "name": "Black Panther",
+      "imageFile": "https://image.tmdb.org/t/p/original/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+      "imageUrl": "img/c/superheroes/black-panther.webp",
+      "imageCredit": "Black Panther (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/284054",
       "meta": {
         "publisher": "Marvel",
         "debut": "1966"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-flash",
       "name": "The Flash",
+      "imageFile": "https://image.tmdb.org/t/p/original/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+      "imageUrl": "img/c/superheroes/the-flash.webp",
+      "imageCredit": "The Flash (2023) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/298618",
       "meta": {
         "publisher": "DC",
         "debut": "1940"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "deadpool",
       "name": "Deadpool",
+      "imageFile": "https://image.tmdb.org/t/p/original/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "imageUrl": "img/c/superheroes/deadpool.webp",
+      "imageCredit": "Deadpool (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/293660",
       "meta": {
         "publisher": "Marvel",
         "debut": "1991"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "invincible",
       "name": "Invincible",
+      "imageFile": "https://image.tmdb.org/t/p/original/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
+      "imageUrl": "img/c/superheroes/invincible.webp",
+      "imageCredit": "INVINCIBLE (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/95557",
       "meta": {
         "publisher": "Image",
         "debut": "2003"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

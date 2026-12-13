@@ -1,0 +1,190 @@
+{
+  "id": "school-books",
+  "name": "Books You Read in School",
+  "tagline": "Required reading, ranked.",
+  "subcategories": [
+    "books-comics"
+  ],
+  "items": [
+    {
+      "id": "the-great-gatsby",
+      "name": "The Great Gatsby",
+      "imageFile": "https://covers.openlibrary.org/b/id/14635758-L.jpg",
+      "imageUrl": "img/c/school-books/the-great-gatsby.webp",
+      "imageCredit": "The Great Gatsby cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/14635758-L.jpg",
+      "meta": {
+        "author": "F. Scott Fitzgerald",
+        "year": "1920"
+      }
+    },
+    {
+      "id": "to-kill-a-mockingbird",
+      "name": "To Kill a Mockingbird",
+      "imageFile": "https://covers.openlibrary.org/b/id/14351077-L.jpg",
+      "imageUrl": "img/c/school-books/to-kill-a-mockingbird.webp",
+      "imageCredit": "To Kill a Mockingbird cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL3140822W",
+      "meta": {
+        "author": "Harper Lee",
+        "year": "1960"
+      }
+    },
+    {
+      "id": "1984",
+      "name": "1984",
+      "imageFile": "https://covers.openlibrary.org/b/id/15268029-L.jpg",
+      "imageUrl": "img/c/school-books/1984.webp",
+      "imageCredit": "Nineteen Eighty-Four cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/15268029-L.jpg",
+      "meta": {
+        "author": "George Orwell",
+        "year": "1949"
+      }
+    },
+    {
+      "id": "lord-of-the-flies",
+      "name": "Lord of the Flies",
+      "imageFile": "https://covers.openlibrary.org/b/id/8684447-L.jpg",
+      "imageUrl": "img/c/school-books/lord-of-the-flies.webp",
+      "imageCredit": "Lord of the Flies cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL455327W",
+      "meta": {
+        "author": "William Golding",
+        "year": "1954"
+      }
+    },
+    {
+      "id": "the-outsiders",
+      "name": "The Outsiders",
+      "imageFile": "https://covers.openlibrary.org/b/id/7263662-L.jpg",
+      "imageUrl": "img/c/school-books/the-outsiders.webp",
+      "imageCredit": "The Outsiders cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL2718328W",
+      "meta": {
+        "author": "S. E. Hinton",
+        "year": "1967"
+      }
+    },
+    {
+      "id": "of-mice-and-men",
+      "name": "Of Mice and Men",
+      "imageFile": "https://covers.openlibrary.org/b/id/15154068-L.jpg",
+      "imageUrl": "img/c/school-books/of-mice-and-men.webp",
+      "imageCredit": "Of Mice and Men cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/15154068-L.jpg",
+      "meta": {
+        "author": "John Steinbeck",
+        "year": "1937"
+      }
+    },
+    {
+      "id": "the-catcher-in-the-rye",
+      "name": "The Catcher in the Rye",
+      "imageFile": "https://covers.openlibrary.org/b/id/9273490-L.jpg",
+      "imageUrl": "img/c/school-books/the-catcher-in-the-rye.webp",
+      "imageCredit": "The Catcher in the Rye cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL3335245W",
+      "meta": {
+        "author": "J. D. Salinger",
+        "year": "1951"
+      }
+    },
+    {
+      "id": "fahrenheit-451",
+      "name": "Fahrenheit 451",
+      "imageFile": "https://covers.openlibrary.org/b/id/12993656-L.jpg",
+      "imageUrl": "img/c/school-books/fahrenheit-451.webp",
+      "imageCredit": "Fahrenheit 451 cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL103123W",
+      "meta": {
+        "author": "Ray Bradbury",
+        "year": "1953"
+      }
+    },
+    {
+      "id": "animal-farm",
+      "name": "Animal Farm",
+      "imageFile": "https://covers.openlibrary.org/b/id/11261770-L.jpg",
+      "imageUrl": "img/c/school-books/animal-farm.webp",
+      "imageCredit": "Animal Farm cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1168007W",
+      "meta": {
+        "author": "George Orwell",
+        "year": "1945"
+      }
+    },
+    {
+      "id": "the-giver",
+      "name": "The Giver",
+      "imageFile": "https://covers.openlibrary.org/b/id/8352502-L.jpg",
+      "imageUrl": "img/c/school-books/the-giver.webp",
+      "imageCredit": "The Giver cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1846076W",
+      "meta": {
+        "author": "Lois Lowry",
+        "year": "1993"
+      }
+    },
+    {
+      "id": "frankenstein",
+      "name": "Frankenstein",
+      "imageFile": "https://covers.openlibrary.org/b/id/15266215-L.jpg",
+      "imageUrl": "img/c/school-books/frankenstein.webp",
+      "imageCredit": "Frankenstein cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL26860869W",
+      "meta": {
+        "author": "Mary Shelley",
+        "year": "2017"
+      }
+    },
+    {
+      "id": "the-scarlet-letter",
+      "name": "The Scarlet Letter",
+      "imageFile": "https://covers.openlibrary.org/b/id/15466265-L.jpg",
+      "imageUrl": "img/c/school-books/the-scarlet-letter.webp",
+      "imageCredit": "The Scarlet Letter cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/15466265-L.jpg",
+      "meta": {
+        "author": "Nathaniel Hawthorne",
+        "year": "1800"
+      }
+    },
+    {
+      "id": "night",
+      "name": "Night",
+      "imageFile": "https://covers.openlibrary.org/b/id/7732035-L.jpg",
+      "imageUrl": "img/c/school-books/night.webp",
+      "imageCredit": "Night cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL13341644W",
+      "meta": {
+        "author": "Elie Wiesel",
+        "year": "1960"
+      }
+    },
+    {
+      "id": "brave-new-world",
+      "name": "Brave New World",
+      "imageFile": "https://covers.openlibrary.org/b/id/8231823-L.jpg",
+      "imageUrl": "img/c/school-books/brave-new-world.webp",
+      "imageCredit": "Brave New World cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL64365W",
+      "meta": {
+        "author": "Aldous Huxley",
+        "year": "1932"
+      }
+    },
+    {
+      "id": "romeo-and-juliet",
+      "name": "Romeo and Juliet",
+      "imageFile": "https://covers.openlibrary.org/b/id/2075610-L.jpg",
+      "imageUrl": "img/c/school-books/romeo-and-juliet.webp",
+      "imageCredit": "Romeo and Juliet cover / via Open Library",
+      "imageSource": "https://covers.openlibrary.org/b/id/2075610-L.jpg",
+      "meta": {
+        "author": "William Shakespeare",
+        "year": "1597"
+      }
+    }
+  ]
+}

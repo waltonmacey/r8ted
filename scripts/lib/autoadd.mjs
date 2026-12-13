@@ -2,6 +2,8 @@
 // with its image picked automatically and a confidence the studio shows.
 //
 //   movies, TV & anime     TMDB poster, plus year and director or network
+//   books & comics         Open Library cover, plus author and year; a line
+//                          may name the author: "Dune by Frank Herbert"
 //   everything else        Wikipedia: best article for "<name> <hint>", its
 //                          lead image (or logo, for brands); athletes fall
 //                          back to TheSportsDB when the article has no free
@@ -35,7 +37,7 @@ async function tmdb(pathname, params, env) {
   return r.json()
 }
 
-async function matchTmdb(name, year, kind, env) {
+export async function matchTmdb(name, year, kind, env) {
   const isTv = kind === 'tv'
   const j = await tmdb(`search/${kind}`, { query: name, [isTv ? 'first_air_date_year' : 'year']: year, include_adult: 'false' }, env)
   let results = (j.results || []).filter((r) => r.poster_path)
@@ -119,10 +121,55 @@ async function matchWiki(cat, name) {
   }
 }
 
-export async function autoMatch(cat, name, year, env) {
+// "Dune by Frank Herbert" -> { name: 'Dune', author: 'Frank Herbert' }
+export function splitAuthor(name) {
+  const m = name.match(/^(.*\S)\s+by\s+(\S.*)$/i)
+  return m ? { name: m[1], author: m[2] } : { name, author: null }
+}
+
+export async function matchBook(name, author, year) {
+  const u = new URL('https://openlibrary.org/search.json')
+  u.searchParams.set('title', name)
+  if (author) u.searchParams.set('author', author)
+  u.searchParams.set('limit', '10')
+  u.searchParams.set('fields', 'key,title,author_name,first_publish_year,cover_i,edition_count')
+  const r = await fetch(u, { headers: { 'User-Agent': 'r8ted-catalog-curation/1.0' } })
+  if (!r.ok) throw new Error(`Open Library ${r.status}`)
+  const docs = ((await r.json()).docs || []).filter((d) => d.cover_i)
+  if (!docs.length) return { status: 'none' }
+  const score = (d) =>
+    wiki.titleScore(d.title, name) * 10 +
+    (author && (d.author_name || []).some((a) => wiki.norm(a) === wiki.norm(author)) ? 6 : 0) +
+    Math.min(5, Math.log10(1 + (d.edition_count || 0)) * 2)
+  const ranked = docs.sort((a, b) => score(b) - score(a))
+  const best = ranked[0]
+  const authorOk = !author || (best.author_name || []).some((a) => wiki.norm(a) === wiki.norm(author))
+  const exact = wiki.titleScore(best.title, name) === 3 && authorOk
+  const option = (d) => ({
+    file: `https://covers.openlibrary.org/b/id/${d.cover_i}-L.jpg`,
+    thumb: `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg`,
+    url: `https://covers.openlibrary.org/b/id/${d.cover_i}-L.jpg`,
+    credit: `${d.title} cover / via Open Library`,
+    source: `https://openlibrary.org${d.key}`,
+    from: `${d.title}${d.author_name?.[0] ? ` by ${d.author_name[0]}` : ''}`,
+  })
+  const meta = {}
+  if (best.author_name?.[0]) meta.author = author || best.author_name[0]
+  if (year || best.first_publish_year) meta.year = String(year || best.first_publish_year)
+  return {
+    status: exact ? 'exact' : 'unsure',
+    pick: option(best),
+    options: ranked.slice(0, 6).map(option),
+    meta,
+    note: exact ? '' : `matched "${best.title}"${best.author_name?.[0] ? ` by ${best.author_name[0]}` : ''}`,
+  }
+}
+
+export async function autoMatch(cat, name, year, env, { author = null } = {}) {
   const subs = cat.subcategories || []
   if (subs.includes('movies')) return matchTmdb(name, year, 'movie', env)
   if (subs.includes('tv-anime')) return matchTmdb(name, year, 'tv', env)
+  if (subs.includes('books-comics')) return matchBook(name, author, year)
   const w = await matchWiki(cat, name)
   if (w.pick || !(subs.includes('athletes-legends') || subs.includes('teams-dynasties'))) return w
   const sdb = (await sportsdbSearch(name).catch(() => [])).filter((o) => /^(photo|cutout|badge|logo)/.test(o.from))

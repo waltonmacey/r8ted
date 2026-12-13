@@ -323,7 +323,12 @@ function BulkAdd({ catalog, track, onAdded, onChange }) {
   const [rows, setRows] = useState([])
   const [busy, setBusy] = useState(false)
   const lines = text.split('\n').map((l) => l.trim()).filter(Boolean)
-  const source = (catalog.subcategories || []).some((s) => s === 'movies' || s === 'tv-anime') ? 'TMDB' : 'Wikipedia'
+  const subs = catalog.subcategories || []
+  const source = subs.some((s) => s === 'movies' || s === 'tv-anime')
+    ? 'TMDB'
+    : subs.includes('books-comics')
+      ? 'Open Library (add "by Author" to pin the book)'
+      : 'Wikipedia'
 
   async function run() {
     if (!lines.length || busy) return

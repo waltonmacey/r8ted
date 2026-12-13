@@ -1,0 +1,190 @@
+{
+  "id": "christmas-movies",
+  "name": "Christmas Movies",
+  "tagline": "The holidays, ranked.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "home-alone",
+      "name": "Home Alone",
+      "imageFile": "https://image.tmdb.org/t/p/original/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "imageUrl": "img/c/christmas-movies/home-alone.webp",
+      "imageCredit": "Home Alone (1990) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/771",
+      "meta": {
+        "year": "1990",
+        "director": "Chris Columbus"
+      }
+    },
+    {
+      "id": "elf",
+      "name": "Elf",
+      "imageFile": "https://image.tmdb.org/t/p/original/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "imageUrl": "img/c/christmas-movies/elf.webp",
+      "imageCredit": "Elf (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10719",
+      "meta": {
+        "year": "2003",
+        "director": "Jon Favreau"
+      }
+    },
+    {
+      "id": "die-hard",
+      "name": "Die Hard",
+      "imageFile": "https://image.tmdb.org/t/p/original/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+      "imageUrl": "img/c/christmas-movies/die-hard.webp",
+      "imageCredit": "Die Hard (1988) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/562",
+      "meta": {
+        "year": "1988",
+        "director": "John McTiernan"
+      }
+    },
+    {
+      "id": "it-s-a-wonderful-life",
+      "name": "It's a Wonderful Life",
+      "imageFile": "https://image.tmdb.org/t/p/original/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+      "imageUrl": "img/c/christmas-movies/it-s-a-wonderful-life.webp",
+      "imageCredit": "It's a Wonderful Life (1946) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1585",
+      "meta": {
+        "year": "1946",
+        "director": "Frank Capra"
+      }
+    },
+    {
+      "id": "a-christmas-story",
+      "name": "A Christmas Story",
+      "imageFile": "https://image.tmdb.org/t/p/original/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
+      "imageUrl": "img/c/christmas-movies/a-christmas-story.webp",
+      "imageCredit": "A Christmas Story (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/850",
+      "meta": {
+        "year": "1983",
+        "director": "Bob Clark"
+      }
+    },
+    {
+      "id": "national-lampoon-s-christmas-vacation",
+      "name": "National Lampoon's Christmas Vacation",
+      "imageFile": "https://image.tmdb.org/t/p/original/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
+      "imageUrl": "img/c/christmas-movies/national-lampoon-s-christmas-vacation.webp",
+      "imageCredit": "National Lampoon's Christmas Vacation (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/5825",
+      "meta": {
+        "year": "1989",
+        "director": "Jeremiah S. Chechik"
+      }
+    },
+    {
+      "id": "how-the-grinch-stole-christmas",
+      "name": "How the Grinch Stole Christmas",
+      "imageFile": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
+      "imageUrl": "img/c/christmas-movies/how-the-grinch-stole-christmas.webp",
+      "imageCredit": "How the Grinch Stole Christmas (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/8871",
+      "meta": {
+        "year": "2000",
+        "director": "Ron Howard"
+      }
+    },
+    {
+      "id": "the-polar-express",
+      "name": "The Polar Express",
+      "imageFile": "https://image.tmdb.org/t/p/original/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "imageUrl": "img/c/christmas-movies/the-polar-express.webp",
+      "imageCredit": "The Polar Express (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/5255",
+      "meta": {
+        "year": "2004",
+        "director": "Robert Zemeckis"
+      }
+    },
+    {
+      "id": "the-santa-clause",
+      "name": "The Santa Clause",
+      "imageFile": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg",
+      "imageUrl": "img/c/christmas-movies/the-santa-clause.webp",
+      "imageCredit": "The Santa Clause (1994) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11395",
+      "meta": {
+        "year": "1994",
+        "director": "John Pasquin"
+      }
+    },
+    {
+      "id": "love-actually",
+      "name": "Love Actually",
+      "imageFile": "https://image.tmdb.org/t/p/original/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+      "imageUrl": "img/c/christmas-movies/love-actually.webp",
+      "imageCredit": "Love Actually (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/508",
+      "meta": {
+        "year": "2003",
+        "director": "Richard Curtis"
+      }
+    },
+    {
+      "id": "the-muppet-christmas-carol",
+      "name": "The Muppet Christmas Carol",
+      "imageFile": "https://image.tmdb.org/t/p/original/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "imageUrl": "img/c/christmas-movies/the-muppet-christmas-carol.webp",
+      "imageCredit": "The Muppet Christmas Carol (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10437",
+      "meta": {
+        "year": "1992",
+        "director": "Brian Henson"
+      }
+    },
+    {
+      "id": "miracle-on-34th-street",
+      "name": "Miracle on 34th Street",
+      "imageFile": "https://image.tmdb.org/t/p/original/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+      "imageUrl": "img/c/christmas-movies/miracle-on-34th-street.webp",
+      "imageCredit": "Miracle on 34th Street (1947) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11881",
+      "meta": {
+        "year": "1947",
+        "director": "George Seaton"
+      }
+    },
+    {
+      "id": "scrooged",
+      "name": "Scrooged",
+      "imageFile": "https://image.tmdb.org/t/p/original/uO0znfB2ZzTXA1IS7jkrjNbpkYK.jpg",
+      "imageUrl": "img/c/christmas-movies/scrooged.webp",
+      "imageCredit": "Scrooged (1988) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9647",
+      "meta": {
+        "year": "1988",
+        "director": "Richard Donner"
+      }
+    },
+    {
+      "id": "the-holiday",
+      "name": "The Holiday",
+      "imageFile": "https://image.tmdb.org/t/p/original/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
+      "imageUrl": "img/c/christmas-movies/the-holiday.webp",
+      "imageCredit": "The Holiday (2006) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1581",
+      "meta": {
+        "year": "2006",
+        "director": "Nancy Meyers"
+      }
+    },
+    {
+      "id": "the-nightmare-before-christmas",
+      "name": "The Nightmare Before Christmas",
+      "imageFile": "https://image.tmdb.org/t/p/original/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
+      "imageUrl": "img/c/christmas-movies/the-nightmare-before-christmas.webp",
+      "imageCredit": "The Nightmare Before Christmas (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9479",
+      "meta": {
+        "year": "1993",
+        "director": "Henry Selick"
+      }
+    }
+  ]
+}

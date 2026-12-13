@@ -1,0 +1,202 @@
+{
+  "id": "pixar-films",
+  "name": "Pixar Films",
+  "tagline": "To infinity, ranked.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "toy-story",
+      "name": "Toy Story",
+      "imageFile": "https://image.tmdb.org/t/p/original/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+      "imageUrl": "img/c/pixar-films/toy-story.webp",
+      "imageCredit": "Toy Story (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/862",
+      "meta": {
+        "year": "1995",
+        "director": "John Lasseter"
+      }
+    },
+    {
+      "id": "a-bug-s-life",
+      "name": "A Bug's Life",
+      "imageFile": "https://image.tmdb.org/t/p/original/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
+      "imageUrl": "img/c/pixar-films/a-bug-s-life.webp",
+      "imageCredit": "A Bug's Life (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9487",
+      "meta": {
+        "year": "1998",
+        "director": "John Lasseter"
+      }
+    },
+    {
+      "id": "toy-story-2",
+      "name": "Toy Story 2",
+      "imageFile": "https://image.tmdb.org/t/p/original/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+      "imageUrl": "img/c/pixar-films/toy-story-2.webp",
+      "imageCredit": "Toy Story 2 (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/863",
+      "meta": {
+        "year": "1999",
+        "director": "John Lasseter"
+      }
+    },
+    {
+      "id": "monsters-inc",
+      "name": "Monsters, Inc.",
+      "imageFile": "https://image.tmdb.org/t/p/original/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "imageUrl": "img/c/pixar-films/monsters-inc.webp",
+      "imageCredit": "Monsters, Inc. (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/585",
+      "meta": {
+        "year": "2001",
+        "director": "Pete Docter"
+      }
+    },
+    {
+      "id": "finding-nemo",
+      "name": "Finding Nemo",
+      "imageFile": "https://image.tmdb.org/t/p/original/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+      "imageUrl": "img/c/pixar-films/finding-nemo.webp",
+      "imageCredit": "Finding Nemo (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/12",
+      "meta": {
+        "year": "2003",
+        "director": "Andrew Stanton"
+      }
+    },
+    {
+      "id": "the-incredibles",
+      "name": "The Incredibles",
+      "imageFile": "https://image.tmdb.org/t/p/original/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+      "imageUrl": "img/c/pixar-films/the-incredibles.webp",
+      "imageCredit": "The Incredibles (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9806",
+      "meta": {
+        "year": "2004",
+        "director": "Brad Bird"
+      }
+    },
+    {
+      "id": "cars",
+      "name": "Cars",
+      "imageFile": "https://image.tmdb.org/t/p/original/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+      "imageUrl": "img/c/pixar-films/cars.webp",
+      "imageCredit": "Cars (2006) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/920",
+      "meta": {
+        "year": "2006",
+        "director": "John Lasseter"
+      }
+    },
+    {
+      "id": "ratatouille",
+      "name": "Ratatouille",
+      "imageFile": "https://image.tmdb.org/t/p/original/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+      "imageUrl": "img/c/pixar-films/ratatouille.webp",
+      "imageCredit": "Ratatouille (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/2062",
+      "meta": {
+        "year": "2007",
+        "director": "Brad Bird"
+      }
+    },
+    {
+      "id": "wall-e",
+      "name": "WALL·E",
+      "imageFile": "https://image.tmdb.org/t/p/original/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+      "imageUrl": "img/c/pixar-films/wall-e.webp",
+      "imageCredit": "WALL·E (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10681",
+      "meta": {
+        "year": "2008",
+        "director": "Andrew Stanton"
+      }
+    },
+    {
+      "id": "up",
+      "name": "Up",
+      "imageFile": "https://image.tmdb.org/t/p/original/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+      "imageUrl": "img/c/pixar-films/up.webp",
+      "imageCredit": "Up (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/14160",
+      "meta": {
+        "year": "2009",
+        "director": "Pete Docter"
+      }
+    },
+    {
+      "id": "toy-story-3",
+      "name": "Toy Story 3",
+      "imageFile": "https://image.tmdb.org/t/p/original/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+      "imageUrl": "img/c/pixar-films/toy-story-3.webp",
+      "imageCredit": "Toy Story 3 (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10193",
+      "meta": {
+        "year": "2010",
+        "director": "Lee Unkrich"
+      }
+    },
+    {
+      "id": "inside-out",
+      "name": "Inside Out",
+      "imageFile": "https://image.tmdb.org/t/p/original/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+      "imageUrl": "img/c/pixar-films/inside-out.webp",
+      "imageCredit": "Inside Out (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/150540",
+      "meta": {
+        "year": "2015",
+        "director": "Pete Docter"
+      }
+    },
+    {
+      "id": "coco",
+      "name": "Coco",
+      "imageFile": "https://image.tmdb.org/t/p/original/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+      "imageUrl": "img/c/pixar-films/coco.webp",
+      "imageCredit": "Coco (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/354912",
+      "meta": {
+        "year": "2017",
+        "director": "Lee Unkrich"
+      }
+    },
+    {
+      "id": "soul",
+      "name": "Soul",
+      "imageFile": "https://image.tmdb.org/t/p/original/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+      "imageUrl": "img/c/pixar-films/soul.webp",
+      "imageCredit": "Soul (2020) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/508442",
+      "meta": {
+        "year": "2020",
+        "director": "Pete Docter"
+      }
+    },
+    {
+      "id": "turning-red",
+      "name": "Turning Red",
+      "imageFile": "https://image.tmdb.org/t/p/original/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg",
+      "imageUrl": "img/c/pixar-films/turning-red.webp",
+      "imageCredit": "Turning Red (2022) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/508947",
+      "meta": {
+        "year": "2022",
+        "director": "Domee Shi"
+      }
+    },
+    {
+      "id": "inside-out-2",
+      "name": "Inside Out 2",
+      "imageFile": "https://image.tmdb.org/t/p/original/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+      "imageUrl": "img/c/pixar-films/inside-out-2.webp",
+      "imageCredit": "Inside Out 2 (2024) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1022789",
+      "meta": {
+        "year": "2024",
+        "director": "Kelsey Mann"
+      }
+    }
+  ]
+}

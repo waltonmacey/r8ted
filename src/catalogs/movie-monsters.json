@@ -1,0 +1,164 @@
+{
+  "id": "movie-monsters",
+  "name": "Movie Monsters",
+  "tagline": "Run first. Rank later.",
+  "subcategories": [
+    "characters"
+  ],
+  "items": [
+    {
+      "id": "jaws",
+      "name": "Jaws",
+      "imageFile": "https://image.tmdb.org/t/p/original/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+      "imageUrl": "img/c/movie-monsters/jaws.webp",
+      "imageCredit": "Jaws (1975) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/578",
+      "meta": {
+        "film": "Jaws (1975)"
+      }
+    },
+    {
+      "id": "the-xenomorph",
+      "name": "The Xenomorph",
+      "imageFile": "https://image.tmdb.org/t/p/original/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+      "imageUrl": "img/c/movie-monsters/the-xenomorph.webp",
+      "imageCredit": "Alien (1979) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/348",
+      "meta": {
+        "film": "Alien (1979)"
+      }
+    },
+    {
+      "id": "godzilla",
+      "name": "Godzilla",
+      "imageFile": "https://image.tmdb.org/t/p/original/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+      "imageUrl": "img/c/movie-monsters/godzilla.webp",
+      "imageCredit": "Godzilla Minus One (2023) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/940721",
+      "meta": {
+        "film": "Godzilla Minus One (2023)"
+      }
+    },
+    {
+      "id": "king-kong",
+      "name": "King Kong",
+      "imageFile": "https://image.tmdb.org/t/p/original/lHlnxKL5GbgRibyRFI7n1Ey850i.jpg",
+      "imageUrl": "img/c/movie-monsters/king-kong.webp",
+      "imageCredit": "King Kong (1933) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/244",
+      "meta": {
+        "film": "King Kong (1933)"
+      }
+    },
+    {
+      "id": "the-predator",
+      "name": "The Predator",
+      "imageFile": "https://image.tmdb.org/t/p/original/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
+      "imageUrl": "img/c/movie-monsters/the-predator.webp",
+      "imageCredit": "Predator (1987) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/106",
+      "meta": {
+        "film": "Predator (1987)"
+      }
+    },
+    {
+      "id": "pennywise",
+      "name": "Pennywise",
+      "imageFile": "https://image.tmdb.org/t/p/original/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg",
+      "imageUrl": "img/c/movie-monsters/pennywise.webp",
+      "imageCredit": "IT (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/346364",
+      "meta": {
+        "film": "It (2017)"
+      }
+    },
+    {
+      "id": "the-t-rex",
+      "name": "The T. rex",
+      "imageFile": "https://image.tmdb.org/t/p/original/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg",
+      "imageUrl": "img/c/movie-monsters/the-t-rex.webp",
+      "imageCredit": "Jurassic Park (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/329",
+      "meta": {
+        "film": "Jurassic Park (1993)"
+      }
+    },
+    {
+      "id": "the-gremlins",
+      "name": "The Gremlins",
+      "imageFile": "https://image.tmdb.org/t/p/original/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+      "imageUrl": "img/c/movie-monsters/the-gremlins.webp",
+      "imageCredit": "Gremlins (1984) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/927",
+      "meta": {
+        "film": "Gremlins (1984)"
+      }
+    },
+    {
+      "id": "frankenstein-s-monster",
+      "name": "Frankenstein's Monster",
+      "imageFile": "https://image.tmdb.org/t/p/original/mu6wHwH0IwCCaEYtpqujuPJYat1.jpg",
+      "imageUrl": "img/c/movie-monsters/frankenstein-s-monster.webp",
+      "imageCredit": "Frankenstein (1931) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/3035",
+      "meta": {
+        "film": "Frankenstein (1931)"
+      }
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "imageFile": "https://image.tmdb.org/t/p/original/ueVSPt7vAba0XScHWTDWS5tNxYX.jpg",
+      "imageUrl": "img/c/movie-monsters/dracula.webp",
+      "imageCredit": "Dracula (1931) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/138",
+      "meta": {
+        "film": "Dracula (1931)"
+      }
+    },
+    {
+      "id": "freddy-krueger",
+      "name": "Freddy Krueger",
+      "imageFile": "https://image.tmdb.org/t/p/original/b9rMHAAKISRmIonaQd9Cccx0S4X.jpg",
+      "imageUrl": "img/c/movie-monsters/freddy-krueger.webp",
+      "imageCredit": "A Nightmare on Elm Street (1984) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/377",
+      "meta": {
+        "film": "A Nightmare on Elm Street (1984)"
+      }
+    },
+    {
+      "id": "michael-myers",
+      "name": "Michael Myers",
+      "imageFile": "https://image.tmdb.org/t/p/original/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
+      "imageUrl": "img/c/movie-monsters/michael-myers.webp",
+      "imageCredit": "Halloween (1978) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/948",
+      "meta": {
+        "film": "Halloween (1978)"
+      }
+    },
+    {
+      "id": "the-thing",
+      "name": "The Thing",
+      "imageFile": "https://image.tmdb.org/t/p/original/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+      "imageUrl": "img/c/movie-monsters/the-thing.webp",
+      "imageCredit": "The Thing (1982) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1091",
+      "meta": {
+        "film": "The Thing (1982)"
+      }
+    },
+    {
+      "id": "chucky",
+      "name": "Chucky",
+      "imageFile": "https://image.tmdb.org/t/p/original/wvpgvcWNkF2HLuTEMIM7K83MvZ.jpg",
+      "imageUrl": "img/c/movie-monsters/chucky.webp",
+      "imageCredit": "Child's Play (1988) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10585",
+      "meta": {
+        "film": "Child's Play (1988)"
+      }
+    }
+  ]
+}

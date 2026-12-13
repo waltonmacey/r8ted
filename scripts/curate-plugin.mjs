@@ -214,12 +214,14 @@ export default function curatePlugin() {
         // already in the catalog is skipped. A best-guess image is applied
         // even when unsure, with the options returned for a one-click swap.
         'POST auto-add': async ({ catalog, line }) => {
-          const { name, year } = autoadd.parseLine(line)
-          if (!name) throw Object.assign(new Error('empty line'), { status: 400 })
+          let { name, year } = autoadd.parseLine(line)
           let cat = readCatalog(catalog)
+          let author = null
+          if ((cat.subcategories || []).includes('books-comics')) ({ name, author } = autoadd.splitAuthor(name))
+          if (!name) throw Object.assign(new Error('empty line'), { status: 400 })
           const dupe = cat.items.find((i) => wiki.norm(i.name) === wiki.norm(name))
           if (dupe) return { status: 'duplicate', item: dupe, options: [] }
-          const m = await autoadd.autoMatch(cat, name, year, secrets())
+          const m = await autoadd.autoMatch(cat, name, year, secrets(), { author })
           cat = readCatalog(catalog)
           const item = newItem(cat, name)
           if (m.wiki) item.wiki = m.wiki

@@ -1,0 +1,190 @@
+{
+  "id": "animated-shows",
+  "name": "Animated Shows",
+  "tagline": "Cartoons, ranked.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "items": [
+    {
+      "id": "the-simpsons",
+      "name": "The Simpsons",
+      "imageFile": "https://image.tmdb.org/t/p/original/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "imageUrl": "img/c/animated-shows/the-simpsons.webp",
+      "imageCredit": "The Simpsons (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/456",
+      "meta": {
+        "years": "1989-",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "futurama",
+      "name": "Futurama",
+      "imageFile": "https://image.tmdb.org/t/p/original/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "imageUrl": "img/c/animated-shows/futurama.webp",
+      "imageCredit": "Futurama (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/615",
+      "meta": {
+        "years": "1999-2026",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "avatar-the-last-airbender",
+      "name": "Avatar: The Last Airbender",
+      "imageFile": "https://image.tmdb.org/t/p/original/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+      "imageUrl": "img/c/animated-shows/avatar-the-last-airbender.webp",
+      "imageCredit": "Avatar: The Last Airbender (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/246",
+      "meta": {
+        "years": "2005-2008",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "spongebob-squarepants",
+      "name": "SpongeBob SquarePants",
+      "imageFile": "https://image.tmdb.org/t/p/original/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
+      "imageUrl": "img/c/animated-shows/spongebob-squarepants.webp",
+      "imageCredit": "SpongeBob SquarePants (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/387",
+      "meta": {
+        "years": "1999-",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "bojack-horseman",
+      "name": "BoJack Horseman",
+      "imageFile": "https://image.tmdb.org/t/p/original/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
+      "imageUrl": "img/c/animated-shows/bojack-horseman.webp",
+      "imageCredit": "BoJack Horseman (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/61222",
+      "meta": {
+        "years": "2014-2020",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "king-of-the-hill",
+      "name": "King of the Hill",
+      "imageFile": "https://image.tmdb.org/t/p/original/lvf0q6kX0NCjFp7VxEuC6ArBa42.jpg",
+      "imageUrl": "img/c/animated-shows/king-of-the-hill.webp",
+      "imageCredit": "King of the Hill (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2122",
+      "meta": {
+        "years": "1997-",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "rick-and-morty",
+      "name": "Rick and Morty",
+      "imageFile": "https://image.tmdb.org/t/p/original/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+      "imageUrl": "img/c/animated-shows/rick-and-morty.webp",
+      "imageCredit": "Rick and Morty (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/60625",
+      "meta": {
+        "years": "2013-",
+        "network": "Adult Swim"
+      }
+    },
+    {
+      "id": "family-guy",
+      "name": "Family Guy",
+      "imageFile": "https://image.tmdb.org/t/p/original/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+      "imageUrl": "img/c/animated-shows/family-guy.webp",
+      "imageCredit": "Family Guy (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1434",
+      "meta": {
+        "years": "1999-",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "south-park",
+      "name": "South Park",
+      "imageFile": "https://image.tmdb.org/t/p/original/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "imageUrl": "img/c/animated-shows/south-park.webp",
+      "imageCredit": "South Park (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2190",
+      "meta": {
+        "years": "1997-",
+        "network": "Comedy Central"
+      }
+    },
+    {
+      "id": "bob-s-burgers",
+      "name": "Bob's Burgers",
+      "imageFile": "https://image.tmdb.org/t/p/original/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
+      "imageUrl": "img/c/animated-shows/bob-s-burgers.webp",
+      "imageCredit": "Bob's Burgers (2011) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/32726",
+      "meta": {
+        "years": "2011-",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "hey-arnold",
+      "name": "Hey Arnold!",
+      "imageFile": "https://image.tmdb.org/t/p/original/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
+      "imageUrl": "img/c/animated-shows/hey-arnold.webp",
+      "imageCredit": "Hey Arnold! (1996) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/537",
+      "meta": {
+        "years": "1996-2004",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "rugrats",
+      "name": "Rugrats",
+      "imageFile": "https://image.tmdb.org/t/p/original/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+      "imageUrl": "img/c/animated-shows/rugrats.webp",
+      "imageCredit": "Rugrats (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3022",
+      "meta": {
+        "years": "1991-2004",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "batman-the-animated-series",
+      "name": "Batman: The Animated Series",
+      "imageFile": "https://image.tmdb.org/t/p/original/lBomQFW1vlm1yUYMNSbFZ45R4Ox.jpg",
+      "imageUrl": "img/c/animated-shows/batman-the-animated-series.webp",
+      "imageCredit": "Batman: The Animated Series (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2098",
+      "meta": {
+        "years": "1992-1995",
+        "network": "Fox Kids"
+      }
+    },
+    {
+      "id": "arcane",
+      "name": "Arcane",
+      "imageFile": "https://image.tmdb.org/t/p/original/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+      "imageUrl": "img/c/animated-shows/arcane.webp",
+      "imageCredit": "Arcane (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/94605",
+      "meta": {
+        "years": "2021-2024",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "bluey",
+      "name": "Bluey",
+      "imageFile": "https://image.tmdb.org/t/p/original/9p4pNoGcuyCfHcGWKNrTopqMWtq.jpg",
+      "imageUrl": "img/c/animated-shows/bluey.webp",
+      "imageCredit": "Bluey (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/82728",
+      "meta": {
+        "years": "2018-",
+        "network": "ABC Kids"
+      }
+    }
+  ]
+}
