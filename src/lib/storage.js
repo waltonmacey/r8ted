@@ -6,6 +6,7 @@
 //   catalogId, entries: [{ id, name, blurb, keyStat, imageUrl, scores, catalogItemRef }],
 //   duels: [{ a, b, winner, mode, ts }],
 //   ownerId, ownerHandle, visibility: 'public'|'private', editorial, featured,
+//   cardSpot (1 to 8 when its #1 is on the owner's trading card),
 //   createdAt, updatedAt }
 // catalogItemRef is `${catalogId}:${itemId}`. Older lists stored the item name
 // in place of the id; reads upgrade those (see upgradeRefs) and the next save
@@ -77,6 +78,18 @@ function localStore(key) {
   }
 }
 
+// Trading card spots (lib/card.js), id -> 1 to 8 or null. Only that field is
+// written, so it can't overwrite a list with an older copy, and updatedAt is
+// left alone because the list itself hasn't changed.
+function putSpots(store, spots) {
+  for (const [id, spot] of spots) {
+    const list = store.get(id)
+    if (!list) continue
+    const { cardSpot, ...rest } = list
+    store.put(spot ? { ...rest, cardSpot: spot } : rest)
+  }
+}
+
 function localAdapter() {
   const store = localStore(LS_KEY)
   // One-time seed so a fresh install shows the point guards list immediately.
@@ -111,6 +124,9 @@ function localAdapter() {
     },
     async deleteList(id) {
       store.remove(id)
+    },
+    async saveCardSpots(spots) {
+      putSpots(store, spots)
     },
   }
 }
@@ -173,6 +189,15 @@ function firestoreAdapter() {
       if (guest.get(id)) return guest.remove(id)
       const { db, doc, deleteDoc } = await f()
       await deleteDoc(doc(db, COL, id))
+    },
+
+    // All or nothing, so a failed save can't leave two lists on one spot.
+    async saveCardSpots(spots) {
+      if (!session.uid) return putSpots(guest, spots)
+      const { db, doc, writeBatch, deleteField } = await f()
+      const batch = writeBatch(db)
+      for (const [id, spot] of spots) batch.update(doc(db, COL, id), { cardSpot: spot ?? deleteField() })
+      await batch.commit()
     },
 
     // ---- account flows ----

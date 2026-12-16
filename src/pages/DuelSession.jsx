@@ -746,7 +746,7 @@ function Hub({ list, summary, rankedCount }) {
         {body} {rankedCount >= 2 ? 'Tap a chip below to re-rank an item with a ladder run, or head back.' : ''}
       </p>
       <div className="mt-5 flex justify-center">
-        <Link to={`/list/${list.id}`} className="focus-ring btn-primary">
+        <Link to={`/list/${list.id}`} state={{ ranked: true }} className="focus-ring btn-primary">
           View the list
         </Link>
       </div>

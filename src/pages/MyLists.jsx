@@ -1,5 +1,5 @@
-// #/me: everything the viewer has ranked, at a glance. A header with their
-// handle and totals, a wall of their #1 picks, then every list grouped by
+// #/me: the viewer's trading card (lib/card.js), then everything they have
+// ranked: totals, a wall of their #1 picks, and every list grouped by
 // domain with its podium, progress and how it lines up with R8ted's official
 // list on the same catalog.
 
@@ -8,13 +8,16 @@ import { useMemo, useState } from 'react'
 import { DOMAINS, getSubcategory } from '../lib/taxonomy'
 import { useLists } from '../lib/useStored'
 import { useAuth } from '../lib/auth'
-import { GUEST, isEditorial } from '../lib/storage'
+import { isEditorial } from '../lib/storage'
 import { rankedEntries, compositeText, entryImage, entryHeroImage, onImageError } from '../lib/entries'
 import { keysOf, topOverlap } from '../lib/consensus'
 import { getCatalog } from '../lib/catalogLoader'
 import ListLink from '../components/ListLink'
 import { useTitle } from '../lib/useTitle'
-import { Initials } from '../components/AccountMenu'
+import AccountMenu from '../components/AccountMenu'
+import TradingCard from '../components/TradingCard'
+import { AddPick, SwapPick } from '../components/CardPickers'
+import { CARD_MAX, cardLists, ownLists, setCard, suggestions, topOf } from '../lib/card'
 import { openSignIn } from '../components/Nav'
 import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
@@ -27,15 +30,18 @@ const FILTERS = [
 ]
 
 export default function MyLists() {
-  useTitle('Your lists')
+  useTitle('Me')
   const { firebaseEnabled, ready, user, handle } = useAuth()
-  const [lists] = useLists()
+  const [lists, setLists, reload, loaded] = useLists()
+  const [adding, setAdding] = useState(false)
+  const [incoming, setIncoming] = useState(null) // waiting for a spot on a full card
+  const [cardError, setCardError] = useState('')
   const [filter, setFilter] = useState('all')
 
   const mine = useMemo(
     () =>
-      lists
-        .filter((l) => (!firebaseEnabled ? true : user ? l.ownerId === user.uid : l.ownerId === GUEST))
+      ownLists(lists, { firebaseEnabled, user })
+        .slice()
         .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || '')),
     [lists, firebaseEnabled, user]
   )
@@ -75,34 +81,73 @@ export default function MyLists() {
     .filter((c) => c.top)
   const guest = firebaseEnabled && ready && !user
 
-  return (
-    <div className="py-12">
-      <p className="eyebrow">
-        <Link to="/" className="focus-ring hover:text-on-surface">Home</Link> / Your lists
-      </p>
+  const cards = cardLists(mine)
+  const onCard = new Set(cards.map((l) => l.id))
+  const waiting = mine.filter((l) => topOf(l) && !onCard.has(l.id))
+  const ideas = suggestions(mine, 8)
 
-      {/* Header */}
-      <header className="mt-6 flex flex-col gap-6 border-b border-outline-variant pb-8 sm:flex-row sm:items-end sm:justify-between">
-        <div className="flex items-center gap-5">
-          <Initials handle={handle || (guest ? 'g' : 'r')} size={72} />
-          <div>
-            <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">
-              {handle ? `@${handle}` : guest ? 'Your lists' : 'Your lists'}
-            </h1>
-            <p className="mt-1 font-body text-sm text-on-surface-variant">
-              {guest ? (
-                <>
-                  Saved in this browser only.{' '}
-                  <button onClick={() => openSignIn()} className="focus-ring underline underline-offset-4 hover:text-on-surface">
-                    Sign in
-                  </button>{' '}
-                  to keep them on your account.
-                </>
-              ) : (
-                'Everything you have ranked, in one place.'
-              )}
-            </p>
-          </div>
+  function changeCard(ids) {
+    const { apply, saved } = setCard(mine, ids)
+    setCardError('')
+    setLists((ls) => ls.map(apply))
+    saved.catch(() => {
+      setCardError('Your card could not be saved. Check your connection and try again.')
+      reload()
+    })
+  }
+  function add(list) {
+    setAdding(false)
+    if (cards.length >= CARD_MAX) setIncoming(list)
+    else changeCard([...cards.map((l) => l.id), list.id])
+  }
+  function swap(out) {
+    changeCard(cards.map((l) => (l.id === out.id ? incoming.id : l.id)))
+    setIncoming(null)
+  }
+
+  return (
+    <div className="pb-12 pt-5">
+      <div className="flex min-h-11 items-center justify-between gap-4">
+        <p className="eyebrow">
+          <Link to="/" className="focus-ring hover:text-on-surface">Home</Link> / Me
+        </p>
+        <AccountMenu />
+      </div>
+
+      {ready && (loaded || mine.length > 0) ? (
+        <TradingCard
+          name={handle || 'Me'}
+          cards={cards}
+          waiting={waiting.length}
+          ideas={ideas}
+          rankedCount={champions.length}
+          onAdd={() => setAdding(true)}
+          onChange={changeCard}
+        />
+      ) : (
+        <div className="me-stage" aria-hidden="true"><div className="me-front opacity-20" /></div>
+      )}
+      {cardError && <p role="alert" className="mt-4 text-center text-[15px] text-error">{cardError}</p>}
+      {adding && <AddPick lists={waiting} ideas={ideas} onPick={add} onClose={() => setAdding(false)} />}
+      {incoming && <SwapPick incoming={incoming} lists={cards} onPick={swap} onClose={() => setIncoming(null)} />}
+
+      {/* Your lists */}
+      <header className="mt-16 flex flex-col gap-6 border-b border-outline-variant pb-8 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <h2 className="font-display text-headline-lg-mobile sm:text-headline-lg">Your lists</h2>
+          <p className="mt-1 font-body text-[15px] text-on-surface-variant">
+            {guest ? (
+              <>
+                Saved in this browser only, card included.{' '}
+                <button onClick={() => openSignIn()} className="focus-ring underline underline-offset-4 hover:text-on-surface">
+                  Sign in
+                </button>{' '}
+                to keep them on your account.
+              </>
+            ) : (
+              'Everything you have ranked, in one place.'
+            )}
+          </p>
         </div>
         <dl className="grid grid-cols-4 gap-px overflow-hidden rounded border border-outline-variant bg-outline-variant">
           {[
@@ -119,7 +164,7 @@ export default function MyLists() {
         </dl>
       </header>
 
-      {!ready && mine.length === 0 ? (
+      {!(ready && loaded) && mine.length === 0 ? (
         <p className="mt-10 font-body text-xs text-on-surface-variant">Loading…</p>
       ) : mine.length === 0 ? (
         <div className="mt-10 rounded border border-dashed border-outline-variant p-10 text-center">

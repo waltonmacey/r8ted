@@ -21,7 +21,7 @@ import { DOMAINS } from '../lib/taxonomy'
 import { useAuth } from '../lib/auth'
 import SignInDialog from './SignInDialog'
 import HandleDialog from './HandleDialog'
-import AccountMenu from './AccountMenu'
+import MeIcon from './MeIcon'
 import DomainIcon from './DomainIcon'
 
 // Any page can ask for the sign-in dialog (for example a guest's "sign in to
@@ -87,7 +87,25 @@ export default function Nav() {
             </NavLink>
           )}
           {canEdit && notesEnabled && <NotesLink />}
-          <AccountMenu onSignIn={() => setGate({})} />
+          {/* You, apart from the four subjects. Signing in and out lives on
+              that page. */}
+          <NavLink
+            to="/me"
+            aria-label="Me"
+            className={({ isActive }) =>
+              `group focus-ring relative -mr-2 flex h-16 w-11 items-center justify-center border-b-2 transition-opacity sm:-mr-3 sm:w-16 ${
+                isActive ? 'border-on-surface' : 'border-transparent opacity-80 hover:opacity-100 focus-visible:opacity-100'
+              }`
+            }
+          >
+            <MeIcon className="h-7 w-7 sm:h-9 sm:w-9" />
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute top-full mt-1 hidden whitespace-nowrap rounded-sm bg-on-surface px-2 py-1 font-body text-[13px] text-background opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 sm:block"
+            >
+              Me
+            </span>
+          </NavLink>
         </div>
       </div>
     </header>

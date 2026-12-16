@@ -32,6 +32,14 @@ function writeCache(who, lists) {
   }
 }
 
+// Keep the saved copy in step with a small change, so the next page doesn't
+// flash the old version first.
+export function patchListCache(change) {
+  const c = readCache()
+  if (c) writeCache(c.who, c.lists.map(change))
+}
+
+// The fourth value is false until this account's lists have arrived once.
 export function useLists() {
   const { ready, version, user } = useAuth()
   const who = user?.uid ?? 'anon'
@@ -41,17 +49,19 @@ export function useLists() {
     // browser used is the best guess. After, only that account's copy.
     return c && (!ready || c.who === who) ? c.lists : []
   })
+  const [loadedFor, setLoadedFor] = useState(null)
   const reload = useCallback(() => {
     if (!ready) return
     getStorage()
       .getLists()
       .then((ls) => {
         setLists(ls)
+        setLoadedFor(who)
         writeCache(who, ls)
       })
   }, [ready, who])
   useEffect(reload, [reload, version])
-  return [lists, setLists, reload]
+  return [lists, setLists, reload, loadedFor === who]
 }
 
 // undefined while loading, null when missing or not readable.

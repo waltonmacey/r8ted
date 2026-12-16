@@ -1,11 +1,13 @@
-// Nav account control: "Sign in" when signed out, otherwise an initials badge
-// and handle that open a small menu (sign out, delete account). No Google
-// photo or name is shown anywhere (owner decision): just the handle.
+// The account control at the top of #/me: "Sign in" when signed out, otherwise
+// a menu on the handle (sign out, delete account). No Google photo or name is
+// shown anywhere (owner decision): just the handle.
 
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../lib/auth'
 import Modal from './Modal'
+import Menu, { MenuItem } from './Menu'
+import { openSignIn } from './Nav'
 
 export function Initials({ handle, size = 28 }) {
   return (
@@ -19,84 +21,27 @@ export function Initials({ handle, size = 28 }) {
   )
 }
 
-export default function AccountMenu({ onSignIn }) {
-  const { firebaseEnabled, user, handle, isAdmin, signOut } = useAuth()
-  const navigate = useNavigate()
-  const [open, setOpen] = useState(false)
+export default function AccountMenu() {
+  const { firebaseEnabled, ready, user, handle, isAdmin, signOut } = useAuth()
   const [confirmDelete, setConfirmDelete] = useState(false)
-  const box = useRef(null)
-
-  useEffect(() => {
-    if (!open) return undefined
-    const close = (e) => !box.current?.contains(e.target) && setOpen(false)
-    const esc = (e) => e.key === 'Escape' && setOpen(false)
-    document.addEventListener('mousedown', close)
-    window.addEventListener('keydown', esc)
-    return () => {
-      document.removeEventListener('mousedown', close)
-      window.removeEventListener('keydown', esc)
-    }
-  }, [open])
-
-  const linkCls =
-    'focus-ring font-body text-label-mono text-on-surface-variant hover:text-secondary-container'
+  const linkCls = 'focus-ring min-h-11 font-body text-[15px] font-semibold text-on-surface hover:text-white'
 
   // Local mode: no accounts, just the admin unlock.
   if (!firebaseEnabled)
-    return isAdmin ? (
-      <button onClick={signOut} className={linkCls}>Lock admin</button>
-    ) : (
-      <button onClick={onSignIn} className={linkCls}>Admin</button>
-    )
-
-  if (!user)
     return (
-      <button onClick={onSignIn} className={linkCls}>
-        Sign in
-      </button>
+      <button onClick={isAdmin ? signOut : () => openSignIn()} className={linkCls}>{isAdmin ? 'Lock admin' : 'Admin'}</button>
     )
+  if (!ready) return null
+  if (!user) return <button onClick={() => openSignIn()} className={linkCls}>Sign in</button>
 
   return (
-    <div ref={box} className="relative">
-      <button
-        onClick={() => setOpen((o) => !o)}
-        aria-expanded={open}
-        aria-haspopup="menu"
-        className="focus-ring flex items-center gap-2 font-body text-label-mono text-on-surface-variant hover:text-on-surface"
-      >
-        <Initials handle={handle} />
-        <span className="hidden sm:inline">{handle ? `@${handle}` : 'Account'}</span>
-      </button>
-      {open && (
-        <div
-          role="menu"
-          className="absolute right-0 top-full mt-2 w-56 rounded border border-outline-variant bg-surface-container py-1 shadow-lg"
-        >
-          <p className="border-b border-outline-variant px-4 py-2 font-body text-[13px] text-outline">
-            {handle ? `@${handle}` : 'No handle yet'}
-            {isAdmin && ' / admin'}
-          </p>
-          <MenuItem onClick={() => { setOpen(false); navigate('/me') }}>Your lists</MenuItem>
-          <MenuItem onClick={() => { setOpen(false); signOut() }}>Sign out</MenuItem>
-          <MenuItem danger onClick={() => { setOpen(false); setConfirmDelete(true) }}>Delete account</MenuItem>
-        </div>
-      )}
+    <>
+      <Menu label={handle ? `@${handle}` : 'Account'} title={isAdmin ? 'Account, admin' : 'Account'}>
+        <MenuItem icon="out" onClick={signOut}>Sign out</MenuItem>
+        <MenuItem icon="bin" danger onClick={() => setConfirmDelete(true)}>Delete account</MenuItem>
+      </Menu>
       {confirmDelete && <DeleteAccount onClose={() => setConfirmDelete(false)} />}
-    </div>
-  )
-}
-
-function MenuItem({ children, onClick, danger }) {
-  return (
-    <button
-      role="menuitem"
-      onClick={onClick}
-      className={`focus-ring block w-full px-4 py-2 text-left font-ui text-sm hover:bg-surface-container-high ${
-        danger ? 'text-error' : 'text-on-surface'
-      }`}
-    >
-      {children}
-    </button>
+    </>
   )
 }
 

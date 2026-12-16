@@ -105,7 +105,7 @@ export default function Arrange() {
     const entries = regenerateFromOrder(cleared, order)
     await getStorage().saveList({ ...list, entries })
     sessionStorage.removeItem(keyFor(list.id))
-    navigate(`/list/${list.id}`)
+    navigate(`/list/${list.id}`, { state: { ranked: true } })
   }
 
   function discard() {

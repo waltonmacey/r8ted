@@ -12,7 +12,7 @@
 import NoteButton from '../components/NoteButton'
 import { catalogTarget } from '../lib/notes'
 import { getCatalog } from '../lib/catalogLoader'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { useState } from 'react'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { getStorage, GUEST } from '../lib/storage'
@@ -29,17 +29,22 @@ import EntryEditor from '../components/EntryEditor'
 import Icon from '../components/Icon'
 import ListEditor from '../components/ListEditor'
 import Menu, { MenuItem, MenuLine } from '../components/Menu'
+import { SwapPick } from '../components/CardPickers'
+import { CARD_MAX, cardLists, ownLists, setCard, topicLabel } from '../lib/card'
 import { NotFound } from './Domain'
 
 export default function ListDetail() {
   const { listId } = useParams()
   const navigate = useNavigate()
-  const { canEditList, isAdmin, firebaseEnabled } = useAuth()
+  const { canEditList, isAdmin, firebaseEnabled, user } = useAuth()
+  const justRanked = Boolean(useLocation().state?.ranked)
   const [list, setList] = useStoredList(listId)
   const canEdit = canEditList(list)
   useTitle(listTitle(list))
   const [editing, setEditing] = useState(null)
   const [renaming, setRenaming] = useState(false)
+  const [swapping, setSwapping] = useState(null) // the lists on a full card
+  const [cardNote, setCardNote] = useState(null) // 'added' | 'removed' | 'failed'
   const [dragIdx, setDragIdx] = useState(null)
 
   if (list === undefined) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
@@ -96,6 +101,37 @@ export default function ListDetail() {
     await getStorage().saveList(next)
     setList(next)
   }
+
+  // The trading card on #/me (lib/card.js).
+  const onCard = Number.isFinite(list.cardSpot)
+  async function changeCard(pickIds) {
+    try {
+      const mine = ownLists(await getStorage().getLists(), { firebaseEnabled, user })
+      const cards = cardLists(mine)
+      const ids = pickIds(cards)
+      if (!ids) return setSwapping(cards)
+      const { apply, saved } = setCard(mine, ids)
+      await saved
+      setList((l) => {
+        const { cardSpot, ...rest } = l
+        const spot = apply(mine.find((m) => m.id === l.id) ?? l).cardSpot
+        return spot ? { ...rest, cardSpot: spot } : rest
+      })
+      setSwapping(null)
+      setCardNote(ids.includes(list.id) ? 'added' : 'removed')
+    } catch {
+      setSwapping(null)
+      setCardNote('failed')
+    }
+  }
+  const putOnCard = () =>
+    changeCard((cards) => {
+      const ids = cards.map((l) => l.id)
+      if (ids.includes(list.id)) return ids
+      return ids.length >= CARD_MAX ? null : [...ids, list.id]
+    })
+  const takeOffCard = () => changeCard((cards) => cards.map((l) => l.id).filter((id) => id !== list.id))
+  const swapFor = (out) => changeCard((cards) => cards.map((l) => (l.id === out.id ? list.id : l.id)))
 
   const featureItem = (
     <MenuItem icon="star" onClick={toggleFeatured}>
@@ -233,6 +269,35 @@ export default function ListDetail() {
         </div>
       )}
 
+      {canEdit && ranked.length > 0 && (cardNote || (justRanked && !onCard)) && (
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded border border-outline-variant bg-surface-container px-5 py-4">
+          <p role="status" className="min-w-0 font-display text-xl font-semibold leading-snug">
+            {cardNote === 'added'
+              ? `${ranked[0].name} is on your card.`
+              : cardNote === 'removed'
+                ? `${ranked[0].name} is off your card.`
+                : cardNote === 'failed'
+                  ? 'Your card could not be saved. Check your connection and try again.'
+                  : `${ranked[0].name} is your ${topicLabel(list)}.`}
+          </p>
+          {cardNote === 'added' || cardNote === 'removed' ? (
+            <Link to="/me" className="focus-ring btn-ghost">See my card</Link>
+          ) : (
+            <button type="button" onClick={onCard ? takeOffCard : putOnCard} className="focus-ring btn-primary">
+              {cardNote === 'failed' ? 'Try again' : 'Put it on my card'}
+            </button>
+          )}
+        </div>
+      )}
+      {swapping && (
+        <SwapPick
+          incoming={list}
+          lists={swapping}
+          onPick={swapFor}
+          onClose={() => setSwapping(null)}
+        />
+      )}
+
       <section className="mt-4 sm:mt-8">
         {/* December 2026: a row of up to seven buttons became two menus, one
             for ranking and one for the list itself. On phones the row sits
@@ -281,6 +346,11 @@ export default function ListDetail() {
                 <MenuItem icon="pen" onClick={() => setRenaming(true)}>
                   Edit title and labels
                 </MenuItem>
+                {ranked.length > 0 && (
+                  <MenuItem icon="card" onClick={onCard ? takeOffCard : putOnCard}>
+                    {onCard ? 'Take off my card' : 'Put on my card'}
+                  </MenuItem>
+                )}
                 {isAdmin && !isPrivate && featureItem}
                 {firebaseEnabled && !isGuestList && (
                   <MenuItem icon="lock" onClick={toggleVisibility}>

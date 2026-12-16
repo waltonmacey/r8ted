@@ -194,6 +194,182 @@
     }
   }
 
+  /* The trading card on #/me (TradingCard.jsx). Cream stock; the front is a
+     size container so the name scales with the card. */
+  .me-stage {
+    @apply mt-4 flex flex-col items-center gap-9 lg:mt-8 lg:flex-row lg:justify-center lg:gap-6;
+  }
+  .me-front,
+  .me-back {
+    width: min(100%, 29.375rem);
+    transition: rotate 300ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .me-front {
+    @apply relative flex flex-col overflow-hidden;
+    container-type: inline-size;
+    width: min(88%, 29.375rem);
+    aspect-ratio: 5 / 7;
+    padding: 3% 3% 0;
+    background: #efe6d3;
+    color: #121414;
+    border-radius: 0.7rem;
+    box-shadow: 0 30px 60px rgb(0 0 0 / 0.6);
+    rotate: -2deg;
+  }
+  .me-grid {
+    @apply grid min-h-0 flex-1 grid-cols-2 gap-1;
+  }
+  .me-tile {
+    @apply relative block min-h-0 overflow-hidden;
+  }
+  .me-tile img {
+    transition: scale 500ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .me-tile:hover img {
+    scale: 1.04;
+  }
+  .me-shade {
+    @apply absolute inset-0;
+    background: linear-gradient(0deg, rgb(12 15 15 / 0.88), rgb(12 15 15 / 0) 58%);
+  }
+  .me-name {
+    @apply absolute line-clamp-2 font-display font-semibold text-white;
+    left: 5%;
+    right: 4%;
+    bottom: 0.4rem;
+    font-size: clamp(0.95rem, 4.8cqw, 1.4rem);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+  }
+  .me-name.is-small {
+    font-size: clamp(0.85rem, 3.8cqw, 1.1rem);
+  }
+  .me-open {
+    @apply flex min-h-0 flex-col items-center justify-center gap-2 px-3 text-center font-display font-semibold;
+    border: 2px dashed #a3967c;
+    color: #4a4233;
+    font-size: clamp(1rem, 4.6cqw, 1.3rem);
+    line-height: 1.15;
+    transition: background-color 150ms;
+  }
+  .me-open:hover {
+    background: #e2d6bd;
+  }
+  .me-plate {
+    @apply flex shrink-0 items-center justify-between gap-3;
+    height: 21cqw;
+    padding-bottom: 0.5rem;
+  }
+  .me-stripe {
+    @apply absolute inset-x-0 bottom-0 h-2;
+    background: linear-gradient(90deg, #00eefc 0 33.3%, #a78bfa 33.3% 66.6%, #ffba20 66.6%);
+  }
+  .me-back {
+    --line: theme('colors.outline-variant');
+    --quiet: theme('colors.on-surface-variant');
+    --stock: theme('colors.surface.container-high');
+    @apply flex flex-col;
+  }
+  .me-quiet {
+    color: var(--quiet);
+  }
+  .me-btn {
+    @apply min-h-11 rounded border border-current px-4 font-body text-[15px] font-semibold;
+  }
+  .me-btn:hover {
+    background: rgb(128 128 128 / 0.2);
+  }
+  .me-rows {
+    @apply relative mt-4;
+  }
+  .me-row {
+    @apply relative flex items-center gap-2;
+    min-height: 3.5rem;
+    border-top: 1.5px solid var(--line);
+  }
+  .me-words {
+    @apply min-w-0 flex-1 py-1.5;
+  }
+  .me-topic {
+    @apply block text-[15px] leading-tight;
+  }
+  .me-pick {
+    @apply block font-display text-xl font-semibold leading-tight;
+    overflow-wrap: anywhere;
+  }
+  .me-tool {
+    @apply grid h-11 w-10 place-items-center rounded;
+  }
+  .me-tool:hover:not(:disabled) {
+    background: rgb(128 128 128 / 0.2);
+  }
+  .me-tool:disabled {
+    opacity: 0.3;
+  }
+  .me-handle {
+    @apply grid h-11 w-9 shrink-0 select-none place-items-center;
+    cursor: grab;
+    touch-action: none;
+  }
+  .me-row.is-lifted {
+    z-index: 2;
+    background: var(--stock);
+    box-shadow: 0 10px 24px rgb(0 0 0 / 0.35);
+    cursor: grabbing;
+  }
+  .me-row.is-lifted .me-handle {
+    cursor: grabbing;
+  }
+  .me-row.drop-above::after,
+  .me-row.drop-below::after {
+    content: '';
+    @apply absolute inset-x-0 h-1;
+    background: currentColor;
+  }
+  .me-row.drop-above::after {
+    top: -3px;
+  }
+  .me-row.drop-below::after {
+    bottom: -3px;
+  }
+  @media (min-width: 1024px) {
+    .me-front {
+      width: 29.375rem;
+      rotate: -3deg;
+    }
+    .me-back {
+      --line: #bfb39a;
+      --quiet: #544c3d;
+      --stock: #f8f1e2;
+      min-height: 41.125rem;
+      padding: 1.6rem 1.75rem 1.5rem;
+      background: #efe6d3;
+      color: #121414;
+      border-radius: 0.7rem;
+      box-shadow: 0 30px 60px rgb(0 0 0 / 0.6);
+      rotate: 2.5deg;
+    }
+    .me-back.is-editing {
+      rotate: 0deg;
+    }
+    .me-back:not(.is-editing) .me-words {
+      @apply flex items-center justify-between gap-4;
+    }
+    .me-back:not(.is-editing) .me-topic {
+      max-width: 48%;
+    }
+    .me-back:not(.is-editing) .me-pick {
+      text-align: right;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .me-front,
+    .me-back,
+    .me-tile img {
+      transition: none;
+    }
+  }
+
   .focus-ring {
     @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-container;
   }
