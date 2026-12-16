@@ -81,6 +81,119 @@
     overscroll-behavior: contain;
   }
 
+  /* New list page: a topic's photos in line behind each other
+     (TopicPhotos.jsx). */
+  .fan {
+    --w: 232px;
+    --x1: 104px;
+    --x2: 176px;
+    --x3: 226px;
+    position: relative;
+    height: calc(var(--w) * 1.25);
+    animation: fan-in 220ms ease-out;
+  }
+  @media (min-width: 640px) {
+    .fan {
+      --w: 320px;
+      --x1: 214px;
+      --x2: 378px;
+      --x3: 500px;
+    }
+  }
+  .fan-card {
+    --x: 0px;
+    --side: 1;
+    position: absolute;
+    top: 0;
+    left: calc(50% - var(--w) / 2);
+    width: var(--w);
+    height: 100%;
+    overflow: hidden;
+    border-radius: theme('borderRadius.lg');
+    background: theme('colors.background');
+    box-shadow: 0 0 30px rgb(0 0 0 / 0.7);
+    transform: translateX(calc(var(--x) * var(--side))) scale(var(--scale, 1));
+    z-index: 4;
+  }
+  .fan-card[data-side='left'] { --side: -1; }
+  .fan-card[data-depth='1'] { --x: var(--x1); --scale: 0.82; --dim: 0.75; z-index: 3; }
+  .fan-card[data-depth='2'] { --x: var(--x2); --scale: 0.66; --dim: 0.42; z-index: 2; }
+  .fan-card[data-depth='3'] { --x: var(--x3); --scale: 0.52; --dim: 0.2; z-index: 1; }
+  .fan-card img,
+  .stack-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: var(--dim, 1);
+  }
+  .stack {
+    position: relative;
+    display: block;
+    aspect-ratio: 368 / 205;
+  }
+  .stack-card {
+    position: absolute;
+    top: 50%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: theme('borderRadius.lg');
+    background: theme('colors.background');
+    box-shadow: 6px 0 18px rgb(0 0 0 / 0.6);
+    transform: translateY(-50%);
+  }
+  .stack-card[data-depth='0'] { left: 0; width: 44.6%; z-index: 5; }
+  .stack-card[data-depth='1'] { left: 22.8%; width: 39.7%; z-index: 4; --dim: 0.8; }
+  .stack-card[data-depth='2'] { left: 42.9%; width: 34.8%; z-index: 3; --dim: 0.6; }
+  .stack-card[data-depth='3'] { left: 60.3%; width: 29.9%; z-index: 2; --dim: 0.42; }
+  .stack-card[data-depth='4'] { left: 75%; width: 25%; z-index: 1; --dim: 0.28; }
+
+  /* A row that scrolls sideways without showing a scrollbar. */
+  .scroll-row {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .scroll-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Menus (Menu.jsx): a panel under its button, a bottom sheet on phones. */
+  .menu {
+    @apply m-0 border border-outline-variant bg-surface-container py-1.5 text-on-surface;
+    position: absolute;
+    inset: auto;
+    width: max-content;
+    min-width: 15rem;
+    max-width: 20rem;
+    border-radius: theme('borderRadius.lg');
+    box-shadow: 0 18px 40px rgb(0 0 0 / 0.55);
+  }
+  /* Browsers without popovers: Menu.jsx sets data-open instead. */
+  @supports not selector(:popover-open) {
+    .menu:not([data-open]) {
+      display: none;
+    }
+    .menu {
+      z-index: 60;
+    }
+  }
+  @media (max-width: 639px) {
+    .menu {
+      position: fixed;
+      inset: auto 0 0 0 !important;
+      width: 100%;
+      max-width: none;
+      max-height: 85dvh;
+      overflow-y: auto;
+      border-width: 1px 0 0;
+      border-radius: theme('borderRadius.xl') theme('borderRadius.xl') 0 0;
+      padding: 1.125rem 0 calc(1rem + env(safe-area-inset-bottom));
+    }
+    .menu::backdrop {
+      background: rgb(0 0 0 / 0.6);
+    }
+  }
+
   .focus-ring {
     @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-container;
   }
@@ -92,6 +205,12 @@
   }
   [draggable='true']:active {
     cursor: grabbing;
+  }
+}
+
+@keyframes fan-in {
+  from {
+    opacity: 0.25;
   }
 }
 

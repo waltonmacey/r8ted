@@ -50,7 +50,7 @@ import NoteButton from '../components/NoteButton'
 import { catalogTarget, entryTarget } from '../lib/notes'
 import { getCatalog } from '../lib/catalogLoader'
 import Modal from '../components/Modal'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { useEffect, useMemo, useState } from 'react'
 import { getStorage } from '../lib/storage'
 import { benchEntries, entryImage, onImageError } from '../lib/entries'
@@ -62,7 +62,7 @@ import { NotFound } from './Domain'
 
 // Fisher Yates. The queue handed to the session is shuffled, never the display
 // order: the grid stays in catalog order so the user can find things in it.
-function shuffled(ids) {
+export function shuffled(ids) {
   const a = ids.slice()
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
@@ -74,12 +74,14 @@ function shuffled(ids) {
 export default function ContenderPicker() {
   const { listId } = useParams()
   const navigate = useNavigate()
+  const location = useLocation()
   const { canEditList } = useAuth()
   const [list, setList] = useStoredList(listId)
   useTitle(list && `Pick for: ${list.title}`)
   const canEdit = canEditList(list)
   // In tap order: Arrange starts from it, Duel shuffles it.
-  const [picked, setPicked] = useState([])
+  // Coming back from Arrange or Duel on a new list keeps its picks.
+  const [picked, setPicked] = useState(location.state?.picked || [])
   const [choosing, setChoosing] = useState(false)
 
 

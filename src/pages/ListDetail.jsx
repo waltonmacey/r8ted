@@ -26,6 +26,9 @@ import { QuadCard, CompactCard } from '../components/Podium'
 import RankNudge from '../components/RankNudge'
 import BeyondTable from '../components/BeyondTable'
 import EntryEditor from '../components/EntryEditor'
+import Icon from '../components/Icon'
+import ListEditor from '../components/ListEditor'
+import Menu, { MenuItem, MenuLine } from '../components/Menu'
 import { NotFound } from './Domain'
 
 export default function ListDetail() {
@@ -36,8 +39,7 @@ export default function ListDetail() {
   const canEdit = canEditList(list)
   useTitle(listTitle(list))
   const [editing, setEditing] = useState(null)
-  const [armed, setArmed] = useState(false)
-  const [reduelArmed, setReduelArmed] = useState(false)
+  const [renaming, setRenaming] = useState(false)
   const [dragIdx, setDragIdx] = useState(null)
 
   if (list === undefined) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
@@ -67,7 +69,6 @@ export default function ListDetail() {
   }
 
   async function deleteList() {
-    if (!armed) return setArmed(true)
     await getStorage().deleteList(list.id)
     navigate(`/sub/${list.domainId}/${list.subId}`)
   }
@@ -89,6 +90,23 @@ export default function ListDetail() {
 
   const isGuestList = firebaseEnabled && list.ownerId === GUEST
   const isPrivate = list.visibility === 'private'
+
+  async function saveDetails(details) {
+    const next = { ...list, ...details }
+    await getStorage().saveList(next)
+    setList(next)
+  }
+
+  const featureItem = (
+    <MenuItem icon="star" onClick={toggleFeatured}>
+      {list.featured ? 'Remove from home page' : 'Feature on home page'}
+    </MenuItem>
+  )
+  const deleteItem = (
+    <MenuItem icon="bin" danger confirm="Tap again to delete" onClick={deleteList}>
+      Delete list
+    </MenuItem>
+  )
 
   // Drag reorder: drop on a slot to take that rank. The placeholder chain is
   // repainted from the new order, so the composite sort invariant produces it.
@@ -215,89 +233,80 @@ export default function ListDetail() {
         </div>
       )}
 
-      <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
-        {!canEdit && isAdmin && (
-          // Moderation: the admin can feature, hide or remove anyone's list.
-          <div className="flex flex-wrap items-center gap-3">
-            <span className="eyebrow">Admin</span>
-            {!isPrivate && (
-              <button onClick={toggleFeatured} className="focus-ring btn-ghost">
-                {list.featured ? 'Unfeature' : 'Feature on home'}
-              </button>
-            )}
-            <button onClick={toggleVisibility} className="focus-ring btn-ghost">
-              {isPrivate ? 'Make public' : 'Hide (make private)'}
-            </button>
-            <button
-              onClick={deleteList}
-              onBlur={() => setArmed(false)}
-              className={`focus-ring px-3 py-2 font-body text-[13px] ${
-                armed ? 'bg-error text-primary-container' : 'text-on-surface-variant hover:text-error'
-              }`}
-            >
-              {armed ? 'Confirm delete list' : 'Delete list'}
-            </button>
-          </div>
-        )}
-        {canEdit && (
-          <div className="flex flex-wrap gap-3">
-            <button onClick={() => setEditing({ scores: null })} className="focus-ring btn-ghost">
-              + Custom entry
-            </button>
-            {(bench.length > 0 || ranked.length > 1) && (
-              <Link to={`/session/${list.id}`} className="focus-ring btn-primary">
-                Duel session
-              </Link>
-            )}
-            {ranked.length > 0 && (
-              <Link to={`/score/${list.id}`} className="focus-ring btn-ghost">
-                Score pass
-              </Link>
-            )}
-            {ranked.length > 1 && (
-              // Full reduel. Two-tap arm and confirm, matching the delete
-              // buttons, no browser dialogs. Scores are not cleared here: the
-              // session repaints each entry as it places, so abandoning the
-              // session mid pass leaves a scrambled but still fully ranked list
-              // rather than an empty one. Every hand-set mark is dropped as its
-              // entry places, which is the owner-accepted overwrite.
+      <section className="mt-4 sm:mt-8">
+        {/* December 2026: a row of up to seven buttons became two menus, one
+            for ranking and one for the list itself. On phones the row sits
+            above the heading and the menus open as bottom sheets. */}
+        <div className="flex flex-col-reverse gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-5">
+          <h2 className="font-display text-headline-md">The Power of Eight</h2>
+          {canEdit ? (
+            <div className="flex justify-between gap-7 border-b border-outline-variant sm:justify-end sm:border-0">
+              {(bench.length > 0 || ranked.length > 0) && (
+                <Menu label={ranked.length ? 'Rank again' : 'Rank'}>
+                  {(bench.length > 0 || ranked.length > 1) && (
+                    <MenuItem icon="duel" to={`/session/${list.id}`} sub="Pick between two at a time.">
+                      Duel
+                    </MenuItem>
+                  )}
+                  {ranked.length > 0 && (
+                    <MenuItem icon="score" to={`/score/${list.id}`} sub="Go label by label and adjust scores.">
+                      Score pass
+                    </MenuItem>
+                  )}
+                  {ranked.length > 1 && (
+                    // Scores are not cleared here: the session repaints each
+                    // entry as it places, so leaving it half way gives a
+                    // scrambled but still fully ranked list, not an empty one.
+                    <MenuItem
+                      icon="redo"
+                      sub="Start the ranking over. Scores reset."
+                      confirm="Tap again to start over"
+                      onClick={() => navigate(`/session/${list.id}?reduel=1`)}
+                    >
+                      Full reduel
+                    </MenuItem>
+                  )}
+                </Menu>
+              )}
               <button
-                onClick={() => (reduelArmed ? navigate(`/session/${list.id}?reduel=1`) : setReduelArmed(true))}
-                onBlur={() => setReduelArmed(false)}
-                className={`focus-ring rounded border px-6 py-3 font-body text-[15px] font-semibold leading-5 transition-colors ${
-                  reduelArmed
-                    ? 'border-error text-error'
-                    : 'border-outline-variant text-on-surface hover:bg-surface-container-high'
-                }`}
+                type="button"
+                onClick={() => setEditing({ scores: null })}
+                aria-label="Add an entry"
+                className="focus-ring flex min-h-[46px] items-center gap-1.5 rounded-sm font-body text-[15px] font-semibold hover:text-white"
               >
-                {reduelArmed ? 'Confirm full reduel, scores reset' : 'Full reduel'}
+                <Icon name="plus" size={18} />
+                Add
               </button>
-            )}
-            {isAdmin && !isPrivate && (
-              <button onClick={toggleFeatured} className="focus-ring btn-ghost">
-                {list.featured ? 'Unfeature' : 'Feature on home'}
-              </button>
-            )}
-            {firebaseEnabled && !isGuestList && (
-              <button onClick={toggleVisibility} className="focus-ring btn-ghost">
-                {isPrivate ? 'Make public' : 'Make private'}
-              </button>
-            )}
-            <button
-              onClick={deleteList}
-              onBlur={() => setArmed(false)}
-              className={`focus-ring px-3 py-2 font-body text-[13px] ${
-                armed ? 'bg-error text-primary-container' : 'text-on-surface-variant hover:text-error'
-              }`}
-            >
-              {armed ? 'Confirm delete list' : 'Delete list'}
-            </button>
-          </div>
-        )}
-      </div>
-
-      <section className="mt-12">
-        <h2 className="font-display text-headline-md">The Power of Eight</h2>
+              <Menu label="List settings" shortLabel="Settings" title="List settings">
+                <MenuItem icon="pen" onClick={() => setRenaming(true)}>
+                  Edit title and labels
+                </MenuItem>
+                {isAdmin && !isPrivate && featureItem}
+                {firebaseEnabled && !isGuestList && (
+                  <MenuItem icon="lock" onClick={toggleVisibility}>
+                    {isPrivate ? 'Make public' : 'Make private'}
+                  </MenuItem>
+                )}
+                <MenuLine />
+                {deleteItem}
+              </Menu>
+            </div>
+          ) : (
+            isAdmin && (
+              // Moderation: the admin can feature, hide or remove anyone's list.
+              <div className="flex justify-end">
+                <Menu label="Admin" title="Admin">
+                  {!isPrivate && featureItem}
+                  <MenuItem icon="lock" onClick={toggleVisibility}>
+                    {isPrivate ? 'Make public' : 'Hide (make private)'}
+                  </MenuItem>
+                  <MenuLine />
+                  {deleteItem}
+                </Menu>
+              </div>
+            )
+          )}
+        </div>
         {canEdit && ranked.length > 1 && (
           <p className="mt-1 font-body text-[13px] text-on-surface-variant">
             Tap the chevrons to move a slot one rank, or drag any slot onto another to take its place. Either
@@ -306,7 +315,7 @@ export default function ListDetail() {
         )}
         {eight.length === 0 ? (
           <p className="mt-4 font-body text-on-surface-variant">
-            Nothing ranked yet. {canEdit ? 'Run a duel session to place the bench.' : ''}
+            Nothing ranked yet. {canEdit && (bench.length ? 'Open Rank to place the bench.' : 'Press Add for your first entry.')}
           </p>
         ) : (
           <>
@@ -394,6 +403,7 @@ export default function ListDetail() {
         </section>
       )}
 
+      {renaming && <ListEditor list={list} onSave={saveDetails} onClose={() => setRenaming(false)} />}
       {editing && (
         <EntryEditor
           entry={editing}
