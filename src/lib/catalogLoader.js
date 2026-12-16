@@ -15,11 +15,29 @@
 // Item `id` is permanent: lists reference items as `${catalogId}:${itemId}`,
 // so an item can be renamed without breaking anything. Never change an id.
 
-const modules = import.meta.glob('../catalogs/*.json', { eager: true })
+//
+// The catalogs download separately from the app. Everything below reads them
+// synchronously, so something must await loadCatalogs() first: storage.js does
+// before it returns lists, and the routes in main.jsx that use catalogs do
+// before their page renders.
 
-const catalogs = Object.values(modules)
-  .map((m) => m.default || m)
-  .filter((c) => c && c.id && Array.isArray(c.items))
+let catalogs = []
+let loading = null
+
+export function loadCatalogs() {
+  if (!loading) {
+    loading = import('./catalogData').then(
+      (m) => {
+        catalogs = m.default
+      },
+      (err) => {
+        loading = null // let the next caller try again
+        throw err
+      },
+    )
+  }
+  return loading
+}
 
 export function allCatalogs() {
   return catalogs

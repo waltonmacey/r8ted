@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { clampScore, isScored } from '../lib/entries'
+import Modal from './Modal'
 
 export default function EntryEditor({ entry, scoreLabels, onSave, onDelete, onClose }) {
   const [form, setForm] = useState({
@@ -51,11 +52,7 @@ export default function EntryEditor({ entry, scoreLabels, onSave, onDelete, onCl
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-background/85 p-5" onClick={onClose}>
-      <div
-        className="max-h-[90vh] w-full max-w-md overflow-y-auto rounded border border-outline-variant bg-surface-container p-6"
-        onClick={(e) => e.stopPropagation()}
-      >
+    <Modal onClose={onClose} label={entry.id ? 'Edit entry' : 'New entry'} className="max-w-md p-6">
         <h2 className="font-display text-headline-md font-semibold">{entry.id ? 'Edit entry' : 'New entry'}</h2>
         <div className="mt-4 space-y-3">
           <Field label="Name">
@@ -85,7 +82,7 @@ export default function EntryEditor({ entry, scoreLabels, onSave, onDelete, onCl
               </Field>
             ))}
           </div>
-          <p className="font-mono text-[11px] text-on-surface-variant">
+          <p className="font-body text-[13px] text-on-surface-variant">
             Leave all four scores blank to keep this entry on the Bench.
           </p>
         </div>
@@ -107,7 +104,7 @@ export default function EntryEditor({ entry, scoreLabels, onSave, onDelete, onCl
                 onDelete(entry)
                 onClose()
               }}
-              className={`focus-ring ml-auto px-3 py-2 font-mono text-[11px] uppercase tracking-widest ${
+              className={`focus-ring ml-auto px-3 py-2 font-body text-[13px] ${
                 armed ? 'bg-error text-primary-container' : 'text-on-surface-variant hover:text-error'
               }`}
             >
@@ -115,8 +112,7 @@ export default function EntryEditor({ entry, scoreLabels, onSave, onDelete, onCl
             </button>
           )}
         </div>
-      </div>
-    </div>
+    </Modal>
   )
 }
 

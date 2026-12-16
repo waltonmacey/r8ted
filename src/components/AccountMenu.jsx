@@ -5,7 +5,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../lib/auth'
-import { Modal } from './SignInDialog'
+import Modal from './Modal'
 
 export function Initials({ handle, size = 28 }) {
   return (
@@ -39,7 +39,7 @@ export default function AccountMenu({ onSignIn }) {
   }, [open])
 
   const linkCls =
-    'focus-ring font-mono text-label-mono uppercase tracking-widest text-on-surface-variant hover:text-secondary-container'
+    'focus-ring font-body text-label-mono text-on-surface-variant hover:text-secondary-container'
 
   // Local mode: no accounts, just the admin unlock.
   if (!firebaseEnabled)
@@ -62,7 +62,7 @@ export default function AccountMenu({ onSignIn }) {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-haspopup="menu"
-        className="focus-ring flex items-center gap-2 font-mono text-label-mono tracking-widest text-on-surface-variant hover:text-on-surface"
+        className="focus-ring flex items-center gap-2 font-body text-label-mono text-on-surface-variant hover:text-on-surface"
       >
         <Initials handle={handle} />
         <span className="hidden sm:inline">{handle ? `@${handle}` : 'Account'}</span>
@@ -72,7 +72,7 @@ export default function AccountMenu({ onSignIn }) {
           role="menu"
           className="absolute right-0 top-full mt-2 w-56 rounded border border-outline-variant bg-surface-container py-1 shadow-lg"
         >
-          <p className="border-b border-outline-variant px-4 py-2 font-mono text-[11px] text-outline">
+          <p className="border-b border-outline-variant px-4 py-2 font-body text-[13px] text-outline">
             {handle ? `@${handle}` : 'No handle yet'}
             {isAdmin && ' / admin'}
           </p>
@@ -122,7 +122,7 @@ function DeleteAccount({ onClose }) {
         This permanently deletes every list you made{handle ? `, frees @${handle},` : ''} and removes your sign-in.
         It can't be undone. Google will ask you to confirm it's you.
       </p>
-      {error && <p className="mt-3 font-mono text-xs text-error">{error}</p>}
+      {error && <p className="mt-3 font-body text-xs text-error">{error}</p>}
       <div className="mt-5 flex gap-3">
         <button
           onClick={run}

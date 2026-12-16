@@ -20,6 +20,7 @@ import { accentFor } from '../lib/taxonomy'
 import { rankedEntries, benchEntries, entryImage, onImageError, regenerateFromOrder } from '../lib/entries'
 import { useAuth } from '../lib/auth'
 import { useStoredList } from '../lib/useStored'
+import { useTitle } from '../lib/useTitle'
 import RankNudge from '../components/RankNudge'
 import { NotFound } from './Domain'
 
@@ -31,6 +32,7 @@ export default function Arrange() {
   const navigate = useNavigate()
   const { canEditList } = useAuth()
   const [list, setList] = useStoredList(listId)
+  useTitle(list && `Arrange: ${list.title}`)
   const canEdit = canEditList(list)
   const [order, setOrder] = useState(null)
   const [dragIdx, setDragIdx] = useState(null)
@@ -63,7 +65,7 @@ export default function Arrange() {
     if (list && order) sessionStorage.setItem(keyFor(list.id), JSON.stringify(order))
   }, [list, order])
 
-  if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
+  if (list === undefined) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
   if (!canEdit)
     return (
@@ -161,7 +163,7 @@ export default function Arrange() {
               />
               <div className="min-w-0 flex-1">
                 <p className="truncate font-display text-sm font-semibold sm:text-base">{e.name}</p>
-                <p className="truncate font-mono text-[10px] uppercase tracking-[0.1em] text-outline">
+                <p className="truncate font-body text-[13px] text-outline">
                   {isNew ? 'new' : `was ${String(rankedIndex.get(id) + 1).padStart(2, '0')}`}
                   {e.keyStat ? ` / ${e.keyStat}` : ''}
                 </p>
@@ -188,21 +190,21 @@ export default function Arrange() {
 
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-outline-variant bg-background/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 py-2 sm:py-3.5 lg:px-16">
-          <p className="min-w-0 font-mono text-[10px] uppercase leading-tight tracking-[0.08em] text-on-surface-variant sm:text-[11px] sm:tracking-[0.1em]">
+          <p className="min-w-0 font-body text-[13px] leading-tight text-on-surface-variant sm:text-[13px] sm:">
             <span className="text-on-surface">{order.length} ranked</span>
             {newCount > 0 && <span> / {newCount} new</span>}
           </p>
           <div className="flex shrink-0 items-center gap-3">
             <button
               onClick={discard}
-              className="focus-ring font-mono text-[10px] uppercase tracking-[0.1em] text-on-surface-variant underline underline-offset-2 hover:text-on-surface sm:text-[11px]"
+              className="focus-ring font-body text-[13px] text-on-surface-variant underline underline-offset-2 hover:text-on-surface sm:text-[13px]"
             >
               Discard
             </button>
             <button
               onClick={save}
               disabled={saving || order.length === 0}
-              className="focus-ring rounded bg-secondary-container px-3 py-2 font-mono text-[10px] uppercase leading-tight tracking-[0.06em] text-primary-container transition-colors hover:bg-secondary disabled:opacity-30 sm:px-6 sm:py-3 sm:text-label-caps sm:tracking-[0.1em]"
+              className="focus-ring rounded bg-secondary-container px-3 py-2 font-body text-[13px] leading-tight text-primary-container transition-colors hover:bg-secondary disabled:opacity-30 sm:px-6 sm:py-3 sm:text-label-caps sm:"
             >
               {saving ? 'Saving' : 'Save order'}
             </button>

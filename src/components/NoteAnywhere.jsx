@@ -171,7 +171,7 @@ export default function NoteAnywhere() {
           className="pointer-events-none fixed z-[70] rounded-sm border-2 border-tertiary bg-tertiary/10"
           style={{ top: box.top, left: box.left, width: box.width, height: box.height }}
         >
-          <span className="absolute -top-6 left-0 max-w-[60vw] truncate whitespace-nowrap rounded-sm bg-tertiary px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.06em] text-background">
+          <span className="absolute -top-6 left-0 max-w-[60vw] truncate whitespace-nowrap rounded-sm bg-tertiary px-1.5 py-0.5 font-body text-[13px] text-background">
             {box.label}
           </span>
         </div>
@@ -184,7 +184,7 @@ export default function NoteAnywhere() {
         }}
         aria-pressed={picking}
         title={picking ? 'Click anything to note it, Esc to cancel' : 'Note anything on this page'}
-        className={`focus-ring fixed bottom-24 left-4 z-[65] flex items-center gap-2 rounded-full border px-3.5 py-2.5 font-mono text-[11px] uppercase tracking-[0.1em] shadow-lg transition-colors ${
+        className={`focus-ring fixed bottom-24 left-4 z-[65] flex items-center gap-2 rounded-full border px-3.5 py-2.5 font-body text-[13px] shadow-lg transition-colors ${
           picking
             ? 'border-tertiary bg-tertiary text-background'
             : 'border-outline-variant bg-surface-container-high text-on-surface-variant hover:border-tertiary hover:text-tertiary'

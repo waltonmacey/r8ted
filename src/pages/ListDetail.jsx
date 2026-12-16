@@ -21,6 +21,7 @@ import { Initials } from '../components/AccountMenu'
 import { rankedEntries, benchEntries, makeId, entryImage, entryHeroImage, moveAndRefit, onImageError } from '../lib/entries'
 import { useAuth } from '../lib/auth'
 import { useStoredList } from '../lib/useStored'
+import { listTitle, useTitle } from '../lib/useTitle'
 import { QuadCard, CompactCard } from '../components/Podium'
 import RankNudge from '../components/RankNudge'
 import BeyondTable from '../components/BeyondTable'
@@ -33,12 +34,13 @@ export default function ListDetail() {
   const { canEditList, isAdmin, firebaseEnabled } = useAuth()
   const [list, setList] = useStoredList(listId)
   const canEdit = canEditList(list)
+  useTitle(listTitle(list))
   const [editing, setEditing] = useState(null)
   const [armed, setArmed] = useState(false)
   const [reduelArmed, setReduelArmed] = useState(false)
   const [dragIdx, setDragIdx] = useState(null)
 
-  if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
+  if (list === undefined) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
 
   const domain = getDomain(list.domainId)
@@ -144,6 +146,9 @@ export default function ListDetail() {
           standfirst. Backdrop is the number-one entry's image at 60% opacity
           under a background gradient until lists carry dedicated hero art. */}
       <section className="relative -mx-4 flex min-h-[400px] flex-col justify-end border-b border-outline-variant px-4 pb-10 pt-24 lg:-mx-16 lg:px-16 lg:min-h-[60vh]">
+        {/* The picture and its gradient are one layer so opening a list can
+            grow a card's picture into it (lib/morph.js). */}
+        <div {...(heroImage ? { 'data-list-hero': '' } : {})} className="absolute inset-0">
         {heroImage && (
           // PHASE 9, owner decision: object-top became object-center. The
           // number one entry's portrait is 400x500 and this hero is 1280x839 at
@@ -159,7 +164,8 @@ export default function ListDetail() {
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" aria-hidden="true" />
-        <div className="relative">
+        </div>
+        <div data-list-hero-text className="relative">
           <p className="chip-breadcrumb" style={{ color: accent, borderColor: `${accent}4d` }}>
             <Link to="/" className="focus-ring">Home</Link> /{' '}
             <Link to={`/domain/${list.domainId}`} className="focus-ring">{domain?.name}</Link> /{' '}
@@ -169,11 +175,11 @@ export default function ListDetail() {
           {list.tagline && (
             <p className="mt-3 max-w-xl font-body text-body-lg text-on-surface-variant">{list.tagline}</p>
           )}
-          <p className="mt-3 font-mono text-[11px] uppercase tracking-widest" style={{ color: accent }}>
+          <p className="mt-3 font-body text-[13px]" style={{ color: accent }}>
             {list.scoreLabels.join(' / ')}
           </p>
           {firebaseEnabled && (
-            <p className="mt-3 flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
+            <p className="mt-3 flex items-center gap-2 font-body text-[13px] text-on-surface-variant">
               {list.editorial ? (
                 <span>R8ted official</span>
               ) : isGuestList ? (
@@ -225,7 +231,7 @@ export default function ListDetail() {
             <button
               onClick={deleteList}
               onBlur={() => setArmed(false)}
-              className={`focus-ring px-3 py-2 font-mono text-[11px] uppercase tracking-widest ${
+              className={`focus-ring px-3 py-2 font-body text-[13px] ${
                 armed ? 'bg-error text-primary-container' : 'text-on-surface-variant hover:text-error'
               }`}
             >
@@ -258,7 +264,7 @@ export default function ListDetail() {
               <button
                 onClick={() => (reduelArmed ? navigate(`/session/${list.id}?reduel=1`) : setReduelArmed(true))}
                 onBlur={() => setReduelArmed(false)}
-                className={`focus-ring rounded border px-6 py-3 font-mono text-label-caps uppercase transition-colors ${
+                className={`focus-ring rounded border px-6 py-3 font-body text-[15px] font-semibold leading-5 transition-colors ${
                   reduelArmed
                     ? 'border-error text-error'
                     : 'border-outline-variant text-on-surface hover:bg-surface-container-high'
@@ -280,7 +286,7 @@ export default function ListDetail() {
             <button
               onClick={deleteList}
               onBlur={() => setArmed(false)}
-              className={`focus-ring px-3 py-2 font-mono text-[11px] uppercase tracking-widest ${
+              className={`focus-ring px-3 py-2 font-body text-[13px] ${
                 armed ? 'bg-error text-primary-container' : 'text-on-surface-variant hover:text-error'
               }`}
             >
@@ -293,7 +299,7 @@ export default function ListDetail() {
       <section className="mt-12">
         <h2 className="font-display text-headline-md">The Power of Eight</h2>
         {canEdit && ranked.length > 1 && (
-          <p className="mt-1 font-mono text-[11px] text-on-surface-variant">
+          <p className="mt-1 font-body text-[13px] text-on-surface-variant">
             Tap the chevrons to move a slot one rank, or drag any slot onto another to take its place. Either
             way the moved item's rating regenerates to fit.
           </p>
@@ -359,7 +365,7 @@ export default function ListDetail() {
         <section className="mt-14">
           <div className="flex items-baseline gap-3">
             <h2 className="font-display text-headline-md">The Bench</h2>
-            <span className="font-mono text-xs text-on-surface-variant">{bench.length} waiting</span>
+            <span className="font-body text-xs text-on-surface-variant">{bench.length} waiting</span>
           </div>
           <div className="mt-4 flex flex-wrap gap-3">
             {bench.map((e) => (
@@ -381,7 +387,7 @@ export default function ListDetail() {
             ))}
           </div>
           {canEdit && (
-            <p className="mt-3 font-mono text-[11px] text-on-surface-variant">
+            <p className="mt-3 font-body text-[13px] text-on-surface-variant">
               Bench entries get placed in the duel session, or tap one to score it by hand.
             </p>
           )}

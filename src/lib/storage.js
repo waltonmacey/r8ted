@@ -27,7 +27,7 @@
 
 import { firebaseEnabled, getFirebase } from './firebase'
 import { SEED_LISTS } from './seed'
-import { upgradeRefs } from './catalogLoader'
+import { loadCatalogs, upgradeRefs } from './catalogLoader'
 
 export const LS_KEY = 'r8ted:lists:v1'
 export const GUEST_KEY = 'r8ted:guest-lists:v1'
@@ -241,15 +241,18 @@ function stamp(list) {
 }
 
 // Every adapter's reads pass through upgradeRefs, so pages only ever see
-// id-based catalog refs whichever backend is active.
+// id-based catalog refs whichever backend is active. If the catalogs fail to
+// download the lists still show, just without the upgrade.
 function withUpgrades(adapter) {
+  const catalogsReady = () => loadCatalogs().catch((err) => console.warn('Could not load catalogs', err))
   return {
     ...adapter,
     async getLists() {
-      return (await adapter.getLists()).map(upgradeRefs)
+      const [lists] = await Promise.all([adapter.getLists(), catalogsReady()])
+      return lists.map(upgradeRefs)
     },
     async getList(id) {
-      const list = await adapter.getList(id)
+      const [list] = await Promise.all([adapter.getList(id), catalogsReady()])
       return list ? upgradeRefs(list) : list
     },
   }

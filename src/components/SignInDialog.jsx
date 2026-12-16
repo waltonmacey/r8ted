@@ -3,14 +3,11 @@
 // (it was PasswordGate.jsx: OWNER_EMAIL is a build constant, so only the
 // password is typed). Without Firebase there is nothing to sign in to, so the
 // dialog just unlocks the admin pages for this browser.
-//
-// Renders as a sibling of the nav header, never inside it: the header's
-// backdrop-filter would make it the containing block for this fixed overlay
-// (see the note in Nav.jsx).
 
 import { useEffect, useRef, useState } from 'react'
 import { useAuth } from '../lib/auth'
 import { OWNER_EMAIL } from '../lib/firebase'
+import Modal from './Modal'
 
 export default function SignInDialog({ onClose, reason }) {
   const { signInWithGoogle, signInOwner, firebaseEnabled } = useAuth()
@@ -25,11 +22,6 @@ export default function SignInDialog({ onClose, reason }) {
   useEffect(() => {
     first.current?.focus()
   }, [ownerMode])
-  useEffect(() => {
-    const onKey = (e) => e.key === 'Escape' && onClose()
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
 
   async function run(fn) {
     setBusy(true)
@@ -72,7 +64,7 @@ export default function SignInDialog({ onClose, reason }) {
               className={inp}
             />
           ) : (
-            <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant">{OWNER_EMAIL}</p>
+            <p className="font-body text-[13px] text-on-surface-variant">{OWNER_EMAIL}</p>
           )}
           <input
             ref={needsEmail ? undefined : first}
@@ -103,7 +95,7 @@ export default function SignInDialog({ onClose, reason }) {
           </button>
         </>
       )}
-      {error && <p className="mt-3 font-mono text-xs text-error">{error}</p>}
+      {error && <p className="mt-3 font-body text-xs text-error">{error}</p>}
       <div className="mt-5 flex items-center justify-between gap-3">
         <button
           onClick={onClose}
@@ -117,32 +109,13 @@ export default function SignInDialog({ onClose, reason }) {
               setOwnerMode((m) => !m)
               setError('')
             }}
-            className="focus-ring font-mono text-[11px] uppercase tracking-widest text-outline hover:text-on-surface-variant"
+            className="focus-ring font-body text-[13px] text-outline hover:text-on-surface-variant"
           >
             {ownerMode ? 'Back to Google' : 'Owner sign-in'}
           </button>
         )}
       </div>
     </Modal>
-  )
-}
-
-export function Modal({ onClose, label, children }) {
-  return (
-    <div
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-background/80 p-5"
-      onClick={onClose}
-      role="dialog"
-      aria-modal="true"
-      aria-label={label}
-    >
-      <div
-        className="w-full max-w-sm rounded border border-outline-variant bg-surface-container p-6"
-        onClick={(e) => e.stopPropagation()}
-      >
-        {children}
-      </div>
-    </div>
   )
 }
 

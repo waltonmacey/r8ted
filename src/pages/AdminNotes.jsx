@@ -5,6 +5,7 @@
 // Notes are grouped by the list they are about, subcategory notes first, so a
 // whole catalog's problems read together.
 
+import { useTitle } from '../lib/useTitle'
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
 import { useAuth } from '../lib/auth'
@@ -27,6 +28,7 @@ function stage(n) {
 const day = (iso) => new Date(iso).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
 
 export default function AdminNotes() {
+  useTitle('Notes')
   const { isAdmin: canEdit } = useAuth()
   const notes = useNotes()
   const [tab, setTab] = useState('open')
@@ -81,7 +83,7 @@ export default function AdminNotes() {
             role="tab"
             aria-selected={tab === k}
             onClick={() => setTab(k)}
-            className={`focus-ring -mb-px border-b-2 px-3 py-2 font-mono text-[11px] uppercase tracking-[0.1em] ${
+            className={`focus-ring -mb-px border-b-2 px-3 py-2 font-body text-[13px] ${
               tab === k ? 'border-secondary-container text-on-surface' : 'border-transparent text-on-surface-variant hover:text-on-surface'
             }`}
           >
@@ -133,12 +135,12 @@ function Group({ groupKey, notes }) {
     <section>
       <div className="flex items-baseline gap-3">
         <h2 className="font-display text-xl font-semibold">{title}</h2>
-        <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-outline">{sub}</span>
+        <span className="font-body text-[13px] text-outline">{sub}</span>
         {links.map(([to, name]) => (
           <Link
             key={to}
             to={to}
-            className="focus-ring ml-auto font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
+            className="focus-ring ml-auto font-body text-[13px] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
           >
             {name}
           </Link>
@@ -170,7 +172,7 @@ function NoteRow({ note }) {
           className="h-14 w-11 shrink-0 rounded-sm object-cover"
         />
       ) : (
-        <span className="flex h-14 w-11 shrink-0 items-center justify-center rounded-sm border border-dashed border-outline-variant font-mono text-[9px] uppercase text-outline">
+        <span className="flex h-14 w-11 shrink-0 items-center justify-center rounded-sm border border-dashed border-outline-variant font-body text-xs text-outline">
           {note.kind === 'catalog' ? 'list' : note.kind === 'page' ? 'page' : 'sub'}
         </span>
       )}
@@ -180,14 +182,14 @@ function NoteRow({ note }) {
             {note.kind === 'item' || note.kind === 'page' ? note.label : note.kind === 'catalog' ? 'Whole list' : 'Whole subcategory'}
           </span>
           {note.tags.map((t) => (
-            <span key={t} className="font-mono text-[10px] uppercase tracking-[0.08em] text-tertiary">
+            <span key={t} className="font-body text-[13px] text-tertiary">
               {t}
             </span>
           ))}
-          <span className="font-mono text-[10px] text-outline">{day(note.createdAt)}</span>
+          <span className="font-body text-[13px] text-outline">{day(note.createdAt)}</span>
         </p>
         {note.where && (
-          <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-outline">
+          <p className="font-body text-[13px] text-outline">
             <Link to={note.where.route} className="focus-ring hover:text-on-surface">
               Seen as the {note.where.what}
             </Link>
@@ -196,7 +198,7 @@ function NoteRow({ note }) {
         {note.text && <p className="mt-0.5 font-body text-sm text-on-surface-variant">{note.text}</p>}
         {reply && (
           <p className="mt-1.5 border-l-2 border-secondary-container pl-2 font-body text-sm text-on-surface">
-            <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-secondary-container">Claude </span>
+            <span className="font-body text-[13px] text-secondary-container">Claude </span>
             {reply.text}
           </p>
         )}
@@ -223,4 +225,4 @@ function NoteRow({ note }) {
 }
 
 const rowBtn =
-  'focus-ring font-mono text-[10px] uppercase tracking-[0.1em] text-on-surface-variant hover:text-on-surface'
+  'focus-ring font-body text-[13px] text-on-surface-variant hover:text-on-surface'

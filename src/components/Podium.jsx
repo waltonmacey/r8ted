@@ -45,7 +45,7 @@ export function QuadCard({ entry, rank, accent, canEdit, onEdit, dragProps = {},
     >
       {lead && (
         <span
-          className="absolute -top-[9px] left-3 bg-background px-2 font-mono text-[9px] uppercase tracking-[0.2em]"
+          className="absolute -top-[9px] left-3 bg-background px-2 font-body text-xs"
           style={{ color: accent }}
         >
           The One
@@ -73,12 +73,12 @@ export function QuadCard({ entry, rank, accent, canEdit, onEdit, dragProps = {},
           {compositeText(entry.scores)}
         </p>
         {entry.keyStat && (
-          <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-on-surface-variant">{entry.keyStat}</p>
+          <p className="font-body text-xs text-on-surface-variant">{entry.keyStat}</p>
         )}
         {canEdit && (
           <button
             onClick={onEdit}
-            className="focus-ring self-start font-mono text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-on-surface"
+            className="focus-ring self-start font-body text-[13px] text-on-surface-variant hover:text-on-surface"
           >
             Edit
           </button>
@@ -115,7 +115,7 @@ export function TheOneCard({ entry, scoreLabels, accent, canEdit, onEdit, dragPr
         </span>
       </div>
       <div className="flex min-w-0 flex-col gap-3">
-        <p className="font-mono text-[11px] uppercase tracking-[0.2em]" style={{ color: accent }}>
+        <p className="font-body text-[13px]" style={{ color: accent }}>
           The One
         </p>
         <h3 className="font-display text-[clamp(2rem,4.5vw,3rem)] font-semibold leading-[1.1] tracking-tight">
@@ -129,7 +129,7 @@ export function TheOneCard({ entry, scoreLabels, accent, canEdit, onEdit, dragPr
             <BarcodeRow key={i} label={scoreLabels[i]} score={s} accent={accent} />
           ))}
           {entry.keyStat && (
-            <p className="pt-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-on-surface-variant">
+            <p className="pt-1.5 font-body text-[13px] text-on-surface-variant">
               {entry.keyStat}
             </p>
           )}
@@ -137,7 +137,7 @@ export function TheOneCard({ entry, scoreLabels, accent, canEdit, onEdit, dragPr
         {canEdit && (
           <button
             onClick={onEdit}
-            className="focus-ring self-start font-mono text-[11px] uppercase tracking-widest text-on-surface-variant hover:text-on-surface"
+            className="focus-ring self-start font-body text-[13px] text-on-surface-variant hover:text-on-surface"
           >
             Edit
           </button>
@@ -174,14 +174,14 @@ export function CompactCard({ entry, rank, accent, canEdit, onEdit, dragProps = 
           {compositeText(entry.scores)}
         </p>
         {entry.keyStat && (
-          <p className="mt-0.5 truncate font-mono text-[9px] uppercase tracking-[0.12em] text-on-surface-variant">
+          <p className="mt-0.5 truncate font-body text-xs text-on-surface-variant">
             {entry.keyStat}
           </p>
         )}
         {canEdit && (
           <button
             onClick={onEdit}
-            className="focus-ring font-mono text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-on-surface"
+            className="focus-ring font-body text-[13px] text-on-surface-variant hover:text-on-surface"
           >
             Edit
           </button>

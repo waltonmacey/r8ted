@@ -6,6 +6,9 @@
 // <itemId>-wide.webp (1200x675, for full-width surfaces). Photos are cropped
 // around the most interesting region (sharp's attention strategy); logos and
 // icons are fitted whole on a plain ground, light or dark by contrast.
+// The attention crop likes jerseys and ties more than faces, so an item can
+// carry `wideFocus`, the height (0 top, 1 bottom) its wide crop centers on.
+// After changing one, run: node scripts/recrop-wide.mjs <catalogId>
 // Downloads are kept in scripts/.image-cache/originals (gitignored) so sizes
 // can change later without fetching again.
 
@@ -51,12 +54,28 @@ async function logoOnGround(buf, width, height) {
 export const relPath = (catId, itemId) => `img/c/${catId}/${itemId}.webp`
 const wideOf = (p) => p.replace(/\.webp$/, '-wide.webp')
 
+async function cropWide(buf, focus) {
+  if (typeof focus !== 'number') return sharp(buf).resize(WW, WH, { fit: 'cover', position: sharp.strategy.attention })
+  const { data, info } = await sharp(buf).rotate().toBuffer({ resolveWithObject: true })
+  const height = Math.round((info.width * WH) / WW)
+  // Already wider than 16:9: the crop is sideways, so height has no say.
+  if (height >= info.height) return sharp(data).resize(WW, WH, { fit: 'cover', position: sharp.strategy.attention })
+  const top = Math.round(Math.min(info.height - height, Math.max(0, focus * info.height - height / 2)))
+  return sharp(data).extract({ left: 0, top, width: info.width, height }).resize(WW, WH)
+}
+
 async function writeImage(buf, file, dest, logo = isLogo(file)) {
   fs.mkdirSync(path.dirname(dest), { recursive: true })
   const card = logo ? await logoOnGround(buf, W, H) : sharp(buf).resize(W, H, { fit: 'cover', position: sharp.strategy.attention })
   await card.webp({ quality: 78 }).toFile(dest)
   const wide = logo ? await logoOnGround(buf, WW, WH) : sharp(buf).resize(WW, WH, { fit: 'cover', position: sharp.strategy.attention })
   await wide.webp({ quality: 64 }).toFile(wideOf(dest))
+}
+
+// Redo only the wide crop of an item, from its original.
+export async function recropWide(catId, item) {
+  const buf = await original(catId, item.id, item.imageFile)
+  await (await cropWide(buf, item.wideFocus)).webp({ quality: 64 }).toFile(wideOf(path.join(ROOT, 'public', relPath(catId, item.id))))
 }
 
 const originalPath = (catId, itemId, file) => path.join(ORIG_DIR, catId, `${itemId}--${file.replace(/[^A-Za-z0-9._-]/g, '_')}`)
@@ -86,7 +105,12 @@ export async function applyImage(catId, item, file, info = null) {
   const rel = relPath(catId, item.id)
   const dest = path.join(ROOT, 'public', rel)
   const current = item.imageFile === file && item.imageUrl === rel && fs.existsSync(dest) && fs.existsSync(wideOf(dest))
-  if (!current) await writeImage(await original(catId, item.id, file, info?.thumb), file, dest)
+  if (!current) {
+    await writeImage(await original(catId, item.id, file, info?.thumb), file, dest)
+    // The focus belongs to the old picture. The same picture rebuilt keeps it.
+    if (item.imageFile !== file) delete item.wideFocus
+    else if (typeof item.wideFocus === 'number') await recropWide(catId, item)
+  }
   if ((!info || !info.credit) && /^https:\/\//.test(file)) info = { credit: item.imageCredit, source: item.imageSource }
   if (!info || !info.credit) info = (await fileCandidates([file])).get(file)
   if (!info) throw new Error(`no file info for ${file}`)
@@ -113,6 +137,7 @@ export async function applyOwnImage(catId, item, { buf, credit, source, logo = f
   fs.writeFileSync(cached, buf)
   const rel = relPath(catId, item.id)
   await writeImage(buf, file, path.join(ROOT, 'public', rel), logo)
+  delete item.wideFocus
   item.imageFile = file
   item.imageUrl = rel
   item.imageCredit = String(credit).trim()
@@ -132,6 +157,7 @@ export function clearImage(catId, item, { force = false } = {}) {
     item.imageUrl = ''
   }
   delete item.imageFile
+  delete item.wideFocus
   delete item.imageCredit
   delete item.imageSource
   return item
@@ -140,7 +166,7 @@ export function clearImage(catId, item, { force = false } = {}) {
 // ---- catalog files ----
 
 // Field order for written catalogs, so diffs stay readable.
-const ITEM_ORDER = ['id', 'name', 'wiki', 'search', 'imageFile', 'noImage', 'imageUrl', 'imageCredit', 'imageSource', 'meta']
+const ITEM_ORDER = ['id', 'name', 'wiki', 'search', 'imageFile', 'wideFocus', 'noImage', 'imageUrl', 'imageCredit', 'imageSource', 'meta']
 
 export function readCatalog(catId) {
   return JSON.parse(fs.readFileSync(path.join(CAT_DIR, `${catId}.json`), 'utf8'))

@@ -49,25 +49,36 @@
   }
 
   .eyebrow {
-    @apply font-mono text-label-mono uppercase tracking-widest text-on-surface-variant;
+    @apply font-body text-label-mono text-on-surface-variant;
   }
 
   /* Hero breadcrumb chip (spec section 7). */
   .chip-breadcrumb {
-    @apply inline-block rounded-sm border border-secondary-container/30 bg-surface/50 px-3 py-1 font-mono text-label-mono uppercase tracking-widest text-secondary-container backdrop-blur;
+    @apply inline-block rounded-sm border border-secondary-container/30 bg-surface/50 px-3 py-1 font-body text-label-mono text-secondary-container backdrop-blur;
   }
 
   /* Count chip (spec section 7). */
   .chip-count {
-    @apply inline-block rounded border border-secondary-container/30 bg-secondary-container/10 px-2 py-1 font-mono text-label-mono text-secondary-container backdrop-blur-sm;
+    @apply inline-block rounded border border-secondary-container/30 bg-secondary-container/10 px-2 py-1 font-body text-label-mono text-secondary-container backdrop-blur-sm;
   }
 
   /* Buttons (spec section 7). */
   .btn-primary {
-    @apply rounded bg-secondary-container px-6 py-3 font-mono text-label-caps uppercase text-primary-container transition-colors hover:bg-secondary;
+    @apply rounded bg-secondary-container px-6 py-3 font-body text-[15px] font-semibold leading-5 text-primary-container transition-colors hover:bg-secondary;
   }
   .btn-ghost {
-    @apply rounded border border-outline-variant bg-transparent px-6 py-3 font-mono text-label-caps uppercase text-on-surface transition-colors hover:bg-surface-container-high;
+    @apply rounded border border-outline-variant bg-transparent px-6 py-3 font-body text-[15px] font-semibold leading-5 text-on-surface transition-colors hover:bg-surface-container-high;
+  }
+
+  /* Pop-ups (Modal.jsx): the dialog is its own full-screen backdrop. */
+  .modal {
+    @apply m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden border-0 bg-background/80 text-on-surface backdrop-blur-sm;
+    overscroll-behavior: contain;
+  }
+  .modal::backdrop {
+    background: transparent;
+    overflow: hidden;
+    overscroll-behavior: contain;
   }
 
   .focus-ring {
@@ -82,6 +93,35 @@
   [draggable='true']:active {
     cursor: grabbing;
   }
+}
+
+/* Opening a list: the tapped picture grows into the list page's hero
+   (lib/morph.js). The hero's text fades in above it. */
+.morphing [data-list-hero] {
+  view-transition-name: list-hero;
+}
+.morphing [data-list-hero-text] {
+  view-transition-name: list-hero-text;
+}
+.morphing [data-site-nav] {
+  view-transition-name: site-nav;
+}
+::view-transition-group(list-hero) {
+  animation-duration: 380ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  overflow: hidden;
+}
+::view-transition-old(list-hero),
+::view-transition-new(list-hero) {
+  height: 100%;
+  object-fit: cover;
+}
+/* The old page clears out fast so its text doesn't mix with the new page's. */
+.morphing::view-transition-old(root) {
+  animation-duration: 110ms;
+}
+::view-transition-group(site-nav) {
+  z-index: 10;
 }
 
 @media (prefers-reduced-motion: reduce) {

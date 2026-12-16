@@ -10,6 +10,7 @@ import { useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Link } from 'react-router-dom'
 import { useAuth } from '../lib/auth'
+import Modal from './Modal'
 import { NOTE_TAGS, addNote, matches, notesEnabled, updateNote, useNotes } from '../lib/notes'
 
 const KIND_NAME = { item: 'item', catalog: 'list', subcategory: 'subcategory', page: 'page' }
@@ -55,7 +56,7 @@ export default function NoteButton({ target, variant = 'pill', className = '' })
         } ${className}`}
       >
         <PinIcon className="h-3.5 w-3.5" />
-        {mine.length > 0 && <span className="font-mono text-[10px] font-bold">{mine.length}</span>}
+        {mine.length > 0 && <span className="font-mono text-[13px] font-bold">{mine.length}</span>}
       </button>
     ) : (
       <button
@@ -66,7 +67,7 @@ export default function NoteButton({ target, variant = 'pill', className = '' })
           setOpen(true)
         }}
         title={label}
-        className={`focus-ring inline-flex items-center gap-1.5 rounded-sm border px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.1em] transition-colors ${
+        className={`focus-ring inline-flex items-center gap-1.5 rounded-sm border px-2.5 py-1 font-body text-[13px] transition-colors ${
           mine.length
             ? 'border-tertiary text-tertiary'
             : 'border-outline-variant text-on-surface-variant hover:border-on-surface hover:text-on-surface'
@@ -112,19 +113,8 @@ export function NoteSheet({ target, existing, onClose }) {
   }
 
   return (
-    <div
-      className="fixed inset-0 z-[60] flex items-end justify-center bg-background/80 p-4 backdrop-blur-sm sm:items-center"
-      onClick={onClose}
-      onKeyDown={(e) => e.key === 'Escape' && onClose()}
-    >
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="note-title"
-        className="w-full max-w-lg rounded-lg border border-outline-variant bg-surface-container p-5"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-outline">
+    <Modal sheet onClose={onClose} labelledBy="note-title" className="max-w-lg rounded-lg p-5">
+        <p className="font-body text-[13px] text-outline">
           Note on this {KIND_NAME[target.kind]}
         </p>
         <div className="mt-1 flex items-start gap-3">
@@ -136,7 +126,7 @@ export function NoteSheet({ target, existing, onClose }) {
               {target.label}
             </h2>
             {target.where && (
-              <p className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.1em] text-outline">
+              <p className="mt-0.5 font-body text-[13px] text-outline">
                 Seen as the {target.where.what}
               </p>
             )}
@@ -152,7 +142,7 @@ export function NoteSheet({ target, existing, onClose }) {
                 type="button"
                 aria-pressed={on}
                 onClick={() => toggle(t)}
-                className={`focus-ring rounded-sm border px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.08em] transition-colors ${
+                className={`focus-ring rounded-sm border px-2.5 py-1 font-body text-[13px] transition-colors ${
                   on
                     ? 'border-on-surface bg-on-surface text-background'
                     : 'border-outline-variant text-on-surface-variant hover:border-on-surface hover:text-on-surface'
@@ -170,7 +160,7 @@ export function NoteSheet({ target, existing, onClose }) {
           onKeyDown={(e) => {
             if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) save()
           }}
-          autoFocus
+          data-autofocus
           rows={3}
           placeholder={
             target.kind === 'item'
@@ -189,7 +179,7 @@ export function NoteSheet({ target, existing, onClose }) {
           <Link
             to="/admin/notes"
             onClick={onClose}
-            className="focus-ring font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
+            className="focus-ring font-body text-[13px] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
           >
             All notes
           </Link>
@@ -197,7 +187,7 @@ export function NoteSheet({ target, existing, onClose }) {
             <button
               type="button"
               onClick={onClose}
-              className="focus-ring font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant hover:text-on-surface"
+              className="focus-ring font-body text-[13px] text-on-surface-variant hover:text-on-surface"
             >
               Cancel
             </button>
@@ -205,7 +195,7 @@ export function NoteSheet({ target, existing, onClose }) {
               type="button"
               onClick={save}
               disabled={!canSave || busy}
-              className="focus-ring rounded bg-secondary-container px-4 py-2 font-mono text-[11px] uppercase tracking-[0.1em] text-primary-container hover:bg-secondary disabled:opacity-30"
+              className="focus-ring rounded bg-secondary-container px-4 py-2 font-body text-[13px] text-primary-container hover:bg-secondary disabled:opacity-30"
             >
               {busy ? 'Saving' : 'Save note'}
             </button>
@@ -214,18 +204,18 @@ export function NoteSheet({ target, existing, onClose }) {
 
         {existing.length > 0 && (
           <div className="mt-5 border-t border-outline-variant pt-4">
-            <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-outline">Already open here</p>
+            <p className="font-body text-[13px] text-outline">Already open here</p>
             <ul className="mt-2 space-y-2">
               {existing.map((n) => (
                 <li key={n.id} className="flex items-start gap-3 font-body text-sm">
                   <span className="min-w-0 flex-1">
-                    {n.tags.length > 0 && <span className="font-mono text-[11px] uppercase text-tertiary">{n.tags.join(' · ')} </span>}
+                    {n.tags.length > 0 && <span className="font-body text-[13px] text-tertiary">{n.tags.join(' · ')} </span>}
                     <span className="text-on-surface-variant">{n.text}</span>
                   </span>
                   <button
                     type="button"
                     onClick={() => updateNote(n, { status: 'closed', closedAt: new Date().toISOString() })}
-                    className="focus-ring shrink-0 font-mono text-[10px] uppercase tracking-[0.1em] text-outline hover:text-on-surface"
+                    className="focus-ring shrink-0 font-body text-[13px] text-outline hover:text-on-surface"
                   >
                     Close
                   </button>
@@ -234,7 +224,6 @@ export function NoteSheet({ target, existing, onClose }) {
             </ul>
           </div>
         )}
-      </div>
-    </div>
+    </Modal>
   )
 }

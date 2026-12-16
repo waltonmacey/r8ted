@@ -19,6 +19,7 @@ import { makeId } from '../lib/entries'
 import { useAuth } from '../lib/auth'
 import { openSignIn } from '../components/Nav'
 import { NotFound } from './Domain'
+import { useTitle } from '../lib/useTitle'
 
 export default function NewList() {
   const { domainId, subId } = useParams()
@@ -27,6 +28,7 @@ export default function NewList() {
   const domain = getDomain(domainId)
   const sub = getSubcategory(domainId, subId)
   const catalogs = catalogsForSubcategory(subId)
+  useTitle('New list')
   // "Rank it" links on the subcategory page arrive with ?catalog=<id>.
   const [params] = useSearchParams()
   const wanted = catalogs.find((c) => c.id === params.get('catalog'))
@@ -141,14 +143,14 @@ export default function NewList() {
                     <span className="block font-ui text-sm font-medium">{c.name}</span>
                     {c.tagline && <span className="block truncate font-body text-xs text-on-surface-variant">{c.tagline}</span>}
                   </span>
-                  <span className="ml-auto shrink-0 font-mono text-xs text-on-surface-variant">{c.items.length} items</span>
+                  <span className="ml-auto shrink-0 font-body text-xs text-on-surface-variant">{c.items.length} items</span>
                   <NoteButton target={catalogTarget(c)} variant="overlay" />
                 </label>
               ))}
               <label className="flex cursor-pointer items-center gap-3 rounded border border-outline-variant bg-surface-container px-4 py-3 hover:border-secondary-container">
                 <input type="radio" name="catalog" checked={catalogId === ''} onChange={() => pickCatalog(null)} />
                 <span className="font-ui text-sm font-medium">No catalog</span>
-                <span className="ml-auto font-mono text-xs text-on-surface-variant">start empty</span>
+                <span className="ml-auto font-body text-xs text-on-surface-variant">start empty</span>
               </label>
             </div>
           )}

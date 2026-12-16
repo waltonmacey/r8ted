@@ -20,18 +20,23 @@
 import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
 import { Link } from 'react-router-dom'
+import ListLink from '../components/ListLink'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { DOMAINS, getDomain } from '../lib/taxonomy'
 import { useLists } from '../lib/useStored'
 import { rankedEntries, compositeText, entryImage, entryHeroImage, onImageError } from '../lib/entries'
 import { useAuth } from '../lib/auth'
 import { GUEST } from '../lib/storage'
+import { useTitle } from '../lib/useTitle'
 
 export default function Home() {
   const { isAdmin: canEdit, user, firebaseEnabled } = useAuth()
   const [lists] = useLists()
+  useTitle()
+  const backdrop = useRef(null)
   const [slide, setSlide] = useState(0)
   const [paused, setPaused] = useState(false)
+  const [heroLoaded, setHeroLoaded] = useState(false)
   // Featured hero only works with a leader image to show. Private lists never
   // feature, even for the admin who can read them.
   const featured = lists.filter(
@@ -53,6 +58,13 @@ export default function Home() {
 
   const active = featured.length ? slide % featured.length : 0
   const current = featured[active]
+  // Download the backdrop on show and the one after it, not all of them at
+  // once. One that has been shown stays, so it can fade out.
+  const shown = useRef(new Set())
+  if (featured.length) {
+    shown.current.add(current.id)
+    if (current !== featured[(active + 1) % featured.length] && heroLoaded) shown.current.add(featured[(active + 1) % featured.length].id)
+  }
   const currentLeader = current ? rankedEntries(current.entries)[0] : null
 
   return (
@@ -69,13 +81,15 @@ export default function Home() {
           return (
             <div
               key={l.id}
+              ref={i === active ? backdrop : undefined}
               className={`absolute inset-0 transition-opacity duration-1000 ${
                 i === active ? 'opacity-100' : 'opacity-0'
               }`}
               aria-hidden="true"
             >
-              <img
+              {shown.current.has(l.id) && <img
                 src={entryHeroImage(leader)}
+                onLoad={() => setHeroLoaded(true)}
                 onError={onImageError(leader)}
                 alt=""
                 className="h-full w-full object-cover opacity-50 brightness-95 saturate-[.55]"
@@ -85,7 +99,7 @@ export default function Home() {
                 // upper fifth and cut everything below it. Centred is the honest
                 // default until entries can carry their own focal point.
                 style={{ objectPosition: 'center center' }}
-              />
+              />}
             </div>
           )
         })}
@@ -112,9 +126,10 @@ export default function Home() {
             Four scores per entry, one composite, eight cards at the top. The rest live beyond the eight.
           </p>
           {current && currentLeader && (
-            <Link
-              to={`/list/${current.id}`}
-              className="focus-ring mt-6 inline-flex flex-wrap items-center gap-2 rounded-sm border border-secondary-container/30 bg-surface/50 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-secondary-container backdrop-blur transition-colors hover:border-secondary-container/60"
+            <ListLink
+              id={current.id}
+              picture={() => backdrop.current?.querySelector('img')}
+              className="focus-ring mt-6 inline-flex flex-wrap items-center gap-2 rounded-sm border border-secondary-container/30 bg-surface/50 px-3 py-1.5 font-body text-[13px] text-secondary-container backdrop-blur transition-colors hover:border-secondary-container/60"
             >
               <span>Featured</span>
               <span className="text-outline-variant">/</span>
@@ -123,7 +138,7 @@ export default function Home() {
               <span className="text-on-surface-variant">
                 01 {currentLeader.name} {compositeText(currentLeader.scores)}
               </span>
-            </Link>
+            </ListLink>
           )}
           {featured.length > 1 && (
             <div className="mt-5 flex items-center gap-2" role="group" aria-label="Featured lists">
@@ -142,7 +157,7 @@ export default function Home() {
             </div>
           )}
           {canEdit && featured.length === 0 && (
-            <p className="mt-6 font-mono text-[11px] text-on-surface-variant">
+            <p className="mt-6 font-body text-[13px] text-on-surface-variant">
               No featured lists yet. Feature one from its list page to put its imagery behind this hero.
             </p>
           )}
@@ -169,11 +184,11 @@ function YourLists({ lists, guest }) {
         </h2>
         <div className="flex items-baseline gap-4">
           {guest && (
-            <span className="hidden font-mono text-[11px] uppercase tracking-widest text-on-surface-variant sm:inline">
+            <span className="hidden font-body text-[13px] text-on-surface-variant sm:inline">
               Saved in this browser
             </span>
           )}
-          <Link to="/me" className="focus-ring font-mono text-xs uppercase tracking-wider text-secondary-container hover:text-secondary">
+          <Link to="/me" className="focus-ring font-body text-xs text-secondary-container hover:text-secondary">
             See all{lists.length > 6 ? ` ${lists.length}` : ''} →
           </Link>
         </div>
@@ -185,9 +200,9 @@ function YourLists({ lists, guest }) {
           const domain = getDomain(l.domainId)
           const accent = domain?.accent ?? '#ffffff'
           return (
-            <Link
+            <ListLink
               key={l.id}
-              to={`/list/${l.id}`}
+              id={l.id}
               className="focus-ring group flex items-center gap-3 rounded border border-outline-variant bg-surface-container p-3 transition-colors hover:border-[color:var(--a)]"
               style={{ '--a': accent }}
             >
@@ -215,12 +230,12 @@ function YourLists({ lists, guest }) {
                 <span className="mt-0.5 block truncate font-body text-xs text-on-surface-variant">
                   {top ? `#1 ${top.name}` : 'Nothing ranked yet'}
                 </span>
-                <span className="mt-1 block truncate font-mono text-[10px] uppercase tracking-widest text-outline">
+                <span className="mt-1 block truncate font-body text-[13px] text-outline">
                   {ranked.length} ranked
                   {l.visibility === 'private' ? ' / private' : ''}
                 </span>
               </span>
-            </Link>
+            </ListLink>
           )
         })}
       </div>
@@ -271,7 +286,7 @@ function DomainSection({ lists }) {
               <h2 className="font-ui text-2xl font-bold leading-tight sm:text-3xl tracking-tight transition-colors group-hover:text-[color:var(--a)]">
                 {d.name}
               </h2>
-              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-outline">{plural(countFor(d))}</p>
+              <p className="mt-1 font-body text-[13px] text-outline">{plural(countFor(d))}</p>
             </div>
           </Link>
           <div data-chips className="flex w-full flex-col items-stretch gap-2 sm:w-[var(--chip-w,auto)]">
@@ -281,7 +296,7 @@ function DomainSection({ lists }) {
                 <Link
                   key={s.id}
                   to={`/sub/${d.id}/${s.id}`}
-                  className="focus-ring inline-flex items-center justify-between gap-3 whitespace-nowrap rounded-full border border-outline-variant px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant transition-colors hover:border-[color:var(--a)] hover:text-[color:var(--a)]"
+                  className="focus-ring inline-flex items-center justify-between gap-3 whitespace-nowrap rounded-full border border-outline-variant px-3.5 py-1.5 font-body text-[13px] text-on-surface-variant transition-colors hover:border-[color:var(--a)] hover:text-[color:var(--a)]"
                 >
                   <span className="inline-flex items-center gap-2">
                     <SubIcon subId={s.id} size={16} />

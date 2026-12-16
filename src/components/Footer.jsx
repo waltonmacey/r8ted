@@ -16,7 +16,7 @@ export default function Footer() {
           <nav className="flex flex-wrap gap-x-6 gap-y-2">
             <Link
               to="/"
-              className="focus-ring font-mono text-label-mono uppercase tracking-widest underline underline-offset-4 hover:text-secondary-container"
+              className="focus-ring font-body text-label-mono underline underline-offset-4 hover:text-secondary-container"
             >
               Home
             </Link>
@@ -24,19 +24,19 @@ export default function Footer() {
               <Link
                 key={d.id}
                 to={`/domain/${d.id}`}
-                className="focus-ring font-mono text-label-mono uppercase tracking-widest underline underline-offset-4 hover:text-secondary-container"
+                className="focus-ring font-body text-label-mono underline underline-offset-4 hover:text-secondary-container"
               >
                 {d.name}
               </Link>
             ))}
             <Link
               to="/credits"
-              className="focus-ring font-mono text-label-mono uppercase tracking-widest underline underline-offset-4 hover:text-secondary-container"
+              className="focus-ring font-body text-label-mono underline underline-offset-4 hover:text-secondary-container"
             >
               Image credits
             </Link>
           </nav>
-          <p className="font-mono text-label-mono text-on-surface-variant">
+          <p className="font-body text-label-mono text-on-surface-variant">
             &copy; {new Date().getFullYear()} R8ted. Everything, R8ted.
           </p>
         </div>

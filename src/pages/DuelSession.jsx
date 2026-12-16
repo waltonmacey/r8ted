@@ -109,6 +109,7 @@ import {
 } from '../lib/placement'
 import { useAuth } from '../lib/auth'
 import { useStoredList } from '../lib/useStored'
+import { useTitle } from '../lib/useTitle'
 import { NotFound } from './Domain'
 
 // Paint a run of placements. Each index is a position in the order as it stands
@@ -161,6 +162,7 @@ export default function DuelSession() {
   const location = useLocation()
   const { canEditList } = useAuth()
   const [list, setList] = useStoredList(listId)
+  useTitle(list && `Duel: ${list.title}`)
   const canEdit = canEditList(list)
   const [session, setSession] = useState(null)
   const [stripOpen, setStripOpen] = useState(false)
@@ -251,7 +253,7 @@ export default function DuelSession() {
     return () => window.removeEventListener('keydown', onKey)
   })
 
-  if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
+  if (list === undefined) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
   if (!canEdit)
     return (
@@ -260,7 +262,7 @@ export default function DuelSession() {
         <p className="mt-2 font-body text-on-surface-variant">Only the list's owner can run a session.</p>
       </div>
     )
-  if (!session) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
+  if (!session) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
 
   const domain = getDomain(list.domainId)
   const accent = domain?.accent ?? '#ffffff'
@@ -635,7 +637,7 @@ function StatusLine({ session, byId, accent }) {
     )
   }
   if (!content) return null
-  return <p className="mt-4 font-mono text-xs uppercase tracking-[0.08em] text-on-surface-variant">{content}</p>
+  return <p className="mt-4 font-body text-xs text-on-surface-variant">{content}</p>
 }
 
 // ---- duel layouts ----
@@ -662,7 +664,7 @@ function DuelCard({ entry, tag, accent, onPick }) {
       className="focus-ring group rounded-lg border border-outline-variant bg-surface-container p-2.5 text-center transition-all hover:-translate-y-0.5 hover:border-[color:var(--accent)]"
       style={{ '--accent': accent }}
     >
-      <p className="font-mono text-[9px] uppercase tracking-[0.15em]" style={{ color: accent }}>
+      <p className="font-body text-xs" style={{ color: accent }}>
         {tag}
       </p>
       <div className="mt-1.5 aspect-[4/5] overflow-hidden rounded-sm bg-surface-variant">
@@ -674,7 +676,7 @@ function DuelCard({ entry, tag, accent, onPick }) {
         />
       </div>
       <h3 className="mt-2 font-display text-[1.05rem] font-semibold leading-[1.15]">{entry.name}</h3>
-      <p className="mt-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-on-surface-variant">Tap if better</p>
+      <p className="mt-1.5 font-body text-xs text-on-surface-variant">Tap if better</p>
     </button>
   )
 }
@@ -689,12 +691,12 @@ function UndoBar({ canUndo, onUndo, duelling }) {
       <button
         onClick={onUndo}
         disabled={!canUndo}
-        className="focus-ring font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant hover:text-on-surface disabled:opacity-30 disabled:hover:text-on-surface-variant"
+        className="focus-ring font-body text-[13px] text-on-surface-variant hover:text-on-surface disabled:opacity-30 disabled:hover:text-on-surface-variant"
       >
         ← Undo last pick
       </button>
       {duelling && (
-        <span className="hidden font-mono text-[10px] uppercase tracking-[0.1em] text-outline sm:inline">
+        <span className="hidden font-body text-[13px] text-outline sm:inline">
           Keys: 1 / ← left, 2 / → right, Z undo
         </span>
       )}
@@ -713,7 +715,7 @@ function EndSession({ count, picksLeft, accent, onEnd }) {
       <button onClick={onEnd} className="focus-ring btn-ghost hover:border-[color:var(--accent)]" style={{ '--accent': accent }}>
         End session
       </button>
-      <p className="mt-2.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant">
+      <p className="mt-2.5 font-body text-[13px] text-on-surface-variant">
         skips about {picksLeft} more pick{picksLeft === 1 ? '' : 's'} / {count} item
         {count === 1 ? '' : 's'} would be placed by estimate, dashed below
       </p>
@@ -797,10 +799,10 @@ function ChipStrip({
               style={{ width: `${items.length ? (certain / items.length) * 100 : 0}%`, background: accent }}
             />
           </span>
-          <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.1em] text-on-surface-variant">
+          <span className="shrink-0 font-body text-[13px] text-on-surface-variant">
             {uncertain > 0 ? `${uncertain} uncertain` : 'all placed'}
           </span>
-          <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.1em] text-outline">
+          <span className="shrink-0 font-body text-[13px] text-outline">
             {open ? 'hide' : 'ranking'}
           </span>
         </button>
@@ -824,7 +826,7 @@ function FullStrip({ items, accent, activeId, opponentId, clickable, onChip, pla
         )}
         {items.map(({ entry: e, certain }, i) => {
           const highlighted = e.id === activeId || e.id === opponentId
-          const cls = `flex items-center gap-1.5 rounded-sm bg-surface-container-low px-2.5 py-1.5 font-mono text-[11px] border ${
+          const cls = `flex items-center gap-1.5 rounded-sm bg-surface-container-low px-2.5 py-1.5 font-mono text-[13px] border ${
             certain ? '' : 'border-dashed'
           } ${
             highlighted
@@ -857,7 +859,7 @@ function FullStrip({ items, accent, activeId, opponentId, clickable, onChip, pla
               )}
               {i === 7 && (
                 <span
-                  className="self-center font-mono text-[11px] uppercase tracking-[0.1em]"
+                  className="self-center font-body text-[13px]"
                   style={{ color: accent }}
                 >
                   / beyond
@@ -868,7 +870,7 @@ function FullStrip({ items, accent, activeId, opponentId, clickable, onChip, pla
         })}
       </div>
       {uncertain > 0 && (
-        <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.1em] text-outline">
+        <p className="mt-3 font-body text-[13px] text-outline">
           {placing
             ? `Dashed = landing zone still open, shown at its midpoint. ${endNote || ''}`
             : 'Dashed = position is an estimate. A later duel, drag, or edit overrides it cleanly.'}

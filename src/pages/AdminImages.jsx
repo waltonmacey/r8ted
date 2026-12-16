@@ -9,6 +9,7 @@
 // Each catalog also names the lists built from it, since those are where a
 // wrong image would actually show.
 
+import { useTitle } from '../lib/useTitle'
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { allCatalogs, catalogStatus, GRADES, MIN_IMAGE_SHARE } from '../lib/catalogLoader'
@@ -47,6 +48,7 @@ function kind(item) {
 }
 
 export default function AdminImages() {
+  useTitle('Catalog images')
   const { isAdmin: canEdit } = useAuth()
   const [lists] = useLists()
   const [filter, setFilter] = useState('all')
@@ -152,7 +154,7 @@ export default function AdminImages() {
           <button
             key={id}
             onClick={() => setShow(id)}
-            className={`focus-ring rounded-sm border px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] ${
+            className={`focus-ring rounded-sm border px-3 py-1.5 font-body text-[13px] ${
               show === id
                 ? 'border-on-surface text-on-surface'
                 : 'border-outline-variant text-on-surface-variant hover:text-on-surface'
@@ -166,7 +168,7 @@ export default function AdminImages() {
           <button
             key={id}
             onClick={() => setFilter(id)}
-            className={`focus-ring rounded-sm border px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] ${
+            className={`focus-ring rounded-sm border px-3 py-1.5 font-body text-[13px] ${
               filter === id
                 ? 'border-on-surface text-on-surface'
                 : 'border-outline-variant text-on-surface-variant hover:text-on-surface'
@@ -200,7 +202,7 @@ export default function AdminImages() {
                 {import.meta.env.DEV && (
                   <Link
                     to={`/admin/curate/${catalog.id}`}
-                    className="focus-ring shrink-0 font-mono text-[10px] uppercase tracking-[0.1em] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
+                    className="focus-ring shrink-0 font-body text-[13px] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
                   >
                     Curate
                   </Link>
@@ -208,7 +210,7 @@ export default function AdminImages() {
               </div>
               <div className="mt-2 flex flex-wrap items-center gap-2">
                 <span
-                  className={`rounded-sm px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.1em] ${
+                  className={`rounded-sm px-2 py-0.5 font-body text-[13px] ${
                     st.included ? 'bg-secondary-container/15 text-secondary-container' : 'bg-error/10 text-error'
                   }`}
                   title={st.reasons.join(' / ')}
@@ -216,13 +218,13 @@ export default function AdminImages() {
                   {st.included ? 'On site' : 'Hidden'}
                 </span>
                 <span
-                  className={`font-mono text-[10px] uppercase tracking-[0.1em] ${st.imagesOk ? 'text-on-surface-variant' : 'text-error'}`}
+                  className={`font-body text-[13px] ${st.imagesOk ? 'text-on-surface-variant' : 'text-error'}`}
                 >
                   {st.withImages}/{st.total} images {st.imagesOk ? '✓' : `(need ${st.needed})`}
                 </span>
               </div>
               <div className="mt-2 flex items-center gap-1" role="group" aria-label={`Grade for ${catalog.name}`}>
-                <span className="mr-1 font-mono text-[10px] uppercase tracking-[0.1em] text-outline">Grade</span>
+                <span className="mr-1 font-body text-[13px] text-outline">Grade</span>
                 {GRADES.map((g) => {
                   const on = st.grade === g
                   const passing = ['A', 'B', 'C'].includes(g)
@@ -245,9 +247,9 @@ export default function AdminImages() {
                     </button>
                   )
                 })}
-                {!st.grade && <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.1em] text-outline">ungraded</span>}
+                {!st.grade && <span className="ml-2 font-body text-[13px] text-outline">ungraded</span>}
               </div>
-              <p className="mt-0.5 truncate font-mono text-[10px] uppercase tracking-[0.1em] text-outline">
+              <p className="mt-0.5 truncate font-body text-[13px] text-outline">
                 {used.length === 0 ? 'no lists yet' : 'lists: '}
                 {used.map((l, i) => (
                   <span key={l.id}>
@@ -280,7 +282,7 @@ export default function AdminImages() {
                           className="h-full w-full object-cover"
                         />
                       </Tile>
-                      <figcaption className="mt-1 truncate font-mono text-[10px] text-on-surface-variant" title={item.name}>
+                      <figcaption className="mt-1 truncate font-body text-[13px] text-on-surface-variant" title={item.name}>
                         {item.name}
                       </figcaption>
                     </figure>

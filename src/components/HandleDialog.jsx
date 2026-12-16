@@ -5,7 +5,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useAuth, handleProblem, PROFANE } from '../lib/auth'
 import { isProfane } from '../lib/profanity'
-import { Modal, inp } from './SignInDialog'
+import Modal from './Modal'
+import { inp } from './SignInDialog'
 
 function suggest(user) {
   const base = (user?.name || user?.email?.split('@')[0] || '')
@@ -61,7 +62,7 @@ export default function HandleDialog() {
   }
 
   return (
-    <Modal onClose={() => {}} label="Choose a handle">
+    <Modal label="Choose a handle">
       <h2 className="font-display text-headline-md font-semibold">Choose a handle</h2>
       <p className="mt-2 font-body text-sm text-on-surface-variant">
         It shows on your public lists instead of your name. You can't change it later.
@@ -81,7 +82,7 @@ export default function HandleDialog() {
           className={inp}
         />
       </div>
-      <p className="mt-2 min-h-[1rem] font-mono text-[11px]">
+      <p className="mt-2 min-h-[1rem] font-body text-[13px]">
         {problem ? (
           <span className="text-on-surface-variant">{problem}</span>
         ) : status === 'free' ? (
@@ -92,7 +93,7 @@ export default function HandleDialog() {
           <span className="text-error">@{h} is taken</span>
         ) : null}
       </p>
-      {error && <p className="mt-2 font-mono text-xs text-error">{error}</p>}
+      {error && <p className="mt-2 font-body text-xs text-error">{error}</p>}
       <div className="mt-5 flex items-center justify-between gap-3">
         <button
           onClick={submit}
@@ -103,7 +104,7 @@ export default function HandleDialog() {
         </button>
         <button
           onClick={signOut}
-          className="focus-ring font-mono text-[11px] uppercase tracking-widest text-outline hover:text-on-surface-variant"
+          className="focus-ring font-body text-[13px] text-outline hover:text-on-surface-variant"
         >
           Sign out
         </button>

@@ -49,6 +49,7 @@
 import NoteButton from '../components/NoteButton'
 import { catalogTarget, entryTarget } from '../lib/notes'
 import { getCatalog } from '../lib/catalogLoader'
+import Modal from '../components/Modal'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useEffect, useMemo, useState } from 'react'
 import { getStorage } from '../lib/storage'
@@ -56,6 +57,7 @@ import { benchEntries, entryImage, onImageError } from '../lib/entries'
 import { MIN_CONTENDERS, MAX_CONTENDERS, sessionEstimate } from '../lib/placement'
 import { useAuth } from '../lib/auth'
 import { useStoredList } from '../lib/useStored'
+import { useTitle } from '../lib/useTitle'
 import { NotFound } from './Domain'
 
 // Fisher Yates. The queue handed to the session is shuffled, never the display
@@ -74,6 +76,7 @@ export default function ContenderPicker() {
   const navigate = useNavigate()
   const { canEditList } = useAuth()
   const [list, setList] = useStoredList(listId)
+  useTitle(list && `Pick for: ${list.title}`)
   const canEdit = canEditList(list)
   // In tap order: Arrange starts from it, Duel shuffles it.
   const [picked, setPicked] = useState([])
@@ -82,7 +85,7 @@ export default function ContenderPicker() {
 
   const bench = useMemo(() => (list ? benchEntries(list.entries) : []), [list])
 
-  if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
+  if (list === undefined) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
   if (!canEdit)
     return (
@@ -149,7 +152,7 @@ export default function ContenderPicker() {
       </p>
       <button
         onClick={selectAll}
-        className="focus-ring mt-5 rounded-sm border border-outline-variant px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant hover:border-on-surface hover:text-on-surface"
+        className="focus-ring mt-5 rounded-sm border border-outline-variant px-3 py-1.5 font-body text-[13px] text-on-surface-variant hover:border-on-surface hover:text-on-surface"
       >
         {allPicked ? 'Clear all' : `Select all ${bench.length}`}
       </button>
@@ -226,7 +229,7 @@ function Tile({ entry, order, onToggle }) {
       </div>
       {picked && (
         // Tap order: the starting order if the user chooses Arrange.
-        <span className="absolute right-1.5 top-1.5 flex h-5 min-w-5 items-center justify-center rounded-sm bg-secondary-container px-1 font-mono text-[11px] font-semibold text-primary-container">
+        <span className="absolute right-1.5 top-1.5 flex h-5 min-w-5 items-center justify-center rounded-sm bg-secondary-container px-1 font-mono text-[13px] font-semibold text-primary-container">
           {order}
         </span>
       )}
@@ -247,7 +250,7 @@ function Tile({ entry, order, onToggle }) {
         {/* The key stat is a " | " join of the catalog's two meta fields. At
             84px only the first field fits, and a truncated separator reads as
             broken text, so mobile shows the first field alone. */}
-        <p className="mt-0.5 h-[0.75rem] truncate font-mono text-[8px] uppercase leading-[0.75rem] tracking-[0.1em] text-outline">
+        <p className="mt-0.5 h-[0.75rem] truncate font-body text-xs leading-[0.75rem] text-outline">
           <span className="sm:hidden">{(entry.keyStat || '').split(' | ')[0]}</span>
           <span className="hidden sm:inline">{entry.keyStat || ''}</span>
         </p>
@@ -269,14 +272,14 @@ function ConfirmBar({ count, total, onContinue }) {
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-outline-variant bg-background/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 py-2 sm:py-3.5 lg:px-16">
-        <p className="min-w-0 font-mono text-[10px] uppercase leading-tight tracking-[0.08em] text-on-surface-variant sm:text-[11px] sm:tracking-[0.1em]">
+        <p className="min-w-0 font-body text-[13px] leading-tight text-on-surface-variant sm:text-[13px] sm:">
           <span className="text-on-surface">{String(count).padStart(2, '0')} selected</span>
           <span className="hidden text-outline sm:ml-2 sm:inline">{total} on the bench</span>
         </p>
         <button
           onClick={onContinue}
           disabled={!count}
-          className="focus-ring shrink-0 rounded bg-secondary-container px-3 py-2 font-mono text-[10px] uppercase leading-tight tracking-[0.06em] text-primary-container transition-colors hover:bg-secondary disabled:cursor-not-allowed disabled:opacity-30 sm:px-6 sm:py-3 sm:text-label-caps sm:tracking-[0.1em]"
+          className="focus-ring shrink-0 rounded bg-secondary-container px-3 py-2 font-body text-[13px] leading-tight text-primary-container transition-colors hover:bg-secondary disabled:cursor-not-allowed disabled:opacity-30 sm:px-6 sm:py-3 sm:text-label-caps sm:"
         >
           {count ? `Rank ${count}` : 'Pick some to start'}
         </button>
@@ -291,27 +294,17 @@ function ChooseMode({ count, duelOk, duelWhy, onArrange, onDuel, onClose }) {
   const card =
     'focus-ring flex flex-col gap-2 rounded-lg border p-5 text-left transition-colors disabled:cursor-not-allowed disabled:opacity-40'
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-background/80 p-4 backdrop-blur-sm sm:items-center"
-      onClick={onClose}
-    >
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="choose-title"
-        className="w-full max-w-2xl rounded-lg border border-outline-variant bg-surface-container p-5 sm:p-6"
-        onClick={(e) => e.stopPropagation()}
-      >
+    <Modal sheet onClose={onClose} labelledBy="choose-title" className="max-w-2xl rounded-lg p-5 sm:p-6">
         <h2 id="choose-title" className="font-display text-headline-md">
           How do you want to rank {count}?
         </h2>
         <div className="mt-5 grid gap-3 sm:grid-cols-2">
           <button
             onClick={onArrange}
-            autoFocus
+            data-autofocus
             className={`${card} border-secondary-container hover:bg-surface-container-high`}
           >
-            <span className="font-mono text-label-caps uppercase tracking-[0.1em] text-secondary-container">
+            <span className="font-body text-label-caps text-secondary-container">
               Arrange the list
             </span>
             <span className="font-body text-sm text-on-surface-variant">
@@ -323,7 +316,7 @@ function ChooseMode({ count, duelOk, duelWhy, onArrange, onDuel, onClose }) {
             disabled={!duelOk}
             className={`${card} border-outline-variant enabled:hover:border-on-surface enabled:hover:bg-surface-container-high`}
           >
-            <span className="font-mono text-label-caps uppercase tracking-[0.1em] text-on-surface">Duel</span>
+            <span className="font-body text-label-caps text-on-surface">Duel</span>
             <span className="font-body text-sm text-on-surface-variant">
               {duelOk
                 ? `Pick between two at a time, about ${sessionEstimate(count)} picks. Tap order does not matter.`
@@ -333,11 +326,10 @@ function ChooseMode({ count, duelOk, duelWhy, onArrange, onDuel, onClose }) {
         </div>
         <button
           onClick={onClose}
-          className="focus-ring mt-4 font-mono text-[11px] uppercase tracking-[0.1em] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
+          className="focus-ring mt-4 font-body text-[13px] text-on-surface-variant underline underline-offset-2 hover:text-on-surface"
         >
           Back to picking
         </button>
-      </div>
-    </div>
+    </Modal>
   )
 }

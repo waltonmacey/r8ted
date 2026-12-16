@@ -18,14 +18,14 @@ export default function BeyondTable({ entries, startRank, scoreLabels, accent, c
         <table className="w-full text-left">
           <thead>
             <tr className="border-b-2 border-outline-variant">
-              <th className="px-3 py-3 font-mono text-label-mono font-normal uppercase tracking-wider text-on-surface-variant">#</th>
-              <th className="px-3 py-3 font-mono text-label-mono font-normal uppercase tracking-wider text-on-surface-variant">Name</th>
+              <th className="px-3 py-3 font-body text-label-mono font-normal text-on-surface-variant">#</th>
+              <th className="px-3 py-3 font-body text-label-mono font-normal text-on-surface-variant">Name</th>
               {scoreLabels.map((l) => (
-                <th key={l} className="hidden px-3 py-3 font-mono text-label-mono font-normal uppercase tracking-wider text-on-surface-variant md:table-cell">
+                <th key={l} className="hidden px-3 py-3 font-body text-label-mono font-normal text-on-surface-variant md:table-cell">
                   {l}
                 </th>
               ))}
-              <th className="px-3 py-3 text-right font-mono text-label-mono font-normal uppercase tracking-wider text-on-surface-variant">
+              <th className="px-3 py-3 text-right font-body text-label-mono font-normal text-on-surface-variant">
                 Composite
               </th>
               {canEdit && <th className="px-3 py-3" />}
@@ -66,7 +66,7 @@ export default function BeyondTable({ entries, startRank, scoreLabels, accent, c
                   <td className="px-3 py-4 text-right">
                     <button
                       onClick={() => onEdit(e)}
-                      className="focus-ring font-mono text-[10px] uppercase tracking-widest text-on-surface-variant hover:text-on-surface"
+                      className="focus-ring font-body text-[13px] text-on-surface-variant hover:text-on-surface"
                     >
                       Edit
                     </button>

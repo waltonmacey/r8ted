@@ -9,7 +9,7 @@ export default function BarcodeRow({ label, score, accent }) {
   const pct = Math.min(100, Math.max(0, (Number(score) / 10) * 100))
   return (
     <div className="flex items-center gap-2">
-      <span className="w-20 shrink-0 truncate font-mono text-[10px] uppercase tracking-widest text-on-surface-variant">
+      <span className="w-20 shrink-0 truncate font-body text-[13px] text-on-surface-variant">
         {label}
       </span>
       <div className="relative h-3 flex-1 overflow-hidden">
@@ -20,7 +20,7 @@ export default function BarcodeRow({ label, score, accent }) {
           aria-hidden="true"
         />
       </div>
-      <span className="w-8 shrink-0 text-right font-mono text-[11px]" style={{ color: accent }}>
+      <span className="w-8 shrink-0 text-right font-mono text-[13px]" style={{ color: accent }}>
         {Number(score).toFixed(1)}
       </span>
     </div>

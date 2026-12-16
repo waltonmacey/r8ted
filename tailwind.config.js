@@ -39,7 +39,7 @@ export default {
         display: ['"Grotesk Amp"', 'Fraunces', 'Georgia', 'serif'],          // page titles, section headings, entry names (locked)
         ui: ['"Space Grotesk"', 'system-ui', 'sans-serif'], // nav, browse cards, rank numerals, chrome
         body: ['"Hanken Grotesk"', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'], // labels, scores, data
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'], // ranks, scores, code
       },
       // Type scale, spec section 4. Face is applied per-element (font-display / font-body / font-mono).
       fontSize: {
@@ -49,8 +49,10 @@ export default {
         'headline-md': ['1.5rem', { lineHeight: '2rem', fontWeight: '500' }],
         'body-lg': ['1.125rem', { lineHeight: '1.75rem', fontWeight: '400' }],
         'body-md': ['1rem', { lineHeight: '1.5rem', fontWeight: '400' }],
-        'label-mono': ['0.8125rem', { lineHeight: '1.125rem', fontWeight: '400' }],
-        'label-caps': ['0.75rem', { lineHeight: '1rem', letterSpacing: '0.1em', fontWeight: '600' }],
+        // Labels: sentence case in the body font, 13px or more (owner decision,
+        // December 2026). Mono is for numbers: ranks and scores.
+        'label-mono': ['0.875rem', { lineHeight: '1.25rem', fontWeight: '400' }],
+        'label-caps': ['0.8125rem', { lineHeight: '1.125rem', fontWeight: '600' }],
       },
     },
     // Sharp, machined radius scale (spec section 5). Nothing pill-shaped in the app today.

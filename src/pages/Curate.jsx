@@ -12,6 +12,7 @@
 // primary image, mark it as having no image, reorder, delete. New items can be
 // added at the bottom. Nothing goes live until it is committed and shipped.
 
+import { useTitle } from '../lib/useTitle'
 import NoteButton from '../components/NoteButton'
 import { catalogTarget, useNotes } from '../lib/notes'
 import { useEffect, useRef, useState } from 'react'
@@ -33,10 +34,11 @@ async function api(route, body) {
 
 const input =
   'focus-ring w-full rounded-sm border border-outline-variant bg-surface-container-low px-2.5 py-1.5 font-body text-sm text-on-surface'
-const small = 'font-mono text-[10px] uppercase tracking-[0.1em]'
+const small = 'font-body text-[13px]'
 const chip = `focus-ring rounded-sm border border-outline-variant px-2.5 py-1 ${small} text-on-surface-variant hover:border-on-surface hover:text-on-surface disabled:opacity-40`
 
 export default function Curate() {
+  useTitle('Curate')
   const { catalogId } = useParams()
   const { isAdmin: canEdit } = useAuth()
   if (!import.meta.env.DEV)
@@ -966,7 +968,7 @@ function OpenNotes({ catalog }) {
   return (
     <div className="mt-3 rounded border border-outline-variant bg-surface-container px-4 py-3">
       <div className="flex items-center justify-between gap-3">
-        <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-outline">
+        <p className="font-body text-[13px] text-outline">
           {notes.length ? `${notes.length} open note${notes.length > 1 ? 's' : ''}` : 'No open notes'}
         </p>
         <NoteButton target={catalogTarget(catalog)} />
@@ -976,7 +978,7 @@ function OpenNotes({ catalog }) {
           {notes.map((n) => (
             <li key={n.id} className="font-body text-sm">
               <span className="font-semibold">{n.kind === 'item' ? n.label : 'Whole list'}</span>
-              {n.tags.length > 0 && <span className="ml-2 font-mono text-[10px] uppercase text-tertiary">{n.tags.join(' · ')}</span>}
+              {n.tags.length > 0 && <span className="ml-2 font-body text-[13px] text-tertiary">{n.tags.join(' · ')}</span>}
               {n.text && <span className="ml-2 text-on-surface-variant">{n.text}</span>}
             </li>
           ))}

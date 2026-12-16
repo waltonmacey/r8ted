@@ -6,11 +6,13 @@
 // Art Archive, or the owner; those are copyrighted and credited the same way.
 // TMDB's API terms require the notice shown here.
 
+import { useTitle } from '../lib/useTitle'
 import { Link } from 'react-router-dom'
 import { allCatalogs } from '../lib/catalogLoader'
 import { entryImage, onImageError } from '../lib/entries'
 
 export default function Credits() {
+  useTitle('Image credits')
   const groups = allCatalogs()
     .map((c) => ({ catalog: c, items: c.items.filter((i) => i.imageCredit) }))
     .filter((g) => g.items.length > 0)
@@ -45,7 +47,7 @@ export default function Credits() {
           <h2 className="eyebrow">{catalog.name}</h2>
           <ul className="mt-3 grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
             {items.map((item) => (
-              <li key={item.id} className="flex items-center gap-3">
+              <li key={item.id} className="flex min-w-0 items-center gap-3">
                 <img
                   src={entryImage(item)}
                   onError={onImageError(item)}
@@ -55,7 +57,7 @@ export default function Credits() {
                 />
                 <span className="min-w-0 font-body text-sm">
                   <span className="text-on-surface">{item.name}</span>
-                  <span className="block truncate font-mono text-[11px] text-on-surface-variant">
+                  <span className="block truncate font-body text-[13px] text-on-surface-variant">
                     {item.imageSource ? (
                       <a href={item.imageSource} target="_blank" rel="noreferrer" className="hover:text-on-surface">
                         {item.imageCredit}

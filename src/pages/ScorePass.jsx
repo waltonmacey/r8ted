@@ -36,6 +36,7 @@ import { getStorage } from '../lib/storage'
 import { rankedEntries, compositeText, entryImage, onImageError } from '../lib/entries'
 import { useAuth } from '../lib/auth'
 import { useStoredList } from '../lib/useStored'
+import { useTitle } from '../lib/useTitle'
 import { NotFound } from './Domain'
 
 // 4.0 to 10.0 in half points, 13 chips.
@@ -95,6 +96,7 @@ export default function ScorePass() {
   const { listId } = useParams()
   const { canEditList } = useAuth()
   const [list, setList] = useStoredList(listId)
+  useTitle(list && `Score: ${list.title}`)
   const canEdit = canEditList(list)
   const [dim, setDim] = useState(0)
   // Frozen sweep order: entry ids in the ranking as it stood when the sweep
@@ -111,7 +113,7 @@ export default function ScorePass() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [list])
 
-  if (list === undefined) return <p className="py-20 font-mono text-sm text-on-surface-variant">Loading</p>
+  if (list === undefined) return <p className="py-20 font-body text-sm text-on-surface-variant">Loading</p>
   if (list === null) return <NotFound label="list" />
   if (!canEdit)
     return (
@@ -161,7 +163,7 @@ export default function ScorePass() {
         One dimension at a time, all items in one sweep. Every row opens on its
         current value, so a tap is a correction, not an entry.
       </p>
-      <p className="mt-3 font-mono text-xs uppercase tracking-[0.08em] text-on-surface-variant">
+      <p className="mt-3 font-body text-xs text-on-surface-variant">
         {taps} tap{taps === 1 ? '' : 's'} this pass
         {moved > 0 && (
           <>
@@ -180,7 +182,7 @@ export default function ScorePass() {
           <button
             key={i}
             onClick={() => changeDim(i)}
-            className={`focus-ring rounded-sm border px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.1em] transition-colors ${
+            className={`focus-ring rounded-sm border px-3.5 py-2 font-body text-[13px] transition-colors ${
               i === dim
                 ? 'bg-surface-container-low'
                 : 'border-outline-variant text-on-surface-variant hover:text-on-surface'
@@ -216,7 +218,7 @@ export default function ScorePass() {
         <Link to={`/list/${list.id}`} className="focus-ring btn-primary">
           Done
         </Link>
-        <p className="font-mono text-[11px] text-on-surface-variant">
+        <p className="font-body text-[13px] text-on-surface-variant">
           Every tap saves and marks the entry hand set, so it survives placeholder regeneration.
         </p>
       </div>
@@ -247,7 +249,7 @@ function ScoreRow({ entry, dim, accent, rank, sweepRank, onTap }) {
       />
       <div className="min-w-0 flex-1 sm:w-[200px] sm:flex-none">
         <p className="truncate font-display text-[1.05rem] font-semibold leading-tight">{entry.name}</p>
-        <p className="mt-0.5 font-mono text-[9px] uppercase tracking-[0.1em] text-on-surface-variant">
+        <p className="mt-0.5 font-body text-xs text-on-surface-variant">
           {edited ? 'hand set' : 'placeholder'}
           {delta !== 0 && ` / ${delta > 0 ? 'up' : 'down'} ${Math.abs(delta)}`}
         </p>
@@ -266,7 +268,7 @@ function ScoreRow({ entry, dim, accent, rank, sweepRank, onTap }) {
               key={v}
               onClick={() => onTap(v)}
               title={v.toFixed(1)}
-              className={`focus-ring h-[34px] min-w-[22px] flex-1 rounded-sm border font-mono text-[10px] transition-colors sm:h-[30px] ${
+              className={`focus-ring h-[34px] min-w-[22px] flex-1 rounded-sm border font-mono text-[13px] transition-colors sm:h-[30px] ${
                 solid
                   ? 'font-bold text-primary-container'
                   : outline
@@ -282,7 +284,7 @@ function ScoreRow({ entry, dim, accent, rank, sweepRank, onTap }) {
       </div>
       <div className="w-[84px] shrink-0 text-right font-mono text-xs" style={{ color: accent }}>
         {value.toFixed(1)}
-        <span className="block text-[9px] text-on-surface-variant">comp {compositeText(entry.scores)}</span>
+        <span className="block text-xs text-on-surface-variant">comp {compositeText(entry.scores)}</span>
       </div>
     </div>
   )

@@ -12,6 +12,8 @@ import { GUEST, isEditorial } from '../lib/storage'
 import { rankedEntries, compositeText, entryImage, entryHeroImage, onImageError } from '../lib/entries'
 import { keysOf, topOverlap } from '../lib/consensus'
 import { getCatalog } from '../lib/catalogLoader'
+import ListLink from '../components/ListLink'
+import { useTitle } from '../lib/useTitle'
 import { Initials } from '../components/AccountMenu'
 import { openSignIn } from '../components/Nav'
 import DomainIcon from '../components/DomainIcon'
@@ -25,6 +27,7 @@ const FILTERS = [
 ]
 
 export default function MyLists() {
+  useTitle('Your lists')
   const { firebaseEnabled, ready, user, handle } = useAuth()
   const [lists] = useLists()
   const [filter, setFilter] = useState('all')
@@ -110,14 +113,14 @@ export default function MyLists() {
           ].map(([k, v]) => (
             <div key={k} className="bg-surface-container px-4 py-3 sm:px-6">
               <dd className="font-display text-headline-md tabular-nums">{v}</dd>
-              <dt className="font-mono text-[10px] uppercase tracking-widest text-on-surface-variant">{k}</dt>
+              <dt className="font-body text-[13px] text-on-surface-variant">{k}</dt>
             </div>
           ))}
         </dl>
       </header>
 
       {!ready && mine.length === 0 ? (
-        <p className="mt-10 font-mono text-xs uppercase tracking-widest text-on-surface-variant">Loading…</p>
+        <p className="mt-10 font-body text-xs text-on-surface-variant">Loading…</p>
       ) : mine.length === 0 ? (
         <div className="mt-10 rounded border border-dashed border-outline-variant p-10 text-center">
           <p className="font-display text-headline-md">Nothing ranked yet</p>
@@ -134,9 +137,9 @@ export default function MyLists() {
               <h2 className="font-display text-headline-md">Your #1s</h2>
               <div className="-mx-4 mt-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:px-0">
                 {champions.map(({ list, top }) => (
-                  <Link
+                  <ListLink
                     key={list.id}
-                    to={`/list/${list.id}`}
+                    id={list.id}
                     className="focus-ring group relative flex h-48 w-36 shrink-0 snap-start flex-col justify-end overflow-hidden rounded border border-outline-variant bg-surface-container p-3 hover:border-secondary-container"
                   >
                     <img
@@ -149,11 +152,11 @@ export default function MyLists() {
                     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" aria-hidden="true" />
                     <div className="relative">
                       <p className="font-ui text-sm font-bold leading-tight">{top.name}</p>
-                      <p className="mt-1 truncate font-mono text-[10px] uppercase tracking-widest text-on-surface-variant">
+                      <p className="mt-1 truncate font-body text-[13px] text-on-surface-variant">
                         {list.title}
                       </p>
                     </div>
-                  </Link>
+                  </ListLink>
                 ))}
               </div>
             </section>
@@ -167,7 +170,7 @@ export default function MyLists() {
                 type="button"
                 onClick={() => setFilter(id)}
                 aria-pressed={filter === id}
-                className={`focus-ring rounded-full border px-4 py-1.5 font-mono text-xs uppercase tracking-wider ${
+                className={`focus-ring rounded-full border px-4 py-1.5 font-body text-xs ${
                   filter === id
                     ? 'border-secondary-container text-secondary-container'
                     : 'border-outline-variant text-on-surface-variant hover:text-on-surface'
@@ -192,7 +195,7 @@ export default function MyLists() {
                     <DomainIcon domainId={d.id} />
                   </span>
                   <h2 className="font-display text-headline-md">{d.name}</h2>
-                  <span className="ml-auto font-mono text-xs text-on-surface-variant">
+                  <span className="ml-auto font-body text-xs text-on-surface-variant">
                     {group.length} {group.length === 1 ? 'list' : 'lists'}
                   </span>
                 </div>
@@ -237,8 +240,8 @@ function ListSummary({ list, accent, official }) {
       : null
 
   return (
-    <Link
-      to={`/list/${list.id}`}
+    <ListLink
+      id={list.id}
       className="focus-ring group flex flex-col overflow-hidden rounded border border-outline-variant bg-surface-container transition-colors hover:border-secondary-container"
     >
       <div className="relative h-28 overflow-hidden">
@@ -260,7 +263,7 @@ function ListSummary({ list, accent, official }) {
         </div>
         <div className="absolute bottom-2 left-4 right-4">
           <p className="truncate font-ui text-lg font-bold leading-tight">{list.title}</p>
-          <p className="flex items-center gap-1.5 truncate font-mono text-[10px] uppercase tracking-widest text-on-surface-variant">
+          <p className="flex items-center gap-1.5 truncate font-body text-[13px] text-on-surface-variant">
             {sub && <SubIcon subId={sub.id} size={14} style={{ color: accent }} className="shrink-0" />}
             <span className="truncate">{[sub?.name, catalog?.name].filter(Boolean).join(' / ') || 'Custom'}</span>
           </p>
@@ -288,7 +291,7 @@ function ListSummary({ list, accent, official }) {
         <div className="mt-auto space-y-2">
           {total > 0 && (
             <div>
-              <div className="flex justify-between font-mono text-[10px] uppercase tracking-widest text-on-surface-variant">
+              <div className="flex justify-between font-body text-[13px] text-on-surface-variant">
                 <span>{done ? 'All ranked' : `${ranked.length} of ${total} ranked`}</span>
                 <span>{ago(list.updatedAt)}</span>
               </div>
@@ -298,20 +301,20 @@ function ListSummary({ list, accent, official }) {
             </div>
           )}
           {agree != null && (
-            <p className="font-mono text-[11px] text-on-surface-variant">
+            <p className="font-body text-[13px] text-on-surface-variant">
               Agrees with R8ted on <span className="text-on-surface">{agree} of the top 5</span>
             </p>
           )}
         </div>
       </div>
-    </Link>
+    </ListLink>
   )
 }
 
 function Badge({ children, accent }) {
   return (
     <span
-      className={`rounded-sm border bg-background/80 px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-widest ${
+      className={`rounded-sm border bg-background/80 px-1.5 py-0.5 font-body text-[13px] ${
         accent ? 'border-secondary-container text-secondary-container' : 'border-outline-variant text-on-surface-variant'
       }`}
     >

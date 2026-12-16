@@ -45,7 +45,7 @@ export default function EntryCard({ entry, rank, scoreLabels, accent, onEdit, ca
       {canEdit && (
         <button
           onClick={onEdit}
-          className="focus-ring self-start font-mono text-[11px] uppercase tracking-widest text-on-surface-variant hover:text-on-surface"
+          className="focus-ring self-start font-body text-[13px] text-on-surface-variant hover:text-on-surface"
         >
           Edit
         </button>

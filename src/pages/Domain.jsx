@@ -12,11 +12,13 @@ import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
 import { isEditorial } from '../lib/storage'
 import { useLists } from '../lib/useStored'
+import { useTitle } from '../lib/useTitle'
 import { rankedEntries, entryHeroImage, onImageError } from '../lib/entries'
 
 export default function Domain() {
   const { domainId } = useParams()
   const domain = getDomain(domainId)
+  useTitle(domain?.name)
   const [lists] = useLists()
 
   if (!domain) return <NotFound label="domain" />
@@ -60,12 +62,12 @@ export default function Domain() {
                   {s.name}
                 </h2>
                 <p className="mt-2 max-w-sm font-body text-body-md text-on-surface-variant">{s.scope}</p>
-                <p className="mt-2 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant">
+                <p className="mt-2 font-body text-[13px] text-on-surface-variant">
                   {s.defaultScoreLabels.join(' / ')}
                 </p>
                 <div className="mt-4 flex items-center justify-between">
                   <span
-                    className="inline-block rounded border px-2 py-1 font-mono text-label-mono backdrop-blur-sm"
+                    className="inline-block rounded border px-2 py-1 font-body text-label-mono backdrop-blur-sm"
                     style={{
                       color: domain.accent,
                       borderColor: `${domain.accent}4d`,

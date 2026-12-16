@@ -1,7 +1,7 @@
 // Nav per design spec section 7: fixed, z-50, h-16, bg-background/90 with
 // backdrop-blur-md, 1px outline-variant bottom border. The four domains are
 // icons in their accent color (dimmed until hovered); the active one gets a
-// 2px accent bottom border. Other links are label-mono uppercase.
+// 2px accent bottom border. Other links are label-mono, sentence case.
 //
 // PHASE 9 BUG FIX, and the cause is not obvious. The sign-in dialog (once PasswordGate) used to render
 // INSIDE this header. The header carries backdrop-blur-md, and a backdrop-filter
@@ -10,7 +10,9 @@
 // viewport. Measured before the fix: the overlay was 1280x64 at desktop and
 // 390x64 at mobile, and the panel's top edge sat at y=-65, hanging off the top
 // of the screen at both widths. The gate now renders as a sibling of the header,
-// which is the whole fix. Do not move it back inside.
+// which is the whole fix. Do not move it back inside. (Since Modal became a
+// native <dialog> it opens above everything wherever it sits, so this no
+// longer bites, but there is no reason to move it.)
 
 import { notesEnabled, useNotes } from '../lib/notes'
 import { Link, NavLink } from 'react-router-dom'
@@ -40,7 +42,7 @@ export default function Nav() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-outline-variant bg-background/90 backdrop-blur-md">
+      <header data-site-nav className="fixed inset-x-0 top-0 z-50 border-b border-outline-variant bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-2 px-4 sm:gap-6 lg:px-16">
         <Link to="/" className="focus-ring font-ui text-xl font-bold tracking-tight">
           R8<span className="text-on-surface-variant">ted</span>
@@ -63,7 +65,7 @@ export default function Nav() {
               <DomainIcon domainId={d.id} size={36} strokeWidth={2.2} className="h-7 w-7 sm:h-9 sm:w-9" />
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute top-full mt-1 hidden whitespace-nowrap sm:block rounded-sm bg-on-surface px-2 py-1 font-mono text-[11px] uppercase tracking-widest text-background opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                className="pointer-events-none absolute top-full mt-1 hidden whitespace-nowrap sm:block rounded-sm bg-on-surface px-2 py-1 font-body text-[13px] text-background opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
               >
                 {d.name}
               </span>
@@ -76,7 +78,7 @@ export default function Nav() {
             <NavLink
               to="/admin/images"
               className={({ isActive }) =>
-                `focus-ring hidden font-mono text-label-mono uppercase tracking-widest sm:inline ${
+                `focus-ring hidden font-body text-label-mono sm:inline ${
                   isActive ? 'text-secondary-container' : 'text-on-surface-variant hover:text-secondary-container'
                 }`
               }
@@ -102,7 +104,7 @@ function NotesLink() {
     <NavLink
       to="/admin/notes"
       className={({ isActive }) =>
-        `focus-ring hidden font-mono text-label-mono uppercase tracking-widest sm:inline ${
+        `focus-ring hidden font-body text-label-mono sm:inline ${
           isActive ? 'text-secondary-container' : 'text-on-surface-variant hover:text-secondary-container'
         }`
       }

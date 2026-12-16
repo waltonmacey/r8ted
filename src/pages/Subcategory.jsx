@@ -19,6 +19,8 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import NoteButton from '../components/NoteButton'
+import ListLink from '../components/ListLink'
+import { useTitle } from '../lib/useTitle'
 import SubIcon from '../components/SubIcon'
 import { Initials } from '../components/AccountMenu'
 import { subTarget } from '../lib/notes'
@@ -38,7 +40,7 @@ const VIEWS = [
   { id: 'compare', label: 'Compare', hint: 'R8ted, you, and the crowd, one catalog at a time.' },
 ]
 
-const mono = 'font-mono text-[11px] uppercase tracking-[0.12em]'
+const mono = 'font-body text-[13px]'
 const byNewest = (a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || '')
 
 export default function Subcategory() {
@@ -48,6 +50,8 @@ export default function Subcategory() {
   const { user, firebaseEnabled } = useAuth()
   const [lists] = useLists()
   const [params, setParams] = useSearchParams()
+
+  useTitle(sub?.name)
 
   if (!domain || !sub) return <NotFound label="subcategory" />
   const accent = domain.accent
@@ -108,7 +112,7 @@ export default function Subcategory() {
             type="button"
             onClick={() => go(v.id)}
             aria-pressed={view === v.id}
-            className={`focus-ring rounded-full border px-4 py-2 font-mono text-xs uppercase tracking-widest transition-colors ${
+            className={`focus-ring rounded-full border px-4 py-2 font-body text-xs transition-colors ${
               view === v.id
                 ? 'border-secondary-container bg-secondary-container/10 text-secondary-container'
                 : 'border-outline-variant text-on-surface-variant hover:text-on-surface'
@@ -291,14 +295,14 @@ function CatalogCard({ g, accent, domainId, subId, go }) {
             </div>
             <Link
               to={`/list/${mine.id}`}
-              className="focus-ring whitespace-nowrap font-mono text-xs uppercase tracking-wider text-secondary-container hover:text-secondary"
+              className="focus-ring whitespace-nowrap font-body text-xs text-secondary-container hover:text-secondary"
             >
               Open yours →
             </Link>
           </div>
         )}
-        <div className="mt-auto flex flex-wrap gap-5 font-mono text-xs uppercase tracking-wider">
-          <button type="button" onClick={compare} className="focus-ring uppercase tracking-wider text-secondary-container hover:text-secondary">
+        <div className="mt-auto flex flex-wrap gap-5 font-body text-xs">
+          <button type="button" onClick={compare} className="focus-ring text-secondary-container hover:text-secondary">
             Compare →
           </button>
           {!mine && (
@@ -343,13 +347,13 @@ function ExploreView({ groups, here, accent, sub, domainId, subId }) {
           {feed.map((l) => {
             const top = topEntry(l)
             return (
-              <Link
+              <ListLink
                 key={l.id}
-                to={`/list/${l.id}`}
+                id={l.id}
                 className="focus-ring grid grid-cols-[32px_1fr_auto] items-center gap-4 border-b border-surface-container-highest px-4 py-3 last:border-b-0 hover:bg-surface-container md:grid-cols-[32px_170px_1fr_260px_90px_80px]"
               >
                 <Initials handle={l.ownerId === GUEST ? 'g' : l.ownerHandle} size={32} />
-                <span className="hidden font-mono text-[13px] text-on-surface-variant md:block">
+                <span className="hidden font-body text-[13px] text-on-surface-variant md:block">
                   {l.ownerId === GUEST ? 'this browser' : `@${l.ownerHandle || 'unknown'}`}
                 </span>
                 <span className="font-ui text-base font-bold">{l.title}</span>
@@ -364,11 +368,11 @@ function ExploreView({ groups, here, accent, sub, domainId, subId }) {
                     </>
                   )}
                 </span>
-                <span className="hidden font-mono text-xs text-on-surface-variant md:block">
+                <span className="hidden font-body text-xs text-on-surface-variant md:block">
                   {rankedEntries(l.entries).length} ranked
                 </span>
-                <span className="text-right font-mono text-xs text-outline">{ago(l.updatedAt)}</span>
-              </Link>
+                <span className="text-right font-body text-xs text-outline">{ago(l.updatedAt)}</span>
+              </ListLink>
             )
           })}
         </div>
@@ -406,6 +410,7 @@ function OfficialCarousel({ lists, accent }) {
           <div
             key={l.id}
             aria-hidden={i !== active}
+            data-official-slide={i === active ? 'on' : undefined}
             className={`absolute inset-0 transition-opacity duration-1000 ${i === active ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
           >
             <img
@@ -458,12 +463,13 @@ function OfficialCarousel({ lists, accent }) {
           </span>
         </div>
       )}
-      <Link
-        to={`/list/${current.id}`}
-        className="focus-ring absolute bottom-6 right-6 font-mono text-xs uppercase tracking-widest text-secondary-container hover:text-secondary sm:right-10"
+      <ListLink
+        id={current.id}
+        picture={() => document.querySelector('[data-official-slide="on"] img')}
+        className="focus-ring absolute bottom-6 right-6 font-body text-xs text-secondary-container hover:text-secondary sm:right-10"
       >
         Open list →
-      </Link>
+      </ListLink>
     </section>
   )
 }
@@ -529,12 +535,12 @@ function YoursView({ mine, groups, accent, domainId, subId, sub, go }) {
                         : 'No other lists to compare with yet.'}
                     </p>
                   )}
-                  <div className="mt-auto flex flex-wrap gap-5 pt-2 font-mono text-xs uppercase tracking-wider">
+                  <div className="mt-auto flex flex-wrap gap-5 pt-2 font-body text-xs">
                     <Link to={`/list/${l.id}`} className="focus-ring text-secondary-container hover:text-secondary">
                       Open list →
                     </Link>
                     {g && (
-                      <button type="button" onClick={() => go('compare', g.catalog.id)} className="focus-ring uppercase tracking-wider text-on-surface-variant hover:text-on-surface">
+                      <button type="button" onClick={() => go('compare', g.catalog.id)} className="focus-ring text-on-surface-variant hover:text-on-surface">
                         Compare
                       </button>
                     )}
@@ -566,7 +572,7 @@ function YoursView({ mine, groups, accent, domainId, subId, sub, go }) {
                       ? 'Official list only'
                       : 'Nobody yet: be first'}
                 </span>
-                <span className="mt-1.5 font-mono text-xs uppercase tracking-wider text-secondary-container">+ Rank it</span>
+                <span className="mt-1.5 font-body text-xs text-secondary-container">+ Rank it</span>
               </Link>
             ))}
           </div>
@@ -627,7 +633,7 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
             type="button"
             onClick={() => go('compare', o.catalog.id)}
             aria-pressed={o === g}
-            className={`focus-ring rounded-full border px-3.5 py-1.5 font-mono text-xs uppercase tracking-wider ${
+            className={`focus-ring rounded-full border px-3.5 py-1.5 font-body text-xs ${
               o === g ? 'border-current' : 'border-outline-variant text-on-surface-variant hover:text-on-surface'
             }`}
             style={o === g ? { color: accent } : undefined}
@@ -669,7 +675,7 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
           <div className="mt-10 flex items-baseline justify-between gap-4">
             <h2 className="font-display text-headline-md">{crowd.length ? 'Crowd consensus' : 'The official ranking'}</h2>
             {official && (
-              <Link to={`/list/${official.id}`} className="focus-ring font-mono text-xs uppercase tracking-widest text-secondary-container">
+              <Link to={`/list/${official.id}`} className="focus-ring font-body text-xs text-secondary-container">
                 Official list →
               </Link>
             )}
@@ -720,7 +726,7 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
               {g.takes.length} {g.takes.length === 1 ? 'list ranks' : 'lists rank'} {g.catalog.name}
             </strong>
           </span>
-          <div className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-[13px]">
+          <div className="flex flex-wrap gap-x-4 gap-y-1 font-body text-[13px]">
             {g.takes.map((t) => (
               <Link key={t.id} to={`/list/${t.id}`} className="focus-ring text-on-surface-variant hover:text-secondary-container">
                 {t.ownerId === GUEST ? 'yours (this browser)' : `@${t.ownerHandle || 'unknown'}`}: {t.title}
@@ -755,7 +761,7 @@ function Panel({ label, color = '', style, entry, line, empty, ring = false }) {
         {entry ? (
           <>
             <p className="mt-1.5 font-display text-[32px] font-bold leading-[1.05]">{entry.name}</p>
-            <p className="mt-2 font-mono text-xs text-on-surface-variant">{line}</p>
+            <p className="mt-2 font-body text-xs text-on-surface-variant">{line}</p>
           </>
         ) : (
           <div className="mt-3 font-body text-sm text-on-surface-variant">{empty}</div>
@@ -774,9 +780,9 @@ function ListGrid({ lists, accent }) {
         const ranked = rankedEntries(l.entries)
         const top = ranked[0]
         return (
-          <Link
+          <ListLink
             key={l.id}
-            to={`/list/${l.id}`}
+            id={l.id}
             className="group focus-ring overflow-hidden rounded border border-outline-variant bg-surface-container transition-colors hover:border-secondary-container"
           >
             {top && (
@@ -797,13 +803,13 @@ function ListGrid({ lists, accent }) {
                 {ranked.length} ranked{top ? ` / #1 ${top.name}` : ''}
               </p>
               {!isEditorial(l) && (
-                <p className="mt-2 font-mono text-[11px] text-outline">
+                <p className="mt-2 font-body text-[13px] text-outline">
                   {l.ownerId === GUEST ? 'guest list / this browser' : `by @${l.ownerHandle || 'unknown'}`}
                   {l.visibility === 'private' && ' / private'}
                 </p>
               )}
             </div>
-          </Link>
+          </ListLink>
         )
       })}
     </div>
