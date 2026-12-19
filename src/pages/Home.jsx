@@ -2,7 +2,7 @@
 // photo carousel from the new list page now leads the home page, showing the
 // fixed set of lists in lib/featured.js (three key lists and one seasonal one)
 // with tabs to switch between them, "Rank your own" to start one and "See
-// R8ted's list" for the official take. This replaced the featured-list hero
+// R8ted's ranking" once enough people have ranked it (lib/consensus.js). This replaced the featured-list hero
 // and its "Feature on home page" toggle. Below it, the domain cards keep the
 // owner's layout D, now under a heading that says where to start.
 //
@@ -18,7 +18,8 @@ import { DOMAINS, getDomain } from '../lib/taxonomy'
 import { useLists } from '../lib/useStored'
 import { rankedEntries, entryImage, onImageError } from '../lib/entries'
 import { useAuth } from '../lib/auth'
-import { GUEST, isEditorial } from '../lib/storage'
+import { GUEST } from '../lib/storage'
+import { r8tedRanking } from '../lib/consensus'
 import { useTitle } from '../lib/useTitle'
 import { allCatalogs, getCatalog, loadCatalogs } from '../lib/catalogLoader'
 import { HOME_LISTS } from '../lib/featured'
@@ -91,9 +92,7 @@ function HomeCarousel({ lists }) {
 
   const { catalog } = topic
   const rankTo = `/new/${topic.domainId}/${topic.subId}?catalog=${catalog.id}`
-  const official = lists
-    .filter((l) => l.catalogId === catalog.id && isEditorial(l) && l.visibility !== 'private' && rankedEntries(l.entries).length > 0)
-    .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''))[0]
+  const { ranking } = r8tedRanking(lists, catalog.id)
   const cover = catalog.items.find((i) => i.imageUrl)
   const move = (d) => setAt((k + d + topics.length) % topics.length)
 
@@ -177,10 +176,13 @@ function HomeCarousel({ lists }) {
           <Link to={rankTo} className="focus-ring btn-primary flex-1 text-center sm:flex-none">
             Rank your own
           </Link>
-          {official && (
-            <ListLink id={official.id} className="focus-ring btn-ghost flex-1 text-center sm:flex-none">
-              See R8ted's<span className="hidden sm:inline"> list</span>
-            </ListLink>
+          {ranking && (
+            <Link
+              to={`/sub/${topic.domainId}/${topic.subId}?view=compare&catalog=${catalog.id}`}
+              className="focus-ring btn-ghost flex-1 text-center sm:flex-none"
+            >
+              See R8ted's<span className="hidden sm:inline"> ranking</span>
+            </Link>
           )}
         </div>
       </div>

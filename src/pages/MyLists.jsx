@@ -1,16 +1,15 @@
 // #/me: the viewer's trading card (lib/card.js), then everything they have
 // ranked: totals, a wall of their #1 picks, and every list grouped by
-// domain with its podium, progress and how it lines up with R8ted's official
-// list on the same catalog.
+// domain with its podium, progress and how it lines up with R8ted's ranking
+// of the same catalog (everyone's lists averaged, lib/consensus.js).
 
 import { Link } from 'react-router-dom'
 import { useMemo, useState } from 'react'
 import { DOMAINS, getSubcategory } from '../lib/taxonomy'
 import { useLists } from '../lib/useStored'
 import { useAuth } from '../lib/auth'
-import { isEditorial } from '../lib/storage'
 import { rankedEntries, compositeText, entryImage, entryHeroImage, onImageError } from '../lib/entries'
-import { keysOf, topOverlap } from '../lib/consensus'
+import { keysOf, topOverlap, r8tedRanking } from '../lib/consensus'
 import { getCatalog } from '../lib/catalogLoader'
 import ListLink from '../components/ListLink'
 import { useTitle } from '../lib/useTitle'
@@ -45,16 +44,15 @@ export default function MyLists() {
         .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || '')),
     [lists, firebaseEnabled, user]
   )
-  // The newest official list per catalog, to measure agreement against.
-  const officialByCatalog = useMemo(() => {
+  // R8ted's ranking per catalog (keys in order), to measure agreement against.
+  const rankingByCatalog = useMemo(() => {
     const m = new Map()
-    for (const l of lists) {
-      if (!l.catalogId || !isEditorial(l) || rankedEntries(l.entries).length === 0) continue
-      const prev = m.get(l.catalogId)
-      if (!prev || (l.updatedAt || '') > (prev.updatedAt || '')) m.set(l.catalogId, l)
+    for (const id of new Set(mine.map((l) => l.catalogId).filter(Boolean))) {
+      const { ranking } = r8tedRanking(lists, id)
+      if (ranking) m.set(id, ranking.map((c) => c.key))
     }
     return m
-  }, [lists])
+  }, [lists, mine])
 
   const progress = (l) => {
     const total = l.entries?.length ?? 0
@@ -246,7 +244,7 @@ export default function MyLists() {
                 </div>
                 <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {group.map((l) => (
-                    <ListSummary key={l.id} list={l} accent={d.accent} official={officialByCatalog.get(l.catalogId)} />
+                    <ListSummary key={l.id} list={l} accent={d.accent} ranking={rankingByCatalog.get(l.catalogId)} />
                   ))}
                 </div>
               </section>
@@ -272,7 +270,7 @@ export default function MyLists() {
   )
 }
 
-function ListSummary({ list, accent, official }) {
+function ListSummary({ list, accent, ranking }) {
   const ranked = rankedEntries(list.entries)
   const total = list.entries?.length ?? 0
   const top = ranked[0]
@@ -280,9 +278,7 @@ function ListSummary({ list, accent, official }) {
   const catalog = list.catalogId ? getCatalog(list.catalogId) : null
   const done = total > 0 && ranked.length === total
   const agree =
-    official && official.id !== list.id && !isEditorial(list) && ranked.length > 0
-      ? topOverlap(keysOf(list), keysOf(official))
-      : null
+    ranking && ranked.length > 0 ? topOverlap(keysOf(list), ranking) : null
 
   return (
     <ListLink

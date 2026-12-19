@@ -224,9 +224,7 @@ export default function ListDetail() {
           </p>
           {firebaseEnabled && (
             <p className="mt-3 flex items-center gap-2 font-body text-[13px] text-on-surface-variant">
-              {list.editorial ? (
-                <span>R8ted official</span>
-              ) : isGuestList ? (
+              {isGuestList ? (
                 <span>Guest list / this browser only</span>
               ) : (
                 <>

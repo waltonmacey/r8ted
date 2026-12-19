@@ -2,23 +2,23 @@
 // https://claude.ai/artifact/C4Q5JB7uonNAmsGcn6RHdw). One page, four views
 // picked with pills and kept in the URL (?view=, ?catalog=):
 //
-//  - All: one card per catalog. The official list is its face; everyone's
-//    lists ("takes") stack behind it with their #1 picks, and your own take
-//    sits on the card. Clicking a catalog opens Compare on it.
-//  - Explore: the official lists cycle in a banner (dots to jump, hover to
-//    pause; official only for now, owner decision), then the newest lists
-//    from everyone.
-//  - Ranked by you: your lists here, with how they line up against R8ted and
-//    the crowd, then the catalogs you haven't ranked. Hidden from signed-out
+//  - All: one card per catalog showing R8ted's top 3 (#1 in front, #2 and #3
+//    tucked behind it), then each list's #1 and your own.
+//  - Explore: R8ted's top 3 per catalog cycle in a banner (dots to jump,
+//    hover to pause), then the newest lists from everyone.
+//  - Ranked by you: your lists here, with how they line up against R8ted's
+//    ranking, then the catalogs you haven't ranked. Hidden from signed-out
 //    visitors unless they have guest lists in this browser.
-//  - Compare: per catalog, R8ted's #1, your #1 and the crowd's #1, and a
-//    consensus table (lib/consensus.js).
+//  - Compare: per catalog, R8ted's #1 and your #1, and R8ted's full ranking.
+//
+// December 2026 (owner's decision, option A2 of the "see how others ranked"
+// mockups https://claude.ai/artifact/GveqaxNnLjFhHpmEUdVEgm): there is no
+// separate official list any more. R8ted's ranking is everyone's lists
+// averaged, once a catalog has MIN_LISTS of them (lib/consensus.js); the
+// owner's lists are just their own, like anyone's.
 //
 // Lists not tied to a catalog (custom lists) show under "Other lists" on All.
-//
-// December 2026 (owner's pick, option A of the start-here mockups): new
-// visitors didn't know what to do here, so a "Rank one of these" row of topic
-// photos now leads the page (it replaces the + New list button), and the four
+// A "Rank one of these" row of topic photos leads the page, and the four
 // views sit below it under "See how others ranked them".
 
 import { Link, useParams, useSearchParams } from 'react-router-dom'
@@ -32,22 +32,25 @@ import { Initials } from '../components/AccountMenu'
 import { subTarget } from '../lib/notes'
 import { getDomain, getSubcategory } from '../lib/taxonomy'
 import { catalogsForSubcategory, getCatalog } from '../lib/catalogLoader'
-import { isEditorial, GUEST } from '../lib/storage'
+import { GUEST } from '../lib/storage'
 import { useLists } from '../lib/useStored'
 import { useAuth } from '../lib/auth'
 import { rankedEntries, compositeText, entryImage, entryHeroImage, onImageError } from '../lib/entries'
-import { crowdRanking, topPicks, topEntry, topOverlap, keysOf, ranks } from '../lib/consensus'
+import { topEntry, topOverlap, keysOf, ranks, r8tedRanking, MIN_LISTS } from '../lib/consensus'
 import { NotFound } from './Domain'
 
 const VIEWS = [
-  { id: 'all', label: 'All', hint: 'One card per catalog. Pick one to compare.' },
-  { id: 'explore', label: 'Explore', hint: 'Official lists, then the newest from everyone.' },
+  { id: 'all', label: 'All', hint: "R8ted's top 3 for each topic, from everyone's lists." },
+  { id: 'explore', label: 'Explore', hint: "R8ted's rankings, then the newest lists from everyone." },
   { id: 'yours', label: 'Ranked by you', hint: "Your lists here, and what you haven't ranked yet." },
-  { id: 'compare', label: 'Compare', hint: 'R8ted, you, and the crowd, one catalog at a time.' },
+  { id: 'compare', label: 'Compare', hint: "You and R8ted, one topic at a time." },
 ]
 
 const mono = 'font-body text-[13px]'
 const byNewest = (a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || '')
+const avgText = (n) => n.toFixed(2)
+const listsWord = (n) => `${n} ${n === 1 ? 'list' : 'lists'}`
+const handleOf = (l) => (l.ownerId === GUEST ? 'you (this browser)' : `@${l.ownerHandle || 'unknown'}`)
 
 export default function Subcategory() {
   const { domainId, subId } = useParams()
@@ -74,10 +77,8 @@ export default function Subcategory() {
     if (c && !catalogs.some((x) => x.id === c.id)) catalogs.push(c)
   }
   const groups = catalogs.map((c) => {
-    const ls = here.filter((l) => l.catalogId === c.id)
-    const official = ls.filter((l) => isEditorial(l) && rankedEntries(l.entries).length > 0).sort(byNewest)[0] || null
-    const takes = ls.filter((l) => !isEditorial(l) && rankedEntries(l.entries).length > 0)
-    return { catalog: c, official, takes, mine: ls.filter(isMine).sort(byNewest)[0] || null }
+    const { lists: counted, ranking } = r8tedRanking(here, c.id)
+    return { catalog: c, counted: counted.sort(byNewest), ranking, mine: here.filter((l) => l.catalogId === c.id && isMine(l)).sort(byNewest)[0] || null }
   })
   const other = here.filter((l) => !l.catalogId || !getCatalog(l.catalogId))
 
@@ -93,7 +94,7 @@ export default function Subcategory() {
     setParams(next)
   }
 
-  const ctx = { domainId, subId, accent, sub, groups, mine, other, here, isMine, go, params }
+  const ctx = { domainId, subId, accent, sub, groups, mine, other, here, isMine, go, params, firebaseEnabled }
 
   return (
     <div className="py-12">
@@ -147,8 +148,6 @@ export default function Subcategory() {
   )
 }
 
-// ---------------------------------------------------------------- All
-
 // ---------------------------------------------------------------- Rank one of these
 
 // The first few topics as photo stacks, each starting a list of its own. A
@@ -198,20 +197,22 @@ function RankRow({ catalogs, domainId, subId }) {
   )
 }
 
+// ---------------------------------------------------------------- All
+
 function AllView({ groups, other, accent, domainId, subId, go }) {
   const active = groups
-    .filter((g) => g.official || g.takes.length || g.mine)
-    .sort((a, b) => Number(Boolean(b.official)) - Number(Boolean(a.official)) || b.takes.length - a.takes.length)
-  const empty = groups.filter((g) => !g.official && !g.takes.length && !g.mine)
+    .filter((g) => g.counted.length || g.mine)
+    .sort((a, b) => Number(Boolean(b.ranking)) - Number(Boolean(a.ranking)) || b.counted.length - a.counted.length)
+  const empty = groups.filter((g) => !g.counted.length && !g.mine)
 
   return (
     <>
       {active.length === 0 && other.length === 0 ? (
         <p className="mt-12 font-body text-on-surface-variant">No lists yet. Rank one of the topics above to start.</p>
       ) : (
-        <div className="mt-8 grid gap-6 md:grid-cols-2">
+        <div className="mt-8 flex flex-col gap-6">
           {active.map((g) => (
-            <CatalogCard key={g.catalog.id} g={g} accent={accent} domainId={domainId} subId={subId} go={go} />
+            <TopicCard key={g.catalog.id} g={g} domainId={domainId} subId={subId} go={go} />
           ))}
         </div>
       )}
@@ -241,142 +242,143 @@ function AllView({ groups, other, accent, domainId, subId, go }) {
   )
 }
 
-function CatalogCard({ g, accent, domainId, subId, go }) {
-  const { catalog, official, takes, mine } = g
-  const officialTop = topEntry(official)
-  const crowd = crowdRanking(takes)
-  const face = officialTop || crowd[0]?.entry || catalog.items.find((i) => i.imageUrl) || null
-  const picks = topPicks(takes).slice(0, 3)
-  const handles = [...new Set(takes.map((t) => t.ownerHandle).filter(Boolean))]
+// How the leader sits across the lists: "#1 on all 3 lists", "Top 2 on all 3
+// lists", or "On 4 of 5 lists".
+function leaderLine(leader, counted) {
+  const places = counted.map((l) => ranks(l).get(leader.key)?.rank).filter(Boolean)
+  const worst = Math.max(...places)
+  if (places.length === counted.length && worst <= 3) {
+    return worst === 1 ? `#1 on all ${counted.length} lists` : `Top ${worst} on all ${counted.length} lists`
+  }
+  return `On ${places.length} of ${counted.length} lists`
+}
+
+// R8ted's #1 in front with #2 and #3 tucked behind it, smaller and darker.
+// Sizes scale from one unit so the phone version is the same shape.
+function TopStack({ top }) {
+  const [first, second, third] = top
+  const back = (c, w, left, rank, dim, z) =>
+    c && (
+      <div className="absolute bottom-0" style={{ left: `calc(var(--u) * ${left})`, width: `calc(var(--u) * ${w})`, height: `calc(var(--u) * ${w * 1.5})`, zIndex: z }}>
+        <img src={entryImage(c.entry)} onError={onImageError(c.entry)} alt="" loading="lazy"
+          className="h-full w-full rounded-md object-cover" style={{ filter: `brightness(${dim})` }} />
+        <span className="absolute right-1.5 top-1.5 rounded bg-background/85 px-1.5 py-0.5 font-mono text-[13px] font-bold">#{rank}</span>
+      </div>
+    )
+  return (
+    <div className="relative shrink-0 [--u:0.7px] sm:[--u:1px]" style={{ width: `calc(var(--u) * ${third ? 372 : second ? 296 : 200})`, height: 'calc(var(--u) * 300)' }}>
+      {back(third, 136, 236, 3, 0.55, 1)}
+      {back(second, 160, 136, 2, 0.7, 2)}
+      <div className="absolute left-0 top-0 z-[3] rounded-md shadow-[12px_0_24px_rgba(0,0,0,.55)]" style={{ width: 'calc(var(--u) * 200)', height: 'calc(var(--u) * 300)' }}>
+        <img src={entryImage(first.entry)} onError={onImageError(first.entry)} alt="" loading="lazy" className="img-muted h-full w-full rounded-md object-cover" />
+        <span className="absolute left-2 top-2 rounded bg-secondary-container px-2 py-0.5 font-mono text-base font-bold text-primary-container">#1</span>
+      </div>
+    </div>
+  )
+}
+
+const FIRSTS_MAX = 6
+
+function TopicCard({ g, domainId, subId, go }) {
+  const { catalog, counted, ranking, mine } = g
+  const top = ranking ? ranking.slice(0, 3) : []
   const myTop = topEntry(mine)
+  const firsts = counted.map((l) => ({ list: l, entry: topEntry(l) })).filter((f) => f.entry)
+  const leaderKey = top[0]?.key
   const compare = () => go('compare', catalog.id)
+  const need = MIN_LISTS - counted.length
 
   return (
-    <article
-      className={`flex flex-col overflow-hidden rounded border bg-surface-container ${
-        mine ? 'border-secondary-container shadow-[0_0_0_1px_theme(colors.secondary.container)]' : 'border-outline-variant'
-      }`}
-    >
-      <button type="button" onClick={compare} className="focus-ring group relative block h-56 overflow-hidden text-left">
-        {face && (
-          <img
-            src={entryHeroImage(face)}
-            onError={onImageError(face)}
-            alt=""
-            loading="lazy"
-            className={`absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 ${
-              official ? 'opacity-70' : 'opacity-55 saturate-[.6]'
-            }`}
-            style={{ objectPosition: 'center 25%' }}
-          />
-        )}
-        <div className="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent" aria-hidden="true" />
-        <span
-          className={`${mono} absolute left-4 top-4 rounded-sm border bg-background/75 px-2 py-1 ${
-            official ? 'border-secondary-container/50 text-secondary-container' : 'border-outline-variant text-on-surface-variant'
-          }`}
-        >
-          {official ? 'R8ted official' : 'Community only'}
+    <article className={`flex flex-col gap-5 rounded-lg border bg-surface-container p-[18px] sm:p-7 ${mine ? 'border-secondary-container/60' : 'border-outline-variant'}`}>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 className="font-ui text-2xl font-bold leading-tight sm:text-[1.875rem]">
+          <button type="button" onClick={compare} className="focus-ring text-left hover:text-secondary-container">{catalog.name}</button>
+        </h3>
+        <span className="font-body text-sm text-on-surface-variant">
+          {ranking ? `Decided by ${listsWord(counted.length)}` : `${counted.length} of ${MIN_LISTS} lists so far`}
         </span>
-        <div className="absolute inset-x-5 bottom-3 flex items-end justify-between gap-3">
-          <h2 className="font-ui text-2xl font-bold sm:text-[28px]">{catalog.name}</h2>
-          {officialTop && (
-            <span className="font-mono text-xl font-bold" style={{ color: accent }}>
-              {compositeText(officialTop.scores)}
-            </span>
-          )}
-        </div>
-      </button>
-      <div className="flex flex-1 flex-col gap-3.5 p-5">
-        <p className={`${mono} text-on-surface-variant`}>
-          {officialTop
-            ? `Official #1 ${officialTop.name} / ${rankedEntries(official.entries).length} ranked`
-            : crowd[0]
-              ? `No official list yet / crowd's #1 ${crowd[0].entry.name}`
-              : 'No official list yet'}
-        </p>
-        {takes.length > 0 && (
-          <div className="flex items-center gap-3">
-            {handles.length > 0 && (
-              <div className="flex">
-                {handles.slice(0, 4).map((h, i) => (
-                  <span key={h} className={i ? '-ml-2' : ''}>
-                    <Initials handle={h} size={28} />
-                  </span>
+      </div>
+
+      {ranking ? (
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:gap-10">
+          <TopStack top={top} />
+          <div className="flex min-w-0 flex-col gap-2.5">
+            <span className="self-start rounded border border-secondary-container/50 px-2 py-0.5 font-body text-[13px] text-secondary-container">R8ted's top 3</span>
+            <p className="font-display text-[1.875rem] font-bold leading-[1.05] sm:text-5xl">{top[0].entry.name}</p>
+            <p className="font-body text-sm text-on-surface-variant sm:text-base">
+              <span className="font-mono text-secondary-container">{avgText(top[0].avg)} average</span> · {leaderLine(top[0], counted)}
+            </p>
+            {top.length > 1 && (
+              <ol className="mt-1 flex flex-col gap-1.5 border-t border-outline-variant pt-2.5">
+                {top.slice(1).map((c) => (
+                  <li key={c.key} className="flex items-baseline gap-2.5 font-body text-[15px]">
+                    <span className="w-7 font-mono font-bold text-secondary-container">#{c.rank}</span>
+                    <span className="font-ui font-medium">{c.entry.name}</span>
+                    <span className="font-mono text-[13px] text-on-surface-variant">{avgText(c.avg)}</span>
+                  </li>
                 ))}
-              </div>
+              </ol>
             )}
-            <span className="font-body text-[15px]">
-              <strong>
-                {takes.length} {takes.length === 1 ? 'take' : 'takes'}
-              </strong>{' '}
-              <span className="text-on-surface-variant">from the community</span>
-            </span>
           </div>
-        )}
-        {picks.length > 0 && (
-          <div className="flex flex-col gap-2">
-            <p className={`${mono} text-outline`}>Their #1 picks</p>
-            <div className="flex flex-wrap gap-2">
-              {picks.map((p) => (
-                <span
-                  key={p.key}
-                  className="inline-flex items-center gap-2 rounded-full border border-outline-variant py-[3px] pl-[3px] pr-3 font-body text-[13px]"
-                >
-                  <img
-                    src={entryImage(p.entry)}
-                    onError={onImageError(p.entry)}
-                    alt=""
-                    className="h-[26px] w-[26px] rounded-full object-cover"
-                  />
-                  {p.entry.name}
-                  <span className="font-mono text-on-surface-variant">×{p.count}</span>
+        </div>
+      ) : (
+        <div className="flex items-center gap-5">
+          <div className="w-28 shrink-0 sm:w-36"><Stack catalog={catalog} /></div>
+          <p className="font-body text-[15px] text-on-surface-variant sm:text-base">
+            R8ted's ranking shows once {MIN_LISTS} people have ranked {catalog.name}.{' '}
+            <span className="text-on-surface">{need === 1 ? 'One more list to go.' : `${need} more lists to go.`}</span>
+          </p>
+        </div>
+      )}
+
+      {firsts.length > 0 && (
+        <div className="flex flex-col gap-3 border-t border-outline-variant pt-4">
+          <span className="font-body text-sm text-on-surface-variant">Each list's #1</span>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {firsts.slice(0, FIRSTS_MAX).map(({ list, entry }) => (
+              <ListLink key={list.id} id={list.id} className="focus-ring group flex min-w-0 items-center gap-2.5 rounded-md p-1 hover:bg-surface-container-high">
+                <img src={entryImage(entry)} onError={onImageError(entry)} alt="" loading="lazy"
+                  className={`h-[60px] w-10 shrink-0 rounded object-cover ${entry.catalogItemRef && entry.catalogItemRef === leaderKey ? 'outline outline-2 -outline-offset-2 outline-secondary-container' : ''}`} />
+                <span className="flex min-w-0 flex-col">
+                  <span className="truncate font-ui text-[15px] font-bold leading-tight">{entry.name}</span>
+                  <span className="truncate font-body text-[13px] text-on-surface-variant">{handleOf(list)}'s #1</span>
                 </span>
-              ))}
-            </div>
+              </ListLink>
+            ))}
           </div>
-        )}
-        {mine && myTop && (
-          <div className="flex items-center gap-3.5 rounded border border-secondary-container/45 bg-secondary-container/[0.06] px-3.5 py-2.5">
-            <img src={entryImage(myTop)} onError={onImageError(myTop)} alt="" className="h-[45px] w-9 rounded-sm object-cover" />
-            <div className="min-w-0 flex-1">
-              <p className={`${mono} text-secondary-container`}>
-                Your take{mine.visibility === 'private' ? ' / private' : ''}
-              </p>
-              <p className="mt-0.5 font-body text-sm">
-                #1 {myTop.name}{' '}
-                <span className="font-mono" style={{ color: accent }}>
-                  {compositeText(myTop.scores)}
-                </span>
-                {official && (
-                  <span className="text-on-surface-variant">
-                    {' '}
-                    / agrees with R8ted on {topOverlap(keysOf(mine), keysOf(official))} of the top 5
-                  </span>
-                )}
-              </p>
-            </div>
-            <Link
-              to={`/list/${mine.id}`}
-              className="focus-ring whitespace-nowrap font-body text-xs text-secondary-container hover:text-secondary"
-            >
-              Open yours →
-            </Link>
-          </div>
-        )}
-        <div className="mt-auto flex flex-wrap gap-5 font-body text-xs">
-          <button type="button" onClick={compare} className="focus-ring text-secondary-container hover:text-secondary">
-            Compare →
-          </button>
-          {!mine && (
-            <Link
-              to={`/new/${domainId}/${subId}?catalog=${catalog.id}`}
-              className="focus-ring text-on-surface-variant hover:text-on-surface"
-            >
-              Rank it yourself
-            </Link>
+          {firsts.length > FIRSTS_MAX && (
+            <button type="button" onClick={compare} className="focus-ring self-start font-body text-[13px] text-secondary-container hover:text-secondary">
+              +{firsts.length - FIRSTS_MAX} more lists
+            </button>
           )}
         </div>
+      )}
+
+      {mine && myTop && (
+        <div className="flex items-center gap-3.5 rounded border border-secondary-container/45 bg-secondary-container/[0.06] px-3.5 py-2.5">
+          <img src={entryImage(myTop)} onError={onImageError(myTop)} alt="" className="h-[45px] w-[30px] shrink-0 rounded-sm object-cover" />
+          <p className="min-w-0 flex-1 font-body text-sm">
+            <span className="text-secondary-container">Your #1</span> {myTop.name}
+            {ranking && (
+              <span className="text-on-surface-variant"> · agrees with R8ted on {topOverlap(keysOf(mine), ranking.map((c) => c.key))} of the top 5</span>
+            )}
+            {mine.visibility === 'private' && <span className="text-on-surface-variant"> · private, so it doesn't count</span>}
+          </p>
+          <Link to={`/list/${mine.id}`} className="focus-ring whitespace-nowrap font-body text-[13px] text-secondary-container hover:text-secondary">
+            Open yours →
+          </Link>
+        </div>
+      )}
+
+      <div className="flex flex-wrap items-center gap-3">
+        {!mine && (
+          <Link to={`/new/${domainId}/${subId}?catalog=${catalog.id}`} className="focus-ring btn-primary">
+            Rank it yourself
+          </Link>
+        )}
+        <button type="button" onClick={compare} className="focus-ring inline-flex min-h-11 items-center px-2 font-ui text-[15px] font-medium text-secondary-container hover:text-secondary">
+          {ranking ? "See R8ted's full ranking →" : `See the ${listsWord(counted.length)} →`}
+        </button>
       </div>
     </article>
   )
@@ -384,23 +386,20 @@ function CatalogCard({ g, accent, domainId, subId, go }) {
 
 // ---------------------------------------------------------------- Explore
 
-function ExploreView({ groups, here, accent, sub, domainId, subId }) {
-  const officials = groups
-    .map((g) => g.official)
-    .filter(Boolean)
-    .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)) || byNewest(a, b))
-  const feed = here.filter((l) => !isEditorial(l) && l.visibility !== 'private').sort(byNewest)
+function ExploreView({ groups, here, accent, sub, domainId, subId, go }) {
+  const slides = groups.filter((g) => g.ranking).sort((a, b) => b.counted.length - a.counted.length)
+  const feed = here.filter((l) => l.visibility !== 'private' && rankedEntries(l.entries).length > 0).sort(byNewest)
 
   return (
     <>
-      {officials.length > 0 && <OfficialCarousel lists={officials} accent={accent} />}
+      {slides.length > 0 && <RankingCarousel slides={slides} accent={accent} go={go} />}
       <div className="mt-12 flex items-baseline justify-between gap-4">
-        <h2 className="font-display text-headline-md">Community</h2>
+        <h2 className="font-display text-headline-md">Everyone's lists</h2>
         {feed.length > 0 && <span className={`${mono} text-on-surface-variant`}>Newest first</span>}
       </div>
       {feed.length === 0 ? (
         <p className="mt-4 font-body text-on-surface-variant">
-          Nobody else has ranked anything in {sub.name} yet.{' '}
+          Nobody has ranked anything in {sub.name} yet.{' '}
           <Link to={`/new/${domainId}/${subId}`} className="focus-ring text-secondary-container underline underline-offset-4">
             Be the first.
           </Link>
@@ -444,62 +443,59 @@ function ExploreView({ groups, here, accent, sub, domainId, subId }) {
   )
 }
 
-// The official lists, one at a time, crossfading every seven seconds like the
-// Home hero; dots jump between them and hovering pauses.
-function OfficialCarousel({ lists, accent }) {
+// R8ted's top 3 for each ranked topic, one at a time, crossfading every seven
+// seconds like the Home hero; dots jump between them and hovering pauses.
+function RankingCarousel({ slides, accent, go }) {
   const [slide, setSlide] = useState(0)
   const [paused, setPaused] = useState(false)
   useEffect(() => {
-    if (lists.length < 2 || paused) return undefined
+    if (slides.length < 2 || paused) return undefined
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return undefined
     const t = setTimeout(() => setSlide((s) => s + 1), 7000)
     return () => clearTimeout(t)
-  }, [lists.length, slide, paused])
-  const active = slide % lists.length
-  const current = lists[active]
+  }, [slides.length, slide, paused])
+  const active = slide % slides.length
+  const current = slides[active]
 
   return (
     <section
       aria-roledescription="carousel"
-      aria-label="Official lists"
+      aria-label="R8ted's rankings"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
       className="relative mt-8 h-[400px] overflow-hidden rounded border border-outline-variant sm:h-[380px]"
     >
-      {lists.map((l, i) => {
-        const ranked = rankedEntries(l.entries)
+      {slides.map((g, i) => {
+        const top = g.ranking.slice(0, 3)
         return (
           <div
-            key={l.id}
+            key={g.catalog.id}
             aria-hidden={i !== active}
-            data-official-slide={i === active ? 'on' : undefined}
             className={`absolute inset-0 transition-opacity duration-1000 ${i === active ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
           >
             <img
-              src={entryHeroImage(ranked[0])}
-              onError={onImageError(ranked[0])}
+              src={entryHeroImage(top[0].entry)}
+              onError={onImageError(top[0].entry)}
               alt=""
               className="absolute inset-0 h-full w-full object-cover opacity-60"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/40 to-background/10" aria-hidden="true" />
             <div className="absolute inset-x-6 bottom-16 flex flex-col gap-3.5 sm:inset-x-10">
               <span className={`${mono} self-start rounded-sm border border-secondary-container/50 px-2 py-1 text-secondary-container`}>
-                R8ted official
+                R8ted's top 3 · from {listsWord(g.counted.length)}
               </span>
-              <h2 className="font-display text-4xl font-bold uppercase tracking-tight sm:text-[52px] sm:leading-[1.05]">{l.title}</h2>
-              <p className={mono} style={{ color: accent }}>
-                {l.scoreLabels.join(' / ')}
-              </p>
-              <div className="mt-1 hidden flex-wrap gap-3 sm:flex">
-                {ranked.slice(0, 3).map((e, r) => (
-                  <div key={e.id} className="flex items-center gap-3 rounded border border-outline-variant bg-background/70 py-2 pl-2 pr-3.5">
+              <h2 className="font-display text-4xl font-bold uppercase tracking-tight sm:text-[52px] sm:leading-[1.05]">{g.catalog.name}</h2>
+              <div className="mt-1 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-3">
+                {top.map((c) => (
+                  <div key={c.key} className="flex items-center gap-3 self-start rounded border border-outline-variant bg-background/70 py-1.5 pl-2 pr-3.5 sm:py-2">
                     <span className="font-mono text-[13px] font-bold" style={{ color: accent }}>
-                      0{r + 1}
+                      0{c.rank}
                     </span>
-                    <img src={entryImage(e)} onError={onImageError(e)} alt="" className="h-[50px] w-10 rounded-sm object-cover" />
-                    <span className="font-ui text-[15px] font-bold">{e.name}</span>
-                    <span className="font-mono text-[13px] text-on-surface-variant">{compositeText(e.scores)}</span>
+                    <img src={entryImage(c.entry)} onError={onImageError(c.entry)} alt="" className="hidden h-[50px] w-10 rounded-sm object-cover sm:block" />
+                    <span className="font-ui text-[15px] font-bold">{c.entry.name}</span>
+                    <span className="font-mono text-[13px] text-on-surface-variant">{avgText(c.avg)}</span>
                   </div>
                 ))}
               </div>
@@ -507,14 +503,14 @@ function OfficialCarousel({ lists, accent }) {
           </div>
         )
       })}
-      {lists.length > 1 && (
-        <div className="absolute bottom-7 left-6 flex items-center gap-2 sm:left-10" role="group" aria-label="Choose an official list">
-          {lists.map((l, i) => (
+      {slides.length > 1 && (
+        <div className="absolute bottom-7 left-6 flex items-center gap-2 sm:left-10" role="group" aria-label="Choose a topic">
+          {slides.map((g, i) => (
             <button
-              key={l.id}
+              key={g.catalog.id}
               type="button"
               onClick={() => setSlide(i)}
-              aria-label={`Show ${l.title}`}
+              aria-label={`Show ${g.catalog.name}`}
               aria-current={i === active}
               className={`focus-ring h-2 rounded-full transition-all duration-300 ${
                 i === active ? 'w-5 bg-secondary-container' : 'w-2 bg-on-surface/30 hover:bg-on-surface/60'
@@ -522,17 +518,17 @@ function OfficialCarousel({ lists, accent }) {
             />
           ))}
           <span className={`${mono} ml-2.5 text-on-surface-variant`}>
-            {active + 1} / {lists.length}
+            {active + 1} / {slides.length}
           </span>
         </div>
       )}
-      <ListLink
-        id={current.id}
-        picture={() => document.querySelector('[data-official-slide="on"] img')}
+      <button
+        type="button"
+        onClick={() => go('compare', current.catalog.id)}
         className="focus-ring absolute bottom-6 right-6 font-body text-xs text-secondary-container hover:text-secondary sm:right-10"
       >
-        Open list →
-      </ListLink>
+        Full ranking →
+      </button>
     </section>
   )
 }
@@ -550,7 +546,6 @@ function YoursView({ mine, groups, accent, domainId, subId, sub, go }) {
           {mine.map((l) => {
             const g = groups.find((x) => x.catalog.id === l.catalogId)
             const top = topEntry(l)
-            const crowdKeys = g ? crowdRanking(g.takes.filter((t) => t.id !== l.id)).map((c) => c.key) : []
             return (
               <article
                 key={l.id}
@@ -589,13 +584,9 @@ function YoursView({ mine, groups, accent, domainId, subId, sub, go }) {
                   )}
                   {g && top && (
                     <p className="font-body text-sm text-on-surface-variant">
-                      {g.official
-                        ? `Agrees with R8ted on ${topOverlap(keysOf(l), keysOf(g.official))} of the top 5.`
-                        : 'No official list to compare yet.'}
-                      <br />
-                      {crowdKeys.length
-                        ? `Agrees with the crowd on ${topOverlap(keysOf(l), crowdKeys)} of the top 5.`
-                        : 'No other lists to compare with yet.'}
+                      {g.ranking
+                        ? `Agrees with R8ted on ${topOverlap(keysOf(l), g.ranking.map((c) => c.key))} of the top 5.`
+                        : `R8ted's ranking shows once ${MIN_LISTS} people rank ${g.catalog.name} (${g.counted.length} so far).`}
                     </p>
                   )}
                   <div className="mt-auto flex flex-wrap gap-5 pt-2 font-body text-xs">
@@ -629,10 +620,10 @@ function YoursView({ mine, groups, accent, domainId, subId, sub, go }) {
               >
                 <span className="font-ui text-[17px] font-bold">{g.catalog.name}</span>
                 <span className="font-body text-[13px] text-on-surface-variant">
-                  {g.takes.length
-                    ? `${g.takes.length} ${g.takes.length === 1 ? 'take' : 'takes'}${g.official ? ' + official' : ''}`
-                    : g.official
-                      ? 'Official list only'
+                  {g.ranking
+                    ? `R8ted's #1: ${g.ranking[0].entry.name}`
+                    : g.counted.length
+                      ? `${listsWord(g.counted.length)} so far`
                       : 'Nobody yet: be first'}
                 </span>
                 <span className="mt-1.5 font-body text-xs text-secondary-container">+ Rank it</span>
@@ -648,48 +639,40 @@ function YoursView({ mine, groups, accent, domainId, subId, sub, go }) {
 // ---------------------------------------------------------------- Compare
 
 function CompareView({ groups, accent, domainId, subId, params, go }) {
-  // Same order as All: official first, then ones you've ranked, then most takes.
+  // Same order as All: ranked topics first, then ones you've ranked, then most lists.
   const options = groups
-    .filter((g) => g.official || g.takes.length || g.mine)
+    .filter((g) => g.counted.length || g.mine)
     .sort(
       (a, b) =>
-        Number(Boolean(b.official)) - Number(Boolean(a.official)) ||
+        Number(Boolean(b.ranking)) - Number(Boolean(a.ranking)) ||
         Number(Boolean(b.mine)) - Number(Boolean(a.mine)) ||
-        b.takes.length - a.takes.length
+        b.counted.length - a.counted.length
     )
   if (options.length === 0)
-    return <p className="mt-10 font-body text-on-surface-variant">Nothing to compare yet. Rank a catalog to start.</p>
+    return <p className="mt-10 font-body text-on-surface-variant">Nothing to compare yet. Rank a topic to start.</p>
   const g = options.find((x) => x.catalog.id === params.get('catalog')) || options[0]
-  const { official, mine } = g
-  const crowdLists = g.takes.filter((t) => !mine || t.id !== mine.id)
-  const crowd = crowdRanking(crowdLists)
-  const officialRanks = ranks(official)
+  const { mine, ranking, counted } = g
   const myRanks = ranks(mine)
-  const crowdRanks = new Map(crowd.map((c) => [c.key, c]))
-  const officialTop = topEntry(official)
+  const rankingByKey = new Map((ranking || []).map((c) => [c.key, c]))
+  const leader = ranking?.[0]
   const myTop = topEntry(mine)
-
-  // Rows: the crowd's order when there is a crowd, else the official order.
-  const rows = (crowd.length
-    ? crowd.map((c) => ({ key: c.key, entry: c.entry, avg: c.avg }))
-    : [...officialRanks].map(([key, r]) => ({ key, entry: r.entry, avg: null }))
-  ).slice(0, 10)
+  const rows = (ranking || []).slice(0, 10)
 
   let outlier = null
-  if (mine && crowd.length) {
+  if (mine && ranking) {
     for (const [key, r] of myRanks) {
       if (r.rank > 5) continue
-      const c = crowdRanks.get(key)
+      const c = rankingByKey.get(key)
       if (!c) continue
       const gap = Math.abs(c.rank - r.rank)
-      if (!outlier || gap > outlier.gap) outlier = { gap, name: r.entry.name, crowdRank: c.rank }
+      if (!outlier || gap > outlier.gap) outlier = { gap, name: r.entry.name, rank: c.rank }
     }
   }
 
   return (
     <>
       <div className="mt-6 flex flex-wrap items-center gap-2.5">
-        <span className={`${mono} mr-1 text-outline`}>Catalog</span>
+        <span className={`${mono} mr-1 text-outline`}>Topic</span>
         {options.map((o) => (
           <button
             key={o.catalog.id}
@@ -707,10 +690,10 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
         ))}
       </div>
 
-      <section className="mt-6 grid gap-px overflow-hidden rounded border border-outline-variant bg-outline-variant md:grid-cols-3">
-        <Panel label="R8ted official #1" color="text-on-surface-variant" entry={officialTop}
-          line={officialTop ? `${compositeText(officialTop.scores)} / the official list` : null}
-          empty="No official list yet" />
+      <section className="mt-6 grid gap-px overflow-hidden rounded border border-outline-variant bg-outline-variant md:grid-cols-2">
+        <Panel label="R8ted's #1" color="text-secondary-container" entry={leader?.entry}
+          line={leader ? `${avgText(leader.avg)} average across ${listsWord(counted.length)}` : null}
+          empty={`R8ted's ranking shows once ${MIN_LISTS} people rank it. ${counted.length} so far.`} />
         <Panel label="Your #1" color="text-secondary-container" entry={myTop} ring
           line={myTop ? `${compositeText(myTop.scores)} / ${mine.title}` : null}
           empty={
@@ -718,36 +701,26 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
               Rank it to see where you land
             </Link>
           } />
-        <Panel label="The crowd's #1" entry={crowd[0]?.entry} style={{ color: accent }}
-          line={crowd[0] ? `${crowd[0].avg.toFixed(2)} average across ${crowdLists.length} ${crowdLists.length === 1 ? 'list' : 'lists'}` : null}
-          empty="No community lists yet" />
       </section>
 
-      {mine && myTop && (official || crowd.length > 0) && (
+      {mine && myTop && ranking && (
         <p className="mt-3.5 rounded border border-secondary-container/45 bg-secondary-container/[0.06] px-4 py-3 font-body text-sm">
-          {official && <>You agree with R8ted on <strong>{topOverlap(keysOf(mine), keysOf(official))} of the top 5</strong>. </>}
-          {crowd.length > 0 && <>You agree with the crowd on <strong>{topOverlap(keysOf(mine), crowd.map((c) => c.key))}</strong>. </>}
+          You agree with R8ted on <strong>{topOverlap(keysOf(mine), ranking.map((c) => c.key))} of the top 5</strong>.{' '}
           {outlier && outlier.gap > 0 && (
-            <>Your biggest outlier: <strong>{outlier.name}</strong>, the crowd has them {ordinal(outlier.crowdRank)}.</>
+            <>Your biggest outlier: <strong>{outlier.name}</strong>, R8ted has it {ordinal(outlier.rank)}.</>
           )}
         </p>
       )}
 
       {rows.length > 0 && (
         <>
-          <div className="mt-10 flex items-baseline justify-between gap-4">
-            <h2 className="font-display text-headline-md">{crowd.length ? 'Crowd consensus' : 'The official ranking'}</h2>
-            {official && (
-              <Link to={`/list/${official.id}`} className="focus-ring font-body text-xs text-secondary-container">
-                Official list →
-              </Link>
-            )}
-          </div>
+          <h2 className="mt-10 font-display text-headline-md">R8ted's ranking</h2>
+          <p className="mt-1 font-body text-sm text-on-surface-variant">Every list's scores, averaged. Picks most lists ranked come first.</p>
           <div className="mt-3 overflow-x-auto rounded border border-outline-variant">
-            <table className="w-full min-w-[560px] border-collapse bg-surface-container-low font-body text-sm">
+            <table className="w-full min-w-[520px] border-collapse bg-surface-container-low font-body text-sm">
               <thead>
                 <tr>
-                  {['Crowd', 'Item', crowd.length ? 'Avg score' : 'Score', 'R8ted rank', 'Your rank'].map((h) => (
+                  {['R8ted', 'Pick', 'Avg score', 'Lists', 'Your rank'].map((h) => (
                     <th key={h} className={`${mono} px-4 py-2.5 text-left font-normal ${h === 'Your rank' ? 'text-secondary-container' : 'text-outline'}`}>
                       {h}
                     </th>
@@ -756,22 +729,18 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
               </thead>
               <tbody>
                 {rows.map((r) => {
-                  const c = crowdRanks.get(r.key)
-                  const o = officialRanks.get(r.key)
                   const y = myRanks.get(r.key)
                   return (
                     <tr key={r.key} className="border-t border-surface-container-highest">
-                      <td className="px-4 py-2.5 font-mono font-bold">{c ? pad(c.rank) : '—'}</td>
+                      <td className="px-4 py-2.5 font-mono font-bold">{pad(r.rank)}</td>
                       <td className="px-4 py-2.5">
                         <span className="flex items-center gap-3 font-ui text-base font-bold">
                           <img src={entryImage(r.entry)} onError={onImageError(r.entry)} alt="" className="h-[35px] w-7 rounded-sm object-cover" />
                           {r.entry.name}
                         </span>
                       </td>
-                      <td className="px-4 py-2.5 font-mono" style={{ color: accent }}>
-                        {r.avg !== null ? r.avg.toFixed(2) : compositeText(o?.entry.scores)}
-                      </td>
-                      <td className="px-4 py-2.5 font-mono text-on-surface-variant">{o ? pad(o.rank) : '—'}</td>
+                      <td className="px-4 py-2.5 font-mono" style={{ color: accent }}>{avgText(r.avg)}</td>
+                      <td className="px-4 py-2.5 font-mono text-on-surface-variant">{r.n} of {counted.length}</td>
                       <td className="px-4 py-2.5 font-mono font-bold text-secondary-container">{y ? pad(y.rank) : '—'}</td>
                     </tr>
                   )
@@ -782,17 +751,17 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
         </>
       )}
 
-      {g.takes.length > 0 && (
+      {counted.length > 0 && (
         <div className="mt-7 flex flex-col gap-2 rounded border border-outline-variant px-5 py-4">
           <span className="font-body text-[15px]">
             <strong>
-              {g.takes.length} {g.takes.length === 1 ? 'list ranks' : 'lists rank'} {g.catalog.name}
+              {counted.length} {counted.length === 1 ? 'list counts' : 'lists count'} toward R8ted's {g.catalog.name}
             </strong>
           </span>
           <div className="flex flex-wrap gap-x-4 gap-y-1 font-body text-[13px]">
-            {g.takes.map((t) => (
+            {counted.map((t) => (
               <Link key={t.id} to={`/list/${t.id}`} className="focus-ring text-on-surface-variant hover:text-secondary-container">
-                {t.ownerId === GUEST ? 'yours (this browser)' : `@${t.ownerHandle || 'unknown'}`}: {t.title}
+                {handleOf(t)}: {t.title}
               </Link>
             ))}
           </div>
@@ -865,7 +834,7 @@ function ListGrid({ lists, accent }) {
               <p className={`${mono} mt-4 text-on-surface-variant`}>
                 {ranked.length} ranked{top ? ` / #1 ${top.name}` : ''}
               </p>
-              {!isEditorial(l) && (
+              {l.ownerId && (
                 <p className="mt-2 font-body text-[13px] text-outline">
                   {l.ownerId === GUEST ? 'guest list / this browser' : `by @${l.ownerHandle || 'unknown'}`}
                   {l.visibility === 'private' && ' / private'}
