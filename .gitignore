@@ -4,3 +4,4 @@ dist
 .env.local
 scripts/.image-cache
 notes/
+public/image-report.json

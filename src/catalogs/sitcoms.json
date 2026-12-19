@@ -10,7 +10,10 @@
     {
       "id": "friends",
       "name": "Friends",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+      "imageUrl": "img/c/sitcoms/friends.webp",
+      "imageCredit": "Friends (1994) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1668",
       "meta": {
         "years": "1994-2004",
         "network": "NBC"
@@ -19,7 +22,10 @@
     {
       "id": "modern-family",
       "name": "Modern Family",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+      "imageUrl": "img/c/sitcoms/modern-family.webp",
+      "imageCredit": "Modern Family poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1421",
       "meta": {
         "years": "2009-2020",
         "network": "ABC"
@@ -28,7 +34,10 @@
     {
       "id": "the-office",
       "name": "The Office",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
+      "imageUrl": "img/c/sitcoms/the-office.webp",
+      "imageCredit": "The Office poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2316",
       "meta": {
         "years": "2005-2013",
         "network": "NBC"
@@ -37,7 +46,10 @@
     {
       "id": "seinfeld",
       "name": "Seinfeld",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+      "imageUrl": "img/c/sitcoms/seinfeld.webp",
+      "imageCredit": "Seinfeld (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1400",
       "meta": {
         "years": "1989-1998",
         "network": "NBC"
@@ -46,7 +58,10 @@
     {
       "id": "how-i-met-your-mother",
       "name": "How I Met Your Mother",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+      "imageUrl": "img/c/sitcoms/how-i-met-your-mother.webp",
+      "imageCredit": "How I Met Your Mother (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1100",
       "meta": {
         "years": "2005-2014",
         "network": "CBS"
@@ -55,7 +70,10 @@
     {
       "id": "brooklyn-nine-nine",
       "name": "Brooklyn Nine-Nine",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
+      "imageUrl": "img/c/sitcoms/brooklyn-nine-nine.webp",
+      "imageCredit": "Brooklyn Nine-Nine (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/48891",
       "meta": {
         "years": "2013-2021",
         "network": "Fox / NBC"
@@ -64,7 +82,10 @@
     {
       "id": "it-s-always-sunny-in-philadelphia",
       "name": "It's Always Sunny in Philadelphia",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+      "imageUrl": "img/c/sitcoms/it-s-always-sunny-in-philadelphia.webp",
+      "imageCredit": "It's Always Sunny in Philadelphia (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2710",
       "meta": {
         "years": "2005-",
         "network": "FX / FXX"
@@ -73,7 +94,10 @@
     {
       "id": "new-girl",
       "name": "New Girl",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
+      "imageUrl": "img/c/sitcoms/new-girl.webp",
+      "imageCredit": "New Girl (2011) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1420",
       "meta": {
         "years": "2011-2018",
         "network": "Fox"
@@ -82,7 +106,10 @@
     {
       "id": "abbott-elementary",
       "name": "Abbott Elementary",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/nBe1e3JJEZ6veGrVXNF0fRoLu56.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/nBe1e3JJEZ6veGrVXNF0fRoLu56.jpg",
+      "imageUrl": "img/c/sitcoms/abbott-elementary.webp",
+      "imageCredit": "Abbott Elementary poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/125935",
       "meta": {
         "years": "2021-",
         "network": "ABC"
@@ -91,7 +118,10 @@
     {
       "id": "arrested-development",
       "name": "Arrested Development",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg",
+      "imageUrl": "img/c/sitcoms/arrested-development.webp",
+      "imageCredit": "Arrested Development (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4589",
       "meta": {
         "years": "2003-2019",
         "network": "Fox / Netflix"
@@ -100,7 +130,10 @@
     {
       "id": "parks-and-recreation",
       "name": "Parks and Recreation",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
+      "imageUrl": "img/c/sitcoms/parks-and-recreation.webp",
+      "imageCredit": "Parks and Recreation (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/8592",
       "meta": {
         "years": "2009-2015",
         "network": "NBC"
@@ -109,7 +142,10 @@
     {
       "id": "the-goldbergs",
       "name": "The Goldbergs",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/3aQipkhSCHUmaHjImqEqT80k6GP.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/3aQipkhSCHUmaHjImqEqT80k6GP.jpg",
+      "imageUrl": "img/c/sitcoms/the-goldbergs.webp",
+      "imageCredit": "The Goldbergs (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/49009",
       "meta": {
         "years": "2013-2023",
         "network": "ABC"
@@ -118,7 +154,10 @@
     {
       "id": "community",
       "name": "Community",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
+      "imageUrl": "img/c/sitcoms/community.webp",
+      "imageCredit": "Community (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/18347",
       "meta": {
         "years": "2009-2015",
         "network": "NBC / Yahoo"
@@ -127,7 +166,10 @@
     {
       "id": "malcolm-in-the-middle",
       "name": "Malcolm in the Middle",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/uftxEWbn3OSykTy4DX4BrdVeiuv.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/uftxEWbn3OSykTy4DX4BrdVeiuv.jpg",
+      "imageUrl": "img/c/sitcoms/malcolm-in-the-middle.webp",
+      "imageCredit": "Malcolm in the Middle poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2004",
       "meta": {
         "years": "2000-2006",
         "network": "Fox"
@@ -136,7 +178,10 @@
     {
       "id": "30-rock",
       "name": "30 Rock",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
+      "imageUrl": "img/c/sitcoms/30-rock.webp",
+      "imageCredit": "30 Rock (2006) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4608",
       "meta": {
         "years": "2006-2013",
         "network": "NBC"

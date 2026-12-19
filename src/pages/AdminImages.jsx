@@ -8,6 +8,11 @@
 // linked per catalog when running under `npm run dev`.
 // Each catalog also names the lists built from it, since those are where a
 // wrong image would actually show.
+//
+// December 2026: tiles also carry what scripts/check-images.mjs found
+// (public/image-report.json, rebuilt on every ship and by npm run
+// check-images): too small, same picture twice, very dark or bright, and so
+// on, with a Needs attention filter. The check never blocks a ship.
 
 import { useTitle } from '../lib/useTitle'
 import { useEffect, useMemo, useState } from 'react'
@@ -36,10 +41,47 @@ async function saveGrade(catalog, grade) {
 
 const FILTERS = [
   ['all', 'All'],
+  ['attention', 'Needs attention'],
   ['missing', 'Missing'],
   ['local', 'Self-hosted'],
   ['external', 'External link'],
 ]
+
+// What the image check's problem codes mean, in plain words.
+const PROBLEMS = {
+  missing: () => 'No picture',
+  external: (d) => `Loads from ${d}`,
+  broken: () => 'File missing',
+  small: (d) => `Too small (${d})`,
+  duplicate: (d) => `Same picture as ${d}`,
+  dark: () => 'Very dark',
+  bright: () => 'Very bright',
+}
+const SUMMARY = {
+  missing: 'with no picture',
+  external: 'loading from other sites',
+  broken: 'with a missing file',
+  small: 'too small',
+  duplicate: 'repeated pictures',
+  dark: 'very dark',
+  bright: 'very bright',
+}
+const describe = ({ problem, detail }) => (PROBLEMS[problem] || (() => problem))(detail)
+
+function useImageReport() {
+  const [report, setReport] = useState(undefined)
+  useEffect(() => {
+    let live = true
+    fetch(`${import.meta.env.BASE_URL}image-report.json`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null)
+      .then((j) => live && setReport(j))
+    return () => {
+      live = false
+    }
+  }, [])
+  return report
+}
 
 function kind(item) {
   const url = item.imageUrl || ''
@@ -51,6 +93,8 @@ export default function AdminImages() {
   useTitle('Catalog images')
   const { isAdmin: canEdit } = useAuth()
   const [lists] = useLists()
+  const report = useImageReport()
+  const problemsOf = (catalog, item) => report?.items?.[`${catalog.id}:${item.id}`] || []
   const [filter, setFilter] = useState('all')
   const [query, setQuery] = useState('')
   const [show, setShow] = useState('all')
@@ -66,13 +110,19 @@ export default function AdminImages() {
   }, [lists])
 
   const totals = useMemo(() => {
-    const t = { all: 0, missing: 0, local: 0, external: 0 }
+    const t = { all: 0, attention: 0, missing: 0, local: 0, external: 0 }
     for (const c of catalogs) for (const i of c.items) {
       t.all++
       t[kind(i)]++
+      if (report?.items?.[`${c.id}:${i.id}`]) t.attention++
     }
     return t
-  }, [catalogs])
+  }, [catalogs, report])
+  const problemCounts = useMemo(() => {
+    const m = {}
+    for (const ps of Object.values(report?.items || {})) for (const p of ps) m[p.problem] = (m[p.problem] || 0) + 1
+    return m
+  }, [report])
 
   if (!canEdit)
     return (
@@ -114,7 +164,7 @@ export default function AdminImages() {
       catalog: c,
       items: c.items.filter(
         (i) =>
-          (filter === 'all' || kind(i) === filter) &&
+          (filter === 'all' || (filter === 'attention' ? problemsOf(c, i).length > 0 : kind(i) === filter)) &&
           (!q || i.name.toLowerCase().includes(q) || c.name.toLowerCase().includes(q)),
       ),
     }))
@@ -146,6 +196,22 @@ export default function AdminImages() {
         A catalog is offered when at least {Math.round(MIN_IMAGE_SHARE * 100)}% of its items have images and its grade is C or better (ungraded passes
         for now). Hidden catalogs drop out of the New List flow; lists already made from them keep working.
         {!import.meta.env.DEV && ' Grades can be changed under npm run dev.'}
+      </p>
+      <p className="mt-2 max-w-3xl font-body text-sm text-on-surface-variant">
+        {report === undefined ? (
+          'Loading the image check...'
+        ) : report === null ? (
+          <>No image check yet. Run <code className="font-mono text-on-surface">npm run check-images</code>; it also runs on every ship.</>
+        ) : (
+          <>
+            <span className="text-on-surface">Image check</span> ({new Date(report.generatedAt).toLocaleDateString()}):{' '}
+            {Object.keys(problemCounts).length === 0
+              ? 'nothing to fix.'
+              : Object.entries(problemCounts)
+                  .map(([p, n]) => `${n} ${SUMMARY[p] || p}`)
+                  .join(', ') + '. Use Needs attention to see them.'}
+          </>
+        )}
       </p>
       {gradeError && <p className="mt-2 font-body text-sm text-error">Grade not saved: {gradeError}</p>}
 
@@ -263,6 +329,7 @@ export default function AdminImages() {
               <div className="mt-3 grid grid-cols-2 gap-2">
                 {items.map((item) => {
                   const k = kind(item)
+                  const problems = problemsOf(catalog, item)
                   // Under npm run dev a tile opens the studio on its catalog.
                   const Tile = import.meta.env.DEV ? Link : 'div'
                   return (
@@ -285,6 +352,11 @@ export default function AdminImages() {
                       <figcaption className="mt-1 truncate font-body text-[13px] text-on-surface-variant" title={item.name}>
                         {item.name}
                       </figcaption>
+                      {problems.map((p) => (
+                        <span key={p.problem} className="mt-1 block truncate rounded-sm bg-error/10 px-1.5 py-0.5 font-body text-[13px] text-error" title={describe(p)}>
+                          {describe(p)}
+                        </span>
+                      ))}
                     </figure>
                   )
                 })}

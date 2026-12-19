@@ -10,7 +10,10 @@
     {
       "id": "inception",
       "name": "Inception",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+      "imageUrl": "img/c/heist-movies/inception.webp",
+      "imageCredit": "Inception poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2010",
         "director": "Christopher Nolan"
@@ -19,7 +22,10 @@
     {
       "id": "crime-101",
       "name": "Crime 101",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+      "imageUrl": "img/c/heist-movies/crime-101.webp",
+      "imageCredit": "Crime 101 poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2025",
         "director": "Bart Layton"
@@ -28,7 +34,10 @@
     {
       "id": "now-you-see-me",
       "name": "Now You See Me",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
+      "imageUrl": "img/c/heist-movies/now-you-see-me.webp",
+      "imageCredit": "Now You See Me poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2013",
         "director": "Louis Leterrier"
@@ -37,7 +46,10 @@
     {
       "id": "heat",
       "name": "Heat",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+      "imageUrl": "img/c/heist-movies/heat.webp",
+      "imageCredit": "Heat (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/949",
       "meta": {
         "year": "1995",
         "director": "Michael Mann"
@@ -46,7 +58,10 @@
     {
       "id": "ocean-s-eleven",
       "name": "Ocean's Eleven",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
+      "imageUrl": "img/c/heist-movies/ocean-s-eleven.webp",
+      "imageCredit": "Ocean's Eleven poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2001",
         "director": "Steven Soderbergh"
@@ -55,7 +70,10 @@
     {
       "id": "the-usual-suspects",
       "name": "The Usual Suspects",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+      "imageUrl": "img/c/heist-movies/the-usual-suspects.webp",
+      "imageCredit": "The Usual Suspects poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "1995",
         "director": "Bryan Singer"
@@ -64,7 +82,10 @@
     {
       "id": "baby-driver",
       "name": "Baby Driver",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg",
+      "imageUrl": "img/c/heist-movies/baby-driver.webp",
+      "imageCredit": "Baby Driver (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/339403",
       "meta": {
         "year": "2017",
         "director": "Edgar Wright"
@@ -73,7 +94,10 @@
     {
       "id": "den-of-thieves",
       "name": "Den of Thieves",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/dAP5NpkrMMczir5dUPjRR6ywqgz.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/dAP5NpkrMMczir5dUPjRR6ywqgz.jpg",
+      "imageUrl": "img/c/heist-movies/den-of-thieves.webp",
+      "imageCredit": "Den of Thieves poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/449443",
       "meta": {
         "year": "2018",
         "director": "Christian Gudegast"
@@ -82,7 +106,10 @@
     {
       "id": "logan-lucky",
       "name": "Logan Lucky",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/mQrhrBaaHvRfBQq0Px3HtVbH9iE.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/mQrhrBaaHvRfBQq0Px3HtVbH9iE.jpg",
+      "imageUrl": "img/c/heist-movies/logan-lucky.webp",
+      "imageCredit": "Logan Lucky poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2017",
         "director": "Steven Soderbergh"
@@ -91,7 +118,10 @@
     {
       "id": "the-italian-job",
       "name": "The Italian Job",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/eSkjK4kctyrWpFhxl35GPvSs6tI.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/eSkjK4kctyrWpFhxl35GPvSs6tI.jpg",
+      "imageUrl": "img/c/heist-movies/the-italian-job.webp",
+      "imageCredit": "The Italian Job poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2003",
         "director": "F. Gary Gray"
@@ -100,7 +130,10 @@
     {
       "id": "the-town",
       "name": "The Town",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/3NIzyXkfylsjflRKSz8Fts3lXzm.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/3NIzyXkfylsjflRKSz8Fts3lXzm.jpg",
+      "imageUrl": "img/c/heist-movies/the-town.webp",
+      "imageCredit": "The Town poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2010",
         "director": "Ben Affleck"
@@ -109,7 +142,10 @@
     {
       "id": "inside-man",
       "name": "Inside Man",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/ffMUgkDZICNiyaws1Jkv8qG8uFW.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/ffMUgkDZICNiyaws1Jkv8qG8uFW.jpg",
+      "imageUrl": "img/c/heist-movies/inside-man.webp",
+      "imageCredit": "Inside Man poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2006",
         "director": "Spike Lee"
@@ -118,7 +154,10 @@
     {
       "id": "the-thomas-crown-affair",
       "name": "The Thomas Crown Affair",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/5yqs1MVlqdIg1DY5adC5jFx3d7j.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/5yqs1MVlqdIg1DY5adC5jFx3d7j.jpg",
+      "imageUrl": "img/c/heist-movies/the-thomas-crown-affair.webp",
+      "imageCredit": "The Thomas Crown Affair poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "1999",
         "director": "John McTiernan"
@@ -127,7 +166,10 @@
     {
       "id": "the-sting",
       "name": "The Sting",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/ckmYng37zey8INYf6d10cVgIG93.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/ckmYng37zey8INYf6d10cVgIG93.jpg",
+      "imageUrl": "img/c/heist-movies/the-sting.webp",
+      "imageCredit": "The Sting poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "1973",
         "director": "George Roy Hill"
@@ -136,7 +178,10 @@
     {
       "id": "ronin",
       "name": "Ronin",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/AirrhRJjHwytOV0pdLu7YZ4DEyr.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/AirrhRJjHwytOV0pdLu7YZ4DEyr.jpg",
+      "imageUrl": "img/c/heist-movies/ronin.webp",
+      "imageCredit": "Ronin poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "1998",
         "director": "John Frankenheimer"

@@ -10,7 +10,10 @@
     {
       "id": "interstellar",
       "name": "Interstellar",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "imageUrl": "img/c/nolan-films/interstellar.webp",
+      "imageCredit": "Interstellar poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2014",
         "note": "Space / relativity"
@@ -19,7 +22,10 @@
     {
       "id": "inception",
       "name": "Inception",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+      "imageUrl": "img/c/nolan-films/inception.webp",
+      "imageCredit": "Inception poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2010",
         "note": "Dream heist"
@@ -64,7 +70,10 @@
     {
       "id": "the-prestige",
       "name": "The Prestige",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+      "imageUrl": "img/c/nolan-films/the-prestige.webp",
+      "imageCredit": "The Prestige poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2006",
         "note": "Rival magicians"
@@ -73,7 +82,10 @@
     {
       "id": "dunkirk",
       "name": "Dunkirk",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg",
+      "imageUrl": "img/c/nolan-films/dunkirk.webp",
+      "imageCredit": "Dunkirk (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/374720",
       "meta": {
         "year": "2017",
         "note": "Three timelines"
@@ -82,7 +94,10 @@
     {
       "id": "memento",
       "name": "Memento",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+      "imageUrl": "img/c/nolan-films/memento.webp",
+      "imageCredit": "Memento (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/77",
       "meta": {
         "year": "2000",
         "note": "Reverse order"
@@ -91,7 +106,10 @@
     {
       "id": "insomnia",
       "name": "Insomnia",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/riVXh3EimGO0y5dgQxEWPRy5Itg.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/riVXh3EimGO0y5dgQxEWPRy5Itg.jpg",
+      "imageUrl": "img/c/nolan-films/insomnia.webp",
+      "imageCredit": "Insomnia poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2002",
         "note": "Alaska remake"
@@ -100,7 +118,10 @@
     {
       "id": "tenet",
       "name": "Tenet",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg",
+      "imageUrl": "img/c/nolan-films/tenet.webp",
+      "imageCredit": "Tenet poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2020",
         "note": "Inverted time"
@@ -109,7 +130,10 @@
     {
       "id": "oppenheimer",
       "name": "Oppenheimer",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "imageUrl": "img/c/nolan-films/oppenheimer.webp",
+      "imageCredit": "Oppenheimer poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org",
       "meta": {
         "year": "2023",
         "note": "Best Picture"
@@ -118,7 +142,10 @@
     {
       "id": "the-odyssey",
       "name": "The Odyssey",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "imageUrl": "img/c/nolan-films/the-odyssey.webp",
+      "imageCredit": "The Odyssey (2026) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1368337",
       "meta": {
         "year": "2026",
         "note": "Upcoming epic"

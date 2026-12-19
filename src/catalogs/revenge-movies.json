@@ -9,7 +9,8 @@
     {
       "id": "john-wick",
       "name": "John Wick",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
+      "imageUrl": "img/c/revenge-movies/john-wick.webp",
       "imageCredit": "John Wick (2014) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/245891",
       "meta": {
@@ -20,7 +21,8 @@
     {
       "id": "kill-bill-vol-1",
       "name": "Kill Bill: Vol. 1",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "imageUrl": "img/c/revenge-movies/kill-bill-vol-1.webp",
       "imageCredit": "Kill Bill: Vol. 1 (2003) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/24",
       "meta": {
@@ -31,7 +33,8 @@
     {
       "id": "kill-bill-vol-2",
       "name": "Kill Bill: Vol. 2",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
+      "imageUrl": "img/c/revenge-movies/kill-bill-vol-2.webp",
       "imageCredit": "Kill Bill: Vol. 2 (2004) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/393",
       "meta": {
@@ -42,7 +45,8 @@
     {
       "id": "gladiator",
       "name": "Gladiator",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+      "imageUrl": "img/c/revenge-movies/gladiator.webp",
       "imageCredit": "Gladiator (2000) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/98",
       "meta": {
@@ -53,7 +57,8 @@
     {
       "id": "oldboy",
       "name": "Oldboy",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+      "imageUrl": "img/c/revenge-movies/oldboy.webp",
       "imageCredit": "Oldboy (2003) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/670",
       "meta": {
@@ -64,7 +69,8 @@
     {
       "id": "taken",
       "name": "Taken",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg",
+      "imageUrl": "img/c/revenge-movies/taken.webp",
       "imageCredit": "Taken (2008) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/8681",
       "meta": {
@@ -75,7 +81,8 @@
     {
       "id": "the-revenant",
       "name": "The Revenant",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+      "imageUrl": "img/c/revenge-movies/the-revenant.webp",
       "imageCredit": "The Revenant (2015) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/281957",
       "meta": {
@@ -86,7 +93,8 @@
     {
       "id": "man-on-fire",
       "name": "Man on Fire",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/grCGLCcTHv9TChibzOwzUpykcjB.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/grCGLCcTHv9TChibzOwzUpykcjB.jpg",
+      "imageUrl": "img/c/revenge-movies/man-on-fire.webp",
       "imageCredit": "Man on Fire (2004) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/9509",
       "meta": {
@@ -97,7 +105,8 @@
     {
       "id": "django-unchained",
       "name": "Django Unchained",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+      "imageUrl": "img/c/revenge-movies/django-unchained.webp",
       "imageCredit": "Django Unchained (2012) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/68718",
       "meta": {
@@ -108,7 +117,8 @@
     {
       "id": "inglourious-basterds",
       "name": "Inglourious Basterds",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+      "imageUrl": "img/c/revenge-movies/inglourious-basterds.webp",
       "imageCredit": "Inglourious Basterds (2009) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/16869",
       "meta": {
@@ -119,7 +129,8 @@
     {
       "id": "the-count-of-monte-cristo",
       "name": "The Count of Monte Cristo",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/sAT1P3FGhtJ68anUyJScnMu8t1l.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/sAT1P3FGhtJ68anUyJScnMu8t1l.jpg",
+      "imageUrl": "img/c/revenge-movies/the-count-of-monte-cristo.webp",
       "imageCredit": "The Count of Monte Cristo (2024) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/1084736",
       "meta": {
@@ -130,7 +141,8 @@
     {
       "id": "the-equalizer",
       "name": "The Equalizer",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/9u4yW7yPA0BQ2pv9XwiNzItwvp8.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/9u4yW7yPA0BQ2pv9XwiNzItwvp8.jpg",
+      "imageUrl": "img/c/revenge-movies/the-equalizer.webp",
       "imageCredit": "The Equalizer (2014) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/156022",
       "meta": {
@@ -141,7 +153,8 @@
     {
       "id": "nobody",
       "name": "Nobody",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
+      "imageUrl": "img/c/revenge-movies/nobody.webp",
       "imageCredit": "Nobody (2021) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/615457",
       "meta": {
@@ -152,7 +165,8 @@
     {
       "id": "the-crow",
       "name": "The Crow",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/rMMB3v6jYHjsvXRNJYESacoTD7j.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/rMMB3v6jYHjsvXRNJYESacoTD7j.jpg",
+      "imageUrl": "img/c/revenge-movies/the-crow.webp",
       "imageCredit": "The Crow (1994) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/9495",
       "meta": {
@@ -163,7 +177,8 @@
     {
       "id": "promising-young-woman",
       "name": "Promising Young Woman",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/73QoFJFmUrJfDG2EynFjNc5gJxk.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/73QoFJFmUrJfDG2EynFjNc5gJxk.jpg",
+      "imageUrl": "img/c/revenge-movies/promising-young-woman.webp",
       "imageCredit": "Promising Young Woman (2020) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/582014",
       "meta": {
@@ -174,7 +189,8 @@
     {
       "id": "the-northman",
       "name": "The Northman",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg",
+      "imageUrl": "img/c/revenge-movies/the-northman.webp",
       "imageCredit": "The Northman (2022) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/639933",
       "meta": {
@@ -185,7 +201,8 @@
     {
       "id": "unforgiven",
       "name": "Unforgiven",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/54roTwbX9fltg85zjsmrooXAs12.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/54roTwbX9fltg85zjsmrooXAs12.jpg",
+      "imageUrl": "img/c/revenge-movies/unforgiven.webp",
       "imageCredit": "Unforgiven (1992) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/33",
       "meta": {
@@ -196,7 +213,8 @@
     {
       "id": "big-fat-liar",
       "name": "Big Fat Liar",
-      "imageUrl": "https://media.themoviedb.org/t/p/w600_and_h900_face/3EjpQeyOpH8VIaWqIq6SpCQrCks.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/3EjpQeyOpH8VIaWqIq6SpCQrCks.jpg",
+      "imageUrl": "img/c/revenge-movies/big-fat-liar.webp",
       "imageCredit": "Big Fat Liar (2002) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/11870",
       "meta": {

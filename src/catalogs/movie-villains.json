@@ -10,7 +10,10 @@
     {
       "id": "hans-gruber",
       "name": "Hans Gruber",
-      "imageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/07/alan-rickman-in-die-hard.jpg?q=49&fit=crop&w=800&dpr=2",
+      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/07/alan-rickman-in-die-hard.jpg?q=49&fit=crop&w=800&dpr=2",
+      "imageUrl": "img/c/movie-villains/hans-gruber.webp",
+      "imageCredit": "Hans Gruber / via Collider",
+      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/07/alan-rickman-in-die-hard.jpg?q=49&fit=crop&w=800&dpr=2",
       "meta": {
         "film": "Die Hard",
         "actor": "Alan Rickman"
@@ -19,7 +22,10 @@
     {
       "id": "scar",
       "name": "Scar",
-      "imageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/lion_king.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/lion_king.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageUrl": "img/c/movie-villains/scar.webp",
+      "imageCredit": "Scar / via Collider",
+      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/lion_king.jpg?q=70&fit=crop&w=800&dpr=1",
       "meta": {
         "film": "The Lion King",
         "actor": "Jeremy Irons"
@@ -28,7 +34,10 @@
     {
       "id": "commodus",
       "name": "Commodus",
-      "imageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/03/gladiator-2000-1.jpg?q=49&fit=crop&w=800&dpr=2",
+      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/03/gladiator-2000-1.jpg?q=49&fit=crop&w=800&dpr=2",
+      "imageUrl": "img/c/movie-villains/commodus.webp",
+      "imageCredit": "Commodus / via Collider",
+      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/03/gladiator-2000-1.jpg?q=49&fit=crop&w=800&dpr=2",
       "meta": {
         "film": "Gladiator",
         "actor": "Joaquin Phoenix"
@@ -37,7 +46,10 @@
     {
       "id": "green-goblin",
       "name": "Green Goblin",
-      "imageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/goblin-holding-spider-man-by-the-head.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/goblin-holding-spider-man-by-the-head.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageUrl": "img/c/movie-villains/green-goblin.webp",
+      "imageCredit": "Green Goblin / via Collider",
+      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/goblin-holding-spider-man-by-the-head.jpg?q=70&fit=crop&w=800&dpr=1",
       "meta": {
         "film": "Spider-Man",
         "actor": "Willem Dafoe"
@@ -46,7 +58,10 @@
     {
       "id": "dr-evil",
       "name": "Dr. Evil",
-      "imageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/01/Austin-Powers-International-Man-of-mystery.jpeg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/01/Austin-Powers-International-Man-of-mystery.jpeg?q=70&fit=crop&w=800&dpr=1",
+      "imageUrl": "img/c/movie-villains/dr-evil.webp",
+      "imageCredit": "Dr. Evil / via Collider",
+      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/01/Austin-Powers-International-Man-of-mystery.jpeg?q=70&fit=crop&w=800&dpr=1",
       "meta": {
         "film": "Austin Powers",
         "actor": "Mike Myers"
@@ -55,7 +70,10 @@
     {
       "id": "emperor-palpatine",
       "name": "Emperor Palpatine",
-      "imageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/return-of-the-jedi-the-emperor-lightsabers.jpg?q=49&fit=crop&w=800&dpr=2",
+      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/return-of-the-jedi-the-emperor-lightsabers.jpg?q=49&fit=crop&w=800&dpr=2",
+      "imageUrl": "img/c/movie-villains/emperor-palpatine.webp",
+      "imageCredit": "Emperor Palpatine / via Collider",
+      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/return-of-the-jedi-the-emperor-lightsabers.jpg?q=49&fit=crop&w=800&dpr=2",
       "meta": {
         "film": "Star Wars",
         "actor": "Ian McDiarmid"
@@ -64,7 +82,10 @@
     {
       "id": "alonzo-harris",
       "name": "Alonzo Harris",
-      "imageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/12/training-day-denzel-washington.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/12/training-day-denzel-washington.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageUrl": "img/c/movie-villains/alonzo-harris.webp",
+      "imageCredit": "Alonzo Harris / via Collider",
+      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/12/training-day-denzel-washington.jpg?q=70&fit=crop&w=800&dpr=1",
       "meta": {
         "film": "Training Day",
         "actor": "Denzel Washington"
