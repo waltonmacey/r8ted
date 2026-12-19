@@ -242,7 +242,14 @@ function firestoreAdapter() {
           editorial: true,
         })
       }
-      return legacy.length
+      // The first backfill ran before the owner had picked a handle, so those
+      // lists showed as @unknown once official lists went away (December
+      // 2026). Give the owner's own handle-less lists their handle.
+      const nameless = session.handle
+        ? snap.docs.filter((d) => d.data().ownerId === session.uid && !d.data().ownerHandle)
+        : []
+      for (const d of nameless) await updateDoc(doc(db, COL, d.id), { ownerHandle: session.handle })
+      return legacy.length + nameless.length
     },
   }
 }

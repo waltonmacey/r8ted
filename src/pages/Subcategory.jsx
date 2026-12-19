@@ -717,11 +717,11 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
           <h2 className="mt-10 font-display text-headline-md">R8ted's ranking</h2>
           <p className="mt-1 font-body text-sm text-on-surface-variant">Every list's scores, averaged. Picks most lists ranked come first.</p>
           <div className="mt-3 overflow-x-auto rounded border border-outline-variant">
-            <table className="w-full min-w-[520px] border-collapse bg-surface-container-low font-body text-sm">
+            <table className="w-full border-collapse bg-surface-container-low font-body text-sm">
               <thead>
                 <tr>
-                  {['R8ted', 'Pick', 'Avg score', 'Lists', 'Your rank'].map((h) => (
-                    <th key={h} className={`${mono} px-4 py-2.5 text-left font-normal ${h === 'Your rank' ? 'text-secondary-container' : 'text-outline'}`}>
+                  {[['R8ted', ''], ['Pick', ''], ['Avg', ''], ['Lists', 'hidden sm:table-cell'], ['Yours', '']].map(([h, cls]) => (
+                    <th key={h} className={`${mono} px-2.5 py-2.5 text-left font-normal sm:px-4 ${cls} ${h === 'Yours' ? 'text-secondary-container' : 'text-outline'}`}>
                       {h}
                     </th>
                   ))}
@@ -732,16 +732,19 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
                   const y = myRanks.get(r.key)
                   return (
                     <tr key={r.key} className="border-t border-surface-container-highest">
-                      <td className="px-4 py-2.5 font-mono font-bold">{pad(r.rank)}</td>
-                      <td className="px-4 py-2.5">
-                        <span className="flex items-center gap-3 font-ui text-base font-bold">
-                          <img src={entryImage(r.entry)} onError={onImageError(r.entry)} alt="" className="h-[35px] w-7 rounded-sm object-cover" />
-                          {r.entry.name}
+                      <td className="px-2.5 py-2.5 font-mono font-bold sm:px-4">{pad(r.rank)}</td>
+                      <td className="px-2.5 py-2.5 sm:px-4">
+                        <span className="flex items-center gap-2.5 font-ui text-[15px] font-bold leading-tight sm:gap-3 sm:text-base">
+                          <img src={entryImage(r.entry)} onError={onImageError(r.entry)} alt="" className="h-[35px] w-7 shrink-0 rounded-sm object-cover" />
+                          <span className="flex min-w-0 flex-col">
+                            {r.entry.name}
+                            <span className="font-body text-[13px] font-normal text-on-surface-variant sm:hidden">on {r.n} of {counted.length} lists</span>
+                          </span>
                         </span>
                       </td>
-                      <td className="px-4 py-2.5 font-mono" style={{ color: accent }}>{avgText(r.avg)}</td>
-                      <td className="px-4 py-2.5 font-mono text-on-surface-variant">{r.n} of {counted.length}</td>
-                      <td className="px-4 py-2.5 font-mono font-bold text-secondary-container">{y ? pad(y.rank) : '—'}</td>
+                      <td className="px-2.5 py-2.5 font-mono sm:px-4" style={{ color: accent }}>{avgText(r.avg)}</td>
+                      <td className="hidden px-4 py-2.5 font-mono text-on-surface-variant sm:table-cell">{r.n} of {counted.length}</td>
+                      <td className="px-2.5 py-2.5 font-mono font-bold text-secondary-container sm:px-4">{y ? pad(y.rank) : '—'}</td>
                     </tr>
                   )
                 })}
@@ -773,7 +776,7 @@ function CompareView({ groups, accent, domainId, subId, params, go }) {
 
 function Panel({ label, color = '', style, entry, line, empty, ring = false }) {
   return (
-    <div className={`relative h-72 overflow-hidden bg-background ${ring && entry ? 'outline outline-2 -outline-offset-2 outline-secondary-container' : ''}`}>
+    <div className={`relative overflow-hidden bg-background ${entry ? 'h-72' : 'h-44 md:h-72'} ${ring && entry ? 'outline outline-2 -outline-offset-2 outline-secondary-container' : ''}`}>
       {entry && (
         <>
           <img
