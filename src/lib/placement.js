@@ -98,14 +98,20 @@ export const EARLY_EXIT_MIN_DUELS = 3
 
 // ---- contender selection bounds (Phase 8) ----
 //
-// The list page is built around ranks 1 to 8, so 8 is the floor: a session that
+// December 2026: the owner dropped the floor from 8 to 3. Needing eight picks
+// before Duel would start felt like a wall; a short duel is still a fine way
+// to order three or four favorites, and the list page copes with fewer than
+// eight ranked. What follows is the original reasoning for 8, kept for the
+// record.
+//
+// The list page is built around ranks 1 to 8, so 8 was the floor: a session that
 // produces fewer than eight items cannot fill the podium. 15 is the ceiling
 // because 15 is where the session stops being one sitting. Measured on the
 // shipped engine over 40,000 random preference orders per size, the range spans
 // 17 to 46 picks, a 2.7x spread. At 15 selected, 8 make the podium and 7 go
 // straight to Beyond the Eight; that is the argument for allowing the range at
 // all, not a defect.
-export const MIN_CONTENDERS = 8
+export const MIN_CONTENDERS = 3
 export const MAX_CONTENDERS = 15
 
 // Mean picks to build a list of this size from scratch, rounded to the nearest

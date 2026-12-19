@@ -411,7 +411,7 @@ function Pick(props) {
     setPicked(allPicked ? [] : [...picked, ...items.map((i) => i.id).filter((id) => !picked.includes(id))])
 
   return (
-    <div className="pb-24 sm:pt-5">
+    <div className={`${count ? 'pb-44 lg:pb-28' : 'pb-24'} sm:pt-5`}>
       <SubLink domainId={domainId} sub={sub} accent={accent} className="hidden sm:inline-block" />
       {catalogs.length > 1 && <TopicRow {...props} />}
 
@@ -511,44 +511,57 @@ function Pick(props) {
         ))}
       </div>
 
+      {/* Arrange and Duel as two equal cards (owner's pick, December 2026):
+          the old filled Arrange button made Duel look like the lesser choice. */}
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-outline-variant bg-surface-container-low pb-[env(safe-area-inset-bottom)]">
-        <div className="mx-auto flex min-h-[4.75rem] max-w-[1440px] items-center justify-between gap-3 px-4 py-3 lg:px-16">
+        <div className="mx-auto flex min-h-[4.75rem] max-w-[1440px] flex-col justify-center gap-2.5 px-4 py-3 lg:flex-row lg:items-center lg:justify-between lg:gap-8 lg:px-16">
           <p role="status" className="min-w-0 font-body leading-tight">
             {error ? (
               <span className="text-sm text-error">{error}</span>
             ) : count ? (
               <>
-                <span className="block font-semibold">{count} picked</span>
-                {duelWhy && <span className="block text-[13px] text-on-surface-variant">{duelWhy}</span>}
+                <span className="font-semibold">{count} picked.</span>{' '}
+                <span className="text-on-surface-variant">Now put them in order.</span>
               </>
             ) : (
               <span className="text-on-surface-variant">Pick some to start</span>
             )}
           </p>
           {count > 0 && (
-            <div className="flex shrink-0 gap-2.5">
-              <button
-                type="button"
-                onClick={() => onRank('duel')}
-                disabled={busy || !duelOk}
-                title={duelWhy || 'Pick between two at a time'}
-                className="focus-ring rounded border border-outline px-4 py-[13px] font-body text-[15px] font-semibold leading-5 transition-colors enabled:hover:bg-surface-container-high disabled:opacity-40 sm:px-6"
-              >
-                Duel
-              </button>
-              <button
-                type="button"
-                onClick={() => onRank('arrange')}
+            <div className="grid shrink-0 grid-cols-2 gap-2.5 sm:gap-4 lg:w-[42rem]">
+              <RankCard
+                title="Arrange"
+                text="You know your order. Drag to fix it."
                 disabled={busy}
-                className="focus-ring btn-primary !px-[18px] !py-3.5 disabled:opacity-40 sm:!px-6"
-              >
-                Arrange<span className="hidden sm:inline"> the list</span>
-              </button>
+                onClick={() => onRank('arrange')}
+              />
+              <RankCard
+                title="Duel"
+                text={duelWhy || 'Not sure? Pick between two at a time.'}
+                disabled={busy || !duelOk}
+                onClick={() => onRank('duel')}
+              />
             </div>
           )}
         </div>
       </div>
     </div>
+  )
+}
+
+function RankCard({ title, text, disabled, onClick }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={disabled}
+      className="focus-ring min-w-0 rounded-lg border border-outline bg-surface-container px-3 py-2.5 text-left transition-colors enabled:hover:border-on-surface enabled:hover:bg-surface-container-high disabled:opacity-40 sm:px-5 sm:py-3"
+    >
+      <span className="block font-display text-lg font-semibold leading-tight text-white sm:text-[1.375rem]">
+        {title} <span aria-hidden="true" className="text-secondary-container">→</span>
+      </span>
+      <span className="mt-0.5 block font-body text-[13px] leading-snug text-on-surface-variant sm:text-sm">{text}</span>
+    </button>
   )
 }
 

@@ -74,7 +74,7 @@
 // and ?reduel=1 rely on. This replaces the Phase 8 fallback above as the
 // reload path; the oversized guard still covers direct links.
 
-import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useParams, useSearchParams, useNavigate } from 'react-router-dom'
 import { useEffect, useRef, useState } from 'react'
 import { getDomain } from '../lib/taxonomy'
 import { getStorage } from '../lib/storage'
@@ -166,6 +166,8 @@ export default function DuelSession() {
   const canEdit = canEditList(list)
   const [session, setSession] = useState(null)
   const [stripOpen, setStripOpen] = useState(false)
+  const [keepGoing, setKeepGoing] = useState(false) // the stop bar was waved off
+  const navigate = useNavigate()
   const [history, setHistory] = useState([])
   // Blocks a second pick while the first is still saving, so a double tap
   // cannot answer the next duel before it has been seen.
@@ -357,6 +359,12 @@ export default function DuelSession() {
     setSession({ ...session, state })
   }
 
+  // Stop here: place the rest by estimate and go straight to the list.
+  async function stopAndShow() {
+    await endSessionEarly()
+    navigate(`/list/${list.id}`, { state: { ranked: true } })
+  }
+
   async function endSessionEarly() {
     if (busy.current) return
     pushHistory()
@@ -449,8 +457,8 @@ export default function DuelSession() {
       endNote={
         session.mode === 'place'
           ? pastDuelGate(session.state)
-            ? `End session is withheld while fewer than ${EARLY_EXIT_MIN_SAVING} picks are left to save; finishing outright is cheaper than deciding.`
-            : `End session appears once every open item has dueled ${EARLY_EXIT_MIN_DUELS} times and at least ${EARLY_EXIT_MIN_SAVING} picks are left to save.`
+            ? `Stopping early is not offered while fewer than ${EARLY_EXIT_MIN_SAVING} picks are left; finishing is quicker than deciding.`
+            : `You can stop early once every open item has dueled ${EARLY_EXIT_MIN_DUELS} times and at least ${EARLY_EXIT_MIN_SAVING} picks are left.`
           : null
       }
       collapsible={duelling}
@@ -460,7 +468,7 @@ export default function DuelSession() {
   )
 
   return (
-    <div className="py-10">
+    <div className={showEnd && !keepGoing ? 'pb-44 pt-10 sm:pb-32' : 'py-10'}>
       <p className="eyebrow">
         <Link to={`/list/${list.id}`} className="focus-ring hover:text-on-surface">
           {list.title}
@@ -490,7 +498,9 @@ export default function DuelSession() {
           count={session.state.open.length}
           picksLeft={estimatedPicksLeft(session.state)}
           accent={accent}
-          onEnd={endSessionEarly}
+          onEnd={stopAndShow}
+          bar={!keepGoing}
+          onKeepGoing={() => setKeepGoing(true)}
         />
       )}
       {session.mode === 'hub' && <Hub list={list} summary={session.summary} rankedCount={strip.length} />}
@@ -709,16 +719,40 @@ function UndoBar({ canUndo, onUndo, duelling }) {
 // Appears once every still open item has dueled EARLY_EXIT_MIN_DUELS times AND
 // at least EARLY_EXIT_MIN_SAVING picks are estimated to remain. See canEndEarly
 // and EARLY_EXIT_MIN_SAVING for why the second clause exists.
-function EndSession({ count, picksLeft, accent, onEnd }) {
+//
+// December 2026 (owner's pick, option 1 of the mockups): it was a faint button
+// under the photos that people missed. Now a bar fixed to the bottom of the
+// screen says the list is ready and offers See my list or Keep dueling. Keep
+// dueling folds it into a quiet link under the duel, so stopping stays possible.
+function EndSession({ count, picksLeft, accent, onEnd, bar, onKeepGoing }) {
+  const note = `About ${picksLeft} more pick${picksLeft === 1 ? '' : 's'} would place the last ${count} exactly. Until then they're a best guess, shown dashed.`
+  if (!bar)
+    return (
+      <div className="mt-6 text-center">
+        <button onClick={onEnd} className="focus-ring min-h-11 font-body text-[15px] text-on-surface-variant underline underline-offset-4 hover:text-on-surface">
+          Stop here and see my list
+        </button>
+      </div>
+    )
   return (
-    <div className="mt-7 text-center">
-      <button onClick={onEnd} className="focus-ring btn-ghost hover:border-[color:var(--accent)]" style={{ '--accent': accent }}>
-        End session
-      </button>
-      <p className="mt-2.5 font-body text-[13px] text-on-surface-variant">
-        skips about {picksLeft} more pick{picksLeft === 1 ? '' : 's'} / {count} item
-        {count === 1 ? '' : 's'} would be placed by estimate, dashed below
-      </p>
+    <div
+      className="fixed inset-x-0 bottom-0 z-40 border-t-2 bg-surface-container pb-[env(safe-area-inset-bottom)]"
+      style={{ borderColor: accent }}
+    >
+      <div className="mx-auto flex max-w-[1440px] flex-col gap-3 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between sm:gap-6 lg:px-16">
+        <p role="status" className="min-w-0 font-body leading-snug">
+          <span className="block text-base font-semibold sm:text-[17px]">Your list is ready. You can stop here.</span>
+          <span className="block text-[13px] text-on-surface-variant sm:text-sm">{note}</span>
+        </p>
+        <div className="grid shrink-0 grid-cols-2 gap-2.5 sm:flex">
+          <button onClick={onKeepGoing} className="focus-ring btn-ghost !border-outline">
+            Keep dueling
+          </button>
+          <button onClick={onEnd} className="focus-ring btn-primary">
+            See my list
+          </button>
+        </div>
+      </div>
     </div>
   )
 }

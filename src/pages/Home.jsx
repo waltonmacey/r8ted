@@ -1,173 +1,190 @@
-// Landing. Domain cards keep the Phase 2 layout the owner prefers (accent
-// top bar, slash-separated mono subcategory line, list count), recolored to
-// the Ash 1 tokens. Phase 5 puts the featured list into the hero as a muted
-// full-bleed background (owner picked this over a card row and a side visual,
-// 2026-08-11, per r8ted-home-hero-poc.html tab 03): the leader entry's image
-// runs behind Everything, R8ted. under heavy gradients, a small chip names
-// the list, and multiple featured lists crossfade on a timer. Fed by the
-// featured flag toggled on each list page; editorial content is owner-only,
-// nothing is seeded.
+// Landing. December 2026 (owner's pick, option A of the home mockups): the
+// photo carousel from the new list page now leads the home page, showing the
+// fixed set of lists in lib/featured.js (three key lists and one seasonal one)
+// with tabs to switch between them, "Rank your own" to start one and "See
+// R8ted's list" for the official take. This replaced the featured-list hero
+// and its "Feature on home page" toggle. Below it, the domain cards keep the
+// owner's layout D, now under a heading that says where to start.
 //
-// December 2026, from the owner's notes: dots under the chip show that the hero
-// cycles and jump between featured lists; hovering pauses it. (A poster
-// panel for portrait-only leaders was tried and rejected: the owner prefers
-// full bleed, with better wide images where they matter.)
-//
-// Accounts (December 2026): only the admin can feature a list, and a signed-in
-// user (or a guest with lists in this browser) gets a "Your lists" row. The
-// old one-time localStorage to Firestore migration panel is gone.
+// Accounts (December 2026): a signed-in user (or a guest with lists in this
+// browser) gets a "Your lists" row at the bottom.
 
 import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import ListLink from '../components/ListLink'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { DOMAINS, getDomain } from '../lib/taxonomy'
 import { useLists } from '../lib/useStored'
-import { rankedEntries, compositeText, entryImage, entryHeroImage, onImageError } from '../lib/entries'
+import { rankedEntries, entryImage, onImageError } from '../lib/entries'
 import { useAuth } from '../lib/auth'
-import { GUEST } from '../lib/storage'
+import { GUEST, isEditorial } from '../lib/storage'
 import { useTitle } from '../lib/useTitle'
+import { allCatalogs, getCatalog, loadCatalogs } from '../lib/catalogLoader'
+import { HOME_LISTS } from '../lib/featured'
+import { Fan, preloadFan } from '../components/TopicPhotos'
 
 export default function Home() {
-  const { isAdmin: canEdit, user, firebaseEnabled } = useAuth()
+  const { user, firebaseEnabled } = useAuth()
   const [lists] = useLists()
   useTitle()
-  const backdrop = useRef(null)
-  const [slide, setSlide] = useState(0)
-  const [paused, setPaused] = useState(false)
-  const [heroLoaded, setHeroLoaded] = useState(false)
-  // Featured hero only works with a leader image to show. Private lists never
-  // feature, even for the admin who can read them.
-  const featured = lists.filter(
-    (l) => l.featured && l.visibility !== 'private' && rankedEntries(l.entries).length > 0
-  )
   const yours = firebaseEnabled
     ? lists
         .filter((l) => (user ? l.ownerId === user.uid : l.ownerId === GUEST))
         .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''))
     : []
 
-  // A timeout per slide rather than an interval, so choosing a dot restarts
-  // the full seven seconds instead of cutting the next slide short.
-  useEffect(() => {
-    if (featured.length < 2 || paused) return undefined
-    const t = setTimeout(() => setSlide((s) => s + 1), 7000)
-    return () => clearTimeout(t)
-  }, [featured.length, slide, paused])
-
-  const active = featured.length ? slide % featured.length : 0
-  const current = featured[active]
-  // Download the backdrop on show and the one after it, not all of them at
-  // once. One that has been shown stays, so it can fade out.
-  const shown = useRef(new Set())
-  if (featured.length) {
-    shown.current.add(current.id)
-    if (current !== featured[(active + 1) % featured.length] && heroLoaded) shown.current.add(featured[(active + 1) % featured.length].id)
-  }
-  const currentLeader = current ? rankedEntries(current.entries)[0] : null
-
   return (
     <div>
-      <section
-        className="relative -mx-4 overflow-hidden border-b border-outline-variant px-4 py-16 sm:py-24 lg:-mx-16 lg:px-16"
-        onMouseEnter={() => setPaused(true)}
-        onMouseLeave={() => setPaused(false)}
-      >
-        {/* Featured backdrop: leader imagery kept deliberately quiet (low
-            opacity, saturation cut) so the hero type stays the subject. */}
-        {featured.map((l, i) => {
-          const leader = rankedEntries(l.entries)[0]
-          return (
-            <div
-              key={l.id}
-              ref={i === active ? backdrop : undefined}
-              className={`absolute inset-0 transition-opacity duration-1000 ${
-                i === active ? 'opacity-100' : 'opacity-0'
-              }`}
-              aria-hidden="true"
-            >
-              {shown.current.has(l.id) && <img
-                src={entryHeroImage(leader)}
-                onLoad={() => setHeroLoaded(true)}
-                onError={onImageError(leader)}
-                alt=""
-                className="h-full w-full object-cover opacity-50 brightness-95 saturate-[.55]"
-                // PHASE 9, owner decision: was 'center 22%', which anchored the
-                // crop near the top of the frame. A 4:5 portrait covering a wide
-                // hero overflows vertically by a large margin, so 22% showed the
-                // upper fifth and cut everything below it. Centred is the honest
-                // default until entries can carry their own focal point.
-                style={{ objectPosition: 'center center' }}
-              />}
-            </div>
-          )
-        })}
-        {featured.length > 0 && (
-          <>
-            <div
-              className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/45 to-background/10"
-              aria-hidden="true"
-            />
-            <div
-              className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"
-              aria-hidden="true"
-            />
-          </>
-        )}
-        <div className="relative">
-          <p className="eyebrow">A personal ranking system</p>
-          <h1 className="mt-3 font-display text-headline-lg-mobile sm:text-display">
-            Everything,
-            <br />
-            R8ted.
-          </h1>
-          <p className="mt-5 max-w-xl font-body text-body-lg text-on-surface-variant">
-            Four scores per entry, one composite, eight cards at the top. The rest live beyond the eight.
-          </p>
-          {current && currentLeader && (
-            <ListLink
-              id={current.id}
-              picture={() => backdrop.current?.querySelector('img')}
-              className="focus-ring mt-6 inline-flex flex-wrap items-center gap-2 rounded-sm border border-secondary-container/30 bg-surface/50 px-3 py-1.5 font-body text-[13px] text-secondary-container backdrop-blur transition-colors hover:border-secondary-container/60"
-            >
-              <span>Featured</span>
-              <span className="text-outline-variant">/</span>
-              <span>{current.title}</span>
-              <span className="text-outline-variant">/</span>
-              <span className="text-on-surface-variant">
-                01 {currentLeader.name} {compositeText(currentLeader.scores)}
-              </span>
-            </ListLink>
-          )}
-          {featured.length > 1 && (
-            <div className="mt-5 flex items-center gap-2" role="group" aria-label="Featured lists">
-              {featured.map((l, i) => (
-                <button
-                  key={l.id}
-                  type="button"
-                  onClick={() => setSlide(i)}
-                  aria-label={`Show ${l.title}`}
-                  aria-current={i === active}
-                  className={`focus-ring h-2 rounded-full transition-all duration-300 ${
-                    i === active ? 'w-5 bg-secondary-container' : 'w-2 bg-on-surface/25 hover:bg-on-surface/60'
-                  }`}
-                />
-              ))}
-            </div>
-          )}
-          {canEdit && featured.length === 0 && (
-            <p className="mt-6 font-body text-[13px] text-on-surface-variant">
-              No featured lists yet. Feature one from its list page to put its imagery behind this hero.
-            </p>
-          )}
-        </div>
-      </section>
+      <HomeCarousel lists={lists} />
 
+      <section className="mt-12 sm:mt-14">
+        <h2 className="font-display text-[1.75rem] font-semibold leading-tight sm:text-[2.25rem]">Pick a category to start ranking</h2>
+        <p className="mt-2 font-body text-base text-on-surface-variant sm:text-[17px]">
+          Choose a category, pick a topic, tap your favorites, then put them in order.
+        </p>
+      </section>
       <DomainSection lists={lists} />
 
       {yours.length > 0 && <YourLists lists={yours} guest={!user} />}
     </div>
+  )
+}
+
+// ---- the home carousel ----
+
+// Where a catalog lives: its first subcategory and that subcategory's domain.
+function placeOf(catalog) {
+  for (const d of DOMAINS) {
+    const s = d.subcategories.find((x) => catalog.subcategories?.includes(x.id))
+    if (s) return { domainId: d.id, subId: s.id }
+  }
+  return null
+}
+
+function HomeCarousel({ lists }) {
+  const navigate = useNavigate()
+  // Home ships without the catalogs; they arrive a moment later.
+  const [ready, setReady] = useState(() => allCatalogs().length > 0)
+  useEffect(() => {
+    if (!ready) loadCatalogs().then(() => setReady(true), () => {})
+  }, [ready])
+  const [at, setAt] = useState(0)
+  const start = useRef(null)
+
+  const topics = ready
+    ? HOME_LISTS.map((h) => {
+        const catalog = getCatalog(h.id)
+        const place = catalog && placeOf(catalog)
+        return catalog && place ? { ...h, catalog, ...place } : null
+      }).filter(Boolean)
+    : []
+  const k = topics.length ? at % topics.length : 0
+  const topic = topics[k]
+
+  useEffect(() => {
+    if (topics.length > 1) for (const t of topics) preloadFan(t.catalog)
+  }, [topics.length])
+
+  // Reserve the height while the catalogs load, so the page does not jump.
+  if (!topic) return <section aria-label="Featured lists" className="-mx-4 h-[39rem] border-b border-outline-variant sm:h-[47rem] lg:-mx-16" />
+
+  const { catalog } = topic
+  const rankTo = `/new/${topic.domainId}/${topic.subId}?catalog=${catalog.id}`
+  const official = lists
+    .filter((l) => l.catalogId === catalog.id && isEditorial(l) && l.visibility !== 'private' && rankedEntries(l.entries).length > 0)
+    .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''))[0]
+  const cover = catalog.items.find((i) => i.imageUrl)
+  const move = (d) => setAt((k + d + topics.length) % topics.length)
+
+  // A sideways swipe changes list; a plain tap starts ranking this one.
+  function release(e) {
+    if (start.current === null) return
+    const d = e.clientX - start.current
+    start.current = null
+    if (Math.abs(d) < 8) navigate(rankTo)
+    else if (topics.length > 1 && Math.abs(d) > 36) move(d < 0 ? 1 : -1)
+  }
+
+  return (
+    <section
+      aria-roledescription="carousel"
+      aria-label="Featured lists"
+      className="relative -mx-4 overflow-hidden border-b border-outline-variant pb-10 pt-8 sm:pb-14 sm:pt-11 lg:-mx-16"
+    >
+      {cover && (
+        <img
+          key={catalog.id}
+          src={entryImage(cover)}
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 h-full w-full scale-110 object-cover opacity-[0.16] blur-2xl saturate-[.6]"
+        />
+      )}
+      <div className="relative flex flex-col items-center">
+        <div className="px-4 text-center">
+          <p className="font-body text-sm text-on-surface-variant">A personal ranking system</p>
+          <h1 className="mt-1 font-display text-[2.125rem] font-semibold leading-[1.05] tracking-[-0.02em] sm:text-[3rem]">
+            Everything, R8ted.
+          </h1>
+        </div>
+
+        <div role="group" aria-label="Featured lists" className="scroll-row mt-5 flex max-w-full gap-2 px-4 sm:mt-6 sm:flex-wrap sm:justify-center">
+          {topics.map((t, i) => (
+            <button
+              key={t.id}
+              type="button"
+              aria-pressed={i === k}
+              onClick={() => setAt(i)}
+              className={`focus-ring min-h-11 shrink-0 whitespace-nowrap rounded-full border px-4 font-body text-[15px] font-semibold transition-colors ${
+                i === k
+                  ? 'border-on-surface bg-on-surface text-background'
+                  : 'border-outline-variant bg-background/60 text-on-surface-variant hover:border-on-surface hover:text-on-surface'
+              }`}
+            >
+              {t.catalog.name}
+              {t.seasonal && <span className={`ml-2 text-xs ${i === k ? 'text-[#8a5a00]' : 'text-[#ffba20]'}`}>Seasonal</span>}
+            </button>
+          ))}
+        </div>
+
+        <div
+          className="mt-6 w-full cursor-pointer touch-pan-y select-none overflow-hidden sm:mt-7"
+          onPointerDown={(e) => {
+            if (e.button === 0) start.current = e.clientX
+          }}
+          onPointerUp={release}
+          onPointerCancel={() => (start.current = null)}
+          onPointerLeave={() => (start.current = null)}
+        >
+          <Fan key={catalog.id} catalog={catalog} />
+        </div>
+
+        <div className="mt-5 px-4 text-center sm:mt-6">
+          <h2 className="font-display text-[1.75rem] font-semibold leading-tight tracking-[-0.01em] text-white sm:text-[2.25rem]">
+            {catalog.name}
+          </h2>
+          <p className="mt-1.5 font-body text-base text-on-surface-variant sm:text-[17px]">
+            {catalog.tagline && <span className="block sm:inline">{catalog.tagline} </span>}
+            <span className="block sm:inline">{catalog.items.length} to pick from.</span>
+          </p>
+        </div>
+        <p role="status" className="sr-only">
+          {catalog.name}, {k + 1} of {topics.length}
+        </p>
+
+        <div className="mt-5 flex w-full gap-2.5 px-4 sm:w-auto sm:gap-3">
+          <Link to={rankTo} className="focus-ring btn-primary flex-1 text-center sm:flex-none">
+            Rank your own
+          </Link>
+          {official && (
+            <ListLink id={official.id} className="focus-ring btn-ghost flex-1 text-center sm:flex-none">
+              See R8ted's<span className="hidden sm:inline"> list</span>
+            </ListLink>
+          )}
+        </div>
+      </div>
+    </section>
   )
 }
 
@@ -271,7 +288,7 @@ function DomainSection({ lists }) {
     // Again when the lists arrive: the counts they add widen the chips.
   }, [lists])
   return (
-    <section ref={ref} className="mt-12 grid gap-6 sm:grid-cols-2">
+    <section ref={ref} className="mt-6 grid gap-6 sm:grid-cols-2">
       {DOMAINS.map((d) => (
         <div
           key={d.id}

@@ -291,7 +291,8 @@ function ConfirmBar({ count, total, onContinue }) {
 }
 
 // How to rank the picks. Arrange is first: it is the quick path, and it works
-// for any number of picks.
+// for any number of picks. December 2026: the two cards look alike now, so
+// Arrange no longer reads as the default (owner's note).
 function ChooseMode({ count, duelOk, duelWhy, onArrange, onDuel, onClose }) {
   const card =
     'focus-ring flex flex-col gap-2 rounded-lg border p-5 text-left transition-colors disabled:cursor-not-allowed disabled:opacity-40'
@@ -304,9 +305,9 @@ function ChooseMode({ count, duelOk, duelWhy, onArrange, onDuel, onClose }) {
           <button
             onClick={onArrange}
             data-autofocus
-            className={`${card} border-secondary-container hover:bg-surface-container-high`}
+            className={`${card} border-outline hover:border-on-surface hover:bg-surface-container-high`}
           >
-            <span className="font-body text-label-caps text-secondary-container">
+            <span className="font-body text-label-caps text-on-surface">
               Arrange the list
             </span>
             <span className="font-body text-sm text-on-surface-variant">
@@ -316,7 +317,7 @@ function ChooseMode({ count, duelOk, duelWhy, onArrange, onDuel, onClose }) {
           <button
             onClick={onDuel}
             disabled={!duelOk}
-            className={`${card} border-outline-variant enabled:hover:border-on-surface enabled:hover:bg-surface-container-high`}
+            className={`${card} border-outline enabled:hover:border-on-surface enabled:hover:bg-surface-container-high`}
           >
             <span className="font-body text-label-caps text-on-surface">Duel</span>
             <span className="font-body text-sm text-on-surface-variant">

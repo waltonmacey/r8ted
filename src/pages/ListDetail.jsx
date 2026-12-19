@@ -1,6 +1,7 @@
 // List page. Drag reorder is the manual correction tool across every ranked
 // slot, regenerating the moved item's rating to fit its destination (sort
-// invariant preserved). A featured flag toggle feeds the home page hero.
+// invariant preserved). (The old "Feature on home page" toggle is gone: the
+// home page now shows a fixed set of lists, lib/featured.js.)
 //
 // Phase 6 changes the Power of Eight rendering and adds two edit mode entry
 // points. Ranks 1 to 4 are now the compact 2x2 grid (locked decision 1, second
@@ -78,12 +79,6 @@ export default function ListDetail() {
     navigate(`/sub/${list.domainId}/${list.subId}`)
   }
 
-  async function toggleFeatured() {
-    const next = { ...list, featured: !list.featured }
-    await getStorage().saveList(next)
-    setList(next)
-  }
-
   // Private lists are readable only by their owner (and the admin). A private
   // list cannot stay featured.
   async function toggleVisibility() {
@@ -133,11 +128,6 @@ export default function ListDetail() {
   const takeOffCard = () => changeCard((cards) => cards.map((l) => l.id).filter((id) => id !== list.id))
   const swapFor = (out) => changeCard((cards) => cards.map((l) => (l.id === out.id ? list.id : l.id)))
 
-  const featureItem = (
-    <MenuItem icon="star" onClick={toggleFeatured}>
-      {list.featured ? 'Remove from home page' : 'Feature on home page'}
-    </MenuItem>
-  )
   const deleteItem = (
     <MenuItem icon="bin" danger confirm="Tap again to delete" onClick={deleteList}>
       Delete list
@@ -351,7 +341,6 @@ export default function ListDetail() {
                     {onCard ? 'Take off my card' : 'Put on my card'}
                   </MenuItem>
                 )}
-                {isAdmin && !isPrivate && featureItem}
                 {firebaseEnabled && !isGuestList && (
                   <MenuItem icon="lock" onClick={toggleVisibility}>
                     {isPrivate ? 'Make public' : 'Make private'}
@@ -363,10 +352,9 @@ export default function ListDetail() {
             </div>
           ) : (
             isAdmin && (
-              // Moderation: the admin can feature, hide or remove anyone's list.
+              // Moderation: the admin can hide or remove anyone's list.
               <div className="flex justify-end">
                 <Menu label="Admin" title="Admin">
-                  {!isPrivate && featureItem}
                   <MenuItem icon="lock" onClick={toggleVisibility}>
                     {isPrivate ? 'Make public' : 'Hide (make private)'}
                   </MenuItem>

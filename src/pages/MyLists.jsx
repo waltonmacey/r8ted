@@ -304,7 +304,6 @@ function ListSummary({ list, accent, official }) {
         <div className="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/40 to-transparent" aria-hidden="true" />
         <div className="absolute left-3 top-3 flex gap-1.5">
           {list.visibility === 'private' && <Badge>Private</Badge>}
-          {list.featured && <Badge accent>Featured</Badge>}
         </div>
         <div className="absolute bottom-2 left-4 right-4">
           <p className="truncate font-ui text-lg font-bold leading-tight">{list.title}</p>

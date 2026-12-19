@@ -15,10 +15,16 @@
 //    consensus table (lib/consensus.js).
 //
 // Lists not tied to a catalog (custom lists) show under "Other lists" on All.
+//
+// December 2026 (owner's pick, option A of the start-here mockups): new
+// visitors didn't know what to do here, so a "Rank one of these" row of topic
+// photos now leads the page (it replaces the + New list button), and the four
+// views sit below it under "See how others ranked them".
 
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import NoteButton from '../components/NoteButton'
+import { Stack } from '../components/TopicPhotos'
 import ListLink from '../components/ListLink'
 import { useTitle } from '../lib/useTitle'
 import SubIcon from '../components/SubIcon'
@@ -61,7 +67,8 @@ export default function Subcategory() {
   const mine = here.filter(isMine).sort(byNewest)
 
   // Every catalog offered here, plus any an existing list was built from.
-  const catalogs = [...catalogsForSubcategory(subId)]
+  const offered = catalogsForSubcategory(subId)
+  const catalogs = [...offered]
   for (const l of here) {
     const c = l.catalogId && getCatalog(l.catalogId)
     if (c && !catalogs.some((x) => x.id === c.id)) catalogs.push(c)
@@ -100,12 +107,19 @@ export default function Subcategory() {
           <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">{sub.name}</h1>
           <NoteButton target={subTarget(domainId, sub)} />
         </div>
-        <Link to={`/new/${domainId}/${subId}`} className="focus-ring btn-primary">
-          + New list
-        </Link>
+        {offered.length === 0 && (
+          <Link to={`/new/${domainId}/${subId}`} className="focus-ring btn-primary">
+            + New list
+          </Link>
+        )}
       </div>
 
-      <nav aria-label="Views" className="mt-7 flex flex-wrap items-center gap-2.5">
+      {offered.length > 0 && <RankRow catalogs={offered} domainId={domainId} subId={subId} />}
+
+      <h2 className={`font-display text-[1.5rem] font-semibold leading-tight sm:text-[1.75rem] ${offered.length > 0 ? 'mt-12 border-t border-outline-variant pt-8' : 'mt-8'}`}>
+        See how others ranked them
+      </h2>
+      <nav aria-label="Views" className="mt-4 flex flex-wrap items-center gap-2.5">
         {views.map((v) => (
           <button
             key={v.id}
@@ -135,6 +149,55 @@ export default function Subcategory() {
 
 // ---------------------------------------------------------------- All
 
+// ---------------------------------------------------------------- Rank one of these
+
+// The first few topics as photo stacks, each starting a list of its own. A
+// row that swipes on phones, a grid on wider screens.
+const ROW_MAX = 5
+
+function RankRow({ catalogs, domainId, subId }) {
+  const base = `/new/${domainId}/${subId}`
+  return (
+    <section className="mt-8">
+      <h2 className="font-display text-[1.5rem] font-semibold leading-tight sm:text-[1.75rem]">Rank one of these</h2>
+      <p className="mt-1.5 font-body text-[15px] text-on-surface-variant sm:text-base">
+        Pick a topic, tap your favorites, then put them in order.
+      </p>
+      <div className="scroll-row -mx-4 mt-4 flex gap-3 px-4 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:px-0 lg:grid-cols-5">
+        {catalogs.slice(0, ROW_MAX).map((c) => (
+          <Link
+            key={c.id}
+            to={`${base}?catalog=${c.id}`}
+            className="focus-ring group block w-[11.5rem] shrink-0 rounded-lg border border-outline-variant bg-surface-container-low p-3 transition-colors hover:border-outline sm:w-auto sm:p-3.5"
+          >
+            <Stack catalog={c} />
+            <span className="mt-3 block truncate font-display text-[1.0625rem] font-semibold leading-tight text-white" title={c.name}>
+              {c.name}
+            </span>
+            <span className="mt-0.5 block font-body text-[13px] text-on-surface-variant">{c.items.length} to pick from</span>
+            <span className="mt-2 block font-body text-[15px] font-semibold text-secondary-container group-hover:text-secondary">
+              Rank it →
+            </span>
+          </Link>
+        ))}
+      </div>
+      <p className="mt-3 flex flex-wrap items-center gap-x-3 font-body text-[15px]">
+        {catalogs.length > ROW_MAX && (
+          <>
+            <Link to={`${base}?view=all`} className="focus-ring inline-flex min-h-11 items-center text-secondary-container hover:text-secondary">
+              All {catalogs.length} topics
+            </Link>
+            <span className="text-outline">or</span>
+          </>
+        )}
+        <Link to={`${base}?catalog=blank`} className="focus-ring inline-flex min-h-11 items-center text-secondary-container hover:text-secondary">
+          {catalogs.length > ROW_MAX ? 'start a blank list' : 'Start a blank list'}
+        </Link>
+      </p>
+    </section>
+  )
+}
+
 function AllView({ groups, other, accent, domainId, subId, go }) {
   const active = groups
     .filter((g) => g.official || g.takes.length || g.mine)
@@ -144,7 +207,7 @@ function AllView({ groups, other, accent, domainId, subId, go }) {
   return (
     <>
       {active.length === 0 && other.length === 0 ? (
-        <p className="mt-12 font-body text-on-surface-variant">No lists yet. Start one with + New list.</p>
+        <p className="mt-12 font-body text-on-surface-variant">No lists yet. Rank one of the topics above to start.</p>
       ) : (
         <div className="mt-8 grid gap-6 md:grid-cols-2">
           {active.map((g) => (
