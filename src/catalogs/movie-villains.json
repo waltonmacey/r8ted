@@ -22,10 +22,10 @@
     {
       "id": "scar",
       "name": "Scar",
-      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/lion_king.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://image.tmdb.org/t/p/original/oBFrKGmSpnw7iqyK8ctUqD9pVNn.jpg",
       "imageUrl": "img/c/movie-villains/scar.webp",
-      "imageCredit": "Scar / via Collider",
-      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/lion_king.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageCredit": "The Lion King (1994) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/8587",
       "meta": {
         "film": "The Lion King",
         "actor": "Jeremy Irons"
@@ -46,10 +46,10 @@
     {
       "id": "green-goblin",
       "name": "Green Goblin",
-      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/goblin-holding-spider-man-by-the-head.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://image.tmdb.org/t/p/original/o2Rl8UbUCfhcYKIlZPOQQnaCYs.jpg",
       "imageUrl": "img/c/movie-villains/green-goblin.webp",
-      "imageCredit": "Green Goblin / via Collider",
-      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/goblin-holding-spider-man-by-the-head.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageCredit": "Spider-Man (2002) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/557",
       "meta": {
         "film": "Spider-Man",
         "actor": "Willem Dafoe"
@@ -58,10 +58,10 @@
     {
       "id": "dr-evil",
       "name": "Dr. Evil",
-      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/01/Austin-Powers-International-Man-of-mystery.jpeg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://image.tmdb.org/t/p/original/9SLJgE73YzHyGP8RStQfQCr4gLd.jpg",
       "imageUrl": "img/c/movie-villains/dr-evil.webp",
-      "imageCredit": "Dr. Evil / via Collider",
-      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/01/Austin-Powers-International-Man-of-mystery.jpeg?q=70&fit=crop&w=800&dpr=1",
+      "imageCredit": "Austin Powers: International Man of Mystery (1997) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/816",
       "meta": {
         "film": "Austin Powers",
         "actor": "Mike Myers"
@@ -82,10 +82,11 @@
     {
       "id": "alonzo-harris",
       "name": "Alonzo Harris",
-      "imageFile": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/12/training-day-denzel-washington.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageFile": "https://image.tmdb.org/t/p/original/qRSWWbZEvFOECKTEppkY5Muapz7.jpg",
+      "wideFocus": 0.4,
       "imageUrl": "img/c/movie-villains/alonzo-harris.webp",
-      "imageCredit": "Alonzo Harris / via Collider",
-      "imageSource": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/12/training-day-denzel-washington.jpg?q=70&fit=crop&w=800&dpr=1",
+      "imageCredit": "Training Day (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/2034",
       "meta": {
         "film": "Training Day",
         "actor": "Denzel Washington"

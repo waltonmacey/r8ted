@@ -10,10 +10,10 @@
     {
       "id": "the-sorcerer-s-stone",
       "name": "The Sorcerer's Stone",
-      "imageFile": "https://tse3.mm.bing.net/th/id/OIP.Yig_mm3t1FkPZakZ16BCXgHaLG?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "imageFile": "https://covers.openlibrary.org/b/id/15235364.jpg",
       "imageUrl": "img/c/harry-potter-books/the-sorcerer-s-stone.webp",
-      "imageCredit": "The Sorcerer's Stone / via Bing image search",
-      "imageSource": "https://tse3.mm.bing.net/th/id/OIP.Yig_mm3t1FkPZakZ16BCXgHaLG?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "imageCredit": "Harry Potter and the Sorcerer's Stone cover / via Open Library",
+      "imageSource": "https://openlibrary.org/isbn/0590353403",
       "meta": {
         "year": "1997",
         "pages": "309"
@@ -34,10 +34,10 @@
     {
       "id": "the-prisoner-of-azkaban",
       "name": "The Prisoner of Azkaban",
-      "imageFile": "https://covers.openlibrary.org/b/id/14656700-M.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/14656700.jpg",
       "imageUrl": "img/c/harry-potter-books/the-prisoner-of-azkaban.webp",
-      "imageCredit": "The Prisoner of Azkaban / via Open Library",
-      "imageSource": "https://covers.openlibrary.org/b/id/14656700-M.jpg",
+      "imageCredit": "Harry Potter and the Prisoner of Azkaban cover / via Open Library",
+      "imageSource": "https://openlibrary.org/isbn/0439136350",
       "meta": {
         "year": "1999",
         "pages": "435"
@@ -58,10 +58,10 @@
     {
       "id": "the-order-of-the-phoenix",
       "name": "The Order of the Phoenix",
-      "imageFile": "https://covers.openlibrary.org/b/id/13569581-M.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/15166468.jpg",
       "imageUrl": "img/c/harry-potter-books/the-order-of-the-phoenix.webp",
-      "imageCredit": "The Order of the Phoenix / via Open Library",
-      "imageSource": "https://covers.openlibrary.org/b/id/13569581-M.jpg",
+      "imageCredit": "Harry Potter and the Order of the Phoenix cover / via Open Library",
+      "imageSource": "https://openlibrary.org/isbn/043935806X",
       "meta": {
         "year": "2003",
         "pages": "870"
@@ -96,10 +96,10 @@
       "name": "The Cursed Child",
       "wiki": "Harry Potter and the Cursed Child",
       "search": "harry potter and the Cursed Child book",
-      "imageFile": "https://coverartarchive.org/release-group/ba8e6dac-2958-4f8c-8d97-e01ebb13894d/front-1200",
+      "imageFile": "https://covers.openlibrary.org/b/id/14820713.jpg",
       "imageUrl": "img/c/harry-potter-books/the-cursed-child.webp",
-      "imageCredit": "The Music of Harry Potter and the Cursed Child, Parts One and Two, in Four Contemporary Suites by Imogen Heap cover / via Cover Art Archive",
-      "imageSource": "https://musicbrainz.org/release-group/ba8e6dac-2958-4f8c-8d97-e01ebb13894d"
+      "imageCredit": "Harry Potter and the Cursed Child cover / via Open Library",
+      "imageSource": "https://openlibrary.org/isbn/1338099132"
     }
   ]
 }
