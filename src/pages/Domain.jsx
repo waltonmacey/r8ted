@@ -1,10 +1,9 @@
-// Domain browse page. Subcategory browse cards per design spec section 7:
-// h-[400px], background image per section 6 (opacity 40% + saturate-50, hover
-// lifts to 60%/full color with a 1.05 zoom), gradient overlay, bottom-left
-// content, count chip, accent hover border with a soft glow, arrow slide-in.
-// Card imagery comes from the top-ranked entry of the newest list in the
-// subcategory until catalogs bring dedicated imagery; cards with no lists
-// fall back to a plain surface fill.
+// Domain browse page: one card per subcategory. Each card is a topic shelf,
+// three of the subcategory's topics (catalogs) as poster tiles with their
+// counts, so you can see what you can rank in there before clicking in.
+// Topics with the most lists come first, then A grades, then bigger
+// catalogs. Tile art is each topic's first photo, shown in full color.
+// Chosen 2026-12-20 over a poster fan and a poster strip.
 
 import { Link, useParams } from 'react-router-dom'
 import { getDomain } from '../lib/taxonomy'
@@ -12,7 +11,22 @@ import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
 import { useLists } from '../lib/useStored'
 import { useTitle } from '../lib/useTitle'
-import { rankedEntries, entryHeroImage, onImageError } from '../lib/entries'
+import { entryImage, onImageError } from '../lib/entries'
+import { catalogsForSubcategory } from '../lib/catalogLoader'
+
+const SHELF = 3
+
+function shelf(subId, lists) {
+  const listsOf = (c) => lists.filter((l) => l.catalogId === c.id).length
+  return catalogsForSubcategory(subId)
+    .map((c) => ({ catalog: c, lists: listsOf(c), cover: c.items.find((i) => i.imageUrl) }))
+    .sort(
+      (a, b) =>
+        b.lists - a.lists ||
+        Number(b.catalog.grade === 'A') - Number(a.catalog.grade === 'A') ||
+        b.catalog.items.length - a.catalog.items.length,
+    )
+}
 
 export default function Domain() {
   const { domainId } = useParams()
@@ -31,58 +45,65 @@ export default function Domain() {
         <DomainIcon domainId={domain.id} size={64} style={{ color: domain.accent }} className="shrink-0" />
         <h1 className="font-display text-headline-lg-mobile sm:text-headline-lg">{domain.name}</h1>
       </div>
-      <div className="mt-10 grid gap-6 sm:grid-cols-2">
+      <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
         {domain.subcategories.map((s) => {
-          const mine = lists.filter((l) => l.domainId === domain.id && l.subId === s.id)
-          const count = mine.length
-          // Card art: the last list's leader.
-          const top = mine.length ? rankedEntries(mine[mine.length - 1].entries)[0] : null
+          const here = lists.filter((l) => l.domainId === domain.id && l.subId === s.id)
+          const count = here.length
+          const topics = shelf(s.id, here)
+          const more = topics.length - SHELF
           return (
             <Link
               key={s.id}
               to={`/sub/${domain.id}/${s.id}`}
-              className="group focus-ring relative flex h-[400px] flex-col justify-end overflow-hidden rounded border border-outline-variant bg-surface-container transition-all hover:border-[color:var(--accent)] hover:shadow-[0_0_15px_var(--accent-glow)]"
+              className="group focus-ring flex min-w-0 flex-col gap-4 rounded border border-outline-variant bg-surface-container p-4 transition-all hover:border-[color:var(--accent)] hover:shadow-[0_0_15px_var(--accent-glow)] sm:gap-5 sm:p-6"
               style={{ '--accent': domain.accent, '--accent-glow': `${domain.accent}33` }}
             >
-              {top && (
-                <img
-                  src={entryHeroImage(top)}
-                  onError={onImageError(top)}
-                  alt=""
-                  loading="lazy"
-                  className="absolute inset-0 h-full w-full object-cover opacity-40 saturate-50 transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-105 group-hover:opacity-60 group-hover:saturate-100"
-                />
-              )}
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" aria-hidden="true" />
-              <div className="relative p-6">
-                <SubIcon subId={s.id} size={44} strokeWidth={2.2} className="mb-3" style={{ color: domain.accent }} />
-                <h2 className="font-display text-headline-lg-mobile transition-colors group-hover:text-[color:var(--accent)] sm:text-headline-lg">
-                  {s.name}
-                </h2>
-                <p className="mt-2 max-w-sm font-body text-body-md text-on-surface-variant">{s.scope}</p>
-                <p className="mt-2 font-body text-[13px] text-on-surface-variant">
-                  {s.defaultScoreLabels.join(' / ')}
-                </p>
-                <div className="mt-4 flex items-center justify-between">
-                  <span
-                    className="inline-block rounded border px-2 py-1 font-body text-label-mono backdrop-blur-sm"
-                    style={{
-                      color: domain.accent,
-                      borderColor: `${domain.accent}4d`,
-                      background: `${domain.accent}1a`,
-                    }}
-                  >
-                    {count} {count === 1 ? 'Active List' : 'Active Lists'}
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className="-translate-x-2.5 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
-                    style={{ color: domain.accent }}
-                  >
-                    &rarr;
-                  </span>
+              <div className="flex items-center gap-3 sm:gap-4">
+                <SubIcon subId={s.id} size={36} strokeWidth={2.2} className="shrink-0" style={{ color: domain.accent }} />
+                <div className="min-w-0 flex-1">
+                  <h2 className="font-display text-[1.5rem] font-bold leading-tight transition-colors group-hover:text-[color:var(--accent)] sm:text-[1.875rem]">
+                    {s.name}
+                  </h2>
+                  <p className="mt-1 truncate font-body text-sm text-on-surface-variant" title={s.scope}>{s.scope}</p>
                 </div>
+                <span
+                  className="hidden shrink-0 rounded border px-2 py-1 font-body text-label-mono sm:inline-block"
+                  style={{ color: domain.accent, borderColor: `${domain.accent}4d`, background: `${domain.accent}1a` }}
+                >
+                  {count} {count === 1 ? 'list' : 'lists'}
+                </span>
               </div>
+              {topics.length > 0 ? (
+                <div className="grid grid-cols-3 gap-2.5 sm:gap-3.5">
+                  {topics.slice(0, SHELF).map(({ catalog, cover }) => (
+                    <div key={catalog.id} className="min-w-0">
+                      <div className="aspect-[4/5] overflow-hidden rounded-sm bg-surface-container-high">
+                        {cover && (
+                          <img
+                            src={entryImage(cover)}
+                            onError={onImageError(cover)}
+                            alt=""
+                            loading="lazy"
+                            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                          />
+                        )}
+                      </div>
+                      <p className="mt-2 truncate font-body text-sm font-semibold text-on-surface" title={catalog.name}>
+                        {catalog.name}
+                      </p>
+                      <p className="font-body text-xs text-on-surface-variant">{catalog.items.length} picks</p>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p className="font-body text-sm text-on-surface-variant">No topics yet. Start a blank list.</p>
+              )}
+              <p className="font-body text-[13px]" style={{ color: domain.accent }}>
+                <span className="sm:hidden">
+                  {count} {count === 1 ? 'list' : 'lists'} &middot;{' '}
+                </span>
+                {more > 0 ? `+${more} more ${more === 1 ? 'topic' : 'topics'}` : 'See all'} &rarr;
+              </p>
             </Link>
           )
         })}

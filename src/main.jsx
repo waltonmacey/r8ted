@@ -46,7 +46,7 @@ function LoadFailed() {
   )
 }
 
-const Domain = page(() => import('./pages/Domain'))
+const Domain = page(() => import('./pages/Domain'), { catalogs: true })
 const Subcategory = page(() => import('./pages/Subcategory'), { catalogs: true })
 const ListDetail = page(() => import('./pages/ListDetail'))
 const NewList = page(() => import('./pages/NewList'), { catalogs: true })
