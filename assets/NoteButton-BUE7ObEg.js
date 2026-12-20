@@ -1,0 +1,1 @@
+import{b as t,$ as s,x as e}from"./index-5pceVZT8.js";function l({target:a,variant:n="pill",className:o=""}){const{isAdmin:r}=t();s();const[u,i]=e.useState(!1);return null}export{l as N};
