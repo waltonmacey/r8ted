@@ -21,6 +21,8 @@ import { openSignIn } from '../components/Nav'
 import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
 
+const CLOSED_KEY = 'r8ted.me.closedDomains'
+
 const FILTERS = [
   ['all', 'All'],
   ['progress', 'In progress'],
@@ -36,6 +38,26 @@ export default function MyLists() {
   const [incoming, setIncoming] = useState(null) // waiting for a spot on a full card
   const [cardError, setCardError] = useState('')
   const [filter, setFilter] = useState('all')
+  // Categories folded shut, remembered on this device.
+  const [closed, setClosed] = useState(() => {
+    try {
+      return new Set(JSON.parse(localStorage.getItem(CLOSED_KEY) || '[]'))
+    } catch {
+      return new Set()
+    }
+  })
+  const toggleDomain = (id) =>
+    setClosed((prev) => {
+      const next = new Set(prev)
+      if (next.has(id)) next.delete(id)
+      else next.add(id)
+      try {
+        localStorage.setItem(CLOSED_KEY, JSON.stringify([...next]))
+      } catch {
+        // storage full or blocked: folding still works for this visit
+      }
+      return next
+    })
 
   const mine = useMemo(
     () =>
@@ -231,22 +253,47 @@ export default function MyLists() {
           {DOMAINS.map((d) => {
             const group = shown.filter((l) => l.domainId === d.id)
             if (group.length === 0) return null
+            const open = !closed.has(d.id)
             return (
               <section key={d.id} className="mt-10">
-                <div className="flex items-center gap-3 border-b border-outline-variant pb-3">
-                  <span style={{ color: d.accent }} className="h-7 w-7">
-                    <DomainIcon domainId={d.id} />
-                  </span>
-                  <h2 className="font-display text-headline-md">{d.name}</h2>
-                  <span className="ml-auto font-body text-xs text-on-surface-variant">
-                    {group.length} {group.length === 1 ? 'list' : 'lists'}
-                  </span>
-                </div>
-                <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                  {group.map((l) => (
-                    <ListSummary key={l.id} list={l} accent={d.accent} ranking={rankingByCatalog.get(l.catalogId)} />
-                  ))}
-                </div>
+                <h2>
+                  <button
+                    type="button"
+                    onClick={() => toggleDomain(d.id)}
+                    aria-expanded={open}
+                    aria-controls={`me-domain-${d.id}`}
+                    className="focus-ring group flex w-full items-center gap-3 border-b border-outline-variant pb-3 text-left"
+                  >
+                    <span style={{ color: d.accent }} className="h-7 w-7">
+                      <DomainIcon domainId={d.id} />
+                    </span>
+                    <span className="font-display text-headline-md group-hover:text-[color:var(--accent)]" style={{ '--accent': d.accent }}>
+                      {d.name}
+                    </span>
+                    <span className="ml-auto font-body text-xs text-on-surface-variant">
+                      {group.length} {group.length === 1 ? 'list' : 'lists'}
+                    </span>
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      className={`h-5 w-5 shrink-0 text-on-surface-variant transition-transform duration-200 ${open ? '' : '-rotate-90'}`}
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <path d="M6 9l6 6 6-6" />
+                    </svg>
+                  </button>
+                </h2>
+                {open && (
+                  <div id={`me-domain-${d.id}`} className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    {group.map((l) => (
+                      <ListSummary key={l.id} list={l} accent={d.accent} ranking={rankingByCatalog.get(l.catalogId)} />
+                    ))}
+                  </div>
+                )}
               </section>
             )
           })}
