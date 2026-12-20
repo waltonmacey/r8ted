@@ -1,0 +1,205 @@
+{
+  "id": "sandwiches",
+  "name": "Best Sandwiches",
+  "tagline": "Between two slices.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "items": [
+    {
+      "id": "reuben",
+      "name": "Reuben",
+      "wiki": "Reuben sandwich",
+      "imageFile": "Katz's_Deli_-_Lunch.jpg",
+      "imageUrl": "img/c/sandwiches/reuben.webp",
+      "imageCredit": "Ernesto Andrade / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Katz%27s_Deli_-_Lunch.jpg",
+      "meta": {
+        "origin": "Omaha / New York",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "philly-cheesesteak",
+      "name": "Philly Cheesesteak",
+      "wiki": "Cheesesteak",
+      "imageFile": "PatsCheesesteak.jpg",
+      "imageUrl": "img/c/sandwiches/philly-cheesesteak.webp",
+      "imageCredit": "Unknown author / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PatsCheesesteak.jpg",
+      "meta": {
+        "origin": "Philadelphia",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "banh-mi",
+      "name": "Bánh Mì",
+      "wiki": "Bánh mì",
+      "imageFile": "Banh_Mi,_Eden_Center.jpg",
+      "imageUrl": "img/c/sandwiches/banh-mi.webp",
+      "imageCredit": "Flickr user: freshcrackedpepper https://www.flickr.com/people/24997828@N06/ / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Banh_Mi,_Eden_Center.jpg",
+      "meta": {
+        "origin": "Vietnam",
+        "served": "Cold"
+      }
+    },
+    {
+      "id": "cuban-sandwich",
+      "name": "Cuban Sandwich",
+      "wiki": "Cuban sandwich",
+      "imageFile": "Cubano_(4528277469).jpg",
+      "imageUrl": "img/c/sandwiches/cuban-sandwich.webp",
+      "imageCredit": "jeffreyw / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cubano_(4528277469).jpg",
+      "meta": {
+        "origin": "Tampa / Miami",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "blt",
+      "name": "BLT",
+      "wiki": "BLT",
+      "imageFile": "Mmm..._BLT_for_me!_(5487341380).jpg",
+      "imageUrl": "img/c/sandwiches/blt.webp",
+      "imageCredit": "jeffreyw / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mmm..._BLT_for_me!_(5487341380).jpg",
+      "meta": {
+        "origin": "United States",
+        "served": "Cold"
+      }
+    },
+    {
+      "id": "po-boy",
+      "name": "Po' Boy",
+      "wiki": "Po' boy",
+      "imageFile": "Hot_Roast_Beef_with_Gravy_po_boy,_dressed.jpg",
+      "imageUrl": "img/c/sandwiches/po-boy.webp",
+      "imageCredit": "T.Tseng / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hot_Roast_Beef_with_Gravy_po_boy,_dressed.jpg",
+      "meta": {
+        "origin": "New Orleans",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "grilled-cheese",
+      "name": "Grilled Cheese",
+      "wiki": "Cheese sandwich",
+      "imageFile": "-2022-02-16_Cheese_and_onion_toastie_sandwich,_Trimingham,_Norfolk.JPG",
+      "imageUrl": "img/c/sandwiches/grilled-cheese.webp",
+      "imageCredit": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:-2022-02-16_Cheese_and_onion_toastie_sandwich,_Trimingham,_Norfolk.JPG",
+      "meta": {
+        "origin": "United States",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "italian-beef",
+      "name": "Italian Beef",
+      "wiki": "Italian beef",
+      "imageFile": "Buona_Chicago's_Original_Italian_Beef.jpg",
+      "imageUrl": "img/c/sandwiches/italian-beef.webp",
+      "imageCredit": "The Buona Companies / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buona_Chicago%27s_Original_Italian_Beef.jpg",
+      "meta": {
+        "origin": "Chicago",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "french-dip",
+      "name": "French Dip",
+      "wiki": "French dip",
+      "imageFile": "French_Dip_Sandwich.jpg",
+      "imageUrl": "img/c/sandwiches/french-dip.webp",
+      "imageCredit": "Davinic / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:French_Dip_Sandwich.jpg",
+      "meta": {
+        "origin": "Los Angeles",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "club-sandwich",
+      "name": "Club Sandwich",
+      "wiki": "Club sandwich",
+      "imageFile": "Club_sandwich_at_Café_Picnic.jpg",
+      "imageUrl": "img/c/sandwiches/club-sandwich.webp",
+      "imageCredit": "JIP / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Club_sandwich_at_Caf%C3%A9_Picnic.jpg",
+      "meta": {
+        "origin": "New York",
+        "served": "Cold"
+      }
+    },
+    {
+      "id": "muffuletta",
+      "name": "Muffuletta",
+      "wiki": "Muffuletta",
+      "imageFile": "Both_halves_of_a_muffuletta_sandwich_from_the_Italian_Store_in_Lyon_Hall,_Arlington.jpg",
+      "imageUrl": "img/c/sandwiches/muffuletta.webp",
+      "imageCredit": "Ser Amantio di Nicolao / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Both_halves_of_a_muffuletta_sandwich_from_the_Italian_Store_in_Lyon_Hall,_Arlington.jpg",
+      "meta": {
+        "origin": "New Orleans",
+        "served": "Cold"
+      }
+    },
+    {
+      "id": "pastrami-on-rye",
+      "name": "Pastrami on Rye",
+      "wiki": "Pastrami on rye",
+      "imageFile": "Carnegie_pastrami_sandwich.jpg",
+      "imageUrl": "img/c/sandwiches/pastrami-on-rye.webp",
+      "imageCredit": "star5112 / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carnegie_pastrami_sandwich.jpg",
+      "meta": {
+        "origin": "New York",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "lobster-roll",
+      "name": "Lobster Roll",
+      "wiki": "Lobster roll",
+      "imageFile": "Lobster_Roll.png",
+      "imageUrl": "img/c/sandwiches/lobster-roll.webp",
+      "imageCredit": "Maguy23 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lobster_Roll.png",
+      "meta": {
+        "origin": "New England",
+        "served": "Cold"
+      }
+    },
+    {
+      "id": "meatball-sub",
+      "name": "Meatball Sub",
+      "wiki": "Meatball sandwich",
+      "imageFile": "Mmm...meatball_sub_(5183008075).jpg",
+      "imageUrl": "img/c/sandwiches/meatball-sub.webp",
+      "imageCredit": "jeffreyw / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mmm...meatball_sub_(5183008075).jpg",
+      "meta": {
+        "origin": "United States",
+        "served": "Hot"
+      }
+    },
+    {
+      "id": "monte-cristo",
+      "name": "Monte Cristo",
+      "wiki": "Monte Cristo sandwich",
+      "imageFile": "Monte_Cristo_Sandwich-1.jpg",
+      "imageUrl": "img/c/sandwiches/monte-cristo.webp",
+      "imageCredit": "Visitor7 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Monte_Cristo_Sandwich-1.jpg",
+      "meta": {
+        "origin": "United States",
+        "served": "Hot"
+      }
+    }
+  ]
+}

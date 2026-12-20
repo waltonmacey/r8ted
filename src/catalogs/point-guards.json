@@ -199,6 +199,71 @@
         "years": "2019-",
         "team": "Grizzlies"
       }
+    },
+    {
+      "id": "bob-cousy",
+      "name": "Bob Cousy",
+      "wiki": "Bob Cousy",
+      "imageFile": "Bob_Cousy_(1).jpeg",
+      "imageUrl": "img/c/point-guards/bob-cousy.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bob_Cousy_(1).jpeg",
+      "meta": {
+        "years": "1950-1970",
+        "team": "Celtics"
+      }
+    },
+    {
+      "id": "tony-parker",
+      "name": "Tony Parker",
+      "wiki": "Tony Parker",
+      "imageFile": "Parker_tongue2.JPG",
+      "imageUrl": "img/c/point-guards/tony-parker.webp",
+      "imageCredit": "Zereshk / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Parker_tongue2.JPG",
+      "meta": {
+        "years": "2001-2019",
+        "team": "Spurs"
+      }
+    },
+    {
+      "id": "kyrie-irving",
+      "name": "Kyrie Irving",
+      "wiki": "Kyrie Irving",
+      "imageFile": "Kyrie_Irving_(10355742694).jpg",
+      "imageUrl": "img/c/point-guards/kyrie-irving.webp",
+      "imageCredit": "Erik Drost from United States / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kyrie_Irving_(10355742694).jpg",
+      "meta": {
+        "years": "2011-",
+        "team": "Cavaliers"
+      }
+    },
+    {
+      "id": "damian-lillard",
+      "name": "Damian Lillard",
+      "wiki": "Damian Lillard",
+      "imageFile": "Damian_Lillard_against_the_Cleveland_Cavaliers_(cropped).jpg",
+      "imageUrl": "img/c/point-guards/damian-lillard.webp",
+      "imageCredit": "Frenchieinportland / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Damian_Lillard_against_the_Cleveland_Cavaliers_(cropped).jpg",
+      "meta": {
+        "years": "2012-",
+        "team": "Trail Blazers"
+      }
+    },
+    {
+      "id": "penny-hardaway",
+      "name": "Penny Hardaway",
+      "wiki": "Penny Hardaway",
+      "imageFile": "HBCUAllstarBasketball4223-118_(52802377149)_(cropped).jpg",
+      "imageUrl": "img/c/point-guards/penny-hardaway.webp",
+      "imageCredit": "2C2K Photography from Houston, TX, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HBCUAllstarBasketball4223-118_(52802377149)_(cropped).jpg",
+      "meta": {
+        "years": "1993-2008",
+        "team": "Magic"
+      }
     }
   ]
 }

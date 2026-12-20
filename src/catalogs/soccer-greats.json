@@ -1,0 +1,213 @@
+{
+  "id": "soccer-greats",
+  "name": "Soccer Greats",
+  "tagline": "The beautiful game's best.",
+  "subcategories": [
+    "athletes-legends"
+  ],
+  "items": [
+    {
+      "id": "diego-maradona",
+      "name": "Diego Maradona",
+      "wiki": "Diego Maradona",
+      "imageFile": "Maradona_1986_vs_italy.jpg",
+      "imageUrl": "img/c/soccer-greats/diego-maradona.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maradona_1986_vs_italy.jpg",
+      "meta": {
+        "country": "Argentina",
+        "position": "Attacking midfielder"
+      }
+    },
+    {
+      "id": "lionel-messi",
+      "name": "Lionel Messi",
+      "wiki": "Lionel Messi",
+      "imageFile": "ARG-BRA_2008_Olympic_semi-final.jpg",
+      "imageUrl": "img/c/soccer-greats/lionel-messi.webp",
+      "imageCredit": "Andre Kiwitz / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ARG-BRA_2008_Olympic_semi-final.jpg",
+      "meta": {
+        "country": "Argentina",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "wiki": "Cristiano Ronaldo",
+      "imageFile": "Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+      "wideFocus": 0.25,
+      "imageUrl": "img/c/soccer-greats/cristiano-ronaldo.webp",
+      "imageCredit": "Bryan Berlin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+      "meta": {
+        "country": "Portugal",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "wiki": "Pelé",
+      "imageFile": "De_estudante_a_piloto_de_avião,_Pelé_em_cem_imagens_raras_fora_do_futebol_(27).webp",
+      "imageUrl": "img/c/soccer-greats/pele.webp",
+      "imageCredit": "Raimundo Rosa/A Tribuna / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:De_estudante_a_piloto_de_avi%C3%A3o,_Pel%C3%A9_em_cem_imagens_raras_fora_do_futebol_(27).webp",
+      "meta": {
+        "country": "Brazil",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "johan-cruyff",
+      "name": "Johan Cruyff",
+      "wiki": "Johan Cruyff",
+      "imageFile": "Johan_Cruijff_(1974).jpg",
+      "wideFocus": 0.4,
+      "imageUrl": "img/c/soccer-greats/johan-cruyff.webp",
+      "imageCredit": "Rob Mieremet / Anefo / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+      "meta": {
+        "country": "Netherlands",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "zinedine-zidane",
+      "name": "Zinedine Zidane",
+      "wiki": "Zinedine Zidane",
+      "imageFile": "Zidane_Zizu.jpg",
+      "imageUrl": "img/c/soccer-greats/zinedine-zidane.webp",
+      "imageCredit": "Walterlan Papetti / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zidane_Zizu.jpg",
+      "meta": {
+        "country": "France",
+        "position": "Midfielder"
+      }
+    },
+    {
+      "id": "ronaldo-nazario",
+      "name": "Ronaldo Nazário",
+      "wiki": "Ronaldo (Brazilian footballer)",
+      "imageFile": "12.12.2025_–_Cerimônia_de_lançamento_do_SBT_News_-_54980664160_(cropped2).jpg",
+      "wideFocus": 0.33,
+      "imageUrl": "img/c/soccer-greats/ronaldo-nazario.webp",
+      "imageCredit": "Lula Oficial / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_(cropped2).jpg",
+      "meta": {
+        "country": "Brazil",
+        "position": "Striker"
+      }
+    },
+    {
+      "id": "franz-beckenbauer",
+      "name": "Franz Beckenbauer",
+      "wiki": "Franz Beckenbauer",
+      "imageFile": "Franz_Beckenbauer_(1975).jpg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/soccer-greats/franz-beckenbauer.webp",
+      "imageCredit": "Panini Group / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_(1975).jpg",
+      "meta": {
+        "country": "Germany",
+        "position": "Sweeper"
+      }
+    },
+    {
+      "id": "alfredo-di-stefano",
+      "name": "Alfredo Di Stéfano",
+      "wiki": "Alfredo Di Stéfano",
+      "imageFile": "Di-stefano.jpg",
+      "imageUrl": "img/c/soccer-greats/alfredo-di-stefano.webp",
+      "imageCredit": "Uknown, derivative work: Amarhgil / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Di-stefano.jpg",
+      "meta": {
+        "country": "Argentina / Spain",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "ronaldinho",
+      "name": "Ronaldinho",
+      "wiki": "Ronaldinho",
+      "imageFile": "Ronaldinho_Kazan.jpg",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/soccer-greats/ronaldinho.webp",
+      "imageCredit": "Кирилл Венедиктов / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Kazan.jpg",
+      "meta": {
+        "country": "Brazil",
+        "position": "Attacking midfielder"
+      }
+    },
+    {
+      "id": "thierry-henry",
+      "name": "Thierry Henry",
+      "wiki": "Thierry Henry",
+      "imageFile": "Thierry_Henry_(51649035951)_(cropped).jpg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/soccer-greats/thierry-henry.webp",
+      "imageCredit": "Web Summit / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg",
+      "meta": {
+        "country": "France",
+        "position": "Striker"
+      }
+    },
+    {
+      "id": "mia-hamm",
+      "name": "Mia Hamm",
+      "wiki": "Mia Hamm",
+      "imageFile": "Mia_Hamm_2010_cropped.jpg",
+      "imageUrl": "img/c/soccer-greats/mia-hamm.webp",
+      "imageCredit": "Rob Poetsch on Flickr; cropped by Blackcat / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mia_Hamm_2010_cropped.jpg",
+      "meta": {
+        "country": "USA",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "wiki": "Marta (footballer)",
+      "imageFile": "NC_Courage_vs_Orlando_Pride_(Jun_2024)_073_(cropped).jpg",
+      "wideFocus": 0.08,
+      "imageUrl": "img/c/soccer-greats/marta.webp",
+      "imageCredit": "Hameltion / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NC_Courage_vs_Orlando_Pride_(Jun_2024)_073_(cropped).jpg",
+      "meta": {
+        "country": "Brazil",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "kylian-mbappe",
+      "name": "Kylian Mbappé",
+      "wiki": "Kylian Mbappé",
+      "imageFile": "Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/soccer-greats/kylian-mbappe.webp",
+      "imageCredit": "Bryan Berlin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+      "meta": {
+        "country": "France",
+        "position": "Forward"
+      }
+    },
+    {
+      "id": "andres-iniesta",
+      "name": "Andrés Iniesta",
+      "wiki": "Andrés Iniesta",
+      "imageFile": "ESP-RUS_(15).jpg",
+      "imageUrl": "img/c/soccer-greats/andres-iniesta.webp",
+      "imageCredit": "Антон Зайцев / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ESP-RUS_(15).jpg",
+      "meta": {
+        "country": "Spain",
+        "position": "Midfielder"
+      }
+    }
+  ]
+}

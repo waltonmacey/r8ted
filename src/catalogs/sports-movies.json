@@ -189,6 +189,66 @@
         "year": "2015",
         "director": "Ryan Coogler"
       }
+    },
+    {
+      "id": "a-league-of-their-own",
+      "name": "A League of Their Own",
+      "imageFile": "https://image.tmdb.org/t/p/original/f9BtX6wYOwJUyfUr4vyeT3COz6m.jpg",
+      "imageUrl": "img/c/sports-movies/a-league-of-their-own.webp",
+      "imageCredit": "A League of Their Own (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11287",
+      "meta": {
+        "year": "1992",
+        "director": "Penny Marshall"
+      }
+    },
+    {
+      "id": "major-league",
+      "name": "Major League",
+      "imageFile": "https://image.tmdb.org/t/p/original/ypUedY9zX4nGGf1lQv1UGc8PhPA.jpg",
+      "imageUrl": "img/c/sports-movies/major-league.webp",
+      "imageCredit": "Major League (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9942",
+      "meta": {
+        "year": "1989",
+        "director": "David S. Ward"
+      }
+    },
+    {
+      "id": "cool-runnings",
+      "name": "Cool Runnings",
+      "imageFile": "https://image.tmdb.org/t/p/original/6fXuGEb7EqGmAeUodxm7l5ELPZ.jpg",
+      "imageUrl": "img/c/sports-movies/cool-runnings.webp",
+      "imageCredit": "Cool Runnings (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/864",
+      "meta": {
+        "year": "1993",
+        "director": "Jon Turteltaub"
+      }
+    },
+    {
+      "id": "raging-bull",
+      "name": "Raging Bull",
+      "imageFile": "https://image.tmdb.org/t/p/original/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg",
+      "imageUrl": "img/c/sports-movies/raging-bull.webp",
+      "imageCredit": "Raging Bull (1980) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1578",
+      "meta": {
+        "year": "1980",
+        "director": "Martin Scorsese"
+      }
+    },
+    {
+      "id": "coach-carter",
+      "name": "Coach Carter",
+      "imageFile": "https://image.tmdb.org/t/p/original/y3HOTTyM5nLsdUzXFtFCohG28qj.jpg",
+      "imageUrl": "img/c/sports-movies/coach-carter.webp",
+      "imageCredit": "Coach Carter (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/7214",
+      "meta": {
+        "year": "2005",
+        "director": "Thomas Carter"
+      }
     }
   ]
 }

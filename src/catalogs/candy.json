@@ -158,6 +158,110 @@
         "maker": "Ferrara",
         "introduced": "1983"
       }
+    },
+    {
+      "id": "hershey-s-milk-chocolate-bar",
+      "name": "Hershey's Milk Chocolate Bar",
+      "wiki": "Hershey bar",
+      "imageFile": "2019-02-07_11_36_37_A_Hershey's_Milk_Chocolate_Bar_with_Almonds_with_the_wrapper_still_on_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "imageUrl": "img/c/candy/hershey-s-milk-chocolate-bar.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019-02-07_11_36_37_A_Hershey%27s_Milk_Chocolate_Bar_with_Almonds_with_the_wrapper_still_on_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "meta": {
+        "maker": "Hershey",
+        "introduced": "1900"
+      }
+    },
+    {
+      "id": "twizzlers",
+      "name": "Twizzlers",
+      "wiki": "Twizzlers",
+      "imageFile": "Twizzlers-Pile.jpg",
+      "imageUrl": "img/c/candy/twizzlers.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Twizzlers-Pile.jpg",
+      "meta": {
+        "maker": "Hershey",
+        "introduced": "1929"
+      }
+    },
+    {
+      "id": "swedish-fish",
+      "name": "Swedish Fish",
+      "wiki": "Swedish Fish",
+      "imageFile": "53_105_Swedish_Fish_(149030403).jpeg",
+      "imageUrl": "img/c/candy/swedish-fish.webp",
+      "imageCredit": "Matthew Bellemare / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:53_105_Swedish_Fish_(149030403).jpeg",
+      "meta": {
+        "maker": "Mondelez",
+        "introduced": "1958"
+      }
+    },
+    {
+      "id": "3-musketeers",
+      "name": "3 Musketeers",
+      "wiki": "3 Musketeers (chocolate bar)",
+      "imageFile": "3-Musketeers-Broken.jpg",
+      "imageUrl": "img/c/candy/3-musketeers.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3-Musketeers-Broken.jpg",
+      "meta": {
+        "maker": "Mars",
+        "introduced": "1932"
+      }
+    },
+    {
+      "id": "hershey-s-kisses",
+      "name": "Hershey's Kisses",
+      "wiki": "Hershey's Kisses",
+      "imageFile": "Hershey's_Kisses_and_Cherry_Cordial_Creme_Kisses.jpg",
+      "imageUrl": "img/c/candy/hershey-s-kisses.webp",
+      "imageCredit": "IvoShandor / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hershey%27s_Kisses_and_Cherry_Cordial_Creme_Kisses.jpg",
+      "meta": {
+        "maker": "Hershey",
+        "introduced": "1907"
+      }
+    },
+    {
+      "id": "jolly-rancher",
+      "name": "Jolly Rancher",
+      "wiki": "Jolly Rancher",
+      "imageFile": "Jolly_Ranchers.jpg",
+      "imageUrl": "img/c/candy/jolly-rancher.webp",
+      "imageCredit": "Mene Tekel / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jolly_Ranchers.jpg",
+      "meta": {
+        "maker": "Hershey",
+        "introduced": "1949"
+      }
+    },
+    {
+      "id": "tootsie-roll",
+      "name": "Tootsie Roll",
+      "wiki": "Tootsie Roll",
+      "imageFile": "Tootsie-Roll-WU.jpg",
+      "imageUrl": "img/c/candy/tootsie-roll.webp",
+      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tootsie-Roll-WU.jpg",
+      "meta": {
+        "maker": "Tootsie Roll Industries",
+        "introduced": "1907"
+      }
+    },
+    {
+      "id": "gummy-bears",
+      "name": "Gummy Bears",
+      "wiki": "Gummy bear",
+      "imageFile": "Oursons_gélatine_marché_Rouffignac.jpg",
+      "imageUrl": "img/c/candy/gummy-bears.webp",
+      "imageCredit": "Jebulon / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oursons_g%C3%A9latine_march%C3%A9_Rouffignac.jpg",
+      "meta": {
+        "maker": "Haribo",
+        "introduced": "1922"
+      }
     }
   ]
 }

@@ -171,6 +171,116 @@
         "years": "1984-2002",
         "accolades": "2 titles, 1 MVP"
       }
+    },
+    {
+      "id": "kevin-durant",
+      "name": "Kevin Durant",
+      "wiki": "Kevin Durant",
+      "imageFile": "Kevin_Durant_(Wizards_v._Warriors,_1-24-2019)_(cropped).jpg",
+      "imageUrl": "img/c/nba-players/kevin-durant.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kevin_Durant_(Wizards_v._Warriors,_1-24-2019)_(cropped).jpg",
+      "meta": {
+        "years": "2007-",
+        "accolades": "2 titles, 1 MVP"
+      }
+    },
+    {
+      "id": "giannis-antetokounmpo",
+      "name": "Giannis Antetokounmpo",
+      "wiki": "Giannis Antetokounmpo",
+      "imageFile": "Giannis_Antetokounmpo_(51915153421)_(cropped).jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/nba-players/giannis-antetokounmpo.webp",
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51915153421)_(cropped).jpg",
+      "meta": {
+        "years": "2013-",
+        "accolades": "1 title, 2 MVP"
+      }
+    },
+    {
+      "id": "dirk-nowitzki",
+      "name": "Dirk Nowitzki",
+      "wiki": "Dirk Nowitzki",
+      "imageFile": "Dirk_Nowitzki_2_(cropped).jpg",
+      "wideFocus": 0.15,
+      "imageUrl": "img/c/nba-players/dirk-nowitzki.webp",
+      "imageCredit": "Keith Allison from Baltimore, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_2_(cropped).jpg",
+      "meta": {
+        "years": "1998-2019",
+        "accolades": "1 title, 1 MVP"
+      }
+    },
+    {
+      "id": "kevin-garnett",
+      "name": "Kevin Garnett",
+      "wiki": "Kevin Garnett",
+      "imageFile": "Kevin_Garnett_2008-01-13.jpg",
+      "wideFocus": 0.05,
+      "imageUrl": "img/c/nba-players/kevin-garnett.webp",
+      "imageCredit": "Keith Allison from Baltimore, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kevin_Garnett_2008-01-13.jpg",
+      "meta": {
+        "years": "1995-2016",
+        "accolades": "1 title, 1 MVP"
+      }
+    },
+    {
+      "id": "nikola-jokic",
+      "name": "Nikola Jokić",
+      "wiki": "Nikola Jokić",
+      "imageFile": "Nikola_Jokic_free_throw_(cropped).jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/nba-players/nikola-jokic.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+      "meta": {
+        "years": "2015-",
+        "accolades": "1 title, 3 MVP"
+      }
+    },
+    {
+      "id": "julius-erving",
+      "name": "Julius Erving",
+      "wiki": "Julius Erving",
+      "imageFile": "Julius_Erving_2016.jpg",
+      "imageUrl": "img/c/nba-players/julius-erving.webp",
+      "imageCredit": "Ash Carter / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Julius_Erving_2016.jpg",
+      "meta": {
+        "years": "1971-1987",
+        "accolades": "3 titles, 4 MVP (ABA/NBA)"
+      }
+    },
+    {
+      "id": "oscar-robertson",
+      "name": "Oscar Robertson",
+      "wiki": "Oscar Robertson",
+      "imageFile": "Oscar_Robertson_1960.jpeg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/nba-players/oscar-robertson.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson_1960.jpeg",
+      "meta": {
+        "years": "1960-1974",
+        "accolades": "1 title, 1 MVP"
+      }
+    },
+    {
+      "id": "jerry-west",
+      "name": "Jerry West",
+      "wiki": "Jerry West",
+      "imageFile": "Jerry_West_1972.jpeg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/nba-players/jerry-west.webp",
+      "imageCredit": "Malcolm W. Emmons / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jerry_West_1972.jpeg",
+      "meta": {
+        "years": "1960-1974",
+        "accolades": "1 title, Finals MVP"
+      }
     }
   ]
 }

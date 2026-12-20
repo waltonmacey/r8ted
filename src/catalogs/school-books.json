@@ -185,6 +185,66 @@
         "author": "William Shakespeare",
         "year": "1597"
       }
+    },
+    {
+      "id": "the-adventures-of-huckleberry-finn",
+      "name": "The Adventures of Huckleberry Finn",
+      "imageFile": "https://covers.openlibrary.org/b/id/15245129.jpg",
+      "imageUrl": "img/c/school-books/the-adventures-of-huckleberry-finn.webp",
+      "imageCredit": "The Adventures of Huckleberry Finn cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL53908W",
+      "meta": {
+        "author": "Mark Twain",
+        "year": "1884"
+      }
+    },
+    {
+      "id": "pride-and-prejudice",
+      "name": "Pride and Prejudice",
+      "imageFile": "https://covers.openlibrary.org/b/id/14617366.jpg",
+      "imageUrl": "img/c/school-books/pride-and-prejudice.webp",
+      "imageCredit": "Pride and Prejudice cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL66554W",
+      "meta": {
+        "author": "Jane Austen",
+        "year": "1813"
+      }
+    },
+    {
+      "id": "macbeth",
+      "name": "Macbeth",
+      "imageFile": "https://covers.openlibrary.org/b/id/15342844.jpg",
+      "imageUrl": "img/c/school-books/macbeth.webp",
+      "imageCredit": "Macbeth cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL258902W",
+      "meta": {
+        "author": "William Shakespeare",
+        "year": "1606"
+      }
+    },
+    {
+      "id": "the-crucible",
+      "name": "The Crucible",
+      "imageFile": "https://covers.openlibrary.org/b/id/10992687.jpg",
+      "imageUrl": "img/c/school-books/the-crucible.webp",
+      "imageCredit": "The Crucible cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL66347W",
+      "meta": {
+        "author": "Arthur Miller",
+        "year": "1953"
+      }
+    },
+    {
+      "id": "the-odyssey",
+      "name": "The Odyssey",
+      "imageFile": "https://covers.openlibrary.org/b/id/13867694.jpg",
+      "imageUrl": "img/c/school-books/the-odyssey.webp",
+      "imageCredit": "The Odyssey cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL26446888W",
+      "meta": {
+        "author": "Homer",
+        "year": "8th c. BC"
+      }
     }
   ]
 }

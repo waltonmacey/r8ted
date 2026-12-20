@@ -171,6 +171,98 @@
         "sport": "NFL",
         "accolades": "3 Super Bowls"
       }
+    },
+    {
+      "id": "paul-brown",
+      "name": "Paul Brown",
+      "wiki": "Paul Brown",
+      "imageFile": "Paul_Brown_1951_(2).jpg",
+      "imageUrl": "img/c/head-coaches/paul-brown.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Paul_Brown_1951_(2).jpg",
+      "meta": {
+        "sport": "NFL",
+        "accolades": "7 league titles"
+      }
+    },
+    {
+      "id": "pat-riley",
+      "name": "Pat Riley",
+      "wiki": "Pat Riley",
+      "imageFile": "Pat_Riley.jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/head-coaches/pat-riley.webp",
+      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pat_Riley.jpg",
+      "meta": {
+        "sport": "NBA",
+        "accolades": "5 titles"
+      }
+    },
+    {
+      "id": "scotty-bowman",
+      "name": "Scotty Bowman",
+      "wiki": "Scotty Bowman",
+      "imageFile": "Scottybowman-2006awards.jpg",
+      "imageUrl": "img/c/head-coaches/scotty-bowman.webp",
+      "imageCredit": "Arnold C (User:Buchanan-Hermit) / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scottybowman-2006awards.jpg",
+      "meta": {
+        "sport": "NHL",
+        "accolades": "9 Stanley Cups"
+      }
+    },
+    {
+      "id": "andy-reid",
+      "name": "Andy Reid",
+      "wiki": "Andy Reid",
+      "imageFile": "Andy_reid_2018_(cropped).jpg",
+      "imageUrl": "img/c/head-coaches/andy-reid.webp",
+      "imageCredit": "U.S. Air National Guard Master Sgt. Michael Crane / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Andy_reid_2018_(cropped).jpg",
+      "meta": {
+        "sport": "NFL",
+        "accolades": "3 Super Bowls"
+      }
+    },
+    {
+      "id": "steve-kerr",
+      "name": "Steve Kerr",
+      "wiki": "Steve Kerr",
+      "imageFile": "Joe_Biden_Steph_Curry_Steve_Kerr_P20230117AS-1347_(cropped)_(cropped).jpg",
+      "imageUrl": "img/c/head-coaches/steve-kerr.webp",
+      "imageCredit": "The White House / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe_Biden_Steph_Curry_Steve_Kerr_P20230117AS-1347_(cropped)_(cropped).jpg",
+      "meta": {
+        "sport": "NBA",
+        "accolades": "4 titles"
+      }
+    },
+    {
+      "id": "dean-smith",
+      "name": "Dean Smith",
+      "wiki": "Dean Smith",
+      "imageFile": "Dean_Smith_1973.jpg",
+      "imageUrl": "img/c/head-coaches/dean-smith.webp",
+      "imageCredit": "University of North Carolina / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dean_Smith_1973.jpg",
+      "meta": {
+        "sport": "College basketball",
+        "accolades": "2 national titles"
+      }
+    },
+    {
+      "id": "joe-gibbs",
+      "name": "Joe Gibbs",
+      "wiki": "Joe Gibbs",
+      "imageFile": "Joe_Gibbs_Homestead_2018.jpg",
+      "imageUrl": "img/c/head-coaches/joe-gibbs.webp",
+      "imageCredit": "Zach Catanzareti / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe_Gibbs_Homestead_2018.jpg",
+      "meta": {
+        "sport": "NFL",
+        "accolades": "3 Super Bowls"
+      }
     }
   ]
 }

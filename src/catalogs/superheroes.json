@@ -153,6 +153,104 @@
         "publisher": "Image",
         "debut": "2003"
       }
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "imageFile": "https://image.tmdb.org/t/p/original/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "wideFocus": 0.45,
+      "imageUrl": "img/c/superheroes/thor.webp",
+      "imageCredit": "Thor (2011) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10195",
+      "meta": {
+        "publisher": "Marvel",
+        "debut": "1962"
+      }
+    },
+    {
+      "id": "aquaman",
+      "name": "Aquaman",
+      "imageFile": "https://image.tmdb.org/t/p/original/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
+      "imageUrl": "img/c/superheroes/aquaman.webp",
+      "imageCredit": "Aquaman (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/297802",
+      "meta": {
+        "publisher": "DC",
+        "debut": "1941"
+      }
+    },
+    {
+      "id": "daredevil",
+      "name": "Daredevil",
+      "imageFile": "https://image.tmdb.org/t/p/original/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+      "imageUrl": "img/c/superheroes/daredevil.webp",
+      "imageCredit": "Marvel's Daredevil (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/61889",
+      "meta": {
+        "publisher": "Marvel",
+        "debut": "1964"
+      }
+    },
+    {
+      "id": "doctor-strange",
+      "name": "Doctor Strange",
+      "imageFile": "https://image.tmdb.org/t/p/original/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg",
+      "imageUrl": "img/c/superheroes/doctor-strange.webp",
+      "imageCredit": "Doctor Strange (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/284052",
+      "meta": {
+        "publisher": "Marvel",
+        "debut": "1963"
+      }
+    },
+    {
+      "id": "captain-marvel",
+      "name": "Captain Marvel",
+      "imageFile": "https://image.tmdb.org/t/p/original/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+      "imageUrl": "img/c/superheroes/captain-marvel.webp",
+      "imageCredit": "Captain Marvel (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/299537",
+      "meta": {
+        "publisher": "Marvel",
+        "debut": "1968"
+      }
+    },
+    {
+      "id": "black-widow",
+      "name": "Black Widow",
+      "imageFile": "https://image.tmdb.org/t/p/original/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
+      "imageUrl": "img/c/superheroes/black-widow.webp",
+      "imageCredit": "Black Widow (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/497698",
+      "meta": {
+        "publisher": "Marvel",
+        "debut": "1964"
+      }
+    },
+    {
+      "id": "green-lantern",
+      "name": "Green Lantern",
+      "imageFile": "https://image.tmdb.org/t/p/original/fj21HwUprqjjwTdkKC1XZurRSpV.jpg",
+      "wideFocus": 0.15,
+      "imageUrl": "img/c/superheroes/green-lantern.webp",
+      "imageCredit": "Green Lantern (2011) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/44912",
+      "meta": {
+        "publisher": "DC",
+        "debut": "1940"
+      }
+    },
+    {
+      "id": "hellboy",
+      "name": "Hellboy",
+      "imageFile": "https://image.tmdb.org/t/p/original/hjblR6bPZR0PvFwztHcEBCjYf7d.jpg",
+      "imageUrl": "img/c/superheroes/hellboy.webp",
+      "imageCredit": "Hellboy (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1487",
+      "meta": {
+        "publisher": "Dark Horse",
+        "debut": "1993"
+      }
     }
   ]
 }

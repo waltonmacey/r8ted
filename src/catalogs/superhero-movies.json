@@ -1,0 +1,203 @@
+{
+  "id": "superhero-movies",
+  "name": "Best Superhero Movies",
+  "tagline": "Capes, cowls and the best of them.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "the-dark-knight",
+      "name": "The Dark Knight",
+      "imageFile": "https://image.tmdb.org/t/p/original/vGYJRor3pCyjbaCpJKC39MpJhIT.jpg",
+      "imageUrl": "img/c/superhero-movies/the-dark-knight.webp",
+      "imageCredit": "The Dark Knight (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/155",
+      "meta": {
+        "year": "2008",
+        "studio": "Warner Bros."
+      }
+    },
+    {
+      "id": "avengers-endgame",
+      "name": "Avengers: Endgame",
+      "imageFile": "https://image.tmdb.org/t/p/original/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "imageUrl": "img/c/superhero-movies/avengers-endgame.webp",
+      "imageCredit": "Avengers: Endgame (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/299534",
+      "meta": {
+        "year": "2019",
+        "studio": "Marvel Studios"
+      }
+    },
+    {
+      "id": "spider-man-into-the-spider-verse",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "imageFile": "https://image.tmdb.org/t/p/original/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/superhero-movies/spider-man-into-the-spider-verse.webp",
+      "imageCredit": "Spider-Man: Into the Spider-Verse (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/324857",
+      "meta": {
+        "year": "2018",
+        "studio": "Sony Pictures Animation"
+      }
+    },
+    {
+      "id": "logan",
+      "name": "Logan",
+      "imageFile": "https://image.tmdb.org/t/p/original/pF7CLvow3KQRF2Ua3koKXezohU9.jpg",
+      "imageUrl": "img/c/superhero-movies/logan.webp",
+      "imageCredit": "Logan (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/263115",
+      "meta": {
+        "year": "2017",
+        "studio": "20th Century Fox"
+      }
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "imageFile": "https://image.tmdb.org/t/p/original/3uiDUtTDNJpzbD84vHHERyHAya6.jpg",
+      "imageUrl": "img/c/superhero-movies/iron-man.webp",
+      "imageCredit": "Iron Man (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1726",
+      "meta": {
+        "year": "2008",
+        "studio": "Marvel Studios"
+      }
+    },
+    {
+      "id": "black-panther",
+      "name": "Black Panther",
+      "imageFile": "https://image.tmdb.org/t/p/original/9WRfiLhrkG3SlCYgpL7ytYL6idU.jpg",
+      "imageUrl": "img/c/superhero-movies/black-panther.webp",
+      "imageCredit": "Black Panther (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/284054",
+      "meta": {
+        "year": "2018",
+        "studio": "Marvel Studios"
+      }
+    },
+    {
+      "id": "spider-man-2",
+      "name": "Spider-Man 2",
+      "imageFile": "https://image.tmdb.org/t/p/original/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+      "imageUrl": "img/c/superhero-movies/spider-man-2.webp",
+      "imageCredit": "Spider-Man 2 (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/558",
+      "meta": {
+        "year": "2004",
+        "studio": "Sony Pictures"
+      }
+    },
+    {
+      "id": "the-avengers",
+      "name": "The Avengers",
+      "imageFile": "https://image.tmdb.org/t/p/original/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "imageUrl": "img/c/superhero-movies/the-avengers.webp",
+      "imageCredit": "The Avengers (2012) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/24428",
+      "meta": {
+        "year": "2012",
+        "studio": "Marvel Studios"
+      }
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "name": "Guardians of the Galaxy",
+      "imageFile": "https://image.tmdb.org/t/p/original/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+      "imageUrl": "img/c/superhero-movies/guardians-of-the-galaxy.webp",
+      "imageCredit": "Guardians of the Galaxy (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/118340",
+      "meta": {
+        "year": "2014",
+        "studio": "Marvel Studios"
+      }
+    },
+    {
+      "id": "superman",
+      "name": "Superman",
+      "imageFile": "https://image.tmdb.org/t/p/original/sSreY644BSjyxLwPqdqjW1J8ial.jpg",
+      "imageUrl": "img/c/superhero-movies/superman.webp",
+      "imageCredit": "Superman (1978) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1924",
+      "meta": {
+        "year": "1978",
+        "studio": "Warner Bros."
+      }
+    },
+    {
+      "id": "batman-begins",
+      "name": "Batman Begins",
+      "imageFile": "https://image.tmdb.org/t/p/original/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+      "imageUrl": "img/c/superhero-movies/batman-begins.webp",
+      "imageCredit": "Batman Begins (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/272",
+      "meta": {
+        "year": "2005",
+        "studio": "Warner Bros."
+      }
+    },
+    {
+      "id": "x2",
+      "name": "X2",
+      "imageFile": "https://image.tmdb.org/t/p/original/bst4alFUXCxISwdRUKSMhhkrX1M.jpg",
+      "imageUrl": "img/c/superhero-movies/x2.webp",
+      "imageCredit": "X2 (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/36658",
+      "meta": {
+        "year": "2003",
+        "studio": "20th Century Fox"
+      }
+    },
+    {
+      "id": "wonder-woman",
+      "name": "Wonder Woman",
+      "imageFile": "https://image.tmdb.org/t/p/original/ihfgpnaukTxph7gGPvJWz2hNzQs.jpg",
+      "imageUrl": "img/c/superhero-movies/wonder-woman.webp",
+      "imageCredit": "Wonder Woman (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/297762",
+      "meta": {
+        "year": "2017",
+        "studio": "Warner Bros."
+      }
+    },
+    {
+      "id": "the-incredibles",
+      "name": "The Incredibles",
+      "imageFile": "https://image.tmdb.org/t/p/original/cpfXWoyjdRlPkpJqxVNorH3VeU5.jpg",
+      "imageUrl": "img/c/superhero-movies/the-incredibles.webp",
+      "imageCredit": "The Incredibles (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9806",
+      "meta": {
+        "year": "2004",
+        "studio": "Pixar"
+      }
+    },
+    {
+      "id": "captain-america-the-winter-soldier",
+      "name": "Captain America: The Winter Soldier",
+      "imageFile": "https://image.tmdb.org/t/p/original/qG2VRD7WTkiUNjCpHf4eingDY2o.jpg",
+      "imageUrl": "img/c/superhero-movies/captain-america-the-winter-soldier.webp",
+      "imageCredit": "Captain America: The Winter Soldier (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/100402",
+      "meta": {
+        "year": "2014",
+        "studio": "Marvel Studios"
+      }
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "imageFile": "https://image.tmdb.org/t/p/original/8peYuPeLawgCFhuI4IcDjdrAAXw.jpg",
+      "imageUrl": "img/c/superhero-movies/deadpool.webp",
+      "imageCredit": "Deadpool (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/293660",
+      "meta": {
+        "year": "2016",
+        "studio": "20th Century Fox"
+      }
+    }
+  ]
+}

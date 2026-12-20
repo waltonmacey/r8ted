@@ -5,7 +5,7 @@
   "subcategories": [
     "style-brands"
   ],
-  "grade": "D",
+  "grade": "C",
   "items": [
     {
       "id": "air-jordan-1",
@@ -89,10 +89,10 @@
       "id": "adidas-stan-smith",
       "name": "Adidas Stan Smith",
       "wiki": "Adidas Stan Smith",
-      "imageFile": "Stan_Smith_white_and_green.png",
+      "imageFile": "Adidas_Stan_Smiths_sneaker.jpg",
       "imageUrl": "img/c/sneaker-silhouettes/adidas-stan-smith.webp",
-      "imageCredit": "Raizin / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Stan_Smith_white_and_green.png",
+      "imageCredit": "Jason V from New Westminster, BC, Canada / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Adidas_Stan_Smiths_sneaker.jpg",
       "meta": {
         "released": "1965",
         "brand": "Adidas"

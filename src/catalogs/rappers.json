@@ -163,6 +163,112 @@
         "era": "1991-"
       },
       "imageUrl": ""
+    },
+    {
+      "id": "snoop-dogg",
+      "name": "Snoop Dogg",
+      "wiki": "Snoop Dogg",
+      "imageFile": "Snoop_Dogg,_WrestleMania_XL_(cropped)_(cropped).jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/rappers/snoop-dogg.webp",
+      "imageCredit": "Diego Serrano / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Snoop_Dogg,_WrestleMania_XL_(cropped)_(cropped).jpg",
+      "meta": {
+        "origin": "Long Beach, CA",
+        "era": "1992-"
+      }
+    },
+    {
+      "id": "ice-cube",
+      "name": "Ice Cube",
+      "wiki": "Ice Cube",
+      "imageFile": "Ice_Cube_September_2025.png",
+      "imageUrl": "img/c/rappers/ice-cube.webp",
+      "imageCredit": "MILLION DOLLAZ WORTH OF GAME / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ice_Cube_September_2025.png",
+      "meta": {
+        "origin": "Los Angeles, CA",
+        "era": "1986-"
+      }
+    },
+    {
+      "id": "dr-dre",
+      "name": "Dr. Dre",
+      "wiki": "Dr. Dre",
+      "imageFile": "Dr._Dre_at_Coachella_2012_(cropped).jpg",
+      "imageUrl": "img/c/rappers/dr-dre.webp",
+      "imageCredit": "Jason Persse / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dr._Dre_at_Coachella_2012_(cropped).jpg",
+      "meta": {
+        "origin": "Compton, CA",
+        "era": "1985-"
+      }
+    },
+    {
+      "id": "nicki-minaj",
+      "name": "Nicki Minaj",
+      "wiki": "Nicki Minaj",
+      "imageFile": "Nicki_Minaj_2025_(3x4_cropped).jpg",
+      "imageUrl": "img/c/rappers/nicki-minaj.webp",
+      "imageCredit": "Gage Skidmore from Surprise, AZ, United States of America / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nicki_Minaj_2025_(3x4_cropped).jpg",
+      "meta": {
+        "origin": "Queens, NY",
+        "era": "2007-"
+      }
+    },
+    {
+      "id": "missy-elliott",
+      "name": "Missy Elliott",
+      "wiki": "Missy Elliott",
+      "imageFile": "Missy_Elliot.jpg",
+      "imageUrl": "img/c/rappers/missy-elliott.webp",
+      "imageCredit": "Atlantic Records / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Missy_Elliot.jpg",
+      "meta": {
+        "origin": "Portsmouth, VA",
+        "era": "1991-"
+      }
+    },
+    {
+      "id": "j-cole",
+      "name": "J. Cole",
+      "wiki": "J. Cole",
+      "imageFile": "HOTSPOTATL_-_21_Savage_&_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped).jpg",
+      "imageUrl": "img/c/rappers/j-cole.webp",
+      "imageCredit": "HOTSPOTATL / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped).jpg",
+      "meta": {
+        "origin": "Fayetteville, NC",
+        "era": "2007-"
+      }
+    },
+    {
+      "id": "lauryn-hill",
+      "name": "Lauryn Hill",
+      "wiki": "Lauryn Hill",
+      "imageFile": "Ms._Lauryn_Hill_08.jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/rappers/lauryn-hill.webp",
+      "imageCredit": "Birgit Fostervold / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ms._Lauryn_Hill_08.jpg",
+      "meta": {
+        "origin": "South Orange, NJ",
+        "era": "1994-"
+      }
+    },
+    {
+      "id": "50-cent",
+      "name": "50 Cent",
+      "wiki": "50 Cent",
+      "imageFile": "Curtis_\"50_Cent\"_Jackson_visits_Barksdale_AFB_(5)_(cropped).jpg",
+      "imageUrl": "img/c/rappers/50-cent.webp",
+      "imageCredit": "Senior Airman Nia Jacobs / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_(5)_(cropped).jpg",
+      "meta": {
+        "origin": "Queens, NY",
+        "era": "2002-"
+      }
     }
   ]
 }

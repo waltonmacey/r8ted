@@ -5,115 +5,157 @@
   "subcategories": [
     "characters"
   ],
-  "grade": "D",
+  "grade": "C",
   "items": [
     {
       "id": "michael-scott",
       "name": "Michael Scott",
+      "imageFile": "own:6df8ed40238b.jpeg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/sitcom-characters/michael-scott.webp",
+      "imageCredit": "The Office (2005) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2316",
       "meta": {
         "show": "The Office",
         "actor": "Steve Carell"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "dwight-schrute",
       "name": "Dwight Schrute",
+      "imageFile": "own:ad658c2867bc.jpeg",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/sitcom-characters/dwight-schrute.webp",
+      "imageCredit": "The Office (2005) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2316",
       "meta": {
         "show": "The Office",
         "actor": "Rainn Wilson"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "cosmo-kramer",
       "name": "Cosmo Kramer",
+      "imageFile": "own:2bfea32639d1.jpeg",
+      "imageUrl": "img/c/sitcom-characters/cosmo-kramer.webp",
+      "imageCredit": "Seinfeld (1989) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1400",
       "meta": {
         "show": "Seinfeld",
         "actor": "Michael Richards"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "george-costanza",
       "name": "George Costanza",
+      "imageFile": "own:9c3af4f99e1e.jpeg",
+      "imageUrl": "img/c/sitcom-characters/george-costanza.webp",
+      "imageCredit": "Seinfeld (1989) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1400",
       "meta": {
         "show": "Seinfeld",
         "actor": "Jason Alexander"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "barney-stinson",
       "name": "Barney Stinson",
+      "imageFile": "own:50e82c44f110.jpeg",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/sitcom-characters/barney-stinson.webp",
+      "imageCredit": "How I Met Your Mother (2005) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1100",
       "meta": {
         "show": "How I Met Your Mother",
         "actor": "Neil Patrick Harris"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "ron-swanson",
       "name": "Ron Swanson",
+      "imageFile": "own:252adfca94fa.jpeg",
+      "imageUrl": "img/c/sitcom-characters/ron-swanson.webp",
+      "imageCredit": "Parks and Recreation (2009) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/8592",
       "meta": {
         "show": "Parks and Recreation",
         "actor": "Nick Offerman"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "leslie-knope",
       "name": "Leslie Knope",
+      "imageFile": "own:e94c121342c4.jpeg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/sitcom-characters/leslie-knope.webp",
+      "imageCredit": "Parks and Recreation (2009) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/8592",
       "meta": {
         "show": "Parks and Recreation",
         "actor": "Amy Poehler"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "charlie-kelly",
       "name": "Charlie Kelly",
+      "imageFile": "own:a48b92fe53eb.jpeg",
+      "imageUrl": "img/c/sitcom-characters/charlie-kelly.webp",
+      "imageCredit": "It's Always Sunny in Philadelphia (2005) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2710",
       "meta": {
         "show": "It's Always Sunny",
         "actor": "Charlie Day"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "phoebe-buffay",
       "name": "Phoebe Buffay",
+      "imageFile": "own:c9417e758bd5.jpeg",
+      "wideFocus": 0.4,
+      "imageUrl": "img/c/sitcom-characters/phoebe-buffay.webp",
+      "imageCredit": "Friends (1994) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1668",
       "meta": {
         "show": "Friends",
         "actor": "Lisa Kudrow"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "jack-donaghy",
       "name": "Jack Donaghy",
+      "imageFile": "own:908eb870508f.jpeg",
+      "imageUrl": "img/c/sitcom-characters/jack-donaghy.webp",
+      "imageCredit": "30 Rock (2006) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4608",
       "meta": {
         "show": "30 Rock",
         "actor": "Alec Baldwin"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "abed-nadir",
       "name": "Abed Nadir",
+      "imageFile": "own:353bfd244635.jpeg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/sitcom-characters/abed-nadir.webp",
+      "imageCredit": "Community (2009) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/18347",
       "meta": {
         "show": "Community",
         "actor": "Danny Pudi"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "gob-bluth",
       "name": "Gob Bluth",
+      "imageFile": "own:cbd2cad6fbde.jpeg",
+      "imageUrl": "img/c/sitcom-characters/gob-bluth.webp",
+      "imageCredit": "Arrested Development (2003) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4589",
       "meta": {
         "show": "Arrested Development",
         "actor": "Will Arnett"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

@@ -1,0 +1,231 @@
+{
+  "id": "tv-finales",
+  "name": "Greatest TV Finales",
+  "tagline": "How it ended, ranked.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "items": [
+    {
+      "id": "breaking-bad",
+      "name": "Breaking Bad",
+      "imageFile": "https://image.tmdb.org/t/p/original/ohsUnqa8PCKVzkujm7UxRhTEhV6.jpg",
+      "imageUrl": "img/c/tv-finales/breaking-bad.webp",
+      "imageCredit": "Breaking Bad (2008) \"Felina\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1396",
+      "meta": {
+        "show": "Breaking Bad",
+        "aired": "2013",
+        "finale": "Felina"
+      }
+    },
+    {
+      "id": "m-a-s-h",
+      "name": "M*A*S*H",
+      "imageFile": "https://image.tmdb.org/t/p/original/nxxOfvBTeUSTqtW7o6vHpacq2LG.jpg",
+      "imageUrl": "img/c/tv-finales/m-a-s-h.webp",
+      "imageCredit": "M*A*S*H (1972) \"Goodbye, Farewell and Amen\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/918",
+      "meta": {
+        "show": "M*A*S*H",
+        "aired": "1983",
+        "finale": "Goodbye, Farewell and Amen"
+      }
+    },
+    {
+      "id": "the-sopranos",
+      "name": "The Sopranos",
+      "imageFile": "https://image.tmdb.org/t/p/original/lEK5XIJiY5BuaeICRHySLbP46iN.jpg",
+      "imageUrl": "img/c/tv-finales/the-sopranos.webp",
+      "imageCredit": "The Sopranos (1999) \"Made in America\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1398",
+      "meta": {
+        "show": "The Sopranos",
+        "aired": "2007",
+        "finale": "Made in America"
+      }
+    },
+    {
+      "id": "six-feet-under",
+      "name": "Six Feet Under",
+      "imageFile": "https://image.tmdb.org/t/p/original/hEWKLAizE8YyJQ47dQ0uvnTsAlH.jpg",
+      "imageUrl": "img/c/tv-finales/six-feet-under.webp",
+      "imageCredit": "Six Feet Under (2001) \"Everyone's Waiting\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1274",
+      "meta": {
+        "show": "Six Feet Under",
+        "aired": "2005",
+        "finale": "Everyone's Waiting"
+      }
+    },
+    {
+      "id": "the-office",
+      "name": "The Office",
+      "imageFile": "https://image.tmdb.org/t/p/original/ytkzhz0MCDrDTSVAKkLLeDd3J4G.jpg",
+      "imageUrl": "img/c/tv-finales/the-office.webp",
+      "imageCredit": "The Office (2005) \"Finale\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2316",
+      "meta": {
+        "show": "The Office",
+        "aired": "2013",
+        "finale": "Finale"
+      }
+    },
+    {
+      "id": "cheers",
+      "name": "Cheers",
+      "imageFile": "https://image.tmdb.org/t/p/original/mheESN0BzP3EIr7pQZA0MmtARuD.jpg",
+      "imageUrl": "img/c/tv-finales/cheers.webp",
+      "imageCredit": "Cheers (1982) \"One for the Road\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/141",
+      "meta": {
+        "show": "Cheers",
+        "aired": "1993",
+        "finale": "One for the Road"
+      }
+    },
+    {
+      "id": "seinfeld",
+      "name": "Seinfeld",
+      "imageFile": "https://image.tmdb.org/t/p/original/lyTCCuymqg8egIaQXZAY5vE4MB0.jpg",
+      "imageUrl": "img/c/tv-finales/seinfeld.webp",
+      "imageCredit": "Seinfeld (1989) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1400",
+      "meta": {
+        "show": "Seinfeld",
+        "aired": "1998",
+        "finale": "The Finale (2)"
+      }
+    },
+    {
+      "id": "friends",
+      "name": "Friends",
+      "imageFile": "https://image.tmdb.org/t/p/original/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "imageUrl": "img/c/tv-finales/friends.webp",
+      "imageCredit": "Friends (1994) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1668",
+      "meta": {
+        "show": "Friends",
+        "aired": "2004",
+        "finale": "The Last One"
+      }
+    },
+    {
+      "id": "parks-and-recreation",
+      "name": "Parks and Recreation",
+      "imageFile": "https://image.tmdb.org/t/p/original/4WG0X25bsA6uIqLiBYBQJVjRzwv.jpg",
+      "imageUrl": "img/c/tv-finales/parks-and-recreation.webp",
+      "imageCredit": "Parks and Recreation (2009) \"Two Funerals\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/8592",
+      "meta": {
+        "show": "Parks and Recreation",
+        "aired": "2015",
+        "finale": "One Last Ride"
+      }
+    },
+    {
+      "id": "the-shield",
+      "name": "The Shield",
+      "imageFile": "https://image.tmdb.org/t/p/original/8GJTrGnToaH1oY3ZTdg0UQsxY6l.jpg",
+      "imageUrl": "img/c/tv-finales/the-shield.webp",
+      "imageCredit": "The Shield (2002) \"Family Meeting\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1414",
+      "meta": {
+        "show": "The Shield",
+        "aired": "2008",
+        "finale": "Family Meeting"
+      }
+    },
+    {
+      "id": "fleabag",
+      "name": "Fleabag",
+      "imageFile": "https://image.tmdb.org/t/p/original/gRbEddOyeL56X1QNbzGjlyZ1CuD.jpg",
+      "imageUrl": "img/c/tv-finales/fleabag.webp",
+      "imageCredit": "Fleabag (2016) \"Episode 6\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/67070",
+      "meta": {
+        "show": "Fleabag",
+        "aired": "2019",
+        "finale": "Episode 6"
+      }
+    },
+    {
+      "id": "the-good-place",
+      "name": "The Good Place",
+      "imageFile": "https://image.tmdb.org/t/p/original/iiga2hBupbXeebw57DsX7I4LgUR.jpg",
+      "imageUrl": "img/c/tv-finales/the-good-place.webp",
+      "imageCredit": "The Good Place (2016) \"Whenever You're Ready\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/66573",
+      "meta": {
+        "show": "The Good Place",
+        "aired": "2020",
+        "finale": "Whenever You're Ready"
+      }
+    },
+    {
+      "id": "lost",
+      "name": "Lost",
+      "imageFile": "https://image.tmdb.org/t/p/original/5FdGYic4Sho6DpOJCEVhcY83mc5.jpg",
+      "imageUrl": "img/c/tv-finales/lost.webp",
+      "imageCredit": "Lost (2004) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4607",
+      "meta": {
+        "show": "Lost",
+        "aired": "2010",
+        "finale": "The End"
+      }
+    },
+    {
+      "id": "game-of-thrones",
+      "name": "Game of Thrones",
+      "imageFile": "https://image.tmdb.org/t/p/original/4OzrS6dv4Yx8PmJfknwmtY6jME6.jpg",
+      "imageUrl": "img/c/tv-finales/game-of-thrones.webp",
+      "imageCredit": "Game of Thrones (2011) \"The Iron Throne\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1399",
+      "meta": {
+        "show": "Game of Thrones",
+        "aired": "2019",
+        "finale": "The Iron Throne"
+      }
+    },
+    {
+      "id": "schitt-s-creek",
+      "name": "Schitt's Creek",
+      "imageFile": "https://image.tmdb.org/t/p/original/ui3WK1Nq0amZnkvoj1yCI7gzC1x.jpg",
+      "imageUrl": "img/c/tv-finales/schitt-s-creek.webp",
+      "imageCredit": "Schitt's Creek (2015) \"Start Spreading the News\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/61662",
+      "meta": {
+        "show": "Schitt's Creek",
+        "aired": "2020",
+        "finale": "Happy Ending"
+      }
+    },
+    {
+      "id": "the-americans",
+      "name": "The Americans",
+      "imageFile": "https://image.tmdb.org/t/p/original/3m78SuqFAmbUtFOKyqrJxW984Gn.jpg",
+      "imageUrl": "img/c/tv-finales/the-americans.webp",
+      "imageCredit": "The Americans (2013) \"START\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/46533",
+      "meta": {
+        "show": "The Americans",
+        "aired": "2018",
+        "finale": "START"
+      }
+    },
+    {
+      "id": "mad-men",
+      "name": "Mad Men",
+      "imageFile": "https://image.tmdb.org/t/p/original/aUdsTLpO0KxIIR2vpOuJcJf5u9m.jpg",
+      "imageUrl": "img/c/tv-finales/mad-men.webp",
+      "imageCredit": "Mad Men (2007) \"Person to Person\" still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1104",
+      "meta": {
+        "show": "Mad Men",
+        "aired": "2015",
+        "finale": "Person to Person"
+      }
+    }
+  ]
+}

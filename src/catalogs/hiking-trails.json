@@ -158,6 +158,84 @@
         "location": "Pisgah, North Carolina",
         "length": "30 miles"
       }
+    },
+    {
+      "id": "mist-trail",
+      "name": "Mist Trail",
+      "wiki": "Mist Trail",
+      "imageFile": "Vernal_Falls_Rainbow.jpg",
+      "imageUrl": "img/c/hiking-trails/mist-trail.webp",
+      "imageCredit": "God of War / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vernal_Falls_Rainbow.jpg",
+      "meta": {
+        "location": "Yosemite, California",
+        "length": "5.4 miles"
+      }
+    },
+    {
+      "id": "highline-trail",
+      "name": "Highline Trail",
+      "wiki": "Highline Trail (Glacier National Park)",
+      "imageFile": "Highline_Trail_(4169004303).jpg",
+      "imageUrl": "img/c/hiking-trails/highline-trail.webp",
+      "imageCredit": "Greg Willis from Denver, CO, usa / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Highline_Trail_(4169004303).jpg",
+      "meta": {
+        "location": "Glacier, Montana",
+        "length": "11.8 miles"
+      }
+    },
+    {
+      "id": "mount-whitney-trail",
+      "name": "Mount Whitney Trail",
+      "wiki": "Mount Whitney Trail",
+      "imageFile": "Mount_Whitney_September_2009.JPG",
+      "imageUrl": "img/c/hiking-trails/mount-whitney-trail.webp",
+      "imageCredit": "Cullen328 / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mount_Whitney_September_2009.JPG",
+      "meta": {
+        "location": "Sierra Nevada, California",
+        "length": "22 miles"
+      }
+    },
+    {
+      "id": "old-rag",
+      "name": "Old Rag",
+      "wiki": "Old Rag Mountain",
+      "imageFile": "141208-JLT_8463.jpg",
+      "imageUrl": "img/c/hiking-trails/old-rag.webp",
+      "imageCredit": "Jesse Lee Tucker / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:141208-JLT_8463.jpg",
+      "meta": {
+        "location": "Shenandoah, Virginia",
+        "length": "9.4 miles"
+      }
+    },
+    {
+      "id": "delicate-arch-trail",
+      "name": "Delicate Arch Trail",
+      "wiki": "Delicate Arch",
+      "imageFile": "Delicate_Arch_in_Arches_National_Park_3.jpg",
+      "imageUrl": "img/c/hiking-trails/delicate-arch-trail.webp",
+      "imageCredit": "“Jon Zander (Digon3)” / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Delicate_Arch_in_Arches_National_Park_3.jpg",
+      "meta": {
+        "location": "Arches, Utah",
+        "length": "3.2 miles"
+      }
+    },
+    {
+      "id": "precipice-trail",
+      "name": "Precipice Trail",
+      "wiki": "Champlain Mountain",
+      "imageFile": "Precipice_Trail,_Acadia_National_Park_-_51655647707.jpg",
+      "imageUrl": "img/c/hiking-trails/precipice-trail.webp",
+      "imageCredit": "John Manard / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Precipice_Trail,_Acadia_National_Park_-_51655647707.jpg",
+      "meta": {
+        "location": "Acadia, Maine",
+        "length": "2.1 miles"
+      }
     }
   ]
 }

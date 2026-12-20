@@ -170,6 +170,113 @@
         "years": "1978-1985",
         "teams": "Oilers / Saints"
       }
+    },
+    {
+      "id": "gale-sayers",
+      "name": "Gale Sayers",
+      "wiki": "Gale Sayers",
+      "imageFile": "Gale-Sayers-Jan052008-ArmyFBAwards.jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/nfl-running-backs/gale-sayers.webp",
+      "imageCredit": "Michael Tolzmann. Cropped by User:Blueag9. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gale-Sayers-Jan052008-ArmyFBAwards.jpg",
+      "meta": {
+        "years": "1965-1971",
+        "teams": "Bears"
+      }
+    },
+    {
+      "id": "franco-harris",
+      "name": "Franco Harris",
+      "wiki": "Franco Harris",
+      "imageFile": "Franco_Harris_2022.jpg",
+      "wideFocus": 0.32,
+      "imageUrl": "img/c/nfl-running-backs/franco-harris.webp",
+      "imageCredit": "Governor Tom Wolf from Harrisburg, PA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Franco_Harris_2022.jpg",
+      "meta": {
+        "years": "1972-1984",
+        "teams": "Steelers / Seahawks"
+      }
+    },
+    {
+      "id": "thurman-thomas",
+      "name": "Thurman Thomas",
+      "wiki": "Thurman Thomas",
+      "imageFile": "Thurman_Thomas_ESPNWeekend2010-067.jpg",
+      "imageUrl": "img/c/nfl-running-backs/thurman-thomas.webp",
+      "imageCredit": "Jeff Kern / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Thurman_Thomas_ESPNWeekend2010-067.jpg",
+      "meta": {
+        "years": "1988-2000",
+        "teams": "Bills / Dolphins"
+      }
+    },
+    {
+      "id": "curtis-martin",
+      "name": "Curtis Martin",
+      "wiki": "Curtis Martin",
+      "imageFile": "Curtis_Martin_at_2010_pep_rally.jpg",
+      "imageUrl": "img/c/nfl-running-backs/curtis-martin.webp",
+      "imageCredit": "Anthony Quintano / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Curtis_Martin_at_2010_pep_rally.jpg",
+      "meta": {
+        "years": "1995-2005",
+        "teams": "Patriots / Jets"
+      }
+    },
+    {
+      "id": "jerome-bettis",
+      "name": "Jerome Bettis",
+      "wiki": "Jerome Bettis",
+      "imageFile": "Administrator_Gina_McCarthy_and_Jerome_Bettis_(14584401136)_(cropped).jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/nfl-running-backs/jerome-bettis.webp",
+      "imageCredit": "USEPA Environmental-Protection-Agency / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Administrator_Gina_McCarthy_and_Jerome_Bettis_(14584401136)_(cropped).jpg",
+      "meta": {
+        "years": "1993-2005",
+        "teams": "Rams / Steelers"
+      }
+    },
+    {
+      "id": "bo-jackson",
+      "name": "Bo Jackson",
+      "wiki": "Bo Jackson",
+      "imageFile": "Bo_Jackson,_2011_NCAA_Honors_Celebration,_San_Antonio,_TX.jpg",
+      "imageUrl": "img/c/nfl-running-backs/bo-jackson.webp",
+      "imageCredit": "U.S. Army Materiel Command (AMC Photo by Chris Putman) / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bo_Jackson,_2011_NCAA_Honors_Celebration,_San_Antonio,_TX.jpg",
+      "meta": {
+        "years": "1987-1990",
+        "teams": "Raiders"
+      }
+    },
+    {
+      "id": "marshawn-lynch",
+      "name": "Marshawn Lynch",
+      "wiki": "Marshawn Lynch",
+      "imageFile": "Marshawn_Lynch_Pro_Bowl_2013.jpg",
+      "imageUrl": "img/c/nfl-running-backs/marshawn-lynch.webp",
+      "imageCredit": "Stephanie Rush, Pacific Regional Medical Command Public Affairs / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marshawn_Lynch_Pro_Bowl_2013.jpg",
+      "meta": {
+        "years": "2007-2019",
+        "teams": "Bills / Seahawks"
+      }
+    },
+    {
+      "id": "christian-mccaffrey",
+      "name": "Christian McCaffrey",
+      "wiki": "Christian McCaffrey",
+      "imageFile": "Christian_McCaffrey_(31452665438).jpg",
+      "imageUrl": "img/c/nfl-running-backs/christian-mccaffrey.webp",
+      "imageCredit": "Keith Allison from Hanover, MD, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Christian_McCaffrey_(31452665438).jpg",
+      "meta": {
+        "years": "2017-",
+        "teams": "Panthers / 49ers"
+      }
     }
   ]
 }

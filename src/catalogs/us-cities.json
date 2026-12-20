@@ -150,6 +150,110 @@
         "metro population": "0.4M"
       },
       "imageUrl": ""
+    },
+    {
+      "id": "los-angeles",
+      "name": "Los Angeles",
+      "wiki": "Los Angeles",
+      "imageFile": "Los_Angeles_with_Mount_Baldy.jpg",
+      "imageUrl": "img/c/us-cities/los-angeles.webp",
+      "imageCredit": "Alek Leckszas / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Los_Angeles_with_Mount_Baldy.jpg",
+      "meta": {
+        "state": "California",
+        "metro population": "12.9M"
+      }
+    },
+    {
+      "id": "boston",
+      "name": "Boston",
+      "wiki": "Boston",
+      "imageFile": "Boston_from_the_Harbour,_Massachusetts_(493360)_(10772382303).jpg",
+      "imageUrl": "img/c/us-cities/boston.webp",
+      "imageCredit": "Robert Linsdell from St. Andrews, Canada / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Boston_from_the_Harbour,_Massachusetts_(493360)_(10772382303).jpg",
+      "meta": {
+        "state": "Massachusetts",
+        "metro population": "4.9M"
+      }
+    },
+    {
+      "id": "miami",
+      "name": "Miami",
+      "wiki": "Miami",
+      "imageFile": "A306,_Skyline_at_twilight,_Miami,_Florida,_USA,_2010.JPG",
+      "imageUrl": "img/c/us-cities/miami.webp",
+      "imageCredit": "Brian W. Schaller / FAL / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A306,_Skyline_at_twilight,_Miami,_Florida,_USA,_2010.JPG",
+      "meta": {
+        "state": "Florida",
+        "metro population": "6.1M"
+      }
+    },
+    {
+      "id": "san-diego",
+      "name": "San Diego",
+      "wiki": "San Diego",
+      "imageFile": "San_Diego_skyline_18_(cropped).jpg",
+      "imageUrl": "img/c/us-cities/san-diego.webp",
+      "imageCredit": "Boatguy619 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:San_Diego_skyline_18_(cropped).jpg",
+      "meta": {
+        "state": "California",
+        "metro population": "3.3M"
+      }
+    },
+    {
+      "id": "washington-d-c",
+      "name": "Washington, D.C.",
+      "wiki": "Washington, D.C.",
+      "imageFile": "12-07-13-washington-by-RalfR-08.jpg",
+      "imageUrl": "img/c/us-cities/washington-d-c.webp",
+      "imageCredit": "Ralf Roletschek (talk) - Infos über Fahrräder auf fahrradmonteur.de Wikis in der Ausbildung / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:12-07-13-washington-by-RalfR-08.jpg",
+      "meta": {
+        "state": "District of Columbia",
+        "metro population": "6.3M"
+      }
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "wiki": "Philadelphia",
+      "imageFile": "Philadelphia_skyline_20240528_(cropped_2-1).jpg",
+      "imageUrl": "img/c/us-cities/philadelphia.webp",
+      "imageCredit": "颐园居 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Philadelphia_skyline_20240528_(cropped_2-1).jpg",
+      "meta": {
+        "state": "Pennsylvania",
+        "metro population": "6.2M"
+      }
+    },
+    {
+      "id": "las-vegas",
+      "name": "Las Vegas",
+      "wiki": "Las Vegas",
+      "imageFile": "Center_Strip_Before_Sunrise.jpg",
+      "imageUrl": "img/c/us-cities/las-vegas.webp",
+      "imageCredit": "Eric Kilby / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Center_Strip_Before_Sunrise.jpg",
+      "meta": {
+        "state": "Nevada",
+        "metro population": "2.3M"
+      }
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "wiki": "Atlanta",
+      "imageFile": "A2ATL20250614-0721_(cropped).jpg",
+      "imageUrl": "img/c/us-cities/atlanta.webp",
+      "imageCredit": "AtlChampion / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A2ATL20250614-0721_(cropped).jpg",
+      "meta": {
+        "state": "Georgia",
+        "metro population": "6.3M"
+      }
     }
   ]
 }

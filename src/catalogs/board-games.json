@@ -5,25 +5,31 @@
   "subcategories": [
     "hobbies-activities"
   ],
-  "grade": "D",
+  "grade": "C",
   "items": [
     {
       "id": "settlers-of-catan",
       "name": "Settlers of Catan",
+      "imageFile": "PXL_20230226_231727215_Catan_Legend_of_the_Conquerors_board_game.jpg",
+      "imageUrl": "img/c/board-games/settlers-of-catan.webp",
+      "imageCredit": "WalkingRadiance / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PXL_20230226_231727215_Catan_Legend_of_the_Conquerors_board_game.jpg",
       "meta": {
         "released": "1995",
         "players": "3-4"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "ticket-to-ride",
       "name": "Ticket to Ride",
+      "imageFile": "Ticket_to_Ride_Rails_and_Sails_in_Kirkkonummi.jpg",
+      "imageUrl": "img/c/board-games/ticket-to-ride.webp",
+      "imageCredit": "JIP / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ticket_to_Ride_Rails_and_Sails_in_Kirkkonummi.jpg",
       "meta": {
         "released": "2004",
         "players": "2-5"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "monopoly",
@@ -68,10 +74,10 @@
       "id": "clue",
       "name": "Clue",
       "wiki": "Cluedo",
-      "imageFile": "Cluedo_Clue_pack_logo.png",
+      "imageFile": "Project_365_-363_291215_A_Spectrum_Of_Suspects_(24028225976).jpg",
       "imageUrl": "img/c/board-games/clue.webp",
-      "imageCredit": "Unknown / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cluedo_Clue_pack_logo.png",
+      "imageCredit": "Pete from Liverpool, UK / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Project_365_-363_291215_A_Spectrum_Of_Suspects_(24028225976).jpg",
       "meta": {
         "released": "1949",
         "players": "3-6"
@@ -93,39 +99,47 @@
     {
       "id": "carcassonne",
       "name": "Carcassonne",
-      "noImage": true,
+      "imageFile": "Carcassonne_Miples.jpg",
+      "imageUrl": "img/c/board-games/carcassonne.webp",
+      "imageCredit": "Júlio Reis (User:Tintazul) / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carcassonne_Miples.jpg",
       "meta": {
         "released": "2000",
         "players": "2-5"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "pandemic",
       "name": "Pandemic",
+      "imageFile": "Pandemic_board_game.jpg",
+      "imageUrl": "img/c/board-games/pandemic.webp",
+      "imageCredit": "Padaguan / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pandemic_board_game.jpg",
       "meta": {
         "released": "2008",
         "players": "2-4"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "wingspan",
       "name": "Wingspan",
+      "imageFile": "Eggs_in_Wingspan_board_game.jpg",
+      "imageUrl": "img/c/board-games/wingspan.webp",
+      "imageCredit": "Pongrácz Zsolt / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eggs_in_Wingspan_board_game.jpg",
       "meta": {
         "released": "2019",
         "players": "1-5"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "axis-and-allies",
       "name": "Axis & Allies",
       "wiki": "Axis & Allies",
-      "imageFile": "Axis_n_allies_europe_(356614157).jpg",
+      "imageFile": "Axis&Allies_Australie.jpg",
       "imageUrl": "img/c/board-games/axis-and-allies.webp",
-      "imageCredit": "Ivan Salas from Inglewood CA, USA / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Axis_n_allies_europe_(356614157).jpg",
+      "imageCredit": "Antoninda / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Axis%26Allies_Australie.jpg",
       "meta": {
         "released": "1981",
         "players": "2-5"
@@ -135,10 +149,10 @@
       "id": "codenames",
       "name": "Codenames",
       "wiki": "Codenames (board game)",
-      "imageFile": "Codenames_board_game.jpg",
+      "imageFile": "Codenames_with_key_card.jpg",
       "imageUrl": "img/c/board-games/codenames.webp",
-      "imageCredit": "JIP / CC BY-SA 3.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg",
+      "imageCredit": "JIP / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Codenames_with_key_card.jpg",
       "meta": {
         "released": "2015",
         "players": "2-8+"

@@ -165,6 +165,98 @@
         "formed": "1970",
         "origin": "Boston, MA"
       }
+    },
+    {
+      "id": "van-halen",
+      "name": "Van Halen",
+      "wiki": "Van Halen",
+      "imageFile": "Van_Halen_Lineup_1984.jpg",
+      "imageUrl": "img/c/classic-rock-bands/van-halen.webp",
+      "imageCredit": "Warner Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Van_Halen_Lineup_1984.jpg",
+      "meta": {
+        "formed": "1972",
+        "origin": "Pasadena, CA"
+      }
+    },
+    {
+      "id": "black-sabbath",
+      "name": "Black Sabbath",
+      "wiki": "Black Sabbath",
+      "imageFile": "Sabs.jpg",
+      "imageUrl": "img/c/classic-rock-bands/black-sabbath.webp",
+      "imageCredit": "Warner Bros. Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sabs.jpg",
+      "meta": {
+        "formed": "1968",
+        "origin": "Birmingham, England"
+      }
+    },
+    {
+      "id": "the-doors",
+      "name": "The Doors",
+      "wiki": "The Doors",
+      "imageFile": "The_Doors_1968.JPG",
+      "imageUrl": "img/c/classic-rock-bands/the-doors.webp",
+      "imageCredit": "Joel Brodsky; Distributed by Agency for the Performing Arts (APA) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Doors_1968.JPG",
+      "meta": {
+        "formed": "1965",
+        "origin": "Los Angeles, CA"
+      }
+    },
+    {
+      "id": "the-jimi-hendrix-experience",
+      "name": "The Jimi Hendrix Experience",
+      "wiki": "The Jimi Hendrix Experience",
+      "imageFile": "Jimi_Hendrix_(1967)_(cropped).jpg",
+      "imageUrl": "img/c/classic-rock-bands/the-jimi-hendrix-experience.webp",
+      "imageCredit": "Original photographer unknown / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_(1967)_(cropped).jpg",
+      "meta": {
+        "formed": "1966",
+        "origin": "London, England"
+      }
+    },
+    {
+      "id": "the-kinks",
+      "name": "The Kinks",
+      "wiki": "The Kinks",
+      "imageFile": "The_Kinks_1965.png",
+      "imageUrl": "img/c/classic-rock-bands/the-kinks.webp",
+      "imageCredit": "KRLA Beat/Beat Publications, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Kinks_1965.png",
+      "meta": {
+        "formed": "1963",
+        "origin": "London, England"
+      }
+    },
+    {
+      "id": "rush",
+      "name": "Rush",
+      "wiki": "Rush (band)",
+      "imageFile": "CaressofSteelRushpromo_(cropped).jpg",
+      "imageUrl": "img/c/classic-rock-bands/rush.webp",
+      "imageCredit": "Mercury / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CaressofSteelRushpromo_(cropped).jpg",
+      "meta": {
+        "formed": "1968",
+        "origin": "Toronto, ON"
+      }
+    },
+    {
+      "id": "tom-petty-and-the-heartbreakers",
+      "name": "Tom Petty and the Heartbreakers",
+      "wiki": "Tom Petty and the Heartbreakers",
+      "imageFile": "Tom_Petty_(8191710373).jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/classic-rock-bands/tom-petty-and-the-heartbreakers.webp",
+      "imageCredit": "Takahiro Kyono from Tokyo, Japan / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tom_Petty_(8191710373).jpg",
+      "meta": {
+        "formed": "1976",
+        "origin": "Gainesville, FL"
+      }
     }
   ]
 }

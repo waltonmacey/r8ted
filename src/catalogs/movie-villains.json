@@ -159,6 +159,104 @@
         "film": "One Flew Over the Cuckoo's Nest",
         "actor": "Louise Fletcher"
       }
+    },
+    {
+      "id": "thanos",
+      "name": "Thanos",
+      "imageFile": "https://image.tmdb.org/t/p/original/bxfCEo5a6t6gxUR9EjJLlqCe73i.jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/movie-villains/thanos.webp",
+      "imageCredit": "Avengers: Infinity War (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/299536",
+      "meta": {
+        "film": "Avengers: Infinity War",
+        "actor": "Josh Brolin"
+      }
+    },
+    {
+      "id": "lord-voldemort",
+      "name": "Lord Voldemort",
+      "imageFile": "https://image.tmdb.org/t/p/original/vTbIpnlO0igcGspBsFqBQqaSYzw.jpg",
+      "imageUrl": "img/c/movie-villains/lord-voldemort.webp",
+      "imageCredit": "Harry Potter and the Deathly Hallows: Part 2 (2011) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/12445",
+      "meta": {
+        "film": "Harry Potter",
+        "actor": "Ralph Fiennes"
+      }
+    },
+    {
+      "id": "norman-bates",
+      "name": "Norman Bates",
+      "imageFile": "https://image.tmdb.org/t/p/original/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+      "imageUrl": "img/c/movie-villains/norman-bates.webp",
+      "imageCredit": "Psycho (1960) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/539",
+      "meta": {
+        "film": "Psycho",
+        "actor": "Anthony Perkins"
+      }
+    },
+    {
+      "id": "jack-torrance",
+      "name": "Jack Torrance",
+      "imageFile": "https://image.tmdb.org/t/p/original/mmd1HnuvAzFc4iuVJcnBrhDNEKr.jpg",
+      "imageUrl": "img/c/movie-villains/jack-torrance.webp",
+      "imageCredit": "The Shining (1980) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/694",
+      "meta": {
+        "film": "The Shining",
+        "actor": "Jack Nicholson"
+      }
+    },
+    {
+      "id": "annie-wilkes",
+      "name": "Annie Wilkes",
+      "imageFile": "https://image.tmdb.org/t/p/original/kjN04ys8baHpGaig4yE31dz5NgA.jpg",
+      "imageUrl": "img/c/movie-villains/annie-wilkes.webp",
+      "imageCredit": "Misery (1990) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1700",
+      "meta": {
+        "film": "Misery",
+        "actor": "Kathy Bates"
+      }
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "imageFile": "https://image.tmdb.org/t/p/original/yVtKPUJkutoaGR88g1QsCd2JaNP.jpg",
+      "imageUrl": "img/c/movie-villains/loki.webp",
+      "imageCredit": "The Avengers (2012) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/24428",
+      "meta": {
+        "film": "The Avengers",
+        "actor": "Tom Hiddleston"
+      }
+    },
+    {
+      "id": "patrick-bateman",
+      "name": "Patrick Bateman",
+      "imageFile": "https://image.tmdb.org/t/p/original/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
+      "wideFocus": 0.15,
+      "imageUrl": "img/c/movie-villains/patrick-bateman.webp",
+      "imageCredit": "American Psycho (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1359",
+      "meta": {
+        "film": "American Psycho",
+        "actor": "Christian Bale"
+      }
+    },
+    {
+      "id": "the-terminator",
+      "name": "The Terminator",
+      "imageFile": "https://image.tmdb.org/t/p/original/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+      "imageUrl": "img/c/movie-villains/the-terminator.webp",
+      "imageCredit": "The Terminator (1984) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/218",
+      "meta": {
+        "film": "The Terminator",
+        "actor": "Arnold Schwarzenegger"
+      }
     }
   ]
 }

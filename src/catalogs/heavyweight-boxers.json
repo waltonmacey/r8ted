@@ -124,7 +124,7 @@
       "imageFile": "Larry_Holmes_1996.jpg",
       "wideFocus": 0.5,
       "imageUrl": "img/c/heavyweight-boxers/larry-holmes.webp",
-      "imageCredit": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageCredit": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA / CC BY-SA 2.0 / via Wikimedia Commons",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Larry_Holmes_1996.jpg",
       "meta": {
         "years": "1973-2002",
@@ -170,6 +170,111 @@
       "meta": {
         "years": "2008-",
         "record": "34-2-1"
+      }
+    },
+    {
+      "id": "jack-dempsey",
+      "name": "Jack Dempsey",
+      "wiki": "Jack Dempsey",
+      "imageFile": "Jack_Dempsey_3.jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/heavyweight-boxers/jack-dempsey.webp",
+      "imageCredit": "Bain News Service, publisher / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jack_Dempsey_3.jpg",
+      "meta": {
+        "years": "1914-1927",
+        "record": "54-6-9"
+      }
+    },
+    {
+      "id": "sonny-liston",
+      "name": "Sonny Liston",
+      "wiki": "Sonny Liston",
+      "imageFile": "Sonny_Liston_1962_Portrait.jpg",
+      "imageUrl": "img/c/heavyweight-boxers/sonny-liston.webp",
+      "imageCredit": "Stanley Weston / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sonny_Liston_1962_Portrait.jpg",
+      "meta": {
+        "years": "1953-1970",
+        "record": "50-4"
+      }
+    },
+    {
+      "id": "floyd-patterson",
+      "name": "Floyd Patterson",
+      "wiki": "Floyd Patterson",
+      "imageFile": "Floyd_Patterson_on_the_cover_of_Boxing_Illustrated_September_1962.jpg",
+      "imageUrl": "img/c/heavyweight-boxers/floyd-patterson.webp",
+      "imageCredit": "Stanley Weston or his photographers / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Floyd_Patterson_on_the_cover_of_Boxing_Illustrated_September_1962.jpg",
+      "meta": {
+        "years": "1952-1972",
+        "record": "55-8-1"
+      }
+    },
+    {
+      "id": "gene-tunney",
+      "name": "Gene Tunney",
+      "wiki": "Gene Tunney",
+      "imageFile": "Gene_Tunney_Portrait_LOC.jpg",
+      "imageUrl": "img/c/heavyweight-boxers/gene-tunney.webp",
+      "imageCredit": "Harris & Ewing Collection (Library of Congress) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gene_Tunney_Portrait_LOC.jpg",
+      "meta": {
+        "years": "1915-1928",
+        "record": "65-1-1"
+      }
+    },
+    {
+      "id": "ken-norton",
+      "name": "Ken Norton",
+      "wiki": "Ken Norton",
+      "imageFile": "Ken_Norton_1976b.jpg",
+      "imageUrl": "img/c/heavyweight-boxers/ken-norton.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ken_Norton_1976b.jpg",
+      "meta": {
+        "years": "1967-1981",
+        "record": "42-7-1"
+      }
+    },
+    {
+      "id": "riddick-bowe",
+      "name": "Riddick Bowe",
+      "wiki": "Riddick Bowe",
+      "imageFile": "Riddick_\"Big_Daddy\"_Bowe.jpg",
+      "imageUrl": "img/c/heavyweight-boxers/riddick-bowe.webp",
+      "imageCredit": "Christian Sahm / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Riddick_%22Big_Daddy%22_Bowe.jpg",
+      "meta": {
+        "years": "1989-2008",
+        "record": "43-1"
+      }
+    },
+    {
+      "id": "oleksandr-usyk",
+      "name": "Oleksandr Usyk",
+      "wiki": "Oleksandr Usyk",
+      "imageFile": "Oleksandr_Usyk_at_TIFF_2025.jpg",
+      "imageUrl": "img/c/heavyweight-boxers/oleksandr-usyk.webp",
+      "imageCredit": "Gabriel Hutchinson / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oleksandr_Usyk_at_TIFF_2025.jpg",
+      "meta": {
+        "years": "2013-",
+        "record": "24-0"
+      }
+    },
+    {
+      "id": "deontay-wilder",
+      "name": "Deontay Wilder",
+      "wiki": "Deontay Wilder",
+      "imageFile": "Deontay_Wilder_2015.jpg",
+      "imageUrl": "img/c/heavyweight-boxers/deontay-wilder.webp",
+      "imageCredit": "Layton Dudley - http://www.laytondudley.com/ / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Deontay_Wilder_2015.jpg",
+      "meta": {
+        "years": "2008-",
+        "record": "43-4-1"
       }
     }
   ]

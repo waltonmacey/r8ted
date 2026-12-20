@@ -10,11 +10,14 @@
     {
       "id": "goku",
       "name": "Goku",
+      "imageFile": "https://image.tmdb.org/t/p/original/9jZZ93gPdLWBgHZkwOe57vhgaFe.jpg",
+      "imageUrl": "img/c/anime-protagonists/goku.webp",
+      "imageCredit": "Dragon Ball (1986) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/12609",
       "meta": {
         "series": "Dragon Ball",
         "note": "Saiyan benchmark"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "naruto-uzumaki",
@@ -45,83 +48,110 @@
     {
       "id": "edward-elric",
       "name": "Edward Elric",
+      "imageFile": "https://image.tmdb.org/t/p/original/nRXsKpfQHY6ifBrb03yWhIS0m5.jpg",
+      "imageUrl": "img/c/anime-protagonists/edward-elric.webp",
+      "imageCredit": "Fullmetal Alchemist: Brotherhood (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/31911",
       "meta": {
         "series": "Fullmetal Alchemist",
         "note": "Youngest state alchemist"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "ichigo-kurosaki",
       "name": "Ichigo Kurosaki",
+      "imageFile": "https://image.tmdb.org/t/p/original/m5JJ7GhoIaXP7zw1eTrrTtJt8kQ.jpg",
+      "imageUrl": "img/c/anime-protagonists/ichigo-kurosaki.webp",
+      "imageCredit": "Bleach (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/30984",
       "meta": {
         "series": "Bleach",
         "note": "Substitute Soul Reaper"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "gon-freecss",
       "name": "Gon Freecss",
+      "imageFile": "https://image.tmdb.org/t/p/original/Aq0Zh7BsmVR7K3fbKmpXnsYr71N.jpg",
+      "imageUrl": "img/c/anime-protagonists/gon-freecss.webp",
+      "imageCredit": "Hunter x Hunter (2011) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/46298",
       "meta": {
         "series": "Hunter x Hunter",
         "note": "Rookie Hunter"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "eren-yeager",
       "name": "Eren Yeager",
+      "imageFile": "https://image.tmdb.org/t/p/original/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+      "imageUrl": "img/c/anime-protagonists/eren-yeager.webp",
+      "imageCredit": "Attack on Titan (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1429",
       "meta": {
         "series": "Attack on Titan",
         "note": "Attack Titan"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "tanjiro-kamado",
       "name": "Tanjiro Kamado",
+      "imageFile": "https://image.tmdb.org/t/p/original/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+      "imageUrl": "img/c/anime-protagonists/tanjiro-kamado.webp",
+      "imageCredit": "Demon Slayer: Kimetsu no Yaiba (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/85937",
       "meta": {
         "series": "Demon Slayer",
         "note": "Water breathing"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "yusuke-urameshi",
       "name": "Yusuke Urameshi",
+      "imageFile": "https://image.tmdb.org/t/p/original/5OnjguJwkujo3R23w95EEX8eAEN.jpg",
+      "imageUrl": "img/c/anime-protagonists/yusuke-urameshi.webp",
+      "imageCredit": "Yu Yu Hakusho (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/30669",
       "meta": {
         "series": "Yu Yu Hakusho",
         "note": "Spirit Detective"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "izuku-midoriya",
       "name": "Izuku Midoriya",
+      "imageFile": "https://image.tmdb.org/t/p/original/AsgZZ8vgPmzFuprMCc2NJyP2Zh9.jpg",
+      "imageUrl": "img/c/anime-protagonists/izuku-midoriya.webp",
+      "imageCredit": "My Hero Academia (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/65930",
       "meta": {
         "series": "My Hero Academia",
         "note": "One For All"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "yuji-itadori",
       "name": "Yuji Itadori",
+      "imageFile": "https://image.tmdb.org/t/p/original/mJVUZpPR4BdZzLWyP51h8pOU1RO.jpg",
+      "imageUrl": "img/c/anime-protagonists/yuji-itadori.webp",
+      "imageCredit": "JUJUTSU KAISEN (2020) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/95479",
       "meta": {
         "series": "Jujutsu Kaisen",
         "note": "Sukuna's vessel"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "spike-spiegel",
       "name": "Spike Spiegel",
+      "imageFile": "https://image.tmdb.org/t/p/original/7zcIgfFGtHGyvS9tQhCFmjoMu14.jpg",
+      "imageUrl": "img/c/anime-protagonists/spike-spiegel.webp",
+      "imageCredit": "Cowboy Bebop (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/30991",
       "meta": {
         "series": "Cowboy Bebop",
         "note": "Bounty hunter"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

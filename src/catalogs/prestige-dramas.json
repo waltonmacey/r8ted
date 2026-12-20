@@ -185,6 +185,66 @@
         "years": "2022-2026",
         "network": "Hulu"
       }
+    },
+    {
+      "id": "the-west-wing",
+      "name": "The West Wing",
+      "imageFile": "https://image.tmdb.org/t/p/original/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg",
+      "imageUrl": "img/c/prestige-dramas/the-west-wing.webp",
+      "imageCredit": "The West Wing (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/688",
+      "meta": {
+        "years": "1999-2006",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "peaky-blinders",
+      "name": "Peaky Blinders",
+      "imageFile": "https://image.tmdb.org/t/p/original/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+      "imageUrl": "img/c/prestige-dramas/peaky-blinders.webp",
+      "imageCredit": "Peaky Blinders (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/60574",
+      "meta": {
+        "years": "2013-2022",
+        "network": "BBC"
+      }
+    },
+    {
+      "id": "shogun",
+      "name": "Shōgun",
+      "imageFile": "https://image.tmdb.org/t/p/original/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+      "imageUrl": "img/c/prestige-dramas/shogun.webp",
+      "imageCredit": "Shōgun (2024) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/126308",
+      "meta": {
+        "years": "2024-",
+        "network": "FX"
+      }
+    },
+    {
+      "id": "boardwalk-empire",
+      "name": "Boardwalk Empire",
+      "imageFile": "https://image.tmdb.org/t/p/original/zyHLWVmqS8m7bxABJjcDFMYLdF8.jpg",
+      "imageUrl": "img/c/prestige-dramas/boardwalk-empire.webp",
+      "imageCredit": "Boardwalk Empire (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1621",
+      "meta": {
+        "years": "2010-2014",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "the-handmaid-s-tale",
+      "name": "The Handmaid's Tale",
+      "imageFile": "https://image.tmdb.org/t/p/original/eGUT7j3n3rn5yGihlCgwUnD70HV.jpg",
+      "imageUrl": "img/c/prestige-dramas/the-handmaid-s-tale.webp",
+      "imageCredit": "The Handmaid's Tale (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/69478",
+      "meta": {
+        "years": "2017-2025",
+        "network": "Hulu"
+      }
     }
   ]
 }

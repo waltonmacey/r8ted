@@ -221,6 +221,30 @@
         "year": "2002",
         "director": "Shawn Levy"
       }
+    },
+    {
+      "id": "v-for-vendetta",
+      "name": "V for Vendetta",
+      "imageFile": "https://image.tmdb.org/t/p/original/1avD1JeaRiJX5M4ahPdZPypGoGN.jpg",
+      "imageUrl": "img/c/revenge-movies/v-for-vendetta.webp",
+      "imageCredit": "V for Vendetta (2006) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/752",
+      "meta": {
+        "year": "2006",
+        "director": "James McTeigue"
+      }
+    },
+    {
+      "id": "true-grit",
+      "name": "True Grit",
+      "imageFile": "https://image.tmdb.org/t/p/original/tCrB8pcjadZjsDk7rleGJaIv78k.jpg",
+      "imageUrl": "img/c/revenge-movies/true-grit.webp",
+      "imageCredit": "True Grit (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/44264",
+      "meta": {
+        "year": "2010",
+        "director": "Joel and Ethan Coen"
+      }
     }
   ]
 }

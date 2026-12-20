@@ -1,0 +1,206 @@
+{
+  "id": "food-duos",
+  "name": "Best Food Duos",
+  "tagline": "Better together.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "items": [
+    {
+      "id": "chicken-waffles",
+      "name": "Chicken & Waffles",
+      "wiki": "Chicken and waffles",
+      "imageFile": "Chicken_and_waffles_with_peaches_and_cream.jpg",
+      "imageUrl": "img/c/food-duos/chicken-waffles.webp",
+      "imageCredit": "arnold inuyaki / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicken_and_waffles_with_peaches_and_cream.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Brunch"
+      }
+    },
+    {
+      "id": "peanut-butter-jelly",
+      "name": "Peanut Butter & Jelly",
+      "wiki": "Peanut butter and jelly sandwich",
+      "imageFile": "Peanut_Butter_and_Jelly_Sandwich.jpg",
+      "imageUrl": "img/c/food-duos/peanut-butter-jelly.webp",
+      "imageCredit": "JefferyGoldman / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peanut_Butter_and_Jelly_Sandwich.jpg",
+      "meta": {
+        "type": "Sweet",
+        "when": "Lunch"
+      }
+    },
+    {
+      "id": "burger-fries",
+      "name": "Burger & Fries",
+      "wiki": "Hamburger",
+      "imageFile": "Beef_Burger_In_Kota_Kinabalu,_Malaysia.jpg",
+      "imageUrl": "img/c/food-duos/burger-fries.webp",
+      "imageCredit": "thienzieyung / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beef_Burger_In_Kota_Kinabalu,_Malaysia.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Dinner"
+      }
+    },
+    {
+      "id": "chips-salsa",
+      "name": "Chips & Salsa",
+      "wiki": "Salsa (sauce)",
+      "imageFile": "Chips,_guacamole,_and_salsa_-_Massachusetts.jpg",
+      "wideFocus": 0.65,
+      "imageUrl": "img/c/food-duos/chips-salsa.webp",
+      "imageCredit": "Daderot / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chips,_guacamole,_and_salsa_-_Massachusetts.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Snack"
+      }
+    },
+    {
+      "id": "cookies-milk",
+      "name": "Cookies & Milk",
+      "wiki": "Milk and cookies",
+      "imageFile": "Cookies_and_milk.jpg",
+      "imageUrl": "img/c/food-duos/cookies-milk.webp",
+      "imageCredit": "Carsten Schertzer from Santa Cruz, CA, United states / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cookies_and_milk.jpg",
+      "meta": {
+        "type": "Sweet",
+        "when": "Dessert"
+      }
+    },
+    {
+      "id": "grilled-cheese-tomato-soup",
+      "name": "Grilled Cheese & Tomato Soup",
+      "wiki": "Tomato soup",
+      "imageFile": "Grilled_cheese_sandwich_with_roasted_tomato_soup.jpg",
+      "imageUrl": "img/c/food-duos/grilled-cheese-tomato-soup.webp",
+      "imageCredit": "jeffreyw / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grilled_cheese_sandwich_with_roasted_tomato_soup.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Lunch"
+      }
+    },
+    {
+      "id": "fish-chips",
+      "name": "Fish & Chips",
+      "wiki": "Fish and chips",
+      "imageFile": "Fish_and_chips_blackpool.jpg",
+      "imageUrl": "img/c/food-duos/fish-chips.webp",
+      "imageCredit": "Matthias Meckel / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Dinner"
+      }
+    },
+    {
+      "id": "bagel-lox",
+      "name": "Bagel & Lox",
+      "wiki": "Lox",
+      "imageFile": "Lox-and-bagel-02.jpg",
+      "imageUrl": "img/c/food-duos/bagel-lox.webp",
+      "imageCredit": "Kristina D.C. Hoeppner / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lox-and-bagel-02.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Breakfast"
+      }
+    },
+    {
+      "id": "wine-cheese",
+      "name": "Wine & Cheese",
+      "wiki": "Cheese",
+      "imageFile": "Cheese,_wine_and_bread_in_a_sidewalk_cafe_in_Paris,_June_2015.jpg",
+      "imageUrl": "img/c/food-duos/wine-cheese.webp",
+      "imageCredit": "Joe deSousa / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cheese,_wine_and_bread_in_a_sidewalk_cafe_in_Paris,_June_2015.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Evening"
+      }
+    },
+    {
+      "id": "biscuits-gravy",
+      "name": "Biscuits & Gravy",
+      "wiki": "Biscuits and gravy",
+      "imageFile": "Biscuits_and_sausage_gravy_(8006401964).jpg",
+      "imageUrl": "img/c/food-duos/biscuits-gravy.webp",
+      "imageCredit": "jeffreyw / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Biscuits_and_sausage_gravy_(8006401964).jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Breakfast"
+      }
+    },
+    {
+      "id": "strawberries-cream",
+      "name": "Strawberries & Cream",
+      "wiki": "Strawberries and cream",
+      "imageFile": "Strawberries_and_cream_Wimbledon_2014.jpg",
+      "imageUrl": "img/c/food-duos/strawberries-cream.webp",
+      "imageCredit": "Micolo J from Shrewsbury, England / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Strawberries_and_cream_Wimbledon_2014.jpg",
+      "meta": {
+        "type": "Sweet",
+        "when": "Dessert"
+      }
+    },
+    {
+      "id": "rice-beans",
+      "name": "Rice & Beans",
+      "wiki": "Rice and beans",
+      "imageFile": "Rajma,_kidney_beans,_served_with_chawal,_rice.jpg",
+      "imageUrl": "img/c/food-duos/rice-beans.webp",
+      "imageCredit": "rovingI / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rajma,_kidney_beans,_served_with_chawal,_rice.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Dinner"
+      }
+    },
+    {
+      "id": "shrimp-grits",
+      "name": "Shrimp & Grits",
+      "wiki": "Shrimp and grits",
+      "imageFile": "Shrimp_&_Grits_-_Shrimp_con_Queso_with_Chipotle_Grits_Cake_&_Shrimp_Croquette.jpg",
+      "imageUrl": "img/c/food-duos/shrimp-grits.webp",
+      "imageCredit": "Neeta Lind / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shrimp_%26_Grits_-_Shrimp_con_Queso_with_Chipotle_Grits_Cake_%26_Shrimp_Croquette.jpg",
+      "meta": {
+        "type": "Savory",
+        "when": "Brunch"
+      }
+    },
+    {
+      "id": "apple-pie-ice-cream",
+      "name": "Apple Pie & Ice Cream",
+      "wiki": "Pie à la mode",
+      "imageFile": "Pie_A_La_Mode.JPG",
+      "imageUrl": "img/c/food-duos/apple-pie-ice-cream.webp",
+      "imageCredit": "Dwight Burdette / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pie_A_La_Mode.JPG",
+      "meta": {
+        "type": "Sweet",
+        "when": "Dessert"
+      }
+    },
+    {
+      "id": "coffee-beignets",
+      "name": "Coffee & Beignets",
+      "wiki": "Doughnut",
+      "imageFile": "Beignets_-_Cafe_du_Monde,_Metairie,_Louisiana_2015.jpg",
+      "imageUrl": "img/c/food-duos/coffee-beignets.webp",
+      "imageCredit": "leighklotz / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beignets_-_Cafe_du_Monde,_Metairie,_Louisiana_2015.jpg",
+      "meta": {
+        "type": "Sweet",
+        "when": "Breakfast"
+      }
+    }
+  ]
+}

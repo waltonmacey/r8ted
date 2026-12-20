@@ -1,0 +1,202 @@
+{
+  "id": "movie-franchises",
+  "name": "Best Movie Franchises",
+  "tagline": "Whole sagas, ranked.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "star-wars",
+      "name": "Star Wars",
+      "imageFile": "https://image.tmdb.org/t/p/original/pWVLFh4OuejTpUaDQbB1C4zoS2p.jpg",
+      "imageUrl": "img/c/movie-franchises/star-wars.webp",
+      "imageCredit": "Star Wars Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/10",
+      "meta": {
+        "began": "1977",
+        "films": "9"
+      }
+    },
+    {
+      "id": "the-lord-of-the-rings",
+      "name": "The Lord of the Rings",
+      "imageFile": "https://image.tmdb.org/t/p/original/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg",
+      "imageUrl": "img/c/movie-franchises/the-lord-of-the-rings.webp",
+      "imageCredit": "The Lord of the Rings: The Fellowship of the Ring (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/120",
+      "meta": {
+        "began": "2001",
+        "films": "3"
+      }
+    },
+    {
+      "id": "harry-potter",
+      "name": "Harry Potter",
+      "imageFile": "https://image.tmdb.org/t/p/original/wnY6JOTqQudpw5zA3JaHVPYCl75.jpg",
+      "imageUrl": "img/c/movie-franchises/harry-potter.webp",
+      "imageCredit": "Harry Potter Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/1241",
+      "meta": {
+        "began": "2001",
+        "films": "8"
+      }
+    },
+    {
+      "id": "james-bond",
+      "name": "James Bond",
+      "imageFile": "https://image.tmdb.org/t/p/original/ofwSiqOFShhunAIYYdSMHMJQSx2.jpg",
+      "imageUrl": "img/c/movie-franchises/james-bond.webp",
+      "imageCredit": "James Bond Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/645",
+      "meta": {
+        "began": "1962",
+        "films": "25"
+      }
+    },
+    {
+      "id": "indiana-jones",
+      "name": "Indiana Jones",
+      "imageFile": "https://image.tmdb.org/t/p/original/lpxDrACKJhbbGOlwVMNz5YCj6SI.jpg",
+      "imageUrl": "img/c/movie-franchises/indiana-jones.webp",
+      "imageCredit": "Indiana Jones Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/84",
+      "meta": {
+        "began": "1981",
+        "films": "5"
+      }
+    },
+    {
+      "id": "jurassic-park",
+      "name": "Jurassic Park",
+      "imageFile": "https://image.tmdb.org/t/p/original/2EmqHqoAbAIIls50CT4wHSMtV2Q.jpg",
+      "imageUrl": "img/c/movie-franchises/jurassic-park.webp",
+      "imageCredit": "Jurassic Park Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/328",
+      "meta": {
+        "began": "1993",
+        "films": "7"
+      }
+    },
+    {
+      "id": "toy-story",
+      "name": "Toy Story",
+      "imageFile": "https://image.tmdb.org/t/p/original/rki5qLuwb0xnnE9seehxO9TlLhW.jpg",
+      "imageUrl": "img/c/movie-franchises/toy-story.webp",
+      "imageCredit": "Toy Story Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/10194",
+      "meta": {
+        "began": "1995",
+        "films": "5"
+      }
+    },
+    {
+      "id": "the-godfather",
+      "name": "The Godfather",
+      "imageFile": "https://image.tmdb.org/t/p/original/zVb22YOMgljCEYbXlvCvEiN4VwT.jpg",
+      "imageUrl": "img/c/movie-franchises/the-godfather.webp",
+      "imageCredit": "The Godfather Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/230",
+      "meta": {
+        "began": "1972",
+        "films": "3"
+      }
+    },
+    {
+      "id": "back-to-the-future",
+      "name": "Back to the Future",
+      "imageFile": "https://image.tmdb.org/t/p/original/78z0WMBzBWOnCsXWulihPJKCToL.jpg",
+      "imageUrl": "img/c/movie-franchises/back-to-the-future.webp",
+      "imageCredit": "Back to the Future Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/264",
+      "meta": {
+        "began": "1985",
+        "films": "3"
+      }
+    },
+    {
+      "id": "mission-impossible",
+      "name": "Mission: Impossible",
+      "imageFile": "https://image.tmdb.org/t/p/original/rVwZ3TVdEdUsIRfnUOQsm9lQJMI.jpg",
+      "imageUrl": "img/c/movie-franchises/mission-impossible.webp",
+      "imageCredit": "Mission: Impossible - Fallout (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/353081",
+      "meta": {
+        "began": "1996",
+        "films": "8"
+      }
+    },
+    {
+      "id": "the-fast-and-the-furious",
+      "name": "The Fast and the Furious",
+      "imageFile": "https://image.tmdb.org/t/p/original/mCkqJf4ijbNoBWvJ0RTWZJuhJUA.jpg",
+      "imageUrl": "img/c/movie-franchises/the-fast-and-the-furious.webp",
+      "imageCredit": "The Fast and the Furious Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/9485",
+      "meta": {
+        "began": "2001",
+        "films": "10"
+      }
+    },
+    {
+      "id": "john-wick",
+      "name": "John Wick",
+      "imageFile": "https://image.tmdb.org/t/p/original/gOa5QhSrMKB4HrBtNUSFz4OjuAT.jpg",
+      "imageUrl": "img/c/movie-franchises/john-wick.webp",
+      "imageCredit": "John Wick Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/404609",
+      "meta": {
+        "began": "2014",
+        "films": "4"
+      }
+    },
+    {
+      "id": "the-dark-knight-trilogy",
+      "name": "The Dark Knight Trilogy",
+      "imageFile": "https://image.tmdb.org/t/p/original/ogyw5LTmL53dVxsppcy8Dlm30Fu.jpg",
+      "imageUrl": "img/c/movie-franchises/the-dark-knight-trilogy.webp",
+      "imageCredit": "The Dark Knight Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/263",
+      "meta": {
+        "began": "2005",
+        "films": "3"
+      }
+    },
+    {
+      "id": "rocky",
+      "name": "Rocky",
+      "imageFile": "https://image.tmdb.org/t/p/original/zuFAiCDTxJiHaGwGyQXGKIfjJn7.jpg",
+      "imageUrl": "img/c/movie-franchises/rocky.webp",
+      "imageCredit": "Rocky Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/1575",
+      "meta": {
+        "began": "1976",
+        "films": "6"
+      }
+    },
+    {
+      "id": "the-avengers",
+      "name": "The Avengers",
+      "imageFile": "https://image.tmdb.org/t/p/original/yQpAleQ1KHebVem2vwWL6VPqILT.jpg",
+      "imageUrl": "img/c/movie-franchises/the-avengers.webp",
+      "imageCredit": "The Avengers Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/86311",
+      "meta": {
+        "began": "2012",
+        "films": "5"
+      }
+    },
+    {
+      "id": "alien",
+      "name": "Alien",
+      "imageFile": "https://image.tmdb.org/t/p/original/gWFHIY77cRVoBRGERwMHqpD27gc.jpg",
+      "imageUrl": "img/c/movie-franchises/alien.webp",
+      "imageCredit": "Alien Collection poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/collection/8091",
+      "meta": {
+        "began": "1979",
+        "films": "4"
+      }
+    }
+  ]
+}

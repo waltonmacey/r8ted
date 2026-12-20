@@ -1,0 +1,202 @@
+{
+  "id": "disney-animated",
+  "name": "Disney Animated Classics",
+  "tagline": "The Mouse House, ranked.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "the-lion-king",
+      "name": "The Lion King",
+      "imageFile": "https://image.tmdb.org/t/p/original/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "imageUrl": "img/c/disney-animated/the-lion-king.webp",
+      "imageCredit": "The Lion King (1994) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/8587",
+      "meta": {
+        "year": "1994",
+        "director": "Roger Allers, Rob Minkoff"
+      }
+    },
+    {
+      "id": "beauty-and-the-beast",
+      "name": "Beauty and the Beast",
+      "imageFile": "https://image.tmdb.org/t/p/original/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+      "imageUrl": "img/c/disney-animated/beauty-and-the-beast.webp",
+      "imageCredit": "Beauty and the Beast (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10020",
+      "meta": {
+        "year": "1991",
+        "director": "Gary Trousdale, Kirk Wise"
+      }
+    },
+    {
+      "id": "aladdin",
+      "name": "Aladdin",
+      "imageFile": "https://image.tmdb.org/t/p/original/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
+      "imageUrl": "img/c/disney-animated/aladdin.webp",
+      "imageCredit": "Aladdin (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/812",
+      "meta": {
+        "year": "1992",
+        "director": "Ron Clements, John Musker"
+      }
+    },
+    {
+      "id": "the-little-mermaid",
+      "name": "The Little Mermaid",
+      "imageFile": "https://image.tmdb.org/t/p/original/plcZXvI310FkbwIptvd6rqk63LP.jpg",
+      "imageUrl": "img/c/disney-animated/the-little-mermaid.webp",
+      "imageCredit": "The Little Mermaid (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10144",
+      "meta": {
+        "year": "1989",
+        "director": "Ron Clements, John Musker"
+      }
+    },
+    {
+      "id": "snow-white-and-the-seven-dwarfs",
+      "name": "Snow White and the Seven Dwarfs",
+      "imageFile": "https://image.tmdb.org/t/p/original/3VAHfuNb6Z7UiW12iYKANSPBl8m.jpg",
+      "imageUrl": "img/c/disney-animated/snow-white-and-the-seven-dwarfs.webp",
+      "imageCredit": "Snow White and the Seven Dwarfs (1937) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/408",
+      "meta": {
+        "year": "1937",
+        "director": "David Hand"
+      }
+    },
+    {
+      "id": "frozen",
+      "name": "Frozen",
+      "imageFile": "https://image.tmdb.org/t/p/original/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "imageUrl": "img/c/disney-animated/frozen.webp",
+      "imageCredit": "Frozen (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/109445",
+      "meta": {
+        "year": "2013",
+        "director": "Chris Buck, Jennifer Lee"
+      }
+    },
+    {
+      "id": "moana",
+      "name": "Moana",
+      "imageFile": "https://image.tmdb.org/t/p/original/m5MDZOIFEFlxGiLuAzWzFSsWcye.jpg",
+      "imageUrl": "img/c/disney-animated/moana.webp",
+      "imageCredit": "Moana (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/277834",
+      "meta": {
+        "year": "2016",
+        "director": "Ron Clements, John Musker"
+      }
+    },
+    {
+      "id": "mulan",
+      "name": "Mulan",
+      "imageFile": "https://image.tmdb.org/t/p/original/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+      "imageUrl": "img/c/disney-animated/mulan.webp",
+      "imageCredit": "Mulan (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10674",
+      "meta": {
+        "year": "1998",
+        "director": "Tony Bancroft, Barry Cook"
+      }
+    },
+    {
+      "id": "tangled",
+      "name": "Tangled",
+      "imageFile": "https://image.tmdb.org/t/p/original/ym7Kst6a4uodryxqbGOxmewF235.jpg",
+      "imageUrl": "img/c/disney-animated/tangled.webp",
+      "imageCredit": "Tangled (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/38757",
+      "meta": {
+        "year": "2010",
+        "director": "Nathan Greno, Byron Howard"
+      }
+    },
+    {
+      "id": "zootopia",
+      "name": "Zootopia",
+      "imageFile": "https://image.tmdb.org/t/p/original/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+      "imageUrl": "img/c/disney-animated/zootopia.webp",
+      "imageCredit": "Zootopia (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/269149",
+      "meta": {
+        "year": "2016",
+        "director": "Byron Howard, Rich Moore"
+      }
+    },
+    {
+      "id": "cinderella",
+      "name": "Cinderella",
+      "imageFile": "https://image.tmdb.org/t/p/original/4nssBcQUBadCTBjrAkX46mVEKts.jpg",
+      "imageUrl": "img/c/disney-animated/cinderella.webp",
+      "imageCredit": "Cinderella (1950) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11224",
+      "meta": {
+        "year": "1950",
+        "director": "Clyde Geronimi, Hamilton Luske, Wilfred Jackson"
+      }
+    },
+    {
+      "id": "pinocchio",
+      "name": "Pinocchio",
+      "imageFile": "https://image.tmdb.org/t/p/original/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
+      "imageUrl": "img/c/disney-animated/pinocchio.webp",
+      "imageCredit": "Pinocchio (1940) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10895",
+      "meta": {
+        "year": "1940",
+        "director": "Ben Sharpsteen, Hamilton Luske"
+      }
+    },
+    {
+      "id": "the-jungle-book",
+      "name": "The Jungle Book",
+      "imageFile": "https://image.tmdb.org/t/p/original/yN1kuupnPTLUprgfvC5WapgrxG4.jpg",
+      "imageUrl": "img/c/disney-animated/the-jungle-book.webp",
+      "imageCredit": "The Jungle Book (1967) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9325",
+      "meta": {
+        "year": "1967",
+        "director": "Wolfgang Reitherman"
+      }
+    },
+    {
+      "id": "lilo-stitch",
+      "name": "Lilo & Stitch",
+      "imageFile": "https://image.tmdb.org/t/p/original/cFuLvQJPoZpuruAtN3rVnMmLIH8.jpg",
+      "imageUrl": "img/c/disney-animated/lilo-stitch.webp",
+      "imageCredit": "Lilo & Stitch (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11544",
+      "meta": {
+        "year": "2002",
+        "director": "Chris Sanders, Dean DeBlois"
+      }
+    },
+    {
+      "id": "encanto",
+      "name": "Encanto",
+      "imageFile": "https://image.tmdb.org/t/p/original/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
+      "imageUrl": "img/c/disney-animated/encanto.webp",
+      "imageCredit": "Encanto (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/568124",
+      "meta": {
+        "year": "2021",
+        "director": "Jared Bush, Byron Howard"
+      }
+    },
+    {
+      "id": "hercules",
+      "name": "Hercules",
+      "imageFile": "https://image.tmdb.org/t/p/original/dK9rNoC97tgX3xXg5zdxFisdfcp.jpg",
+      "imageUrl": "img/c/disney-animated/hercules.webp",
+      "imageCredit": "Hercules (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11970",
+      "meta": {
+        "year": "1997",
+        "director": "Ron Clements, John Musker"
+      }
+    }
+  ]
+}

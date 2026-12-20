@@ -162,6 +162,123 @@
         "state": "Texas",
         "established": "1944"
       }
+    },
+    {
+      "id": "bryce-canyon",
+      "name": "Bryce Canyon",
+      "wiki": "Bryce Canyon National Park",
+      "imageFile": "USA_10654_Bryce_Canyon_Luca_Galuzzi_2007.jpg",
+      "imageUrl": "img/c/national-parks/bryce-canyon.webp",
+      "imageCredit": "Luca Galuzzi (Lucag) / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:USA_10654_Bryce_Canyon_Luca_Galuzzi_2007.jpg",
+      "meta": {
+        "state": "Utah",
+        "established": "1928"
+      }
+    },
+    {
+      "id": "joshua-tree",
+      "name": "Joshua Tree",
+      "wiki": "Joshua Tree National Park",
+      "imageFile": "\"Old_Woman\"_rock_formation_(Joshua_Tree_National_Park).jpg",
+      "imageUrl": "img/c/national-parks/joshua-tree.webp",
+      "imageCredit": "Doug Dolde at English Wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%22Old_Woman%22_rock_formation_(Joshua_Tree_National_Park).jpg",
+      "meta": {
+        "state": "California",
+        "established": "1994"
+      }
+    },
+    {
+      "id": "death-valley",
+      "name": "Death Valley",
+      "wiki": "Death Valley National Park",
+      "imageFile": "Mesquite_Sand_Dunes_in_Death_Valley.jpg",
+      "imageUrl": "img/c/national-parks/death-valley.webp",
+      "imageCredit": "Brocken Inaglory / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mesquite_Sand_Dunes_in_Death_Valley.jpg",
+      "meta": {
+        "state": "California",
+        "established": "1994"
+      }
+    },
+    {
+      "id": "sequoia",
+      "name": "Sequoia",
+      "wiki": "Sequoia National Park",
+      "imageFile": "General_Sherman_Tree_in_Sequoia_National_Park_-_June_2022.jpg",
+      "imageUrl": "img/c/national-parks/sequoia.webp",
+      "imageCredit": "Marty Aligata / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree_in_Sequoia_National_Park_-_June_2022.jpg",
+      "meta": {
+        "state": "California",
+        "established": "1890"
+      }
+    },
+    {
+      "id": "denali",
+      "name": "Denali",
+      "wiki": "Denali National Park and Preserve",
+      "imageFile": "Every_Road-_Denali_(7945497984).jpg",
+      "imageUrl": "img/c/national-parks/denali.webp",
+      "imageCredit": "Denali National Park and Preserve / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Every_Road-_Denali_(7945497984).jpg",
+      "meta": {
+        "state": "Alaska",
+        "established": "1917"
+      }
+    },
+    {
+      "id": "everglades",
+      "name": "Everglades",
+      "wiki": "Everglades National Park",
+      "imageFile": "Sunset_over_the_River_of_Grass,_NPSphoto,_G.Gardner_(9255157507).jpg",
+      "imageUrl": "img/c/national-parks/everglades.webp",
+      "imageCredit": "Everglades NPS from Homestead, Florida, United States / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_River_of_Grass,_NPSphoto,_G.Gardner_(9255157507).jpg",
+      "meta": {
+        "state": "Florida",
+        "established": "1947"
+      }
+    },
+    {
+      "id": "mount-rainier",
+      "name": "Mount Rainier",
+      "wiki": "Mount Rainier National Park",
+      "imageFile": "Mount_Rainier_from_above_Myrtle_Falls_in_August.JPG",
+      "imageUrl": "img/c/national-parks/mount-rainier.webp",
+      "imageCredit": "Samuel Kerr / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_from_above_Myrtle_Falls_in_August.JPG",
+      "meta": {
+        "state": "Washington",
+        "established": "1899"
+      }
+    },
+    {
+      "id": "canyonlands",
+      "name": "Canyonlands",
+      "wiki": "Canyonlands National Park",
+      "imageFile": "Green_River_Overlook_Ekker_Butte.jpg",
+      "imageUrl": "img/c/national-parks/canyonlands.webp",
+      "imageCredit": "au_ears / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Green_River_Overlook_Ekker_Butte.jpg",
+      "meta": {
+        "state": "Utah",
+        "established": "1964"
+      }
+    },
+    {
+      "id": "crater-lake",
+      "name": "Crater Lake",
+      "wiki": "Crater Lake National Park",
+      "imageFile": "Above_Crater_Lake_(cropped).jpg",
+      "imageUrl": "img/c/national-parks/crater-lake.webp",
+      "imageCredit": "Athleticamps derivative work: User:Maps and stuff (cropped to 2.5:1 ratio, eliminating sign and stone structure on right / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Above_Crater_Lake_(cropped).jpg",
+      "meta": {
+        "state": "Oregon",
+        "established": "1902"
+      }
     }
   ]
 }

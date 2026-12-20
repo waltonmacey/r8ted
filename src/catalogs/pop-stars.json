@@ -1,0 +1,215 @@
+{
+  "id": "pop-stars",
+  "name": "Greatest Pop Stars",
+  "tagline": "Icons of the charts.",
+  "subcategories": [
+    "music-audio"
+  ],
+  "items": [
+    {
+      "id": "michael-jackson",
+      "name": "Michael Jackson",
+      "wiki": "Michael Jackson",
+      "imageFile": "Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
+      "imageUrl": "img/c/pop-stars/michael-jackson.webp",
+      "imageCredit": "Matthew Rolston; Distributed by Epic Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
+      "meta": {
+        "era": "1964-2009",
+        "signature": "Billie Jean"
+      }
+    },
+    {
+      "id": "madonna",
+      "name": "Madonna",
+      "wiki": "Madonna",
+      "imageFile": "MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
+      "imageUrl": "img/c/pop-stars/madonna.webp",
+      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
+      "meta": {
+        "era": "1982-present",
+        "signature": "Like a Prayer"
+      }
+    },
+    {
+      "id": "beyonce",
+      "name": "Beyoncé",
+      "wiki": "Beyoncé",
+      "imageFile": "Beyoncé_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+      "imageUrl": "img/c/pop-stars/beyonce.webp",
+      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+      "meta": {
+        "era": "1997-present",
+        "signature": "Crazy in Love"
+      }
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "wiki": "Prince (musician)",
+      "imageFile": "Prince_promo_picture_(1988;_cropped_and_retouched).png",
+      "wideFocus": 0.45,
+      "imageUrl": "img/c/pop-stars/prince.webp",
+      "imageCredit": "Unknown authorUnknown author, based on File:Prince promo picture (1988; cropped).png / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Prince_promo_picture_(1988;_cropped_and_retouched).png",
+      "meta": {
+        "era": "1978-2016",
+        "signature": "Purple Rain"
+      }
+    },
+    {
+      "id": "taylor-swift",
+      "name": "Taylor Swift",
+      "wiki": "Taylor Swift",
+      "imageFile": "Taylor_Swift_2022_infobox.jpg",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/pop-stars/taylor-swift.webp",
+      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_2022_infobox.jpg",
+      "meta": {
+        "era": "2006-present",
+        "signature": "Shake It Off"
+      }
+    },
+    {
+      "id": "whitney-houston",
+      "name": "Whitney Houston",
+      "wiki": "Whitney Houston",
+      "imageFile": "Flickr_Whitney_Houston_performing_on_GMA_2009_1.jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/pop-stars/whitney-houston.webp",
+      "imageCredit": "asterix611 / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flickr_Whitney_Houston_performing_on_GMA_2009_1.jpg",
+      "meta": {
+        "era": "1985-2012",
+        "signature": "I Will Always Love You"
+      }
+    },
+    {
+      "id": "elton-john",
+      "name": "Elton John",
+      "wiki": "Elton John",
+      "imageFile": "Elton_John_2023.jpg",
+      "wideFocus": 0.4,
+      "imageUrl": "img/c/pop-stars/elton-john.webp",
+      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Elton_John_2023.jpg",
+      "meta": {
+        "era": "1969-present",
+        "signature": "Rocket Man"
+      }
+    },
+    {
+      "id": "lady-gaga",
+      "name": "Lady Gaga",
+      "wiki": "Lady Gaga",
+      "imageFile": "GagaSpurs290722_(33_of_39)_(52250248117)_(cropped_2).jpg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/pop-stars/lady-gaga.webp",
+      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(33_of_39)_(52250248117)_(cropped_2).jpg",
+      "meta": {
+        "era": "2008-present",
+        "signature": "Bad Romance"
+      }
+    },
+    {
+      "id": "mariah-carey",
+      "name": "Mariah Carey",
+      "wiki": "Mariah Carey",
+      "imageFile": "MariahRAH270519-51_(49620845103)_(cropped).jpg",
+      "imageUrl": "img/c/pop-stars/mariah-carey.webp",
+      "imageCredit": "Raph_PH / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MariahRAH270519-51_(49620845103)_(cropped).jpg",
+      "meta": {
+        "era": "1990-present",
+        "signature": "Vision of Love"
+      }
+    },
+    {
+      "id": "rihanna",
+      "name": "Rihanna",
+      "wiki": "Rihanna",
+      "imageFile": "RihannaLastGirlOnEarthSnapMar2011.jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/pop-stars/rihanna.webp",
+      "imageCredit": "Eva Rinaldi / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RihannaLastGirlOnEarthSnapMar2011.jpg",
+      "meta": {
+        "era": "2005-present",
+        "signature": "Umbrella"
+      }
+    },
+    {
+      "id": "britney-spears",
+      "name": "Britney Spears",
+      "wiki": "Britney Spears",
+      "imageFile": "Britney_Spears,_Roundhouse,_London_(Apple_Music_Festival_2016)_(30072929931)_(cropped).jpg",
+      "wideFocus": 0.25,
+      "imageUrl": "img/c/pop-stars/britney-spears.webp",
+      "imageCredit": "Drew de F Fawkes / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Britney_Spears,_Roundhouse,_London_(Apple_Music_Festival_2016)_(30072929931)_(cropped).jpg",
+      "meta": {
+        "era": "1998-2016",
+        "signature": "...Baby One More Time"
+      }
+    },
+    {
+      "id": "justin-timberlake",
+      "name": "Justin Timberlake",
+      "wiki": "Justin Timberlake",
+      "imageFile": "Justin_Timberlake_2014_February_3.jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/pop-stars/justin-timberlake.webp",
+      "imageCredit": "karina3094 / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Justin_Timberlake_2014_February_3.jpg",
+      "meta": {
+        "era": "2002-present",
+        "signature": "SexyBack"
+      }
+    },
+    {
+      "id": "bruno-mars",
+      "name": "Bruno Mars",
+      "wiki": "Bruno Mars",
+      "imageFile": "BrunoMars24KMagicWorldTourLive_(cropped).jpg",
+      "wideFocus": 0.25,
+      "imageUrl": "img/c/pop-stars/bruno-mars.webp",
+      "imageCredit": "slgckgc / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_(cropped).jpg",
+      "meta": {
+        "era": "2010-present",
+        "signature": "Uptown Funk"
+      }
+    },
+    {
+      "id": "elvis-presley",
+      "name": "Elvis Presley",
+      "wiki": "Elvis Presley",
+      "imageFile": "Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+      "imageUrl": "img/c/pop-stars/elvis-presley.webp",
+      "imageCredit": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+      "meta": {
+        "era": "1954-1977",
+        "signature": "Hound Dog"
+      }
+    },
+    {
+      "id": "janet-jackson",
+      "name": "Janet Jackson",
+      "wiki": "Janet Jackson",
+      "imageFile": "JanetJacksonUnbreakableTourSanFran2015_(cropped).jpg",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/pop-stars/janet-jackson.webp",
+      "imageCredit": "Rich Esteban / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JanetJacksonUnbreakableTourSanFran2015_(cropped).jpg",
+      "meta": {
+        "era": "1982-present",
+        "signature": "Rhythm Nation"
+      }
+    }
+  ]
+}

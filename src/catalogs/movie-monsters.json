@@ -159,6 +159,74 @@
       "meta": {
         "film": "Child's Play (1988)"
       }
+    },
+    {
+      "id": "jason-voorhees",
+      "name": "Jason Voorhees",
+      "imageFile": "https://image.tmdb.org/t/p/original/c9bOu9WbsCKShV10nRArtG1EGcr.jpg",
+      "imageUrl": "img/c/movie-monsters/jason-voorhees.webp",
+      "imageCredit": "Friday the 13th Part III (1982) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9728",
+      "meta": {
+        "film": "Friday the 13th (1980)"
+      }
+    },
+    {
+      "id": "leatherface",
+      "name": "Leatherface",
+      "imageFile": "https://image.tmdb.org/t/p/original/kvaLXaC4RX8KLYkJkWWJCyMsEw3.jpg",
+      "wideFocus": 0.12,
+      "imageUrl": "img/c/movie-monsters/leatherface.webp",
+      "imageCredit": "The Texas Chain Saw Massacre (1974) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/30497",
+      "meta": {
+        "film": "The Texas Chain Saw Massacre (1974)"
+      }
+    },
+    {
+      "id": "the-wolf-man",
+      "name": "The Wolf Man",
+      "imageFile": "https://image.tmdb.org/t/p/original/vG8fu5syTtQLzK1hQXyi3ugOPNF.jpg",
+      "wideFocus": 0,
+      "imageUrl": "img/c/movie-monsters/the-wolf-man.webp",
+      "imageCredit": "The Wolf Man (1941) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/13666",
+      "meta": {
+        "film": "The Wolf Man (1941)"
+      }
+    },
+    {
+      "id": "the-creature-from-the-black-lagoon",
+      "name": "The Creature from the Black Lagoon",
+      "imageFile": "https://image.tmdb.org/t/p/original/euCzA2Exc70MpTDCVYih8tdE7z1.jpg",
+      "imageUrl": "img/c/movie-monsters/the-creature-from-the-black-lagoon.webp",
+      "imageCredit": "Creature from the Black Lagoon (1954) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10973",
+      "meta": {
+        "film": "Creature from the Black Lagoon (1954)"
+      }
+    },
+    {
+      "id": "the-fly",
+      "name": "The Fly",
+      "imageFile": "https://image.tmdb.org/t/p/original/1uDdEKHNtbPSm4CB1KL7u829s0R.jpg",
+      "imageUrl": "img/c/movie-monsters/the-fly.webp",
+      "imageCredit": "The Fly (1986) backdrop / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9426",
+      "meta": {
+        "film": "The Fly (1986)"
+      }
+    },
+    {
+      "id": "the-babadook",
+      "name": "The Babadook",
+      "imageFile": "https://image.tmdb.org/t/p/original/qt3fqapeo94TfvMyld8P7gkpXLz.jpg",
+      "imageUrl": "img/c/movie-monsters/the-babadook.webp",
+      "imageCredit": "The Babadook (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/242224",
+      "meta": {
+        "film": "The Babadook (2014)"
+      }
     }
   ]
 }

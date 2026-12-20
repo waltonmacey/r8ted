@@ -1,0 +1,215 @@
+{
+  "id": "greatest-athletes",
+  "name": "Greatest Athletes of All Time",
+  "tagline": "Every sport. One list.",
+  "subcategories": [
+    "athletes-legends"
+  ],
+  "items": [
+    {
+      "id": "michael-jordan",
+      "name": "Michael Jordan",
+      "wiki": "Michael Jordan",
+      "imageFile": "Jordan_by_Lipofsky_16577_(high_quality).jpg",
+      "wideFocus": 0.42,
+      "imageUrl": "img/c/greatest-athletes/michael-jordan.webp",
+      "imageCredit": "Steve Lipofsky www.Basketballphoto.com / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jordan_by_Lipofsky_16577_(high_quality).jpg",
+      "meta": {
+        "sport": "Basketball",
+        "era": "1984-2003"
+      }
+    },
+    {
+      "id": "muhammad-ali",
+      "name": "Muhammad Ali",
+      "wiki": "Muhammad Ali",
+      "imageFile": "Muhammad_Ali_NYWTS.jpg",
+      "wideFocus": 0.5,
+      "imageUrl": "img/c/greatest-athletes/muhammad-ali.webp",
+      "imageCredit": "Ira Rosenberg / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+      "meta": {
+        "sport": "Boxing",
+        "era": "1960-1981"
+      }
+    },
+    {
+      "id": "serena-williams",
+      "name": "Serena Williams",
+      "wiki": "Serena Williams",
+      "imageFile": "Serena-Smiling-2020.png",
+      "imageUrl": "img/c/greatest-athletes/serena-williams.webp",
+      "imageCredit": "AndrewHenkelman / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png",
+      "meta": {
+        "sport": "Tennis",
+        "era": "1995-2022"
+      }
+    },
+    {
+      "id": "lionel-messi",
+      "name": "Lionel Messi",
+      "wiki": "Lionel Messi",
+      "imageFile": "Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/greatest-athletes/lionel-messi.webp",
+      "imageCredit": "Bryan Berlin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+      "meta": {
+        "sport": "Soccer",
+        "era": "2004-present"
+      }
+    },
+    {
+      "id": "wayne-gretzky",
+      "name": "Wayne Gretzky",
+      "wiki": "Wayne Gretzky",
+      "imageFile": "Wgretz.jpg",
+      "wideFocus": 0.25,
+      "imageUrl": "img/c/greatest-athletes/wayne-gretzky.webp",
+      "imageCredit": "The original uploader was Hakandahlstrom at English Wikipedia. Later versions were uploaded by IrisKawling at en.wikiped / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wgretz.jpg",
+      "meta": {
+        "sport": "Hockey",
+        "era": "1979-1999"
+      }
+    },
+    {
+      "id": "usain-bolt",
+      "name": "Usain Bolt",
+      "wiki": "Usain Bolt",
+      "imageFile": "Usain_Bolt_Rio_100m_final_2016k.jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/greatest-athletes/usain-bolt.webp",
+      "imageCredit": "Fernando Frazão/Agência Brasil / CC BY 3.0 br / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_Rio_100m_final_2016k.jpg",
+      "meta": {
+        "sport": "Sprinting",
+        "era": "2002-2017"
+      }
+    },
+    {
+      "id": "michael-phelps",
+      "name": "Michael Phelps",
+      "wiki": "Michael Phelps",
+      "imageFile": "Michael_Phelps_Rio_Olympics_2016.jpg",
+      "imageUrl": "img/c/greatest-athletes/michael-phelps.webp",
+      "imageCredit": "Agência Brasil Fotografias / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg",
+      "meta": {
+        "sport": "Swimming",
+        "era": "2000-2016"
+      }
+    },
+    {
+      "id": "simone-biles",
+      "name": "Simone Biles",
+      "wiki": "Simone Biles",
+      "imageFile": "Simone_Biles_at_the_2016_Olympics_all-around_gold_medal_podium_(28262782114).jpg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/greatest-athletes/simone-biles.webp",
+      "imageCredit": "Agência Brasil Fotografias / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Simone_Biles_at_the_2016_Olympics_all-around_gold_medal_podium_(28262782114).jpg",
+      "meta": {
+        "sport": "Gymnastics",
+        "era": "2013-present"
+      }
+    },
+    {
+      "id": "tom-brady",
+      "name": "Tom Brady",
+      "wiki": "Tom Brady",
+      "imageFile": "Tom_Brady_2021.png",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/greatest-athletes/tom-brady.webp",
+      "imageCredit": "Congressman Charlie Crist / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tom_Brady_2021.png",
+      "meta": {
+        "sport": "Football",
+        "era": "2000-2022"
+      }
+    },
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "wiki": "Pelé",
+      "imageFile": "De_estudante_a_piloto_de_avião,_Pelé_em_cem_imagens_raras_fora_do_futebol_(29).webp",
+      "imageUrl": "img/c/greatest-athletes/pele.webp",
+      "imageCredit": "Raimundo Rosa/A Tribuna / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:De_estudante_a_piloto_de_avi%C3%A3o,_Pel%C3%A9_em_cem_imagens_raras_fora_do_futebol_(29).webp",
+      "meta": {
+        "sport": "Soccer",
+        "era": "1956-1977"
+      }
+    },
+    {
+      "id": "babe-ruth",
+      "name": "Babe Ruth",
+      "wiki": "Babe Ruth",
+      "imageFile": "Babe_Ruth,_1933.jpg",
+      "imageUrl": "img/c/greatest-athletes/babe-ruth.webp",
+      "imageCredit": "Charles M. Conlon / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Babe_Ruth,_1933.jpg",
+      "meta": {
+        "sport": "Baseball",
+        "era": "1914-1935"
+      }
+    },
+    {
+      "id": "roger-federer",
+      "name": "Roger Federer",
+      "wiki": "Roger Federer",
+      "imageFile": "Federer_WM16_(37)_(28136155830).jpg",
+      "imageUrl": "img/c/greatest-athletes/roger-federer.webp",
+      "imageCredit": "si.robi / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Federer_WM16_(37)_(28136155830).jpg",
+      "meta": {
+        "sport": "Tennis",
+        "era": "1998-2022"
+      }
+    },
+    {
+      "id": "tiger-woods",
+      "name": "Tiger Woods",
+      "wiki": "Tiger Woods",
+      "imageFile": "Tiger_Woods_2018.jpg",
+      "wideFocus": 0.3,
+      "imageUrl": "img/c/greatest-athletes/tiger-woods.webp",
+      "imageCredit": "Keith Allison from Hanover, MD, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tiger_Woods_2018.jpg",
+      "meta": {
+        "sport": "Golf",
+        "era": "1996-present"
+      }
+    },
+    {
+      "id": "jesse-owens",
+      "name": "Jesse Owens",
+      "wiki": "Jesse Owens",
+      "imageFile": "Jesse_Owens_1936.jpg",
+      "wideFocus": 0.35,
+      "imageUrl": "img/c/greatest-athletes/jesse-owens.webp",
+      "imageCredit": "Acme News Photos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg",
+      "meta": {
+        "sport": "Track",
+        "era": "1933-1937"
+      }
+    },
+    {
+      "id": "lebron-james",
+      "name": "LeBron James",
+      "wiki": "LeBron James",
+      "imageFile": "LeBron_James_(15662939969).jpg",
+      "wideFocus": 0.45,
+      "imageUrl": "img/c/greatest-athletes/lebron-james.webp",
+      "imageCredit": "Keith Allison from Hanover, MD, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LeBron_James_(15662939969).jpg",
+      "meta": {
+        "sport": "Basketball",
+        "era": "2003-present"
+      }
+    }
+  ]
+}

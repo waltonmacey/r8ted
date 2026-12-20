@@ -162,6 +162,110 @@
         "country": "Portugal",
         "metro population": "2.9M"
       }
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "wiki": "New York City",
+      "imageFile": "NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg",
+      "imageUrl": "img/c/world-cities/new-york.webp",
+      "imageCredit": "Fred Hsu on en.wikipedia / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg",
+      "meta": {
+        "country": "United States",
+        "metro population": "19.5M"
+      }
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "wiki": "Singapore",
+      "imageFile": "Marina_Bay_Singapore-3499.jpg",
+      "imageUrl": "img/c/world-cities/singapore.webp",
+      "imageCredit": "Bijay Chaurasia / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+      "meta": {
+        "country": "Singapore",
+        "metro population": "6M"
+      }
+    },
+    {
+      "id": "hong-kong",
+      "name": "Hong Kong",
+      "wiki": "Hong Kong",
+      "imageFile": "Hong_Kong_from_Victoria_Peak1.jpg",
+      "imageUrl": "img/c/world-cities/hong-kong.webp",
+      "imageCredit": "Mustang Joe / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hong_Kong_from_Victoria_Peak1.jpg",
+      "meta": {
+        "country": "China",
+        "metro population": "7.5M"
+      }
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "wiki": "Amsterdam",
+      "imageFile": "Amsterdam_Prinsengracht_Wallpaper.jpg",
+      "imageUrl": "img/c/world-cities/amsterdam.webp",
+      "imageCredit": "Juke Schweizer / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Amsterdam_Prinsengracht_Wallpaper.jpg",
+      "meta": {
+        "country": "Netherlands",
+        "metro population": "2.5M"
+      }
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "wiki": "Dubai",
+      "imageFile": "Dubai_Skyline_mit_Burj_Khalifa_(cropped).jpg",
+      "imageUrl": "img/c/world-cities/dubai.webp",
+      "imageCredit": "Tim Reckmann from Hamm, Deutschland / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(cropped).jpg",
+      "meta": {
+        "country": "United Arab Emirates",
+        "metro population": "3.8M"
+      }
+    },
+    {
+      "id": "rio-de-janeiro",
+      "name": "Rio de Janeiro",
+      "wiki": "Rio de Janeiro",
+      "imageFile": "Cidade_Maravilhosa.jpg",
+      "imageUrl": "img/c/world-cities/rio-de-janeiro.webp",
+      "imageCredit": "Rafael Rabello de Barros / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+      "meta": {
+        "country": "Brazil",
+        "metro population": "13.7M"
+      }
+    },
+    {
+      "id": "seoul",
+      "name": "Seoul",
+      "wiki": "Seoul",
+      "imageFile": "덕수궁의_가을.jpg",
+      "imageUrl": "img/c/world-cities/seoul.webp",
+      "imageCredit": "라성민 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81%EC%9D%98_%EA%B0%80%EC%9D%84.jpg",
+      "meta": {
+        "country": "South Korea",
+        "metro population": "26M"
+      }
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "wiki": "Venice",
+      "imageFile": "AcquaAlta1_12_2008_3.JPG",
+      "imageUrl": "img/c/world-cities/venice.webp",
+      "imageCredit": "TheWiz83 at Italian Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AcquaAlta1_12_2008_3.JPG",
+      "meta": {
+        "country": "Italy",
+        "metro population": "2.6M"
+      }
     }
   ]
 }

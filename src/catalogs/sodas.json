@@ -162,6 +162,71 @@
         "maker": "Ale-8-One Bottling",
         "introduced": "1926"
       }
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "wiki": "Diet Coke",
+      "imageFile": "Diet_coke_1.jpg",
+      "imageUrl": "img/c/sodas/diet-coke.webp",
+      "imageCredit": "Connor J Williams / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Diet_coke_1.jpg",
+      "meta": {
+        "maker": "Coca-Cola Co.",
+        "introduced": "1982"
+      }
+    },
+    {
+      "id": "7-up",
+      "name": "7 Up",
+      "wiki": "7 Up",
+      "imageFile": "7up_1.jpg",
+      "imageUrl": "img/c/sodas/7-up.webp",
+      "imageCredit": "Connor J Williams / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:7up_1.jpg",
+      "meta": {
+        "maker": "Keurig Dr Pepper",
+        "introduced": "1929"
+      }
+    },
+    {
+      "id": "canada-dry-ginger-ale",
+      "name": "Canada Dry Ginger Ale",
+      "wiki": "Canada Dry",
+      "imageFile": "Canada_dry_1.jpg",
+      "imageUrl": "img/c/sodas/canada-dry-ginger-ale.webp",
+      "imageCredit": "Connor J Williams / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Canada_dry_1.jpg",
+      "meta": {
+        "maker": "Keurig Dr Pepper",
+        "introduced": "1904"
+      }
+    },
+    {
+      "id": "rc-cola",
+      "name": "RC Cola",
+      "wiki": "RC Cola",
+      "imageFile": "RC_Cola_logo.png",
+      "imageUrl": "img/c/sodas/rc-cola.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RC_Cola_logo.png",
+      "meta": {
+        "maker": "Keurig Dr Pepper",
+        "introduced": "1905"
+      }
+    },
+    {
+      "id": "cherry-coke",
+      "name": "Cherry Coke",
+      "wiki": "Cherry Coke",
+      "imageFile": "Coca-Cola_Cherry_Poland.png",
+      "imageUrl": "img/c/sodas/cherry-coke.webp",
+      "imageCredit": "Imprezes / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Cherry_Poland.png",
+      "meta": {
+        "maker": "Coca-Cola Co.",
+        "introduced": "1985"
+      }
     }
   ]
 }

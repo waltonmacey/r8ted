@@ -162,6 +162,110 @@
         "founded": "1950",
         "home": "Corpus Christi, TX"
       }
+    },
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "wiki": "KFC",
+      "imageFile": "KFC_2026_(wordmark).svg",
+      "imageUrl": "img/c/fast-food-chains/kfc.webp",
+      "imageCredit": "Yum! Brands / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KFC_2026_(wordmark).svg",
+      "meta": {
+        "founded": "1952",
+        "home": "Louisville, KY"
+      }
+    },
+    {
+      "id": "subway",
+      "name": "Subway",
+      "wiki": "Subway (restaurant)",
+      "imageFile": "Alternative_subway_logo.svg",
+      "imageUrl": "img/c/fast-food-chains/subway.webp",
+      "imageCredit": "The original uploader was Koman90 at English Wikipedia. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alternative_subway_logo.svg",
+      "meta": {
+        "founded": "1965",
+        "home": "Miami, FL"
+      }
+    },
+    {
+      "id": "burger-king",
+      "name": "Burger King",
+      "wiki": "Burger King",
+      "imageFile": "Burger_King_2020.svg",
+      "imageUrl": "img/c/fast-food-chains/burger-king.webp",
+      "imageCredit": "Burger King / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Burger_King_2020.svg",
+      "meta": {
+        "founded": "1953",
+        "home": "Miami, FL"
+      }
+    },
+    {
+      "id": "sonic-drive-in",
+      "name": "Sonic Drive-In",
+      "wiki": "Sonic Drive-In",
+      "imageFile": "SONIC_New_Logo_2020.svg",
+      "imageUrl": "img/c/fast-food-chains/sonic-drive-in.webp",
+      "imageCredit": "Sonic / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SONIC_New_Logo_2020.svg",
+      "meta": {
+        "founded": "1953",
+        "home": "Oklahoma City, OK"
+      }
+    },
+    {
+      "id": "panda-express",
+      "name": "Panda Express",
+      "wiki": "Panda Express",
+      "imageFile": "Panda_Express_Gourmet_Chinese_Food_Sign.jpg",
+      "imageUrl": "img/c/fast-food-chains/panda-express.webp",
+      "imageCredit": "Rick Obst / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Panda_Express_Gourmet_Chinese_Food_Sign.jpg",
+      "meta": {
+        "founded": "1983",
+        "home": "Rosemead, CA"
+      }
+    },
+    {
+      "id": "dairy-queen",
+      "name": "Dairy Queen",
+      "wiki": "Dairy Queen",
+      "imageFile": "Dairy_Queen_logo.svg",
+      "imageUrl": "img/c/fast-food-chains/dairy-queen.webp",
+      "imageCredit": "International Dairy Queen / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dairy_Queen_logo.svg",
+      "meta": {
+        "founded": "1940",
+        "home": "Bloomington, MN"
+      }
+    },
+    {
+      "id": "jack-in-the-box",
+      "name": "Jack in the Box",
+      "wiki": "Jack in the Box",
+      "imageFile": "Jack_in_the_Box_2022_logo.svg",
+      "imageUrl": "img/c/fast-food-chains/jack-in-the-box.webp",
+      "imageCredit": "Jack in the Box / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jack_in_the_Box_2022_logo.svg",
+      "meta": {
+        "founded": "1951",
+        "home": "San Diego, CA"
+      }
+    },
+    {
+      "id": "five-guys",
+      "name": "Five Guys",
+      "wiki": "Five Guys",
+      "imageFile": "Five_Guys_logo.svg",
+      "imageUrl": "img/c/fast-food-chains/five-guys.webp",
+      "imageCredit": "Five GuysSVG conversion by Jbarta / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Five_Guys_logo.svg",
+      "meta": {
+        "founded": "1986",
+        "home": "Lorton, VA"
+      }
     }
   ]
 }

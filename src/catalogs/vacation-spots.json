@@ -1,0 +1,218 @@
+{
+  "id": "vacation-spots",
+  "name": "Dream Vacation Spots",
+  "tagline": "Where you'd go tomorrow.",
+  "subcategories": [
+    "cities-travel"
+  ],
+  "items": [
+    {
+      "id": "santorini",
+      "name": "Santorini",
+      "wiki": "Santorini",
+      "imageFile": "1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+      "imageUrl": "img/c/vacation-spots/santorini.webp",
+      "imageCredit": "Giles Laurent / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+      "meta": {
+        "country": "Greece",
+        "best_for": "Sunsets"
+      }
+    },
+    {
+      "id": "kyoto",
+      "name": "Kyoto",
+      "wiki": "Kyoto",
+      "imageFile": "Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+      "imageUrl": "img/c/vacation-spots/kyoto.webp",
+      "imageCredit": "Martin Falbisoner / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+      "meta": {
+        "country": "Japan",
+        "best_for": "Temples"
+      }
+    },
+    {
+      "id": "banff",
+      "name": "Banff",
+      "wiki": "Banff National Park",
+      "imageFile": "Moraine_Lake_17092005.jpg",
+      "imageUrl": "img/c/vacation-spots/banff.webp",
+      "imageCredit": "Gorgo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+      "meta": {
+        "country": "Canada",
+        "best_for": "Mountains"
+      }
+    },
+    {
+      "id": "amalfi-coast",
+      "name": "Amalfi Coast",
+      "wiki": "Amalfi Coast",
+      "imageFile": "Positano_(Italy)_02.jpg",
+      "imageUrl": "img/c/vacation-spots/amalfi-coast.webp",
+      "imageCredit": "Bernard Gagnon / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Positano_(Italy)_02.jpg",
+      "meta": {
+        "country": "Italy",
+        "best_for": "Coastline"
+      }
+    },
+    {
+      "id": "maui",
+      "name": "Maui",
+      "wiki": "Maui",
+      "imageFile": "Big_waves_at_Makena_Beach_(Big_Beach)_(30799850077).jpg",
+      "imageUrl": "img/c/vacation-spots/maui.webp",
+      "imageCredit": "dronepicr / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Big_waves_at_Makena_Beach_(Big_Beach)_(30799850077).jpg",
+      "meta": {
+        "country": "United States",
+        "best_for": "Beaches"
+      }
+    },
+    {
+      "id": "bora-bora",
+      "name": "Bora Bora",
+      "wiki": "Bora Bora",
+      "imageFile": "BoraBora_SEtienne.jpg",
+      "imageUrl": "img/c/vacation-spots/bora-bora.webp",
+      "imageCredit": "Samuel Etienne / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BoraBora_SEtienne.jpg",
+      "meta": {
+        "country": "French Polynesia",
+        "best_for": "Lagoons"
+      }
+    },
+    {
+      "id": "machu-picchu",
+      "name": "Machu Picchu",
+      "wiki": "Machu Picchu",
+      "imageFile": "Machu_Picchu,_Perú,_2015-07-30,_DD_47.JPG",
+      "imageUrl": "img/c/vacation-spots/machu-picchu.webp",
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG",
+      "meta": {
+        "country": "Peru",
+        "best_for": "Ruins"
+      }
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "wiki": "Paris",
+      "imageFile": "Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+      "imageUrl": "img/c/vacation-spots/paris.webp",
+      "imageCredit": "Tristan Nitot / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+      "meta": {
+        "country": "France",
+        "best_for": "Romance"
+      }
+    },
+    {
+      "id": "zermatt",
+      "name": "Zermatt",
+      "wiki": "Zermatt",
+      "imageFile": "1_zermatt_night_2012.jpg",
+      "imageUrl": "img/c/vacation-spots/zermatt.webp",
+      "imageCredit": "chensiyuan / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1_zermatt_night_2012.jpg",
+      "meta": {
+        "country": "Switzerland",
+        "best_for": "Skiing"
+      }
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "wiki": "Bali",
+      "imageFile": "Bali_panorama.jpg",
+      "imageUrl": "img/c/vacation-spots/bali.webp",
+      "imageCredit": "Unknown author / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bali_panorama.jpg",
+      "meta": {
+        "country": "Indonesia",
+        "best_for": "Rice terraces"
+      }
+    },
+    {
+      "id": "patagonia",
+      "name": "Patagonia",
+      "wiki": "Patagonia",
+      "imageFile": "A_view_towards_Torres_Del_Paine.jpg",
+      "imageUrl": "img/c/vacation-spots/patagonia.webp",
+      "imageCredit": "Winky from Oxford, UK / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A_view_towards_Torres_Del_Paine.jpg",
+      "meta": {
+        "country": "Chile / Argentina",
+        "best_for": "Hiking"
+      }
+    },
+    {
+      "id": "cape-town",
+      "name": "Cape Town",
+      "wiki": "Cape Town",
+      "imageFile": "Camps_bay_(53460319478)_(cropped).jpg",
+      "imageUrl": "img/c/vacation-spots/cape-town.webp",
+      "imageCredit": "Der Berzerker from Washington, DC, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Camps_bay_(53460319478)_(cropped).jpg",
+      "meta": {
+        "country": "South Africa",
+        "best_for": "Views"
+      }
+    },
+    {
+      "id": "dubrovnik",
+      "name": "Dubrovnik",
+      "wiki": "Dubrovnik",
+      "imageFile": "The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+      "imageUrl": "img/c/vacation-spots/dubrovnik.webp",
+      "imageCredit": "Zysko serhii / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+      "meta": {
+        "country": "Croatia",
+        "best_for": "Old towns"
+      }
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "wiki": "Maldives",
+      "imageFile": "Diamonds_Thudufushi_Beach_and_Water_Villas,_May_2017_-08.jpg",
+      "imageUrl": "img/c/vacation-spots/maldives.webp",
+      "imageCredit": "Martin Falbisoner / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Diamonds_Thudufushi_Beach_and_Water_Villas,_May_2017_-08.jpg",
+      "meta": {
+        "country": "Maldives",
+        "best_for": "Overwater villas"
+      }
+    },
+    {
+      "id": "queenstown",
+      "name": "Queenstown",
+      "wiki": "Queenstown, New Zealand",
+      "imageFile": "Queenstown_from_Bob's_Peak.jpg",
+      "imageUrl": "img/c/vacation-spots/queenstown.webp",
+      "imageCredit": "Lawrence Murray from Perth, Australia / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Queenstown_from_Bob%27s_Peak.jpg",
+      "meta": {
+        "country": "New Zealand",
+        "best_for": "Adventure"
+      }
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "wiki": "Iceland",
+      "imageFile": "Seljalandsfoss_Waterfall,_Iceland,_20240720_1457_3084.jpg",
+      "imageUrl": "img/c/vacation-spots/iceland.webp",
+      "imageCredit": "Jakub Hałun / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Seljalandsfoss_Waterfall,_Iceland,_20240720_1457_3084.jpg",
+      "meta": {
+        "country": "Iceland",
+        "best_for": "Waterfalls"
+      }
+    }
+  ]
+}

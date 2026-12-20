@@ -158,6 +158,97 @@
         "maker": "Panic"
       },
       "imageUrl": ""
+    },
+    {
+      "id": "game-boy",
+      "name": "Game Boy",
+      "wiki": "Game Boy",
+      "imageFile": "Game-Boy-FL.png",
+      "imageUrl": "img/c/gaming-handhelds/game-boy.webp",
+      "imageCredit": "Transfrom JPEG version and remove white background. Original by Evan-Amos. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png",
+      "meta": {
+        "released": "1989",
+        "maker": "Nintendo"
+      }
+    },
+    {
+      "id": "game-boy-color",
+      "name": "Game Boy Color",
+      "wiki": "Game Boy Color",
+      "imageFile": "Nintendo-Game-Boy-Color-FL.png",
+      "imageUrl": "img/c/gaming-handhelds/game-boy-color.webp",
+      "imageCredit": "Evan-Amos, modified by Gunnar.offel / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.png",
+      "meta": {
+        "released": "1998",
+        "maker": "Nintendo"
+      }
+    },
+    {
+      "id": "game-boy-advance",
+      "name": "Game Boy Advance",
+      "wiki": "Game Boy Advance",
+      "imageFile": "own:d549555db10f-logo.png",
+      "imageUrl": "img/c/gaming-handhelds/game-boy-advance.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png",
+      "meta": {
+        "released": "2001",
+        "maker": "Nintendo"
+      }
+    },
+    {
+      "id": "sega-game-gear",
+      "name": "Sega Game Gear",
+      "wiki": "Game Gear",
+      "imageFile": "own:2cc690c950a5-logo.png",
+      "imageUrl": "img/c/gaming-handhelds/sega-game-gear.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Game-Gear-WB.png",
+      "meta": {
+        "released": "1990",
+        "maker": "Sega"
+      }
+    },
+    {
+      "id": "atari-lynx",
+      "name": "Atari Lynx",
+      "wiki": "Atari Lynx",
+      "imageFile": "own:0d3e53967cd2.jpeg",
+      "imageUrl": "img/c/gaming-handhelds/atari-lynx.webp",
+      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Atari-Lynx-I-Handheld.jpg",
+      "meta": {
+        "released": "1989",
+        "maker": "Atari"
+      }
+    },
+    {
+      "id": "neo-geo-pocket-color",
+      "name": "Neo Geo Pocket Color",
+      "wiki": "Neo Geo Pocket Color",
+      "imageFile": "own:1812f20d2064.jpeg",
+      "imageUrl": "img/c/gaming-handhelds/neo-geo-pocket-color.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Anthra-Left.jpg",
+      "meta": {
+        "released": "1999",
+        "maker": "SNK"
+      }
+    },
+    {
+      "id": "nintendo-ds-lite",
+      "name": "Nintendo DS Lite",
+      "wiki": "Nintendo DS Lite",
+      "imageFile": "own:1d1810e5f34f-logo.png",
+      "imageUrl": "img/c/gaming-handhelds/nintendo-ds-lite.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png",
+      "meta": {
+        "released": "2006",
+        "maker": "Nintendo"
+      }
     }
   ]
 }

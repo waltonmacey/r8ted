@@ -152,6 +152,90 @@
         "author": "Peter Watts",
         "year": "2006"
       }
+    },
+    {
+      "id": "the-hitchhiker-s-guide-to-the-galaxy",
+      "name": "The Hitchhiker's Guide to the Galaxy",
+      "imageFile": "https://covers.openlibrary.org/b/id/12986869.jpg",
+      "imageUrl": "img/c/sci-fi-novels/the-hitchhiker-s-guide-to-the-galaxy.webp",
+      "imageCredit": "The Hitchhiker's Guide to the Galaxy cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL2163649W",
+      "meta": {
+        "author": "Douglas Adams",
+        "year": "1979"
+      }
+    },
+    {
+      "id": "project-hail-mary",
+      "name": "Project Hail Mary",
+      "imageFile": "https://covers.openlibrary.org/b/id/11200092.jpg",
+      "imageUrl": "img/c/sci-fi-novels/project-hail-mary.webp",
+      "imageCredit": "Project Hail Mary cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL21745884W",
+      "meta": {
+        "author": "Andy Weir",
+        "year": "2021"
+      }
+    },
+    {
+      "id": "2001-a-space-odyssey",
+      "name": "2001: A Space Odyssey",
+      "imageFile": "https://covers.openlibrary.org/b/id/15222145.jpg",
+      "imageUrl": "img/c/sci-fi-novels/2001-a-space-odyssey.webp",
+      "imageCredit": "2001: A Space Odyssey cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL17365W",
+      "meta": {
+        "author": "Arthur C. Clarke",
+        "year": "1968"
+      }
+    },
+    {
+      "id": "i-robot",
+      "name": "I, Robot",
+      "imageFile": "https://covers.openlibrary.org/b/id/13882177.jpg",
+      "imageUrl": "img/c/sci-fi-novels/i-robot.webp",
+      "imageCredit": "I, Robot cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL46241W",
+      "meta": {
+        "author": "Isaac Asimov",
+        "year": "1950"
+      }
+    },
+    {
+      "id": "ready-player-one",
+      "name": "Ready Player One",
+      "imageFile": "https://covers.openlibrary.org/b/id/10739223.jpg",
+      "imageUrl": "img/c/sci-fi-novels/ready-player-one.webp",
+      "imageCredit": "Ready Player One cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL15936512W",
+      "meta": {
+        "author": "Ernest Cline",
+        "year": "2011"
+      }
+    },
+    {
+      "id": "starship-troopers",
+      "name": "Starship Troopers",
+      "imageFile": "https://covers.openlibrary.org/b/id/15287394.jpg",
+      "imageUrl": "img/c/sci-fi-novels/starship-troopers.webp",
+      "imageCredit": "Starship Troopers cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL59740W",
+      "meta": {
+        "author": "Robert A. Heinlein",
+        "year": "1959"
+      }
+    },
+    {
+      "id": "red-rising",
+      "name": "Red Rising",
+      "imageFile": "https://covers.openlibrary.org/b/id/8407136.jpg",
+      "imageUrl": "img/c/sci-fi-novels/red-rising.webp",
+      "imageCredit": "Red Rising cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL17076473W",
+      "meta": {
+        "author": "Pierce Brown",
+        "year": "2014"
+      }
     }
   ]
 }

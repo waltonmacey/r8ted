@@ -185,6 +185,66 @@
         "years": "2018-",
         "network": "ABC Kids"
       }
+    },
+    {
+      "id": "gravity-falls",
+      "name": "Gravity Falls",
+      "imageFile": "https://image.tmdb.org/t/p/original/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
+      "imageUrl": "img/c/animated-shows/gravity-falls.webp",
+      "imageCredit": "Gravity Falls (2012) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/40075",
+      "meta": {
+        "years": "2012-2016",
+        "network": "Disney Channel"
+      }
+    },
+    {
+      "id": "adventure-time",
+      "name": "Adventure Time",
+      "imageFile": "https://image.tmdb.org/t/p/original/qk3eQ8jW4opJ48gFWYUXWaMT4l.jpg",
+      "imageUrl": "img/c/animated-shows/adventure-time.webp",
+      "imageCredit": "Adventure Time (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/15260",
+      "meta": {
+        "years": "2010-2018",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "imageFile": "https://image.tmdb.org/t/p/original/vhnrkTGYPqcB63ALcSJm0WoaKHT.jpg",
+      "imageUrl": "img/c/animated-shows/archer.webp",
+      "imageCredit": "Archer (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/10283",
+      "meta": {
+        "years": "2009-2023",
+        "network": "FX"
+      }
+    },
+    {
+      "id": "x-men-the-animated-series",
+      "name": "X-Men: The Animated Series",
+      "imageFile": "https://image.tmdb.org/t/p/original/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
+      "imageUrl": "img/c/animated-shows/x-men-the-animated-series.webp",
+      "imageCredit": "X-Men (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4574",
+      "meta": {
+        "years": "1992-1997",
+        "network": "Fox Kids"
+      }
+    },
+    {
+      "id": "scooby-doo-where-are-you",
+      "name": "Scooby-Doo, Where Are You!",
+      "imageFile": "https://image.tmdb.org/t/p/original/lTzUSCtXR77CmGmEHcaxpxu2b4h.jpg",
+      "imageUrl": "img/c/animated-shows/scooby-doo-where-are-you.webp",
+      "imageCredit": "Scooby-Doo, Where Are You! (1969) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/926",
+      "meta": {
+        "years": "1969-1970",
+        "network": "CBS"
+      }
     }
   ]
 }

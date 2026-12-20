@@ -162,6 +162,110 @@
         "founded": "1932",
         "home": "Chattanooga, TN"
       }
+    },
+    {
+      "id": "white-castle",
+      "name": "White Castle",
+      "wiki": "White Castle (restaurant)",
+      "imageFile": "White_Castle_-_Shepherdsville,_KY_(50980684046).jpg",
+      "imageUrl": "img/c/burger-chains/white-castle.webp",
+      "imageCredit": "Ambrosia LaFluer / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:White_Castle_-_Shepherdsville,_KY_(50980684046).jpg",
+      "meta": {
+        "founded": "1921",
+        "home": "Columbus, OH"
+      }
+    },
+    {
+      "id": "carl-s-jr",
+      "name": "Carl's Jr.",
+      "wiki": "Carl's Jr.",
+      "imageFile": "Carlsjrsg.JPG",
+      "imageUrl": "img/c/burger-chains/carl-s-jr.webp",
+      "imageCredit": "Terence Ong / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carlsjrsg.JPG",
+      "meta": {
+        "founded": "1941",
+        "home": "Franklin, TN"
+      }
+    },
+    {
+      "id": "jack-in-the-box",
+      "name": "Jack in the Box",
+      "wiki": "Jack in the Box",
+      "imageFile": "Jack_in_the_Box_2022_logo.svg",
+      "imageUrl": "img/c/burger-chains/jack-in-the-box.webp",
+      "imageCredit": "Jack in the Box / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jack_in_the_Box_2022_logo.svg",
+      "meta": {
+        "founded": "1951",
+        "home": "San Diego, CA"
+      }
+    },
+    {
+      "id": "checkers",
+      "name": "Checkers",
+      "wiki": "Checkers and Rally's",
+      "imageFile": "Checkers_and_Rally's_logo.svg",
+      "imageUrl": "img/c/burger-chains/checkers.webp",
+      "imageCredit": "Checkers and Rally's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Checkers_and_Rally%27s_logo.svg",
+      "meta": {
+        "founded": "1986",
+        "home": "Tampa, FL"
+      }
+    },
+    {
+      "id": "red-robin",
+      "name": "Red Robin",
+      "wiki": "Red Robin",
+      "imageFile": "Red_Robin_logo.svg",
+      "imageUrl": "img/c/burger-chains/red-robin.webp",
+      "imageCredit": "Red Robin / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red_Robin_logo.svg",
+      "meta": {
+        "founded": "1969",
+        "home": "Englewood, CO"
+      }
+    },
+    {
+      "id": "fatburger",
+      "name": "Fatburger",
+      "wiki": "Fatburger",
+      "imageFile": "Fatburger_logo.svg",
+      "imageUrl": "img/c/burger-chains/fatburger.webp",
+      "imageCredit": "Fatburger / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fatburger_logo.svg",
+      "meta": {
+        "founded": "1952",
+        "home": "Beverly Hills, CA"
+      }
+    },
+    {
+      "id": "sonic-drive-in",
+      "name": "Sonic Drive-In",
+      "wiki": "Sonic Drive-In",
+      "imageFile": "SONIC_New_Logo_2020.svg",
+      "imageUrl": "img/c/burger-chains/sonic-drive-in.webp",
+      "imageCredit": "Sonic / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SONIC_New_Logo_2020.svg",
+      "meta": {
+        "founded": "1953",
+        "home": "Oklahoma City, OK"
+      }
+    },
+    {
+      "id": "hardee-s",
+      "name": "Hardee's",
+      "wiki": "Hardee's",
+      "imageFile": "Hardee_brand_logo.svg",
+      "imageUrl": "img/c/burger-chains/hardee-s.webp",
+      "imageCredit": "Original: Hardee's Vector: TBMNY / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hardee_brand_logo.svg",
+      "meta": {
+        "founded": "1960",
+        "home": "Franklin, TN"
+      }
     }
   ]
 }

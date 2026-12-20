@@ -162,6 +162,110 @@
         "released": "2004",
         "maker": "Palm"
       }
+    },
+    {
+      "id": "nokia-3310",
+      "name": "Nokia 3310",
+      "wiki": "Nokia 3310",
+      "imageFile": "Nokia_3310_Blue_R7309170_(retouch).png",
+      "imageUrl": "img/c/smartphones/nokia-3310.webp",
+      "imageCredit": "smial (talk) / FAL / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nokia_3310_Blue_R7309170_(retouch).png",
+      "meta": {
+        "released": "2000",
+        "maker": "Nokia"
+      }
+    },
+    {
+      "id": "t-mobile-sidekick",
+      "name": "T-Mobile Sidekick",
+      "wiki": "Danger Hiptop",
+      "imageFile": "own:a7620138c66c.jpeg",
+      "imageUrl": "img/c/smartphones/t-mobile-sidekick.webp",
+      "imageCredit": "rfdigitalwpg / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Danger_Hiptop_1_-_5004528875.jpg",
+      "meta": {
+        "released": "2002",
+        "maker": "Danger"
+      }
+    },
+    {
+      "id": "motorola-droid",
+      "name": "Motorola Droid",
+      "wiki": "Motorola Droid",
+      "imageFile": "own:759bed3e9e10.jpeg",
+      "imageUrl": "img/c/smartphones/motorola-droid.webp",
+      "imageCredit": "Jan Stöcklin / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Motorola_Milestone.jpg",
+      "meta": {
+        "released": "2009",
+        "maker": "Motorola"
+      }
+    },
+    {
+      "id": "samsung-galaxy-s-iii",
+      "name": "Samsung Galaxy S III",
+      "wiki": "Samsung Galaxy S III",
+      "imageFile": "Galaxy_S_III_SC-06D_Pebble_Blue_2.jpg",
+      "imageUrl": "img/c/smartphones/samsung-galaxy-s-iii.webp",
+      "imageCredit": "photo: Qurren (talk) Taken with Canon IXY 10S (Digital IXUS 210) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Galaxy_S_III_SC-06D_Pebble_Blue_2.jpg",
+      "meta": {
+        "released": "2012",
+        "maker": "Samsung"
+      }
+    },
+    {
+      "id": "iphone-6",
+      "name": "iPhone 6",
+      "wiki": "iPhone 6",
+      "imageFile": "IPhone6_silver_frontface.png",
+      "imageUrl": "img/c/smartphones/iphone-6.webp",
+      "imageCredit": "Rayukk (talk) 22:48, 11 September 2014 (UTC) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone6_silver_frontface.png",
+      "meta": {
+        "released": "2014",
+        "maker": "Apple"
+      }
+    },
+    {
+      "id": "oneplus-one",
+      "name": "OnePlus One",
+      "wiki": "OnePlus One",
+      "imageFile": "OnePlus_One.png",
+      "imageUrl": "img/c/smartphones/oneplus-one.webp",
+      "imageCredit": "danishprakash (http://danishprakash.deviantart.com/) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:OnePlus_One.png",
+      "meta": {
+        "released": "2014",
+        "maker": "OnePlus"
+      }
+    },
+    {
+      "id": "nokia-n95",
+      "name": "Nokia N95",
+      "wiki": "Nokia N95",
+      "imageFile": "own:24baaa3f2b7e.jpeg",
+      "imageUrl": "img/c/smartphones/nokia-n95.webp",
+      "imageCredit": "User:Coaster J / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nokia_N95_8GB.JPG",
+      "meta": {
+        "released": "2007",
+        "maker": "Nokia"
+      }
+    },
+    {
+      "id": "iphone-3g",
+      "name": "iPhone 3G",
+      "wiki": "iPhone 3G",
+      "imageFile": "IPhone_3G_or_3GS_digital_render.png",
+      "imageUrl": "img/c/smartphones/iphone-3g.webp",
+      "imageCredit": "JoBot164 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IPhone_3G_or_3GS_digital_render.png",
+      "meta": {
+        "released": "2008",
+        "maker": "Apple"
+      }
     }
   ]
 }

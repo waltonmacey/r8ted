@@ -197,6 +197,54 @@
         "year": "2024",
         "director": "Kelsey Mann"
       }
+    },
+    {
+      "id": "toy-story-4",
+      "name": "Toy Story 4",
+      "imageFile": "https://image.tmdb.org/t/p/original/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
+      "imageUrl": "img/c/pixar-films/toy-story-4.webp",
+      "imageCredit": "Toy Story 4 (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/301528",
+      "meta": {
+        "year": "2019",
+        "director": "Josh Cooley"
+      }
+    },
+    {
+      "id": "incredibles-2",
+      "name": "Incredibles 2",
+      "imageFile": "https://image.tmdb.org/t/p/original/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
+      "imageUrl": "img/c/pixar-films/incredibles-2.webp",
+      "imageCredit": "Incredibles 2 (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/260513",
+      "meta": {
+        "year": "2018",
+        "director": "Brad Bird"
+      }
+    },
+    {
+      "id": "finding-dory",
+      "name": "Finding Dory",
+      "imageFile": "https://image.tmdb.org/t/p/original/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg",
+      "imageUrl": "img/c/pixar-films/finding-dory.webp",
+      "imageCredit": "Finding Dory (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/127380",
+      "meta": {
+        "year": "2016",
+        "director": "Andrew Stanton"
+      }
+    },
+    {
+      "id": "monsters-university",
+      "name": "Monsters University",
+      "imageFile": "https://image.tmdb.org/t/p/original/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+      "imageUrl": "img/c/pixar-films/monsters-university.webp",
+      "imageCredit": "Monsters University (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/62211",
+      "meta": {
+        "year": "2013",
+        "director": "Dan Scanlon"
+      }
     }
   ]
 }

@@ -160,6 +160,45 @@
         "year": "1998",
         "maker": "Konami"
       }
+    },
+    {
+      "id": "dig-dug",
+      "name": "Dig Dug",
+      "wiki": "Dig Dug",
+      "imageFile": "Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
+      "imageUrl": "img/c/arcade-classics/dig-dug.webp",
+      "imageCredit": "Unknown authorUnknown author / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
+      "meta": {
+        "year": "1982",
+        "maker": "Namco"
+      }
+    },
+    {
+      "id": "defender",
+      "name": "Defender",
+      "wiki": "Defender (1981 video game)",
+      "imageFile": "Williams_Defender_Arcade_Video_Game.jpg",
+      "imageUrl": "img/c/arcade-classics/defender.webp",
+      "imageCredit": "VMzB / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+      "meta": {
+        "year": "1981",
+        "maker": "Williams"
+      }
+    },
+    {
+      "id": "tron",
+      "name": "Tron",
+      "wiki": "Tron (video game)",
+      "imageFile": "Tron_Arcade_Machine.jpg",
+      "imageUrl": "img/c/arcade-classics/tron.webp",
+      "imageCredit": "Darth-Wiki-Man / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tron_Arcade_Machine.jpg",
+      "meta": {
+        "year": "1982",
+        "maker": "Bally Midway"
+      }
     }
   ]
 }

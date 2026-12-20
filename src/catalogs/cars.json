@@ -158,6 +158,110 @@
         "years": "1994-",
         "maker": "Subaru"
       }
+    },
+    {
+      "id": "volkswagen-beetle",
+      "name": "Volkswagen Beetle",
+      "wiki": "Volkswagen Beetle",
+      "imageFile": "VW_Käfer_Baujahr_1966.jpg",
+      "imageUrl": "img/c/cars/volkswagen-beetle.webp",
+      "imageCredit": "Vwexport1300 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg",
+      "meta": {
+        "years": "1938-2003",
+        "maker": "Volkswagen"
+      }
+    },
+    {
+      "id": "ford-model-t",
+      "name": "Ford Model T",
+      "wiki": "Ford Model T",
+      "imageFile": "1925_Ford_Model_T_touring.jpg",
+      "imageUrl": "img/c/cars/ford-model-t.webp",
+      "imageCredit": "ModelTMitch / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+      "meta": {
+        "years": "1908-1927",
+        "maker": "Ford"
+      }
+    },
+    {
+      "id": "chevrolet-camaro",
+      "name": "Chevrolet Camaro",
+      "wiki": "Chevrolet Camaro",
+      "imageFile": "1967_Chevrolet_Camaro_Sport_Coupe.JPG",
+      "imageUrl": "img/c/cars/chevrolet-camaro.webp",
+      "imageCredit": "GTHO / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1967_Chevrolet_Camaro_Sport_Coupe.JPG",
+      "meta": {
+        "years": "1967-present",
+        "maker": "Chevrolet"
+      }
+    },
+    {
+      "id": "toyota-camry",
+      "name": "Toyota Camry",
+      "wiki": "Toyota Camry",
+      "imageFile": "2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
+      "imageUrl": "img/c/cars/toyota-camry.webp",
+      "imageCredit": "EurovisionNim / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
+      "meta": {
+        "years": "1982-present",
+        "maker": "Toyota"
+      }
+    },
+    {
+      "id": "jeep-cherokee-xj",
+      "name": "Jeep Cherokee XJ",
+      "wiki": "Jeep Cherokee (XJ)",
+      "imageFile": "Jeep_Cherokee_2-door.jpg",
+      "imageUrl": "img/c/cars/jeep-cherokee-xj.webp",
+      "imageCredit": "IFCAR / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Cherokee_2-door.jpg",
+      "meta": {
+        "years": "1984-2001",
+        "maker": "Jeep"
+      }
+    },
+    {
+      "id": "mazda-mx-5-miata",
+      "name": "Mazda MX-5 Miata",
+      "wiki": "Mazda MX-5",
+      "imageFile": "Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg",
+      "imageUrl": "img/c/cars/mazda-mx-5-miata.webp",
+      "imageCredit": "根川大橋 (Negawa Ohashi) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg",
+      "meta": {
+        "years": "1989-present",
+        "maker": "Mazda"
+      }
+    },
+    {
+      "id": "dodge-challenger",
+      "name": "Dodge Challenger",
+      "wiki": "Dodge Challenger",
+      "imageFile": "1970_Dodge_Challenger_RT_440_Magnum_(13440447413)_(cropped).jpg",
+      "imageUrl": "img/c/cars/dodge-challenger.webp",
+      "imageCredit": "Sicnag / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Dodge_Challenger_RT_440_Magnum_(13440447413)_(cropped).jpg",
+      "meta": {
+        "years": "1970-2023",
+        "maker": "Dodge"
+      }
+    },
+    {
+      "id": "bmw-3-series",
+      "name": "BMW 3 Series",
+      "wiki": "BMW 3 Series",
+      "imageFile": "1990_BMW_318i_(E30)_2-door_sedan_(22028060738).jpg",
+      "imageUrl": "img/c/cars/bmw-3-series.webp",
+      "imageCredit": "Jeremy from Sydney, Australia / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_BMW_318i_(E30)_2-door_sedan_(22028060738).jpg",
+      "meta": {
+        "years": "1975-present",
+        "maker": "BMW"
+      }
     }
   ]
 }

@@ -162,6 +162,84 @@
         "founded": "1985",
         "home": "Plano, TX"
       }
+    },
+    {
+      "id": "sbarro",
+      "name": "Sbarro",
+      "wiki": "Sbarro",
+      "imageFile": "Sbarro_LLC_logo.svg",
+      "imageUrl": "img/c/pizza-chains/sbarro.webp",
+      "imageCredit": "Sbarro / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sbarro_LLC_logo.svg",
+      "meta": {
+        "founded": "1956",
+        "home": "Columbus, OH"
+      }
+    },
+    {
+      "id": "papa-murphy-s",
+      "name": "Papa Murphy's",
+      "wiki": "Papa Murphy's",
+      "imageFile": "own:f89ad0fa4d4f-logo.png",
+      "imageUrl": "img/c/pizza-chains/papa-murphy-s.webp",
+      "imageCredit": "Jenny59323 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Papa_Murphy%27s_2021.png",
+      "meta": {
+        "founded": "1981",
+        "home": "Vancouver, WA"
+      }
+    },
+    {
+      "id": "hungry-howie-s",
+      "name": "Hungry Howie's",
+      "wiki": "Hungry Howie's Pizza",
+      "imageFile": "Hungry_Howie's_on_Pensacola_Street,_Tallahassee,_Florida.jpg",
+      "imageUrl": "img/c/pizza-chains/hungry-howie-s.webp",
+      "imageCredit": "The Bushranger / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hungry_Howie%27s_on_Pensacola_Street,_Tallahassee,_Florida.jpg",
+      "meta": {
+        "founded": "1973",
+        "home": "Madison Heights, MI"
+      }
+    },
+    {
+      "id": "uno-pizzeria-grill",
+      "name": "Uno Pizzeria & Grill",
+      "wiki": "Uno Pizzeria & Grill",
+      "imageFile": "Pizzeria_Uno_Chicago-style_deep-dish_pizza.jpg",
+      "imageUrl": "img/c/pizza-chains/uno-pizzeria-grill.webp",
+      "imageCredit": "Bobak Ha'Eri / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pizzeria_Uno_Chicago-style_deep-dish_pizza.jpg",
+      "meta": {
+        "founded": "1943",
+        "home": "Boston, MA"
+      }
+    },
+    {
+      "id": "godfather-s-pizza",
+      "name": "Godfather's Pizza",
+      "wiki": "Godfather's Pizza",
+      "imageFile": "Godfathers_Pizza_-_Hillsboro,_Oregon.JPG",
+      "imageUrl": "img/c/pizza-chains/godfather-s-pizza.webp",
+      "imageCredit": "M.O. Stevens / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Godfathers_Pizza_-_Hillsboro,_Oregon.JPG",
+      "meta": {
+        "founded": "1973",
+        "home": "Omaha, NE"
+      }
+    },
+    {
+      "id": "california-pizza-kitchen",
+      "name": "California Pizza Kitchen",
+      "wiki": "California Pizza Kitchen",
+      "imageFile": "CPK_HK.JPG",
+      "imageUrl": "img/c/pizza-chains/california-pizza-kitchen.webp",
+      "imageCredit": "No machine-readable author provided. Terence assumed (based on copyright claims). / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CPK_HK.JPG",
+      "meta": {
+        "founded": "1985",
+        "home": "Los Angeles, CA"
+      }
     }
   ]
 }

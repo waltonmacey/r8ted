@@ -150,6 +150,110 @@
         "location": "Alaska",
         "note": "20,310 feet"
       }
+    },
+    {
+      "id": "mount-fuji",
+      "name": "Mount Fuji",
+      "wiki": "Mount Fuji",
+      "imageFile": "Kodaki_fuji_frm_shojinko_refurb.jpg",
+      "imageUrl": "img/c/natural-wonders/mount-fuji.webp",
+      "imageCredit": "名古屋太郎, (edited by Hannes_24) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kodaki_fuji_frm_shojinko_refurb.jpg",
+      "meta": {
+        "location": "Japan",
+        "note": "12,388 ft volcano"
+      }
+    },
+    {
+      "id": "uluru",
+      "name": "Uluru",
+      "wiki": "Uluru",
+      "imageFile": "ULURU.jpg",
+      "imageUrl": "img/c/natural-wonders/uluru.webp",
+      "imageCredit": "Ek2030372672 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ULURU.jpg",
+      "meta": {
+        "location": "Australia",
+        "note": "Sandstone monolith"
+      }
+    },
+    {
+      "id": "galapagos-islands",
+      "name": "Galápagos Islands",
+      "wiki": "Galápagos Islands",
+      "imageFile": "Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Cristóbal,_islas_Galápagos,_Ecuador,_2015-07-24,_DD_11.JPG",
+      "imageUrl": "img/c/natural-wonders/galapagos-islands.webp",
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_11.JPG",
+      "meta": {
+        "location": "Ecuador",
+        "note": "Darwin's islands"
+      }
+    },
+    {
+      "id": "salar-de-uyuni",
+      "name": "Salar de Uyuni",
+      "wiki": "Salar de Uyuni",
+      "imageFile": "Salar_Uyuni_au01.jpg",
+      "imageUrl": "img/c/natural-wonders/salar-de-uyuni.webp",
+      "imageCredit": "Anouchka Unel / FAL / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Salar_Uyuni_au01.jpg",
+      "meta": {
+        "location": "Bolivia",
+        "note": "World's largest salt flat"
+      }
+    },
+    {
+      "id": "amazon-rainforest",
+      "name": "Amazon Rainforest",
+      "wiki": "Amazon rainforest",
+      "imageFile": "Amazon17_(5641020319).jpg",
+      "imageUrl": "img/c/natural-wonders/amazon-rainforest.webp",
+      "imageCredit": "CIAT / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg",
+      "meta": {
+        "location": "South America",
+        "note": "Largest rainforest on Earth"
+      }
+    },
+    {
+      "id": "giant-s-causeway",
+      "name": "Giant's Causeway",
+      "wiki": "Giant's Causeway",
+      "imageFile": "Giant's_Causeway_(36834542085).jpg",
+      "imageUrl": "img/c/natural-wonders/giant-s-causeway.webp",
+      "imageCredit": "Lindy Buckley from Nanjing, China / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(36834542085).jpg",
+      "meta": {
+        "location": "Northern Ireland",
+        "note": "40,000 basalt columns"
+      }
+    },
+    {
+      "id": "mount-kilimanjaro",
+      "name": "Mount Kilimanjaro",
+      "wiki": "Mount Kilimanjaro",
+      "imageFile": "Mt._Kilimanjaro_12.2006.jpg",
+      "imageUrl": "img/c/natural-wonders/mount-kilimanjaro.webp",
+      "imageCredit": "Unknown author / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mt._Kilimanjaro_12.2006.jpg",
+      "meta": {
+        "location": "Tanzania",
+        "note": "Africa's highest peak"
+      }
+    },
+    {
+      "id": "milford-sound",
+      "name": "Milford Sound",
+      "wiki": "Milford Sound",
+      "imageFile": "00_1371_New_Zealand_-_Milford_Sound.jpg",
+      "imageUrl": "img/c/natural-wonders/milford-sound.webp",
+      "imageCredit": "W. Bulach / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:00_1371_New_Zealand_-_Milford_Sound.jpg",
+      "meta": {
+        "location": "New Zealand",
+        "note": "Fiord in Fiordland"
+      }
     }
   ]
 }

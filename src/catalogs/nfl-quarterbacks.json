@@ -169,6 +169,89 @@
         "years": "1969-1979",
         "accolades": "2 rings, 1 MVP"
       }
+    },
+    {
+      "id": "terry-bradshaw",
+      "name": "Terry Bradshaw",
+      "wiki": "Terry Bradshaw",
+      "imageFile": "Terry_Bradshaw.jpg",
+      "wideFocus": 0.2,
+      "imageUrl": "img/c/nfl-quarterbacks/terry-bradshaw.webp",
+      "imageCredit": "Damon J. Morit (U.S. Navy) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Terry_Bradshaw.jpg",
+      "meta": {
+        "years": "1970-1983",
+        "accolades": "4 rings, 1 MVP"
+      }
+    },
+    {
+      "id": "troy-aikman",
+      "name": "Troy Aikman",
+      "wiki": "Troy Aikman",
+      "imageFile": "Troy_aikman_2011_cropped.jpg",
+      "wideFocus": 0.15,
+      "imageUrl": "img/c/nfl-quarterbacks/troy-aikman.webp",
+      "imageCredit": "Leahdi / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Troy_aikman_2011_cropped.jpg",
+      "meta": {
+        "years": "1989-2000",
+        "accolades": "3 rings"
+      }
+    },
+    {
+      "id": "bart-starr",
+      "name": "Bart Starr",
+      "wiki": "Bart Starr",
+      "imageFile": "Bart_starr_bw.jpg",
+      "wideFocus": 0.1,
+      "imageUrl": "img/c/nfl-quarterbacks/bart-starr.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bart_starr_bw.jpg",
+      "meta": {
+        "years": "1956-1971",
+        "accolades": "5 titles, 1 MVP"
+      }
+    },
+    {
+      "id": "lamar-jackson",
+      "name": "Lamar Jackson",
+      "wiki": "Lamar Jackson",
+      "imageFile": "149th_Preakness_(53731145142)_(cropped).jpg",
+      "wideFocus": 0.4,
+      "imageUrl": "img/c/nfl-quarterbacks/lamar-jackson.webp",
+      "imageCredit": "Maryland GovPics / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:149th_Preakness_(53731145142)_(cropped).jpg",
+      "meta": {
+        "years": "2018-",
+        "accolades": "2 MVP"
+      }
+    },
+    {
+      "id": "josh-allen",
+      "name": "Josh Allen",
+      "wiki": "Josh Allen (quarterback)",
+      "imageFile": "Josh_Allen_SEPT2021_(cropped2).jpg",
+      "wideFocus": 0.15,
+      "imageUrl": "img/c/nfl-quarterbacks/josh-allen.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Josh_Allen_SEPT2021_(cropped2).jpg",
+      "meta": {
+        "years": "2018-",
+        "accolades": "1 MVP"
+      }
+    },
+    {
+      "id": "ben-roethlisberger",
+      "name": "Ben Roethlisberger",
+      "wiki": "Ben Roethlisberger",
+      "imageFile": "Ben_Roethlisberger_(51654680119)_(cropped).jpg",
+      "imageUrl": "img/c/nfl-quarterbacks/ben-roethlisberger.webp",
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ben_Roethlisberger_(51654680119)_(cropped).jpg",
+      "meta": {
+        "years": "2004-2021",
+        "accolades": "2 rings"
+      }
     }
   ]
 }

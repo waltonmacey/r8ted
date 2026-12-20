@@ -173,6 +173,78 @@
         "author": "Sarah J. Maas",
         "first book": "Throne of Glass"
       }
+    },
+    {
+      "id": "goosebumps",
+      "name": "Goosebumps",
+      "imageFile": "https://covers.openlibrary.org/b/id/15106311.jpg",
+      "imageUrl": "img/c/ya-series/goosebumps.webp",
+      "imageCredit": "Goosebumps cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL72352W",
+      "meta": {
+        "author": "R. L. Stine",
+        "first book": "Welcome to Dead House"
+      }
+    },
+    {
+      "id": "animorphs",
+      "name": "Animorphs",
+      "imageFile": "https://covers.openlibrary.org/b/id/5723699.jpg",
+      "imageUrl": "img/c/ya-series/animorphs.webp",
+      "imageCredit": "Animorphs cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL8115287W",
+      "meta": {
+        "author": "K. A. Applegate",
+        "first book": "The Invasion"
+      }
+    },
+    {
+      "id": "warriors",
+      "name": "Warriors",
+      "imageFile": "https://covers.openlibrary.org/b/id/12720669.jpg",
+      "imageUrl": "img/c/ya-series/warriors.webp",
+      "imageCredit": "Warriors cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL265501W",
+      "meta": {
+        "author": "Erin Hunter",
+        "first book": "Into the Wild"
+      }
+    },
+    {
+      "id": "the-princess-diaries",
+      "name": "The Princess Diaries",
+      "imageFile": "https://covers.openlibrary.org/b/id/13135963.jpg",
+      "imageUrl": "img/c/ya-series/the-princess-diaries.webp",
+      "imageCredit": "The Princess Diaries cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL492872W",
+      "meta": {
+        "author": "Meg Cabot",
+        "first book": "The Princess Diaries"
+      }
+    },
+    {
+      "id": "miss-peregrine-s-peculiar-children",
+      "name": "Miss Peregrine's Peculiar Children",
+      "imageFile": "https://covers.openlibrary.org/b/id/14416577.jpg",
+      "imageUrl": "img/c/ya-series/miss-peregrine-s-peculiar-children.webp",
+      "imageCredit": "Miss Peregrine's Peculiar Children cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL16151508W",
+      "meta": {
+        "author": "Ransom Riggs",
+        "first book": "Miss Peregrine's Home for Peculiar Children"
+      }
+    },
+    {
+      "id": "the-sisterhood-of-the-traveling-pants",
+      "name": "The Sisterhood of the Traveling Pants",
+      "imageFile": "https://covers.openlibrary.org/b/id/243948.jpg",
+      "imageUrl": "img/c/ya-series/the-sisterhood-of-the-traveling-pants.webp",
+      "imageCredit": "The Sisterhood of the Traveling Pants cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL5713781W",
+      "meta": {
+        "author": "Ann Brashares",
+        "first book": "The Sisterhood of the Traveling Pants"
+      }
     }
   ]
 }

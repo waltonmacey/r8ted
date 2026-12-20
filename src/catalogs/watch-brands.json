@@ -162,6 +162,97 @@
         "founded": "1854",
         "country": "United States"
       }
+    },
+    {
+      "id": "breitling",
+      "name": "Breitling",
+      "wiki": "Breitling SA",
+      "imageFile": "Logo_Breitling_2018_1884_P.png",
+      "imageUrl": "img/c/watch-brands/breitling.webp",
+      "imageCredit": "Antoine Beu / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Breitling_2018_1884_P.png",
+      "meta": {
+        "founded": "1884",
+        "country": "Switzerland"
+      }
+    },
+    {
+      "id": "longines",
+      "name": "Longines",
+      "wiki": "Longines",
+      "imageFile": "Longines_wordmark_logo.svg",
+      "imageUrl": "img/c/watch-brands/longines.webp",
+      "imageCredit": "Longines Watch Co. Francillon Ltd. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Longines_wordmark_logo.svg",
+      "meta": {
+        "founded": "1832",
+        "country": "Switzerland"
+      }
+    },
+    {
+      "id": "panerai",
+      "name": "Panerai",
+      "wiki": "Panerai",
+      "imageFile": "Panerai_logo.svg",
+      "imageUrl": "img/c/watch-brands/panerai.webp",
+      "imageCredit": "Officine Panerai / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Panerai_logo.svg",
+      "meta": {
+        "founded": "1860",
+        "country": "Italy"
+      }
+    },
+    {
+      "id": "tissot",
+      "name": "Tissot",
+      "wiki": "Tissot",
+      "imageFile": "Tissot_Logo_(2023).png",
+      "imageUrl": "img/c/watch-brands/tissot.webp",
+      "imageCredit": "Tissot SA / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tissot_Logo_(2023).png",
+      "meta": {
+        "founded": "1853",
+        "country": "Switzerland"
+      }
+    },
+    {
+      "id": "citizen",
+      "name": "Citizen",
+      "wiki": "Citizen Watch",
+      "imageFile": "Citizen_logo.svg",
+      "imageUrl": "img/c/watch-brands/citizen.webp",
+      "imageCredit": "Unknown authorUnknown author Marsupilami at de.wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citizen_logo.svg",
+      "meta": {
+        "founded": "1918",
+        "country": "Japan"
+      }
+    },
+    {
+      "id": "swatch",
+      "name": "Swatch",
+      "wiki": "Swatch",
+      "imageFile": "Swatch_Logo_RGB.svg",
+      "imageUrl": "img/c/watch-brands/swatch.webp",
+      "imageCredit": "Swatch / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Swatch_Logo_RGB.svg",
+      "meta": {
+        "founded": "1983",
+        "country": "Switzerland"
+      }
+    },
+    {
+      "id": "hublot",
+      "name": "Hublot",
+      "wiki": "Hublot",
+      "imageFile": "Hublot-logo.svg",
+      "imageUrl": "img/c/watch-brands/hublot.webp",
+      "imageCredit": "Hublot SA / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hublot-logo.svg",
+      "meta": {
+        "founded": "1980",
+        "country": "Switzerland"
+      }
     }
   ]
 }
