@@ -102,10 +102,11 @@
       "id": "converse-chuck-taylor",
       "name": "Converse Chuck Taylor",
       "wiki": "Converse (brand)",
-      "imageFile": "Converse_logo.svg",
+      "imageFile": "Converse_Chuck_Taylor_All-Stars_(51091002425).jpg",
+      "wideFocus": 0.45,
       "imageUrl": "img/c/sneaker-silhouettes/converse-chuck-taylor.webp",
-      "imageCredit": "Converse?; Bernardo Pereira; Quibik / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Converse_logo.svg",
+      "imageCredit": "Nicolas Buffler from Guilherand Granges, France / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Converse_Chuck_Taylor_All-Stars_(51091002425).jpg",
       "meta": {
         "released": "1917",
         "brand": "Converse"
@@ -115,10 +116,10 @@
       "id": "vans-old-skool",
       "name": "Vans Old Skool",
       "wiki": "Vans",
-      "imageFile": "Vans_company_logo.svg",
+      "imageFile": "Shoe_Reference_-16_(51561377627).jpg",
       "imageUrl": "img/c/sneaker-silhouettes/vans-old-skool.webp",
-      "imageCredit": "Vans / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Vans_company_logo.svg",
+      "imageCredit": "Art Prof from Salt Lake City, UT / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shoe_Reference_-16_(51561377627).jpg",
       "meta": {
         "released": "1977",
         "brand": "Vans"
