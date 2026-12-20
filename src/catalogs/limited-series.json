@@ -152,6 +152,102 @@
         "year": "2017",
         "network": "Netflix"
       }
+    },
+    {
+      "id": "the-pacific",
+      "name": "The Pacific",
+      "imageFile": "https://image.tmdb.org/t/p/original/x9Y1IMFdY8Ma222KcQadFEau0EB.jpg",
+      "imageUrl": "img/c/limited-series/the-pacific.webp",
+      "imageCredit": "The Pacific (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/16997",
+      "meta": {
+        "year": "2010",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "watchmen",
+      "name": "Watchmen",
+      "imageFile": "https://image.tmdb.org/t/p/original/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
+      "imageUrl": "img/c/limited-series/watchmen.webp",
+      "imageCredit": "Watchmen (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/79788",
+      "meta": {
+        "year": "2019",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "unbelievable",
+      "name": "Unbelievable",
+      "imageFile": "https://image.tmdb.org/t/p/original/jHOrNJNM03Lsjdw7nsw7TlqBOhd.jpg",
+      "imageUrl": "img/c/limited-series/unbelievable.webp",
+      "imageCredit": "Unbelievable (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/91275",
+      "meta": {
+        "year": "2019",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "normal-people",
+      "name": "Normal People",
+      "imageFile": "https://image.tmdb.org/t/p/original/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg",
+      "imageUrl": "img/c/limited-series/normal-people.webp",
+      "imageCredit": "Normal People (2020) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/89905",
+      "meta": {
+        "year": "2020",
+        "network": "Hulu / BBC"
+      }
+    },
+    {
+      "id": "olive-kitteridge",
+      "name": "Olive Kitteridge",
+      "imageFile": "https://image.tmdb.org/t/p/original/2tuB2kGd4is7tFMhcOTfEGB96lm.jpg",
+      "imageUrl": "img/c/limited-series/olive-kitteridge.webp",
+      "imageCredit": "Olive Kitteridge (2014) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/61585",
+      "meta": {
+        "year": "2014",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "dopesick",
+      "name": "Dopesick",
+      "imageFile": "https://image.tmdb.org/t/p/original/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg",
+      "imageUrl": "img/c/limited-series/dopesick.webp",
+      "imageCredit": "Dopesick (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/110695",
+      "meta": {
+        "year": "2021",
+        "network": "Hulu"
+      }
+    },
+    {
+      "id": "baby-reindeer",
+      "name": "Baby Reindeer",
+      "imageFile": "https://image.tmdb.org/t/p/original/tN9OcbkAOPwHSr1sgMornZtQZBx.jpg",
+      "imageUrl": "img/c/limited-series/baby-reindeer.webp",
+      "imageCredit": "Baby Reindeer (2024) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/241259",
+      "meta": {
+        "year": "2024",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "adolescence",
+      "name": "Adolescence",
+      "imageFile": "https://image.tmdb.org/t/p/original/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
+      "imageUrl": "img/c/limited-series/adolescence.webp",
+      "imageCredit": "Adolescence (2025) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/249042",
+      "meta": {
+        "year": "2025",
+        "network": "Netflix"
+      }
     }
   ]
 }

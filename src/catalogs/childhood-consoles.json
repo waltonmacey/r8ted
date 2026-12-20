@@ -164,6 +164,110 @@
         "released": "2006",
         "maker": "Nintendo"
       }
+    },
+    {
+      "id": "atari-2600",
+      "name": "Atari 2600",
+      "wiki": "Atari 2600",
+      "imageFile": "Atari-2600-Wood-4Sw-Set.png",
+      "imageUrl": "img/c/childhood-consoles/atari-2600.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png",
+      "meta": {
+        "released": "1977",
+        "maker": "Atari"
+      }
+    },
+    {
+      "id": "game-boy-color",
+      "name": "Game Boy Color",
+      "wiki": "Game Boy Color",
+      "imageFile": "Nintendo-Game-Boy-Color-FL.png",
+      "imageUrl": "img/c/childhood-consoles/game-boy-color.webp",
+      "imageCredit": "Evan-Amos, modified by Gunnar.offel / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.png",
+      "meta": {
+        "released": "1998",
+        "maker": "Nintendo"
+      }
+    },
+    {
+      "id": "nintendo-ds",
+      "name": "Nintendo DS",
+      "wiki": "Nintendo DS",
+      "imageFile": "Nintendo-DS-Fat-Blue.png",
+      "imageUrl": "img/c/childhood-consoles/nintendo-ds.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.png",
+      "meta": {
+        "released": "2004",
+        "maker": "Nintendo"
+      }
+    },
+    {
+      "id": "playstation-portable",
+      "name": "PlayStation Portable",
+      "wiki": "PlayStation Portable",
+      "imageFile": "PSP-1000.png",
+      "imageUrl": "img/c/childhood-consoles/playstation-portable.webp",
+      "imageCredit": "Psp-1000.jpg: Evan-Amos derivative work: Alphathon™ (talk) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PSP-1000.png",
+      "meta": {
+        "released": "2004",
+        "maker": "Sony"
+      }
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360",
+      "wiki": "Xbox 360",
+      "imageFile": "Xbox-360-Arcade-wController.jpg",
+      "imageUrl": "img/c/childhood-consoles/xbox-360.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox-360-Arcade-wController.jpg",
+      "meta": {
+        "released": "2005",
+        "maker": "Microsoft"
+      }
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3",
+      "wiki": "PlayStation 3",
+      "imageFile": "PS3Versions.png",
+      "imageUrl": "img/c/childhood-consoles/playstation-3.webp",
+      "imageCredit": "PS3-Fat-Console-Vert.png: Evan-Amos PS3-Slim-Console-Vert.png: Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PS3Versions.png",
+      "meta": {
+        "released": "2006",
+        "maker": "Sony"
+      }
+    },
+    {
+      "id": "sega-saturn",
+      "name": "Sega Saturn",
+      "wiki": "Sega Saturn",
+      "imageFile": "Sega-Saturn-Console-Set-Mk2.png",
+      "imageUrl": "img/c/childhood-consoles/sega-saturn.webp",
+      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Saturn-Console-Set-Mk2.png",
+      "meta": {
+        "released": "1994",
+        "maker": "Sega"
+      }
+    },
+    {
+      "id": "nintendo-3ds",
+      "name": "Nintendo 3DS",
+      "wiki": "Nintendo 3DS",
+      "imageFile": "Nintendo-3DS-AquaOpen.png",
+      "imageUrl": "img/c/childhood-consoles/nintendo-3ds.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.png",
+      "meta": {
+        "released": "2011",
+        "maker": "Nintendo"
+      }
     }
   ]
 }

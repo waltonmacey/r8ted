@@ -152,6 +152,84 @@
         "released": "1992",
         "maker": "Yomega"
       }
+    },
+    {
+      "id": "talkboy",
+      "name": "Talkboy",
+      "wiki": "Talkboy",
+      "imageFile": "Deluxe_Talkboy_on_table.jpg",
+      "imageUrl": "img/c/90s-toys/talkboy.webp",
+      "imageCredit": "Y2kcrazyjoker4 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Deluxe_Talkboy_on_table.jpg",
+      "meta": {
+        "released": "1993",
+        "maker": "Tiger Electronics"
+      }
+    },
+    {
+      "id": "tech-deck",
+      "name": "Tech Deck",
+      "wiki": "Tech Deck",
+      "imageFile": "Finger_turbo.jpg",
+      "imageUrl": "img/c/90s-toys/tech-deck.webp",
+      "imageCredit": "Ukren at Russian Wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Finger_turbo.jpg",
+      "meta": {
+        "released": "1998",
+        "maker": "Spin Master"
+      }
+    },
+    {
+      "id": "koosh-ball",
+      "name": "Koosh Ball",
+      "wiki": "Koosh ball",
+      "imageFile": "Koosh-Ball-TriColor.jpg",
+      "imageUrl": "img/c/90s-toys/koosh-ball.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Koosh-Ball-TriColor.jpg",
+      "meta": {
+        "released": "1987",
+        "maker": "OddzOn"
+      }
+    },
+    {
+      "id": "giga-pets",
+      "name": "Giga Pets",
+      "wiki": "Giga Pets",
+      "imageFile": "Giga_Pets_Compu_Kitty.jpg",
+      "imageUrl": "img/c/90s-toys/giga-pets.webp",
+      "imageCredit": "Zeitblick / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Giga_Pets_Compu_Kitty.jpg",
+      "meta": {
+        "released": "1997",
+        "maker": "Tiger Electronics"
+      }
+    },
+    {
+      "id": "slap-bracelet",
+      "name": "Slap Bracelet",
+      "wiki": "Slap bracelet",
+      "imageFile": "Neon_green_slap_bracelet_rolled_up_and_seen_from_overhead.jpg",
+      "imageUrl": "img/c/90s-toys/slap-bracelet.webp",
+      "imageCredit": "Ser Amantio di Nicolao / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Neon_green_slap_bracelet_rolled_up_and_seen_from_overhead.jpg",
+      "meta": {
+        "released": "1990",
+        "maker": "Slap Wrap"
+      }
+    },
+    {
+      "id": "crazy-bones",
+      "name": "Crazy Bones",
+      "wiki": "Crazy Bones",
+      "imageFile": "Gogo's_Crazy_Bones.jpg",
+      "imageUrl": "img/c/90s-toys/crazy-bones.webp",
+      "imageCredit": "AleksRok / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gogo%27s_Crazy_Bones.jpg",
+      "meta": {
+        "released": "1996",
+        "maker": "Toy Partner"
+      }
     }
   ]
 }

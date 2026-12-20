@@ -186,6 +186,102 @@
         "years": "2006-2013",
         "network": "NBC"
       }
+    },
+    {
+      "id": "cheers",
+      "name": "Cheers",
+      "imageFile": "https://image.tmdb.org/t/p/original/nD1ZQBKbgKSmKcrAkWTofohsScj.jpg",
+      "imageUrl": "img/c/sitcoms/cheers.webp",
+      "imageCredit": "Cheers (1982) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/141",
+      "meta": {
+        "years": "1982-1993",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "frasier",
+      "name": "Frasier",
+      "imageFile": "https://image.tmdb.org/t/p/original/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+      "imageUrl": "img/c/sitcoms/frasier.webp",
+      "imageCredit": "Frasier (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3452",
+      "meta": {
+        "years": "1993-2004",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "the-fresh-prince-of-bel-air",
+      "name": "The Fresh Prince of Bel-Air",
+      "imageFile": "https://image.tmdb.org/t/p/original/fJXzwxCVr2TEkhhKRKcih9o5DYK.jpg",
+      "imageUrl": "img/c/sitcoms/the-fresh-prince-of-bel-air.webp",
+      "imageCredit": "The Fresh Prince of Bel-Air (1990) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1892",
+      "meta": {
+        "years": "1990-1996",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "scrubs",
+      "name": "Scrubs",
+      "imageFile": "https://image.tmdb.org/t/p/original/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
+      "imageUrl": "img/c/sitcoms/scrubs.webp",
+      "imageCredit": "Scrubs (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4556",
+      "meta": {
+        "years": "2001-2010",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "curb-your-enthusiasm",
+      "name": "Curb Your Enthusiasm",
+      "imageFile": "https://image.tmdb.org/t/p/original/pjRRB1NCFJzCb0euvpia4rKDov1.jpg",
+      "imageUrl": "img/c/sitcoms/curb-your-enthusiasm.webp",
+      "imageCredit": "Curb Your Enthusiasm (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4546",
+      "meta": {
+        "years": "2000-2024",
+        "network": "HBO"
+      }
+    },
+    {
+      "id": "that-70s-show",
+      "name": "That '70s Show",
+      "imageFile": "https://image.tmdb.org/t/p/original/laEZvTqM80UaplUaDSCCbWhlyEV.jpg",
+      "imageUrl": "img/c/sitcoms/that-70s-show.webp",
+      "imageCredit": "That '70s Show (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/52",
+      "meta": {
+        "years": "1998-2006",
+        "network": "Fox"
+      }
+    },
+    {
+      "id": "everybody-loves-raymond",
+      "name": "Everybody Loves Raymond",
+      "imageFile": "https://image.tmdb.org/t/p/original/dcCnVVggEBfNpzHrqzDJqhE6tGP.jpg",
+      "imageUrl": "img/c/sitcoms/everybody-loves-raymond.webp",
+      "imageCredit": "Everybody Loves Raymond (1996) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2140",
+      "meta": {
+        "years": "1996-2005",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "schitt-s-creek",
+      "name": "Schitt's Creek",
+      "imageFile": "https://image.tmdb.org/t/p/original/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg",
+      "imageUrl": "img/c/sitcoms/schitt-s-creek.webp",
+      "imageCredit": "Schitt's Creek (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/61662",
+      "meta": {
+        "years": "2015-2020",
+        "network": "CBC / Pop"
+      }
     }
   ]
 }

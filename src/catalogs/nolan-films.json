@@ -150,6 +150,18 @@
         "year": "2026",
         "note": "Upcoming epic"
       }
+    },
+    {
+      "id": "following",
+      "name": "Following",
+      "imageFile": "https://image.tmdb.org/t/p/original/3bX6VVSMf0dvzk5pMT4ALG5A92d.jpg",
+      "imageUrl": "img/c/nolan-films/following.webp",
+      "imageCredit": "Following (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11660",
+      "meta": {
+        "year": "1998",
+        "note": "Debut / noir on a shoestring"
+      }
     }
   ]
 }

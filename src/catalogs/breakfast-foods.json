@@ -162,6 +162,123 @@
         "type": "Sweet",
         "effort": "None"
       }
+    },
+    {
+      "id": "hash-browns",
+      "name": "Hash Browns",
+      "wiki": "Hash browns",
+      "imageFile": "Hash_Browns.jpg",
+      "imageUrl": "img/c/breakfast-foods/hash-browns.webp",
+      "imageCredit": "Sumit Surai / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hash_Browns.jpg",
+      "meta": {
+        "type": "Savory",
+        "effort": "Medium"
+      }
+    },
+    {
+      "id": "crepes",
+      "name": "Crêpes",
+      "wiki": "Crêpe",
+      "imageFile": "Crepes_dsc07085.jpg",
+      "imageUrl": "img/c/breakfast-foods/crepes.webp",
+      "imageCredit": "David Monniaux / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+      "meta": {
+        "type": "Sweet",
+        "effort": "Medium"
+      }
+    },
+    {
+      "id": "shakshuka",
+      "name": "Shakshuka",
+      "wiki": "Shakshouka",
+      "imageFile": "Shakshuka_by_Calliopejen1.jpg",
+      "imageUrl": "img/c/breakfast-foods/shakshuka.webp",
+      "imageCredit": "Calliopejen1 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+      "meta": {
+        "type": "Savory",
+        "effort": "Medium"
+      }
+    },
+    {
+      "id": "huevos-rancheros",
+      "name": "Huevos Rancheros",
+      "wiki": "Huevos rancheros",
+      "imageFile": "Giraffe_review_Islington_Essex_Road_huevos_rancheros.jpg",
+      "imageUrl": "img/c/breakfast-foods/huevos-rancheros.webp",
+      "imageCredit": "London Chow / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Giraffe_review_Islington_Essex_Road_huevos_rancheros.jpg",
+      "meta": {
+        "type": "Savory",
+        "effort": "Medium"
+      }
+    },
+    {
+      "id": "chilaquiles",
+      "name": "Chilaquiles",
+      "wiki": "Chilaquiles",
+      "imageFile": "Chilaquiles_Rojos.JPG",
+      "imageUrl": "img/c/breakfast-foods/chilaquiles.webp",
+      "imageCredit": "Carlos t / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chilaquiles_Rojos.JPG",
+      "meta": {
+        "type": "Savory",
+        "effort": "Medium"
+      }
+    },
+    {
+      "id": "grits",
+      "name": "Grits",
+      "wiki": "Grits",
+      "imageFile": "Grits1.jpg",
+      "imageUrl": "img/c/breakfast-foods/grits.webp",
+      "imageCredit": "sashafatcat / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grits1.jpg",
+      "meta": {
+        "type": "Savory",
+        "effort": "Low"
+      }
+    },
+    {
+      "id": "avocado-toast",
+      "name": "Avocado Toast",
+      "wiki": "Avocado toast",
+      "imageFile": "Avocado_toast_with_sesame_seeds.jpg",
+      "imageUrl": "img/c/breakfast-foods/avocado-toast.webp",
+      "imageCredit": "Jami430 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Avocado_toast_with_sesame_seeds.jpg",
+      "meta": {
+        "type": "Savory",
+        "effort": "Low"
+      }
+    },
+    {
+      "id": "breakfast-sandwich",
+      "name": "Breakfast Sandwich",
+      "wiki": "Breakfast sandwich",
+      "imageFile": "Breakfast_sandwich.jpg",
+      "imageUrl": "img/c/breakfast-foods/breakfast-sandwich.webp",
+      "imageCredit": "jeffreyw / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Breakfast_sandwich.jpg",
+      "meta": {
+        "type": "Savory",
+        "effort": "Low"
+      }
+    },
+    {
+      "id": "donuts",
+      "name": "Donuts",
+      "wiki": "Doughnut",
+      "imageFile": "4_donuts.jpg",
+      "imageUrl": "img/c/breakfast-foods/donuts.webp",
+      "imageCredit": "Dave Crosby / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:4_donuts.jpg",
+      "meta": {
+        "type": "Sweet",
+        "effort": "Low"
+      }
     }
   ]
 }

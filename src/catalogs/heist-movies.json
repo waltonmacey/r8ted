@@ -186,6 +186,102 @@
         "year": "1998",
         "director": "John Frankenheimer"
       }
+    },
+    {
+      "id": "dog-day-afternoon",
+      "name": "Dog Day Afternoon",
+      "imageFile": "https://image.tmdb.org/t/p/original/mavrhr0ig2aCRR8d48yaxtD5aMQ.jpg",
+      "imageUrl": "img/c/heist-movies/dog-day-afternoon.webp",
+      "imageCredit": "Dog Day Afternoon (1975) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/968",
+      "meta": {
+        "year": "1975",
+        "director": "Sidney Lumet"
+      }
+    },
+    {
+      "id": "reservoir-dogs",
+      "name": "Reservoir Dogs",
+      "imageFile": "https://image.tmdb.org/t/p/original/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg",
+      "imageUrl": "img/c/heist-movies/reservoir-dogs.webp",
+      "imageCredit": "Reservoir Dogs (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/500",
+      "meta": {
+        "year": "1992",
+        "director": "Quentin Tarantino"
+      }
+    },
+    {
+      "id": "hell-or-high-water",
+      "name": "Hell or High Water",
+      "imageFile": "https://image.tmdb.org/t/p/original/ljRRxqy2aXIkIBXLmOVifcOR021.jpg",
+      "imageUrl": "img/c/heist-movies/hell-or-high-water.webp",
+      "imageCredit": "Hell or High Water (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/338766",
+      "meta": {
+        "year": "2016",
+        "director": "David Mackenzie"
+      }
+    },
+    {
+      "id": "widows",
+      "name": "Widows",
+      "imageFile": "https://image.tmdb.org/t/p/original/d31SGJSaX29ba5ZUbZcesGoDE7I.jpg",
+      "imageUrl": "img/c/heist-movies/widows.webp",
+      "imageCredit": "Widows (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/401469",
+      "meta": {
+        "year": "2018",
+        "director": "Steve McQueen"
+      }
+    },
+    {
+      "id": "point-break",
+      "name": "Point Break",
+      "imageFile": "https://image.tmdb.org/t/p/original/tlbERIghrQ4oofqlbF7H0K0EYnx.jpg",
+      "imageUrl": "img/c/heist-movies/point-break.webp",
+      "imageCredit": "Point Break (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1089",
+      "meta": {
+        "year": "1991",
+        "director": "Kathryn Bigelow"
+      }
+    },
+    {
+      "id": "snatch",
+      "name": "Snatch",
+      "imageFile": "https://image.tmdb.org/t/p/original/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
+      "imageUrl": "img/c/heist-movies/snatch.webp",
+      "imageCredit": "Snatch (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/107",
+      "meta": {
+        "year": "2000",
+        "director": "Guy Ritchie"
+      }
+    },
+    {
+      "id": "the-score",
+      "name": "The Score",
+      "imageFile": "https://image.tmdb.org/t/p/original/fsb4m9XW59mei8GKznvI3lLzcfp.jpg",
+      "imageUrl": "img/c/heist-movies/the-score.webp",
+      "imageCredit": "The Score (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11371",
+      "meta": {
+        "year": "2001",
+        "director": "Frank Oz"
+      }
+    },
+    {
+      "id": "rififi",
+      "name": "Rififi",
+      "imageFile": "https://image.tmdb.org/t/p/original/heVdAFNZUxXVmO6jiJcEHCvI5lK.jpg",
+      "imageUrl": "img/c/heist-movies/rififi.webp",
+      "imageCredit": "Rififi (1955) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/934",
+      "meta": {
+        "year": "1955",
+        "director": "Jules Dassin"
+      }
     }
   ]
 }
