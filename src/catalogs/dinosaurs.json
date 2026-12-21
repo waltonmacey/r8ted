@@ -1,0 +1,191 @@
+{
+  "id": "dinosaurs",
+  "name": "Dinosaurs",
+  "tagline": "The rulers of the earth, ranked.",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "dinosaur",
+  "items": [
+    {
+      "id": "tyrannosaurus",
+      "name": "Tyrannosaurus",
+      "wiki": "Tyrannosaurus",
+      "imageFile": "Tyrannosaurus_Rex_Holotype.jpg",
+      "imageUrl": "img/c/dinosaurs/tyrannosaurus.webp",
+      "imageCredit": "ScottRobertAnselmo / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg"
+    },
+    {
+      "id": "velociraptor",
+      "name": "Velociraptor",
+      "wiki": "Velociraptor",
+      "imageFile": "Velociraptor_skeleton_white_background.jpg",
+      "imageUrl": "img/c/dinosaurs/velociraptor.webp",
+      "imageCredit": "Eduard Solà Vázquez / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Velociraptor_skeleton_white_background.jpg"
+    },
+    {
+      "id": "triceratops",
+      "name": "Triceratops",
+      "wiki": "Triceratops",
+      "imageFile": "Triceratops_herd_AM.jpg",
+      "imageUrl": "img/c/dinosaurs/triceratops.webp",
+      "imageCredit": "IJReid / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Triceratops_herd_AM.jpg"
+    },
+    {
+      "id": "stegosaurus",
+      "name": "Stegosaurus",
+      "wiki": "Stegosaurus",
+      "imageFile": "Journal.pone.0138352.g001A.jpg",
+      "imageUrl": "img/c/dinosaurs/stegosaurus.webp",
+      "imageCredit": "Susannah Maidment et al. &amp; Natural History Museum, London / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Journal.pone.0138352.g001A.jpg"
+    },
+    {
+      "id": "brachiosaurus",
+      "name": "Brachiosaurus",
+      "wiki": "Brachiosaurus",
+      "imageFile": "Brachiosaurus_mount.jpg",
+      "imageUrl": "img/c/dinosaurs/brachiosaurus.webp",
+      "imageCredit": "Matt Wedel / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_mount.jpg"
+    },
+    {
+      "id": "spinosaurus",
+      "name": "Spinosaurus",
+      "wiki": "Spinosaurus",
+      "imageFile": "FSAC-KK-11888.jpg",
+      "imageUrl": "img/c/dinosaurs/spinosaurus.webp",
+      "imageCredit": "3blindMies / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FSAC-KK-11888.jpg"
+    },
+    {
+      "id": "ankylosaurus",
+      "name": "Ankylosaurus",
+      "wiki": "Ankylosaurus",
+      "imageFile": "Ankylosaur_head_-_cast_-_Custer_County_Montana_-_Museum_of_the_Rockies_-_2013-07-08.jpg",
+      "imageUrl": "img/c/dinosaurs/ankylosaurus.webp",
+      "imageCredit": "Tim Evanson / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ankylosaur_head_-_cast_-_Custer_County_Montana_-_Museum_of_the_Rockies_-_2013-07-08.jpg"
+    },
+    {
+      "id": "pteranodon",
+      "name": "Pteranodon",
+      "wiki": "Pteranodon",
+      "imageFile": "Pteranodon_amnh_martyniuk.jpg",
+      "imageUrl": "img/c/dinosaurs/pteranodon.webp",
+      "imageCredit": "Matt Martyniuk / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pteranodon_amnh_martyniuk.jpg"
+    },
+    {
+      "id": "parasaurolophus",
+      "name": "Parasaurolophus",
+      "wiki": "Parasaurolophus",
+      "imageFile": "FMNH_Parasaurolophus_fossil.jpg",
+      "imageUrl": "img/c/dinosaurs/parasaurolophus.webp",
+      "imageCredit": "Zissoudisctrucker / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FMNH_Parasaurolophus_fossil.jpg"
+    },
+    {
+      "id": "allosaurus",
+      "name": "Allosaurus",
+      "wiki": "Allosaurus",
+      "imageFile": "WLA_hmns_Allosaurus_White_Background.jpg",
+      "imageUrl": "img/c/dinosaurs/allosaurus.webp",
+      "imageCredit": "The_Wookies / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WLA_hmns_Allosaurus_White_Background.jpg"
+    },
+    {
+      "id": "diplodocus",
+      "name": "Diplodocus",
+      "wiki": "Diplodocus",
+      "imageFile": "CM_Diplodocus.jpg",
+      "imageUrl": "img/c/dinosaurs/diplodocus.webp",
+      "imageCredit": "ScottRobertAnselmo / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CM_Diplodocus.jpg"
+    },
+    {
+      "id": "giganotosaurus",
+      "name": "Giganotosaurus",
+      "wiki": "Giganotosaurus",
+      "imageFile": "Giganotosaurus_at_Fernbank.jpg",
+      "imageUrl": "img/c/dinosaurs/giganotosaurus.webp",
+      "imageCredit": "Jonathan Chen / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_at_Fernbank.jpg"
+    },
+    {
+      "id": "dilophosaurus",
+      "name": "Dilophosaurus",
+      "wiki": "Dilophosaurus",
+      "imageFile": "DilophosaurusROM1.JPG",
+      "imageUrl": "img/c/dinosaurs/dilophosaurus.webp",
+      "imageCredit": "Eduard Solà / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DilophosaurusROM1.JPG"
+    },
+    {
+      "id": "pachycephalosaurus",
+      "name": "Pachycephalosaurus",
+      "wiki": "Pachycephalosaurus",
+      "imageFile": "Pachycephalosaurus_wyomingensis_ROM.jpg",
+      "imageUrl": "img/c/dinosaurs/pachycephalosaurus.webp",
+      "imageCredit": "IJReid / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_wyomingensis_ROM.jpg"
+    },
+    {
+      "id": "iguanodon",
+      "name": "Iguanodon",
+      "wiki": "Iguanodon",
+      "imageFile": "Iguanodon_de_Bernissart_IRSNB_01.JPG",
+      "imageUrl": "img/c/dinosaurs/iguanodon.webp",
+      "imageCredit": "Ben2 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Iguanodon_de_Bernissart_IRSNB_01.JPG"
+    },
+    {
+      "id": "carnotaurus",
+      "name": "Carnotaurus",
+      "wiki": "Carnotaurus",
+      "imageFile": "Carnotaurus,_Chlupáč_Museum,_Prague-2.jpg",
+      "imageUrl": "img/c/dinosaurs/carnotaurus.webp",
+      "imageCredit": "Carnotaurus, Chlupáč Museum, Prague-2.jpg: Czech Wikipedia user Packa derivative work: Hic et nunc / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carnotaurus,_Chlup%C3%A1%C4%8D_Museum,_Prague-2.jpg"
+    },
+    {
+      "id": "therizinosaurus",
+      "name": "Therizinosaurus",
+      "wiki": "Therizinosaurus",
+      "imageFile": "Therizinosaurus_arms.jpg",
+      "imageUrl": "img/c/dinosaurs/therizinosaurus.webp",
+      "imageCredit": "Yuya Tamai from Gifu, Japan / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_arms.jpg"
+    },
+    {
+      "id": "mosasaurus",
+      "name": "Mosasaurus",
+      "wiki": "Mosasaurus",
+      "imageFile": "Mosasaurus_hoffmannii_-_skeleton.jpg",
+      "imageUrl": "img/c/dinosaurs/mosasaurus.webp",
+      "imageCredit": "Ghedoghedo / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mosasaurus_hoffmannii_-_skeleton.jpg"
+    },
+    {
+      "id": "argentinosaurus",
+      "name": "Argentinosaurus",
+      "wiki": "Argentinosaurus",
+      "imageFile": "Argentinosaurus_skeleton,_PLoS_ONE.png",
+      "imageUrl": "img/c/dinosaurs/argentinosaurus.webp",
+      "imageCredit": "William Irvin Sellers, Lee Margetts, Rodolfo Aníbal Coria, Phillip Lars Manning / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_skeleton,_PLoS_ONE.png"
+    },
+    {
+      "id": "baryonyx",
+      "name": "Baryonyx",
+      "wiki": "Baryonyx",
+      "imageFile": "Baryonyx_walkeri_mount_NMNS.jpg",
+      "imageUrl": "img/c/dinosaurs/baryonyx.webp",
+      "imageCredit": "★Kumiko★ / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baryonyx_walkeri_mount_NMNS.jpg"
+    }
+  ]
+}

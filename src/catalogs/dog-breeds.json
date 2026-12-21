@@ -1,0 +1,189 @@
+{
+  "id": "dog-breeds",
+  "name": "Dog Breeds",
+  "tagline": "Every dog is a good dog. Some are better.",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "dog breed",
+  "items": [
+    {
+      "id": "labrador-retriever",
+      "name": "Labrador Retriever",
+      "wiki": "Labrador Retriever",
+      "imageFile": "Endal_Dickin.jpg",
+      "imageUrl": "img/c/dog-breeds/labrador-retriever.webp",
+      "imageCredit": "Allenandendal at English Wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Endal_Dickin.jpg"
+    },
+    {
+      "id": "golden-retriever",
+      "name": "Golden Retriever",
+      "wiki": "Golden Retriever",
+      "imageFile": "Golden_Retriever_Dukedestiny01_drvd.jpg",
+      "imageUrl": "img/c/dog-breeds/golden-retriever.webp",
+      "imageCredit": "Dukedestiny01.jpg: \"Janneke Vreugdenhil\" derivative work: Anka Friedrich ([[User talk:Ankaaswe Trix Friedrich|talk]]) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"
+    },
+    {
+      "id": "german-shepherd",
+      "name": "German Shepherd",
+      "wiki": "German Shepherd",
+      "imageFile": "German_Shepherd_-_DSC_0346_(10096362833).jpg",
+      "imageUrl": "img/c/dog-breeds/german-shepherd.webp",
+      "imageCredit": "gomagoti / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg"
+    },
+    {
+      "id": "french-bulldog",
+      "name": "French Bulldog",
+      "wiki": "French Bulldog",
+      "imageFile": "2008-07-28_Dog_at_Frolick_Field.jpg",
+      "imageUrl": "img/c/dog-breeds/french-bulldog.webp",
+      "imageCredit": "Ildar Sagdejev (Specious) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg"
+    },
+    {
+      "id": "bulldog",
+      "name": "Bulldog",
+      "imageFile": "Clyde_The_Bulldog.jpg",
+      "imageUrl": "img/c/dog-breeds/bulldog.webp",
+      "imageCredit": "Asmadeus / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Clyde_The_Bulldog.jpg"
+    },
+    {
+      "id": "poodle",
+      "name": "Poodle",
+      "wiki": "Poodle",
+      "imageFile": "Full_attention_(8067543690).jpg",
+      "imageUrl": "img/c/dog-breeds/poodle.webp",
+      "imageCredit": "Tim Wilson from Blaine, MN, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Full_attention_(8067543690).jpg"
+    },
+    {
+      "id": "beagle",
+      "name": "Beagle",
+      "wiki": "Beagle",
+      "imageFile": "MiloSmet.JPG",
+      "imageUrl": "img/c/dog-breeds/beagle.webp",
+      "imageCredit": "Jonatan De Geest / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MiloSmet.JPG"
+    },
+    {
+      "id": "rottweiler",
+      "name": "Rottweiler",
+      "wiki": "Rottweiler",
+      "imageFile": "Rottweiler_-52773841920.jpg",
+      "imageUrl": "img/c/dog-breeds/rottweiler.webp",
+      "imageCredit": "mar_qs / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rottweiler_-52773841920.jpg"
+    },
+    {
+      "id": "dachshund",
+      "name": "Dachshund",
+      "wiki": "Dachshund",
+      "imageFile": "닥스훈트(단모종)_(Dachshund_(Short)).jpg",
+      "imageUrl": "img/c/dog-breeds/dachshund.webp",
+      "imageCredit": "Katemil94 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+    },
+    {
+      "id": "pembroke-welsh-corgi",
+      "name": "Pembroke Welsh Corgi",
+      "wiki": "Pembroke Welsh Corgi",
+      "imageFile": "Welsh_Pembroke_Corgi.jpg",
+      "imageUrl": "img/c/dog-breeds/pembroke-welsh-corgi.webp",
+      "imageCredit": "Dog breed facts / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg"
+    },
+    {
+      "id": "siberian-husky",
+      "name": "Siberian Husky",
+      "wiki": "Siberian Husky",
+      "imageFile": "Juvenile_Siberian_Husky.jpg",
+      "imageUrl": "img/c/dog-breeds/siberian-husky.webp",
+      "imageCredit": "MrPanyGoff / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Juvenile_Siberian_Husky.jpg"
+    },
+    {
+      "id": "australian-shepherd",
+      "name": "Australian Shepherd",
+      "wiki": "Australian Shepherd",
+      "imageFile": "Australian_Shepherd_Blue_Merle.jpg",
+      "imageUrl": "img/c/dog-breeds/australian-shepherd.webp",
+      "imageCredit": "Martin Voss / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"
+    },
+    {
+      "id": "border-collie",
+      "name": "Border Collie",
+      "wiki": "Border Collie",
+      "imageFile": "Border_Collie_600.jpg",
+      "imageUrl": "img/c/dog-breeds/border-collie.webp",
+      "imageCredit": "Unknown author / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"
+    },
+    {
+      "id": "great-dane",
+      "name": "Great Dane",
+      "wiki": "Great Dane",
+      "imageFile": "Dog_niemiecki_żółty_LM980.jpg",
+      "imageUrl": "img/c/dog-breeds/great-dane.webp",
+      "imageCredit": "Lilly M / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg"
+    },
+    {
+      "id": "boxer",
+      "name": "Boxer",
+      "wiki": "Boxer (dog breed)",
+      "imageFile": "Male_fawn_Boxer_undocked.jpg",
+      "imageUrl": "img/c/dog-breeds/boxer.webp",
+      "imageCredit": "Mood210 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"
+    },
+    {
+      "id": "pug",
+      "name": "Pug",
+      "imageFile": "DSC5844_-_Copy.jpg",
+      "imageUrl": "img/c/dog-breeds/pug.webp",
+      "imageCredit": "Tususpect / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DSC5844_-_Copy.jpg"
+    },
+    {
+      "id": "shih-tzu",
+      "name": "Shih Tzu",
+      "wiki": "Shih Tzu",
+      "imageFile": "Shih-tzu-Fibi.jpg",
+      "imageUrl": "img/c/dog-breeds/shih-tzu.webp",
+      "imageCredit": "Wawri (Tomasz Wawak) / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shih-tzu-Fibi.jpg"
+    },
+    {
+      "id": "bernese-mountain-dog",
+      "name": "Bernese Mountain Dog",
+      "wiki": "Bernese Mountain Dog",
+      "imageFile": "Sezare_the_dog_(cropped).jpg",
+      "imageUrl": "img/c/dog-breeds/bernese-mountain-dog.webp",
+      "imageCredit": "Psinkeric / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sezare_the_dog_(cropped).jpg"
+    },
+    {
+      "id": "doberman-pinscher",
+      "name": "Doberman Pinscher",
+      "wiki": "Dobermann",
+      "imageFile": "DobermannSparte1.jpg",
+      "imageUrl": "img/c/dog-breeds/doberman-pinscher.webp",
+      "imageCredit": "JoSaba11 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DobermannSparte1.jpg"
+    },
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua",
+      "wiki": "Chihuahua (dog breed)",
+      "imageFile": "Chihuahuas-_Holly,_Nina,_Doralice.jpg",
+      "imageUrl": "img/c/dog-breeds/chihuahua.webp",
+      "imageCredit": "Caterinarufo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chihuahuas-_Holly,_Nina,_Doralice.jpg"
+    }
+  ]
+}

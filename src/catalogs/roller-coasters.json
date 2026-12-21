@@ -1,0 +1,249 @@
+{
+  "id": "roller-coasters",
+  "name": "Roller Coasters",
+  "tagline": "The drops worth the wait.",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "roller coaster",
+  "items": [
+    {
+      "id": "millennium-force",
+      "name": "Millennium Force",
+      "wiki": "Millennium Force",
+      "imageFile": "Millennium_Force_(Cedar_Point)_06.JPG",
+      "imageUrl": "img/c/roller-coasters/millennium-force.webp",
+      "imageCredit": "Coasterman1234 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Millennium_Force_(Cedar_Point)_06.JPG",
+      "meta": {
+        "park": "Cedar Point"
+      }
+    },
+    {
+      "id": "steel-vengeance",
+      "name": "Steel Vengeance",
+      "imageFile": "Steel_Vengeance_Cedar_Point_(53161809748).jpg",
+      "imageUrl": "img/c/roller-coasters/steel-vengeance.webp",
+      "imageCredit": "Jeremy Thompson from Los Angeles, California / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Steel_Vengeance_Cedar_Point_(53161809748).jpg",
+      "meta": {
+        "park": "Cedar Point"
+      }
+    },
+    {
+      "id": "fury-325",
+      "name": "Fury 325",
+      "wiki": "Fury 325",
+      "imageFile": "Carowinds-Fury325Entry.JPG",
+      "imageUrl": "img/c/roller-coasters/fury-325.webp",
+      "imageCredit": "Ronwen1 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carowinds-Fury325Entry.JPG",
+      "meta": {
+        "park": "Carowinds"
+      }
+    },
+    {
+      "id": "top-thrill-2",
+      "name": "Top Thrill 2",
+      "wiki": "Top Thrill 2",
+      "imageFile": "Top_Thrill_2_train_descending_top_hat.jpg",
+      "imageUrl": "img/c/roller-coasters/top-thrill-2.webp",
+      "imageCredit": "Jeremy Thompson / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Top_Thrill_2_train_descending_top_hat.jpg",
+      "meta": {
+        "park": "Cedar Point"
+      }
+    },
+    {
+      "id": "maverick",
+      "name": "Maverick",
+      "imageFile": "Maverick_train_in_canyon.jpg",
+      "imageUrl": "img/c/roller-coasters/maverick.webp",
+      "imageCredit": "https://www.flickr.com/photos/rollercoasterphilosophy/ / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maverick_train_in_canyon.jpg",
+      "meta": {
+        "park": "Cedar Point"
+      }
+    },
+    {
+      "id": "the-incredible-hulk-coaster",
+      "name": "The Incredible Hulk Coaster",
+      "wiki": "The Incredible Hulk Coaster",
+      "imageFile": "The_Hulk_Coaster_(5143123646).jpg",
+      "imageUrl": "img/c/roller-coasters/the-incredible-hulk-coaster.webp",
+      "imageCredit": "Lawrence Rayner from Bracknell, United Kindom / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Hulk_Coaster_(5143123646).jpg",
+      "meta": {
+        "park": "Islands of Adventure"
+      }
+    },
+    {
+      "id": "jurassic-world-velocicoaster",
+      "name": "Jurassic World VelociCoaster",
+      "wiki": "VelociCoaster",
+      "imageFile": "Islands_of_Adventure_Orlando_(51149417278)_(cropped).jpg",
+      "imageUrl": "img/c/roller-coasters/jurassic-world-velocicoaster.webp",
+      "imageCredit": "Eric A. Soto / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Islands_of_Adventure_Orlando_(51149417278)_(cropped).jpg",
+      "meta": {
+        "park": "Islands of Adventure"
+      }
+    },
+    {
+      "id": "hagrid-s-magical-creatures-motorbike-adventure",
+      "name": "Hagrid's Magical Creatures Motorbike Adventure",
+      "wiki": "Hagrid's Magical Creatures Motorbike Adventure",
+      "imageFile": "HagridsMagicalCreaturesMotorbikeAdventureEntrance.jpg",
+      "imageUrl": "img/c/roller-coasters/hagrid-s-magical-creatures-motorbike-adventure.webp",
+      "imageCredit": "BsaPR1996 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HagridsMagicalCreaturesMotorbikeAdventureEntrance.jpg",
+      "meta": {
+        "park": "Islands of Adventure"
+      }
+    },
+    {
+      "id": "expedition-everest",
+      "name": "Expedition Everest",
+      "wiki": "Expedition Everest",
+      "imageFile": "Expedition_Everest_(42563554354).jpg",
+      "imageUrl": "img/c/roller-coasters/expedition-everest.webp",
+      "imageCredit": "HarshLight from San Jose, CA, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Expedition_Everest_(42563554354).jpg",
+      "meta": {
+        "park": "Animal Kingdom"
+      }
+    },
+    {
+      "id": "space-mountain",
+      "name": "Space Mountain",
+      "wiki": "Space Mountain (Tokyo Disneyland)",
+      "imageFile": "Magic_Kingdom_Space_Mountain.jpg",
+      "imageUrl": "img/c/roller-coasters/space-mountain.webp",
+      "imageCredit": "Benjamin D. Esham (bdesham) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Magic_Kingdom_Space_Mountain.jpg",
+      "meta": {
+        "park": "Magic Kingdom"
+      }
+    },
+    {
+      "id": "big-thunder-mountain-railroad",
+      "name": "Big Thunder Mountain Railroad",
+      "wiki": "Big Thunder Mountain Railroad",
+      "imageFile": "Big_Thunder_Mountain_Railroad_2.jpg",
+      "imageUrl": "img/c/roller-coasters/big-thunder-mountain-railroad.webp",
+      "imageCredit": "AmaryllisGardener / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Big_Thunder_Mountain_Railroad_2.jpg",
+      "meta": {
+        "park": "Magic Kingdom"
+      }
+    },
+    {
+      "id": "twisted-colossus",
+      "name": "Twisted Colossus",
+      "wiki": "Twisted Colossus",
+      "imageFile": "SFMM-_Twisted_Colossus.jpg",
+      "imageUrl": "img/c/roller-coasters/twisted-colossus.webp",
+      "imageCredit": "METRO96 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SFMM-_Twisted_Colossus.jpg",
+      "meta": {
+        "park": "Six Flags Magic Mountain"
+      }
+    },
+    {
+      "id": "x2",
+      "name": "X2",
+      "wiki": "X2 (roller coaster)",
+      "imageFile": "X2-firstdrop.jpg",
+      "imageUrl": "img/c/roller-coasters/x2.webp",
+      "imageCredit": "WillMcC / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:X2-firstdrop.jpg",
+      "meta": {
+        "park": "Six Flags Magic Mountain"
+      }
+    },
+    {
+      "id": "iron-gwazi",
+      "name": "Iron Gwazi",
+      "wiki": "Iron Gwazi",
+      "imageFile": "Iron_Gwazi_(11).jpg",
+      "imageUrl": "img/c/roller-coasters/iron-gwazi.webp",
+      "imageCredit": "Adog / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Iron_Gwazi_(11).jpg",
+      "meta": {
+        "park": "Busch Gardens Tampa Bay"
+      }
+    },
+    {
+      "id": "the-beast",
+      "name": "The Beast",
+      "wiki": "The Beast (roller coaster)",
+      "imageFile": "PKI-Beast.jpg",
+      "imageUrl": "img/c/roller-coasters/the-beast.webp",
+      "imageCredit": "Chris Hagerman / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PKI-Beast.jpg",
+      "meta": {
+        "park": "Kings Island"
+      }
+    },
+    {
+      "id": "formula-rossa",
+      "name": "Formula Rossa",
+      "wiki": "Formula Rossa",
+      "imageFile": "Formula_Rossa_coaster.jpg",
+      "imageUrl": "img/c/roller-coasters/formula-rossa.webp",
+      "imageCredit": "Jazon88 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Formula_Rossa_coaster.jpg",
+      "meta": {
+        "park": "Ferrari World Abu Dhabi"
+      }
+    },
+    {
+      "id": "leviathan",
+      "name": "Leviathan",
+      "wiki": "Leviathan (Canada's Wonderland)",
+      "imageFile": "Leviathan_Lift_and_Sculpture.jpg",
+      "imageUrl": "img/c/roller-coasters/leviathan.webp",
+      "imageCredit": "Chris!!!!! / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leviathan_Lift_and_Sculpture.jpg",
+      "meta": {
+        "park": "Canada's Wonderland"
+      }
+    },
+    {
+      "id": "pantherian",
+      "name": "Pantherian",
+      "wiki": "Pantherian",
+      "imageFile": "Pantherian_at_Kings_Dominion_(wide_shot).jpg",
+      "imageUrl": "img/c/roller-coasters/pantherian.webp",
+      "imageCredit": "Dan Hood / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pantherian_at_Kings_Dominion_(wide_shot).jpg",
+      "meta": {
+        "park": "Kings Dominion"
+      }
+    },
+    {
+      "id": "el-toro",
+      "name": "El Toro",
+      "wiki": "El Toro (Six Flags Great Adventure)",
+      "imageFile": "KingdaEltoro.JPG",
+      "imageUrl": "img/c/roller-coasters/el-toro.webp",
+      "imageCredit": "Paulm27 / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KingdaEltoro.JPG",
+      "meta": {
+        "park": "Six Flags Great Adventure"
+      }
+    },
+    {
+      "id": "magnum-xl-200",
+      "name": "Magnum XL-200",
+      "wiki": "Magnum XL-200",
+      "imageFile": "Cedar_Shores_and_Magnum_XL-200_(2).png",
+      "imageUrl": "img/c/roller-coasters/magnum-xl-200.webp",
+      "imageCredit": "Cards84664 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cedar_Shores_and_Magnum_XL-200_(2).png",
+      "meta": {
+        "park": "Cedar Point"
+      }
+    }
+  ]
+}

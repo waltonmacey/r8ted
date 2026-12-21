@@ -3,8 +3,10 @@
   "name": "Streetwear Brands",
   "tagline": "The drops worth the line.",
   "subcategories": [
-    "style-brands"
+    "gear-tech"
   ],
+  "searchHint": "brand",
+  "logoFirst": true,
   "grade": "D",
   "items": [
     {

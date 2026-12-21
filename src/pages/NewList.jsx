@@ -18,7 +18,7 @@ import NoteButton from '../components/NoteButton'
 import { catalogTarget, itemTarget, subTarget } from '../lib/notes'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { accentFor, getDomain, getSubcategory } from '../lib/taxonomy'
+import { accentFor, getDomain, getSubcategory, resolveSubId } from '../lib/taxonomy'
 import { catalogsForSubcategory, suggestKeyStat, itemRef, imageFields } from '../lib/catalogLoader'
 import { getStorage } from '../lib/storage'
 import { entryImage, makeId, onImageError } from '../lib/entries'
@@ -37,7 +37,8 @@ const textLink = 'focus-ring min-h-11 whitespace-nowrap font-body text-[15px] te
 const quietLink = 'focus-ring min-h-11 font-body text-[15px] text-on-surface-variant hover:text-on-surface'
 
 export default function NewList() {
-  const { domainId, subId } = useParams()
+  const { domainId, subId: rawSubId } = useParams()
+  const subId = resolveSubId(rawSubId) // old links to a retired slot
   // A fresh start for each subcategory.
   return <Flow key={`${domainId}/${subId}`} domainId={domainId} subId={subId} />
 }

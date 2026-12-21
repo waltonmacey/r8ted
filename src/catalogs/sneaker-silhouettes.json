@@ -3,8 +3,10 @@
   "name": "Sneaker Silhouettes",
   "tagline": "The shoes worth the hype.",
   "subcategories": [
-    "style-brands"
+    "gear-tech"
   ],
+  "searchHint": "brand",
+  "logoFirst": true,
   "grade": "C",
   "items": [
     {

@@ -105,28 +105,28 @@ export const DOMAINS = [
     accent: '#ffffff',
     subcategories: [
       {
+        id: 'outdoors-parks',
+        name: 'Animals & Outdoors',
+        scope: 'Animals of every kind, dinosaurs included, plus national parks, trails, beaches and natural wonders',
+        defaultScoreLabels: ['Awe', 'Cool Factor', 'Iconic', 'Love'],
+      },
+      {
         id: 'cities-travel',
         name: 'Cities & Travel',
-        scope: 'Cities, countries, neighborhoods, destinations',
+        scope: 'Cities, states, countries, islands, neighborhoods, destinations',
         defaultScoreLabels: ['Vibe', 'Food', 'Things to Do', 'Livability'],
       },
       {
-        id: 'outdoors-parks',
-        name: 'Outdoors & Parks',
-        scope: 'National parks, trails, beaches, natural places',
-        defaultScoreLabels: ['Experience', 'Access', 'Activities', 'Awe'],
+        id: 'sights-stops',
+        name: 'Sights & Stops',
+        scope: 'Places you visit or stop at: theme parks, rides, ballparks, landmarks, buildings, stores, road-trip stops',
+        defaultScoreLabels: ['Experience', 'Wow', 'Value', 'Worth the Trip'],
       },
       {
         id: 'gear-tech',
-        name: 'Gear & Tech',
-        scope: 'Objects judged by function: phones, consoles, cars, tools, equipment',
-        defaultScoreLabels: ['Performance', 'Design', 'Reliability', 'Value'],
-      },
-      {
-        id: 'style-brands',
-        name: 'Style & Brands',
-        scope: 'Objects and labels judged by identity: sneakers, clothing, watches',
-        defaultScoreLabels: ['Look', 'Quality', 'Value', 'Versatility'],
+        name: 'Gear & Style',
+        scope: 'Objects and labels: cars, phones, consoles, sneakers, watches, clothing brands',
+        defaultScoreLabels: ['Design', 'Quality', 'Value', 'Icon Status'],
       },
     ],
   },
@@ -136,8 +136,17 @@ export function getDomain(id) {
   return DOMAINS.find((d) => d.id === id)
 }
 
+// Retired subcategory ids and where their lists now live. Saved lists keep
+// their old subId in storage; storage.js rewrites it on read (2026-12-21:
+// Style & Brands merged into Gear & Style).
+export const SUB_ALIASES = { 'style-brands': 'gear-tech' }
+
+export function resolveSubId(subId) {
+  return SUB_ALIASES[subId] ?? subId
+}
+
 export function getSubcategory(domainId, subId) {
-  return getDomain(domainId)?.subcategories.find((s) => s.id === subId)
+  return getDomain(domainId)?.subcategories.find((s) => s.id === resolveSubId(subId))
 }
 
 export function accentFor(domainId) {

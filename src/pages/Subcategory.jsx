@@ -30,7 +30,7 @@ import { useTitle } from '../lib/useTitle'
 import SubIcon from '../components/SubIcon'
 import { Initials } from '../components/AccountMenu'
 import { subTarget } from '../lib/notes'
-import { getDomain, getSubcategory } from '../lib/taxonomy'
+import { getDomain, getSubcategory, resolveSubId } from '../lib/taxonomy'
 import { catalogsForSubcategory, getCatalog } from '../lib/catalogLoader'
 import { GUEST } from '../lib/storage'
 import { useLists } from '../lib/useStored'
@@ -53,7 +53,8 @@ const listsWord = (n) => `${n} ${n === 1 ? 'list' : 'lists'}`
 const handleOf = (l) => (l.ownerId === GUEST ? 'you (this browser)' : `@${l.ownerHandle || 'unknown'}`)
 
 export default function Subcategory() {
-  const { domainId, subId } = useParams()
+  const { domainId, subId: rawSubId } = useParams()
+  const subId = resolveSubId(rawSubId) // old links to a retired slot
   const domain = getDomain(domainId)
   const sub = getSubcategory(domainId, subId)
   const { user, firebaseEnabled } = useAuth()

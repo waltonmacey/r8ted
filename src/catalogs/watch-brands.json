@@ -3,8 +3,10 @@
   "name": "Watch Brands",
   "tagline": "Time, well kept.",
   "subcategories": [
-    "style-brands"
+    "gear-tech"
   ],
+  "searchHint": "brand",
+  "logoFirst": true,
   "grade": "C",
   "items": [
     {

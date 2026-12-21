@@ -12,7 +12,7 @@ const VALID_SUBS = [
   'movies', 'tv-anime', 'books-comics', 'characters',
   'music-audio', 'gaming-nostalgia', 'internet-apps', 'hobbies-activities',
   'food-drink', 'restaurants', 'athletes-legends', 'teams-dynasties',
-  'cities-travel', 'outdoors-parks', 'gear-tech', 'style-brands',
+  'outdoors-parks', 'cities-travel', 'sights-stops', 'gear-tech',
 ];
 
 const checkUrls = process.argv.includes('--urls');

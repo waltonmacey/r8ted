@@ -1,0 +1,369 @@
+{
+  "id": "ballparks",
+  "name": "Ballparks",
+  "tagline": "Every MLB park, from cathedral to dome.",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "stadium",
+  "items": [
+    {
+      "id": "fenway-park",
+      "name": "Fenway Park",
+      "wiki": "Fenway Park",
+      "imageFile": "131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg",
+      "imageUrl": "img/c/ballparks/fenway-park.webp",
+      "imageCredit": "Rick Berry / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg",
+      "meta": {
+        "team": "Red Sox"
+      }
+    },
+    {
+      "id": "wrigley-field",
+      "name": "Wrigley Field",
+      "wiki": "Wrigley Field",
+      "imageFile": "Wrigley_Field_in_line_with_sign.jpg",
+      "imageUrl": "img/c/ballparks/wrigley-field.webp",
+      "imageCredit": "Sea Cow / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wrigley_Field_in_line_with_sign.jpg",
+      "meta": {
+        "team": "Cubs"
+      }
+    },
+    {
+      "id": "dodger-stadium",
+      "name": "Dodger Stadium",
+      "wiki": "Dodger Stadium",
+      "imageFile": "Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg",
+      "imageUrl": "img/c/ballparks/dodger-stadium.webp",
+      "imageCredit": "Spatms / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg",
+      "meta": {
+        "team": "Dodgers"
+      }
+    },
+    {
+      "id": "oracle-park",
+      "name": "Oracle Park",
+      "imageFile": "Oracle_Park_2021.jpg",
+      "imageUrl": "img/c/ballparks/oracle-park.webp",
+      "imageCredit": "Chris6d / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oracle_Park_2021.jpg",
+      "meta": {
+        "team": "Giants"
+      }
+    },
+    {
+      "id": "pnc-park",
+      "name": "PNC Park",
+      "wiki": "PNC Park",
+      "imageFile": "Pittsburgh_Pirates_park_(Unsplash).jpg",
+      "imageUrl": "img/c/ballparks/pnc-park.webp",
+      "imageCredit": "Joshua Peacock jcpeacock / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Pirates_park_(Unsplash).jpg",
+      "meta": {
+        "team": "Pirates"
+      }
+    },
+    {
+      "id": "camden-yards",
+      "name": "Camden Yards",
+      "wiki": "Oriole Park at Camden Yards",
+      "imageFile": "OrioleParkatCamdenYardsSummer2025.jpg",
+      "imageUrl": "img/c/ballparks/camden-yards.webp",
+      "imageCredit": "Aspifi / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:OrioleParkatCamdenYardsSummer2025.jpg",
+      "meta": {
+        "team": "Orioles"
+      }
+    },
+    {
+      "id": "yankee-stadium",
+      "name": "Yankee Stadium",
+      "wiki": "Yankee Stadium",
+      "imageFile": "Yankee_Stadium_overhead_2010.jpg",
+      "imageUrl": "img/c/ballparks/yankee-stadium.webp",
+      "imageCredit": "vtravelled.com / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_overhead_2010.jpg",
+      "meta": {
+        "team": "Yankees"
+      }
+    },
+    {
+      "id": "petco-park",
+      "name": "Petco Park",
+      "wiki": "Petco Park",
+      "imageFile": "Petco_Park_Padres_Game.jpg",
+      "imageUrl": "img/c/ballparks/petco-park.webp",
+      "imageCredit": "Mds08011 / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Petco_Park_Padres_Game.jpg",
+      "meta": {
+        "team": "Padres"
+      }
+    },
+    {
+      "id": "coors-field",
+      "name": "Coors Field",
+      "wiki": "Coors Field",
+      "imageFile": "Coors_field_1.JPG",
+      "imageUrl": "img/c/ballparks/coors-field.webp",
+      "imageCredit": "Matt Kozlowski / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Coors_field_1.JPG",
+      "meta": {
+        "team": "Rockies"
+      }
+    },
+    {
+      "id": "citi-field",
+      "name": "Citi Field",
+      "wiki": "Citi Field",
+      "imageFile": "Citi_Field_Night_Game.jpg",
+      "imageUrl": "img/c/ballparks/citi-field.webp",
+      "imageCredit": "Chris6d / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citi_Field_Night_Game.jpg",
+      "meta": {
+        "team": "Mets"
+      }
+    },
+    {
+      "id": "busch-stadium",
+      "name": "Busch Stadium",
+      "wiki": "Busch Stadium",
+      "imageFile": "Busch_Stadium_2022.jpg",
+      "imageUrl": "img/c/ballparks/busch-stadium.webp",
+      "imageCredit": "Lightmetro / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Busch_Stadium_2022.jpg",
+      "meta": {
+        "team": "Cardinals"
+      }
+    },
+    {
+      "id": "kauffman-stadium",
+      "name": "Kauffman Stadium",
+      "wiki": "Kauffman Stadium",
+      "imageFile": "Kauffman2017.jpg",
+      "imageUrl": "img/c/ballparks/kauffman-stadium.webp",
+      "imageCredit": "Chibears85 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kauffman2017.jpg",
+      "meta": {
+        "team": "Royals"
+      }
+    },
+    {
+      "id": "target-field",
+      "name": "Target Field",
+      "wiki": "Target Field",
+      "imageFile": "Target_Field,_Minneapolis,_Minnesota_(43167053335).jpg",
+      "imageUrl": "img/c/ballparks/target-field.webp",
+      "imageCredit": "Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Target_Field,_Minneapolis,_Minnesota_(43167053335).jpg",
+      "meta": {
+        "team": "Twins"
+      }
+    },
+    {
+      "id": "t-mobile-park",
+      "name": "T-Mobile Park",
+      "wiki": "T-Mobile Park",
+      "imageFile": "SafecoFieldTop.jpg",
+      "imageUrl": "img/c/ballparks/t-mobile-park.webp",
+      "imageCredit": "MyName (Cacophony) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SafecoFieldTop.jpg",
+      "meta": {
+        "team": "Mariners"
+      }
+    },
+    {
+      "id": "comerica-park",
+      "name": "Comerica Park",
+      "wiki": "Comerica Park",
+      "imageFile": "Detroit_Tigers_opening_game_at_Comerica_Park,_2007.jpg",
+      "imageUrl": "img/c/ballparks/comerica-park.webp",
+      "imageCredit": "User MJCdetroit on en.wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Detroit_Tigers_opening_game_at_Comerica_Park,_2007.jpg",
+      "meta": {
+        "team": "Tigers"
+      }
+    },
+    {
+      "id": "progressive-field",
+      "name": "Progressive Field",
+      "wiki": "Progressive Field",
+      "imageFile": "Cleveland_Guardians_vs._New_York_Yankees_on_Oct_17_2024_(54102149292).jpg",
+      "imageUrl": "img/c/ballparks/progressive-field.webp",
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cleveland_Guardians_vs._New_York_Yankees_on_Oct_17_2024_(54102149292).jpg",
+      "meta": {
+        "team": "Guardians"
+      }
+    },
+    {
+      "id": "great-american-ball-park",
+      "name": "Great American Ball Park",
+      "wiki": "Great American Ball Park",
+      "imageFile": "10Cincinnati_2015_(2).jpg",
+      "imageUrl": "img/c/ballparks/great-american-ball-park.webp",
+      "imageCredit": "Laslovarga / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:10Cincinnati_2015_(2).jpg",
+      "meta": {
+        "team": "Reds"
+      }
+    },
+    {
+      "id": "citizens-bank-park",
+      "name": "Citizens Bank Park",
+      "wiki": "Citizens Bank Park",
+      "imageFile": "Citizens_Bank_Park_2021.jpg",
+      "imageUrl": "img/c/ballparks/citizens-bank-park.webp",
+      "imageCredit": "Chris6d / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citizens_Bank_Park_2021.jpg",
+      "meta": {
+        "team": "Phillies"
+      }
+    },
+    {
+      "id": "nationals-park",
+      "name": "Nationals Park",
+      "wiki": "Nationals Park",
+      "imageFile": "Nationals_Park_8.16.19_-_7.jpg",
+      "imageUrl": "img/c/ballparks/nationals-park.webp",
+      "imageCredit": "APK / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nationals_Park_8.16.19_-_7.jpg",
+      "meta": {
+        "team": "Nationals"
+      }
+    },
+    {
+      "id": "truist-park",
+      "name": "Truist Park",
+      "wiki": "Truist Park",
+      "imageFile": "Truist_Park_2025.jpg",
+      "imageUrl": "img/c/ballparks/truist-park.webp",
+      "imageCredit": "TarheelBornBred / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Truist_Park_2025.jpg",
+      "meta": {
+        "team": "Braves"
+      }
+    },
+    {
+      "id": "daikin-park",
+      "name": "Daikin Park",
+      "imageFile": "Minute_Maid_Park_2010.JPG",
+      "imageUrl": "img/c/ballparks/daikin-park.webp",
+      "imageCredit": "Delaywaves / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Minute_Maid_Park_2010.JPG",
+      "meta": {
+        "team": "Astros"
+      }
+    },
+    {
+      "id": "globe-life-field",
+      "name": "Globe Life Field",
+      "wiki": "Globe Life Field",
+      "imageFile": "GlobeLifeField2021.jpg",
+      "imageUrl": "img/c/ballparks/globe-life-field.webp",
+      "imageCredit": "slgckgc / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GlobeLifeField2021.jpg",
+      "meta": {
+        "team": "Rangers"
+      }
+    },
+    {
+      "id": "angel-stadium",
+      "name": "Angel Stadium",
+      "wiki": "Angel Stadium",
+      "imageFile": "Angelstadiummarch2019.jpg",
+      "imageUrl": "img/c/ballparks/angel-stadium.webp",
+      "imageCredit": "CrispyCream27 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Angelstadiummarch2019.jpg",
+      "meta": {
+        "team": "Angels"
+      }
+    },
+    {
+      "id": "chase-field",
+      "name": "Chase Field",
+      "wiki": "Chase Field",
+      "imageFile": "Reserve_A-10_Warthogs_Flyover_2023_World_Series_(8099146).jpg",
+      "imageUrl": "img/c/ballparks/chase-field.webp",
+      "imageCredit": "U.S. Air Force photo by Staff Sgt. Tyler J. Bolken / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reserve_A-10_Warthogs_Flyover_2023_World_Series_(8099146).jpg",
+      "meta": {
+        "team": "Diamondbacks"
+      }
+    },
+    {
+      "id": "american-family-field",
+      "name": "American Family Field",
+      "wiki": "American Family Field",
+      "imageFile": "American_Family_Field_Taken_By_Isaac_Rowlett.jpg",
+      "imageUrl": "img/c/ballparks/american-family-field.webp",
+      "imageCredit": "Bfkenney / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:American_Family_Field_Taken_By_Isaac_Rowlett.jpg",
+      "meta": {
+        "team": "Brewers"
+      }
+    },
+    {
+      "id": "rate-field",
+      "name": "Rate Field",
+      "wiki": "Rate Field",
+      "imageFile": "Chicago,_Illinois,_U.S._(2023)_-_062.jpg",
+      "imageUrl": "img/c/ballparks/rate-field.webp",
+      "imageCredit": "Another Believer / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicago,_Illinois,_U.S._(2023)_-_062.jpg",
+      "meta": {
+        "team": "White Sox"
+      }
+    },
+    {
+      "id": "rogers-centre",
+      "name": "Rogers Centre",
+      "wiki": "Rogers Centre",
+      "imageFile": "Rogers_Centre_(500_Level)_-_Toronto,_ON.jpg",
+      "imageUrl": "img/c/ballparks/rogers-centre.webp",
+      "imageCredit": "JFVoll / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rogers_Centre_(500_Level)_-_Toronto,_ON.jpg",
+      "meta": {
+        "team": "Blue Jays"
+      }
+    },
+    {
+      "id": "loandepot-park",
+      "name": "LoanDepot Park",
+      "wiki": "LoanDepot Park",
+      "imageFile": "LOAN_DEPOT_PARK.jpg",
+      "imageUrl": "img/c/ballparks/loandepot-park.webp",
+      "imageCredit": "Ven-Lib / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LOAN_DEPOT_PARK.jpg",
+      "meta": {
+        "team": "Marlins"
+      }
+    },
+    {
+      "id": "tropicana-field",
+      "name": "Tropicana Field",
+      "wiki": "Tropicana Field",
+      "imageFile": "PXL_20220528_205520913.jpg",
+      "imageUrl": "img/c/ballparks/tropicana-field.webp",
+      "imageCredit": "Vmartin12 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PXL_20220528_205520913.jpg",
+      "meta": {
+        "team": "Rays"
+      }
+    },
+    {
+      "id": "sutter-health-park",
+      "name": "Sutter Health Park",
+      "wiki": "Sutter Health Park",
+      "imageFile": "Sutter_Health_Park_aerial_view_2023_(Quintin_Soloviev).jpg",
+      "imageUrl": "img/c/ballparks/sutter-health-park.webp",
+      "imageCredit": "Quintin Soloviev / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sutter_Health_Park_aerial_view_2023_(Quintin_Soloviev).jpg",
+      "meta": {
+        "team": "Athletics"
+      }
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "id": "us-states",
+  "name": "US States",
+  "tagline": "All fifty. Pick a side.",
+  "subcategories": [
+    "cities-travel"
+  ],
+  "searchHint": "U.S. state",
+  "maxItems": 50,
+  "items": [
+    {
+      "id": "alabama",
+      "name": "Alabama",
+      "wiki": "Alabama",
+      "imageFile": "Flag_of_Alabama.svg",
+      "imageUrl": "img/c/us-states/alabama.webp",
+      "imageCredit": "Steve Hall / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Alabama.svg"
+    },
+    {
+      "id": "alaska",
+      "name": "Alaska",
+      "wiki": "Alaska",
+      "imageFile": "Flag_of_Alaska.svg",
+      "imageUrl": "img/c/us-states/alaska.webp",
+      "imageCredit": "Benny Benson / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Alaska.svg"
+    },
+    {
+      "id": "arizona",
+      "name": "Arizona",
+      "wiki": "Arizona",
+      "imageFile": "Flag_of_Arizona.svg",
+      "imageUrl": "img/c/us-states/arizona.webp",
+      "imageCredit": "Original: Unknown author Vector: Madden / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Arizona.svg"
+    },
+    {
+      "id": "arkansas",
+      "name": "Arkansas",
+      "wiki": "Arkansas",
+      "imageFile": "Flag_of_Arkansas.svg",
+      "imageUrl": "img/c/us-states/arkansas.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Arkansas.svg"
+    },
+    {
+      "id": "california",
+      "name": "California",
+      "wiki": "California",
+      "imageFile": "Flag_of_California.svg",
+      "imageUrl": "img/c/us-states/california.webp",
+      "imageCredit": "Original: Donald Graeme Kelley Vectorization: Devin Cook / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_California.svg"
+    },
+    {
+      "id": "colorado",
+      "name": "Colorado",
+      "wiki": "Colorado",
+      "imageFile": "Flag_of_Colorado.svg",
+      "imageUrl": "img/c/us-states/colorado.webp",
+      "imageCredit": "Original: Andrew Carlyle Carson Vector: Fleminra / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Colorado.svg"
+    },
+    {
+      "id": "connecticut",
+      "name": "Connecticut",
+      "wiki": "Connecticut",
+      "imageFile": "Flag_of_Connecticut.svg",
+      "imageUrl": "img/c/us-states/connecticut.webp",
+      "imageCredit": "Jean-Pierre Demailly, xrmap authors, Commons users (SVG) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Connecticut.svg"
+    },
+    {
+      "id": "delaware",
+      "name": "Delaware",
+      "wiki": "Delaware",
+      "imageFile": "Flag_of_Delaware.svg",
+      "imageUrl": "img/c/us-states/delaware.webp",
+      "imageCredit": "xrmap flag collection / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Delaware.svg"
+    },
+    {
+      "id": "florida",
+      "name": "Florida",
+      "wiki": "Florida",
+      "imageFile": "Flag_of_Florida.svg",
+      "imageUrl": "img/c/us-states/florida.webp",
+      "imageCredit": "Template:Brendon Tiana / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Florida.svg"
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "wiki": "Georgia (U.S. state)",
+      "imageFile": "Flag_of_the_State_of_Georgia.svg",
+      "imageUrl": "img/c/us-states/georgia.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_State_of_Georgia.svg"
+    },
+    {
+      "id": "hawaii",
+      "name": "Hawaii",
+      "wiki": "Hawaii",
+      "imageFile": "Flag_of_Hawaii.svg",
+      "imageUrl": "img/c/us-states/hawaii.webp",
+      "imageCredit": "Dbenbenn / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg"
+    },
+    {
+      "id": "idaho",
+      "name": "Idaho",
+      "wiki": "Idaho",
+      "imageFile": "Flag_of_Idaho.svg",
+      "imageUrl": "img/c/us-states/idaho.webp",
+      "imageCredit": "Paul B. Evans, based on a work by the Adjutant General of Idaho and Emma Edwards Green / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Idaho.svg"
+    },
+    {
+      "id": "illinois",
+      "name": "Illinois",
+      "wiki": "Illinois",
+      "imageFile": "Flag_of_Illinois.svg",
+      "imageUrl": "img/c/us-states/illinois.webp",
+      "imageCredit": "Denelson83 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Illinois.svg"
+    },
+    {
+      "id": "indiana",
+      "name": "Indiana",
+      "wiki": "Indiana",
+      "imageFile": "Flag_of_Indiana.svg",
+      "imageUrl": "img/c/us-states/indiana.webp",
+      "imageCredit": "The Indiana state flag was designed by Paul Hadley in 1917. This SVG file was made by Zscout370 with some modifications  / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Indiana.svg"
+    },
+    {
+      "id": "iowa",
+      "name": "Iowa",
+      "wiki": "Iowa",
+      "imageFile": "Flag_of_Iowa.svg",
+      "imageUrl": "img/c/us-states/iowa.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Iowa.svg"
+    },
+    {
+      "id": "kansas",
+      "name": "Kansas",
+      "wiki": "Kansas",
+      "imageFile": "Flag_of_Kansas.svg",
+      "imageUrl": "img/c/us-states/kansas.webp",
+      "imageCredit": "Xrmap / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Kansas.svg"
+    },
+    {
+      "id": "kentucky",
+      "name": "Kentucky",
+      "wiki": "Kentucky",
+      "imageFile": "Flag_of_Kentucky.svg",
+      "imageUrl": "img/c/us-states/kentucky.webp",
+      "imageCredit": "Commonwealth of Kentucky / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Kentucky.svg"
+    },
+    {
+      "id": "louisiana",
+      "name": "Louisiana",
+      "wiki": "Louisiana",
+      "imageFile": "Flag_of_Louisiana.svg",
+      "imageUrl": "img/c/us-states/louisiana.webp",
+      "imageCredit": "Curtis Vann, Jr. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Louisiana.svg"
+    },
+    {
+      "id": "maine",
+      "name": "Maine",
+      "wiki": "Maine",
+      "imageFile": "Flag_of_the_State_of_Maine.svg",
+      "imageUrl": "img/c/us-states/maine.webp",
+      "imageCredit": "Enzwell / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_State_of_Maine.svg"
+    },
+    {
+      "id": "maryland",
+      "name": "Maryland",
+      "wiki": "Maryland",
+      "imageFile": "Flag_of_Maryland.svg",
+      "imageUrl": "img/c/us-states/maryland.webp",
+      "imageCredit": "Michael Wheeler / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Maryland.svg"
+    },
+    {
+      "id": "massachusetts",
+      "name": "Massachusetts",
+      "wiki": "Massachusetts",
+      "imageFile": "Flag_of_Massachusetts.svg",
+      "imageUrl": "img/c/us-states/massachusetts.webp",
+      "imageCredit": "State of Massachusetts / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Massachusetts.svg"
+    },
+    {
+      "id": "michigan",
+      "name": "Michigan",
+      "wiki": "Michigan",
+      "imageFile": "Flag_of_Michigan.svg",
+      "imageUrl": "img/c/us-states/michigan.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Michigan.svg"
+    },
+    {
+      "id": "minnesota",
+      "name": "Minnesota",
+      "wiki": "Minnesota",
+      "imageFile": "Flag_of_Minnesota.svg",
+      "imageUrl": "img/c/us-states/minnesota.webp",
+      "imageCredit": "Original: Minnesota State Emblems Redesign Commission Vector: Jamie Eilat, Undertiago / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Minnesota.svg"
+    },
+    {
+      "id": "mississippi",
+      "name": "Mississippi",
+      "wiki": "Mississippi",
+      "imageFile": "Flag_of_Mississippi.svg",
+      "imageUrl": "img/c/us-states/mississippi.webp",
+      "imageCredit": "Rocky Vaughn, Sue Anna Joe, Dominique Pugh, Clay Moss, Kara Giles, Micah Whitson and the Mississippi Department of Archi / Copyrighted free use / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Mississippi.svg"
+    },
+    {
+      "id": "missouri",
+      "name": "Missouri",
+      "wiki": "Missouri",
+      "imageFile": "Flag_of_Missouri.svg",
+      "imageUrl": "img/c/us-states/missouri.webp",
+      "imageCredit": "Marie Watkins Oliver / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Missouri.svg"
+    },
+    {
+      "id": "montana",
+      "name": "Montana",
+      "wiki": "Montana",
+      "imageFile": "Flag_of_Montana.svg",
+      "imageUrl": "img/c/us-states/montana.webp",
+      "imageCredit": "N.a / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Montana.svg"
+    },
+    {
+      "id": "nebraska",
+      "name": "Nebraska",
+      "wiki": "Nebraska",
+      "imageFile": "Flag_of_Nebraska.svg",
+      "imageUrl": "img/c/us-states/nebraska.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Nebraska.svg"
+    },
+    {
+      "id": "nevada",
+      "name": "Nevada",
+      "wiki": "Nevada",
+      "imageFile": "Flag_of_Nevada.svg",
+      "imageUrl": "img/c/us-states/nevada.webp",
+      "imageCredit": "Caleb Moore / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Nevada.svg"
+    },
+    {
+      "id": "new-hampshire",
+      "name": "New Hampshire",
+      "wiki": "New Hampshire",
+      "imageFile": "Flag_of_New_Hampshire.svg",
+      "imageUrl": "img/c/us-states/new-hampshire.webp",
+      "imageCredit": "Xrmap flag collection / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Hampshire.svg"
+    },
+    {
+      "id": "new-jersey",
+      "name": "New Jersey",
+      "wiki": "New Jersey",
+      "imageFile": "Flag_of_New_Jersey.svg",
+      "imageUrl": "img/c/us-states/new-jersey.webp",
+      "imageCredit": "author of xrmap, with modifications by Denelson83 and ChrisRuvolo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Jersey.svg"
+    },
+    {
+      "id": "new-mexico",
+      "name": "New Mexico",
+      "wiki": "New Mexico",
+      "imageFile": "Flag_of_New_Mexico.svg",
+      "imageUrl": "img/c/us-states/new-mexico.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Mexico.svg"
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "wiki": "New York (state)",
+      "imageFile": "Flag_of_New_York.svg",
+      "imageUrl": "img/c/us-states/new-york.webp",
+      "imageCredit": "State of New York / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_New_York.svg"
+    },
+    {
+      "id": "north-carolina",
+      "name": "North Carolina",
+      "wiki": "North Carolina",
+      "imageFile": "Flag_of_North_Carolina.svg",
+      "imageUrl": "img/c/us-states/north-carolina.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Carolina.svg"
+    },
+    {
+      "id": "north-dakota",
+      "name": "North Dakota",
+      "wiki": "North Dakota",
+      "imageFile": "Flag_of_North_Dakota.svg",
+      "imageUrl": "img/c/us-states/north-dakota.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Dakota.svg"
+    },
+    {
+      "id": "ohio",
+      "name": "Ohio",
+      "wiki": "Ohio",
+      "imageFile": "Flag_of_Ohio.svg",
+      "imageUrl": "img/c/us-states/ohio.webp",
+      "imageCredit": "John Eisenmann / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Ohio.svg"
+    },
+    {
+      "id": "oklahoma",
+      "name": "Oklahoma",
+      "wiki": "Oklahoma",
+      "imageFile": "Flag_of_Oklahoma.svg",
+      "imageUrl": "img/c/us-states/oklahoma.webp",
+      "imageCredit": "xrmap / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Oklahoma.svg"
+    },
+    {
+      "id": "oregon",
+      "name": "Oregon",
+      "wiki": "Oregon",
+      "imageFile": "Flag_of_Oregon.svg",
+      "imageUrl": "img/c/us-states/oregon.webp",
+      "imageCredit": "User:Denelson83 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg"
+    },
+    {
+      "id": "pennsylvania",
+      "name": "Pennsylvania",
+      "wiki": "Pennsylvania",
+      "imageFile": "Flag_of_Pennsylvania.svg",
+      "imageUrl": "img/c/us-states/pennsylvania.webp",
+      "imageCredit": "Simtropolitan, Jean-Pierre Demailly (old version) permission= Insignia This image shows a flag, a coat of arms, a seal o / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Pennsylvania.svg"
+    },
+    {
+      "id": "rhode-island",
+      "name": "Rhode Island",
+      "wiki": "Rhode Island",
+      "imageFile": "Flag_of_Rhode_Island.svg",
+      "imageUrl": "img/c/us-states/rhode-island.webp",
+      "imageCredit": "Xrmap flag collection 2.7 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Rhode_Island.svg"
+    },
+    {
+      "id": "south-carolina",
+      "name": "South Carolina",
+      "wiki": "South Carolina",
+      "imageFile": "Flag_of_South_Carolina.svg",
+      "imageUrl": "img/c/us-states/south-carolina.webp",
+      "imageCredit": "Design by South Carolina General Assembly, SVG by Steve Hall / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Carolina.svg"
+    },
+    {
+      "id": "south-dakota",
+      "name": "South Dakota",
+      "wiki": "South Dakota",
+      "imageFile": "Flag_of_South_Dakota.svg",
+      "imageUrl": "img/c/us-states/south-dakota.webp",
+      "imageCredit": "xrmap / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Dakota.svg"
+    },
+    {
+      "id": "tennessee",
+      "name": "Tennessee",
+      "wiki": "Tennessee",
+      "imageFile": "Flag_of_Tennessee.svg",
+      "imageUrl": "img/c/us-states/tennessee.webp",
+      "imageCredit": "-xfi- / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Tennessee.svg"
+    },
+    {
+      "id": "texas",
+      "name": "Texas",
+      "wiki": "Texas",
+      "imageFile": "Flag_of_Texas.svg",
+      "imageUrl": "img/c/us-states/texas.webp",
+      "imageCredit": "Paul B. Joiner / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Texas.svg"
+    },
+    {
+      "id": "utah",
+      "name": "Utah",
+      "wiki": "Utah",
+      "imageFile": "Flag_of_Utah.svg",
+      "imageUrl": "img/c/us-states/utah.webp",
+      "imageCredit": "The State of Utah / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Utah.svg"
+    },
+    {
+      "id": "vermont",
+      "name": "Vermont",
+      "wiki": "Vermont",
+      "imageFile": "Flag_of_Vermont.svg",
+      "imageUrl": "img/c/us-states/vermont.webp",
+      "imageCredit": "User:SimtropolitanOriginal by User:Denelson83 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Vermont.svg"
+    },
+    {
+      "id": "virginia",
+      "name": "Virginia",
+      "wiki": "Virginia",
+      "imageFile": "Flag_of_Virginia.svg",
+      "imageUrl": "img/c/us-states/virginia.webp",
+      "imageCredit": "LadyofHats with additional editing by 痛 and Patrickneil / Charles Keck / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Virginia.svg"
+    },
+    {
+      "id": "washington",
+      "name": "Washington",
+      "wiki": "Washington (state)",
+      "imageFile": "Flag_of_Washington.svg",
+      "imageUrl": "img/c/us-states/washington.webp",
+      "imageCredit": "WA Secretary of State / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Washington.svg"
+    },
+    {
+      "id": "west-virginia",
+      "name": "West Virginia",
+      "wiki": "West Virginia",
+      "imageFile": "Flag_of_West_Virginia.svg",
+      "imageUrl": "img/c/us-states/west-virginia.webp",
+      "imageCredit": "Militaryace, Denelson83 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_West_Virginia.svg"
+    },
+    {
+      "id": "wisconsin",
+      "name": "Wisconsin",
+      "wiki": "Wisconsin",
+      "imageFile": "Flag_of_Wisconsin.svg",
+      "imageUrl": "img/c/us-states/wisconsin.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Wisconsin.svg"
+    },
+    {
+      "id": "wyoming",
+      "name": "Wyoming",
+      "wiki": "Wyoming",
+      "imageFile": "Flag_of_Wyoming.svg",
+      "imageUrl": "img/c/us-states/wyoming.webp",
+      "imageCredit": "User:Dbenbenn / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg"
+    }
+  ]
+}

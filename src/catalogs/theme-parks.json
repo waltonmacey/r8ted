@@ -1,0 +1,251 @@
+{
+  "id": "theme-parks",
+  "name": "Theme Parks",
+  "tagline": "Lines, legends and churros.",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "magic-kingdom",
+      "name": "Magic Kingdom",
+      "wiki": "Magic Kingdom",
+      "imageFile": "Cinderella_Castle,_Magic_Kingdom_(2026).jpg",
+      "imageUrl": "img/c/theme-parks/magic-kingdom.webp",
+      "imageCredit": "TheWanderingTraders / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cinderella_Castle,_Magic_Kingdom_(2026).jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "disneyland",
+      "name": "Disneyland",
+      "wiki": "Disneyland",
+      "imageFile": "Sleeping_Beauty_Castle_-_February_2024.png",
+      "imageUrl": "img/c/theme-parks/disneyland.webp",
+      "imageCredit": "Parksfan1955 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_-_February_2024.png",
+      "meta": {
+        "where": "Anaheim, CA"
+      }
+    },
+    {
+      "id": "epcot",
+      "name": "EPCOT",
+      "wiki": "Epcot",
+      "imageFile": "Spaceship_Earth,_EPCOT.jpg",
+      "imageUrl": "img/c/theme-parks/epcot.webp",
+      "imageCredit": "Jedi94 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Spaceship_Earth,_EPCOT.jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "disney-s-hollywood-studios",
+      "name": "Disney's Hollywood Studios",
+      "wiki": "Disney's Hollywood Studios",
+      "imageFile": "The_Twilight_Zone_Tower_of_Terror,_2024.jpg",
+      "imageUrl": "img/c/theme-parks/disney-s-hollywood-studios.webp",
+      "imageCredit": "Jedi94 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Twilight_Zone_Tower_of_Terror,_2024.jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "disney-s-animal-kingdom",
+      "name": "Disney's Animal Kingdom",
+      "wiki": "Disney's Animal Kingdom",
+      "imageFile": "Tree_of_Life,_Disney's_Animal_Kingdom.jpg",
+      "imageUrl": "img/c/theme-parks/disney-s-animal-kingdom.webp",
+      "imageCredit": "Jedi94 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tree_of_Life,_Disney%27s_Animal_Kingdom.jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "universal-studios-florida",
+      "name": "Universal Studios Florida",
+      "wiki": "Universal Studios Florida",
+      "imageFile": "USF_Entrance.jpg",
+      "imageUrl": "img/c/theme-parks/universal-studios-florida.webp",
+      "imageCredit": "NBCUniversal / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:USF_Entrance.jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "islands-of-adventure",
+      "name": "Islands of Adventure",
+      "wiki": "Universal Islands of Adventure",
+      "imageFile": "Universal_Islands_of_Adventure,_Orlando.jpg",
+      "imageUrl": "img/c/theme-parks/islands-of-adventure.webp",
+      "imageCredit": "Robert Linsdell / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Universal_Islands_of_Adventure,_Orlando.jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "epic-universe",
+      "name": "Epic Universe",
+      "wiki": "Universal Epic Universe",
+      "imageFile": "Chronos_Tower_Front_Epic_Universe.jpg",
+      "imageUrl": "img/c/theme-parks/epic-universe.webp",
+      "imageCredit": "Gfgbeach / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chronos_Tower_Front_Epic_Universe.jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "universal-studios-hollywood",
+      "name": "Universal Studios Hollywood",
+      "wiki": "Universal Studios Hollywood",
+      "imageFile": "Universal_archway_2019.jpg",
+      "imageUrl": "img/c/theme-parks/universal-studios-hollywood.webp",
+      "imageCredit": "CrispyCream27 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Universal_archway_2019.jpg",
+      "meta": {
+        "where": "Los Angeles, CA"
+      }
+    },
+    {
+      "id": "cedar-point",
+      "name": "Cedar Point",
+      "wiki": "Cedar Point",
+      "imageFile": "CedarPoint_Overview_BackHalf_DSCN9502_(cropped).JPG",
+      "imageUrl": "img/c/theme-parks/cedar-point.webp",
+      "imageCredit": "Larry Pieniazek, User:Lar, en:User:Lar (primary) / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CedarPoint_Overview_BackHalf_DSCN9502_(cropped).JPG",
+      "meta": {
+        "where": "Sandusky, OH"
+      }
+    },
+    {
+      "id": "six-flags-magic-mountain",
+      "name": "Six Flags Magic Mountain",
+      "wiki": "Six Flags Magic Mountain",
+      "imageFile": "Goliath_at_Six_Flags_Magic_Mountain_(first_drop).jpg",
+      "imageUrl": "img/c/theme-parks/six-flags-magic-mountain.webp",
+      "imageCredit": "Jeff Turner from Santa Clarita, CA, United States / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Goliath_at_Six_Flags_Magic_Mountain_(first_drop).jpg",
+      "meta": {
+        "where": "Valencia, CA"
+      }
+    },
+    {
+      "id": "busch-gardens-tampa-bay",
+      "name": "Busch Gardens Tampa Bay",
+      "wiki": "Busch Gardens Tampa Bay",
+      "imageFile": "Edge-of-africa-giraffes.jpg",
+      "imageUrl": "img/c/theme-parks/busch-gardens-tampa-bay.webp",
+      "imageCredit": "ClaudiaTampa39 at en.wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Edge-of-africa-giraffes.jpg",
+      "meta": {
+        "where": "Tampa, FL"
+      }
+    },
+    {
+      "id": "dollywood",
+      "name": "Dollywood",
+      "wiki": "Dollywood",
+      "imageFile": "Dollywoodsign1.jpg",
+      "imageUrl": "img/c/theme-parks/dollywood.webp",
+      "imageCredit": "Brian Stansberry (photographer) / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dollywoodsign1.jpg",
+      "meta": {
+        "where": "Pigeon Forge, TN"
+      }
+    },
+    {
+      "id": "knott-s-berry-farm",
+      "name": "Knott's Berry Farm",
+      "wiki": "Knott's Berry Farm",
+      "imageFile": "Knott's_Berry_Farm,_2025.jpg",
+      "imageUrl": "img/c/theme-parks/knott-s-berry-farm.webp",
+      "imageCredit": "OliviaRigby / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Knott%27s_Berry_Farm,_2025.jpg",
+      "meta": {
+        "where": "Buena Park, CA"
+      }
+    },
+    {
+      "id": "kings-island",
+      "name": "Kings Island",
+      "wiki": "Kings Island",
+      "imageFile": "Kings_Island_-_20260713-153621.jpg",
+      "imageUrl": "img/c/theme-parks/kings-island.webp",
+      "imageCredit": "DD Lover / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kings_Island_-_20260713-153621.jpg",
+      "meta": {
+        "where": "Mason, OH"
+      }
+    },
+    {
+      "id": "seaworld-orlando",
+      "name": "SeaWorld Orlando",
+      "wiki": "SeaWorld Orlando",
+      "imageFile": "SeaWorld_Orlando_001.jpg",
+      "imageUrl": "img/c/theme-parks/seaworld-orlando.webp",
+      "imageCredit": "Jeremy Thompson / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SeaWorld_Orlando_001.jpg",
+      "meta": {
+        "where": "Orlando, FL"
+      }
+    },
+    {
+      "id": "hersheypark",
+      "name": "Hersheypark",
+      "wiki": "Hersheypark",
+      "imageFile": "Hersheypark_Entrance_10-2-2022.jpg",
+      "imageUrl": "img/c/theme-parks/hersheypark.webp",
+      "imageCredit": "Hmich176 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hersheypark_Entrance_10-2-2022.jpg",
+      "meta": {
+        "where": "Hershey, PA"
+      }
+    },
+    {
+      "id": "silver-dollar-city",
+      "name": "Silver Dollar City",
+      "wiki": "Silver Dollar City",
+      "imageFile": "Outlaw_Run_Roll.jpg",
+      "imageUrl": "img/c/theme-parks/silver-dollar-city.webp",
+      "imageCredit": "Jeremy Thompson from Los Angeles, California / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Outlaw_Run_Roll.jpg",
+      "meta": {
+        "where": "Branson, MO"
+      }
+    },
+    {
+      "id": "disney-california-adventure",
+      "name": "Disney California Adventure",
+      "wiki": "Disney California Adventure",
+      "imageFile": "Pixarpiersunset2019_(cropped)_(cropped).jpg",
+      "imageUrl": "img/c/theme-parks/disney-california-adventure.webp",
+      "imageCredit": "CrispyCream27 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pixarpiersunset2019_(cropped)_(cropped).jpg",
+      "meta": {
+        "where": "Anaheim, CA"
+      }
+    },
+    {
+      "id": "tokyo-disneysea",
+      "name": "Tokyo DisneySea",
+      "wiki": "Tokyo DisneySea",
+      "imageFile": "Mt_Prometheus_at_Tokyo_DisneySea.jpg",
+      "imageUrl": "img/c/theme-parks/tokyo-disneysea.webp",
+      "imageCredit": "Louiemantia / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mt_Prometheus_at_Tokyo_DisneySea.jpg",
+      "meta": {
+        "where": "Tokyo, Japan"
+      }
+    }
+  ]
+}

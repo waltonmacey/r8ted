@@ -80,6 +80,16 @@ async function getJson(host, params) {
     }
     if (!r.ok) throw new Error(`${host} ${r.status}`)
     const data = await r.json()
+    // Commons search sometimes answers 200 with "too busy". Wait and retry,
+    // and never cache an error answer as if it were an empty result.
+    if (data?.error) {
+      if (/too-busy|ratelimited|maxlag/.test(data.error.code || '')) {
+        process.stdout.write(` (${host} busy, waiting 10s)`)
+        await sleep(10000)
+        continue
+      }
+      throw new Error(`${host}: ${data.error.code || 'error'}`)
+    }
     cache().set(key, { at: Date.now(), data })
     persist()
     return data
@@ -109,8 +119,9 @@ export const HINTS = {
   'athletes-legends': ['player', /player|boxer|coach|quarterback|athlete|basketball|football|baseball|running back|sports|manager/],
   'teams-dynasties': ['team', /team|season|club|dynasty|franchise/],
   'cities-travel': ['city', /city|town|country|neighborhood|neighbourhood|capital|state|municipality|community|district|metropolis|area|county/],
-  'outdoors-parks': ['park', /park|beach|trail|canyon|mountain|national|lake|falls|waterfall|wonder|island|reef|river|cave|volcano|forest|range|coast|desert|glacier|aurora|geyser/],
-  'gear-tech': ['brand', /phone|smartphone|car|automobile|vehicle|console|headphones|tool|appliance|brand|company|model|handheld|knife|pan|cookware|manufacturer|device|computer|tablet/],
+  'outdoors-parks': ['', /park|beach|trail|canyon|mountain|national|lake|falls|waterfall|wonder|island|reef|river|cave|volcano|forest|range|coast|desert|glacier|aurora|geyser|animal|species|genus|breed|dog|cat|bird|mammal|reptile|fish|shark|whale|dinosaur|predator|carnivor|felid|canid|bear|insect|amphibian|cephalopod|primate/],
+  'sights-stops': ['', /amusement|theme park|park|resort|roller coaster|coaster|ride|attraction|stadium|ballpark|arena|field|building|skyscraper|tower|castle|palace|landmark|monument|temple|bridge|cathedral|store|supermarket|grocery|chain|convenience|company|retailer|museum|zoo/],
+  'gear-tech': ['', /phone|smartphone|car|automobile|vehicle|truck|pickup|console|headphones|tool|appliance|brand|company|model|handheld|device|computer|tablet|shoe|sneaker|clothing|fashion|watch|eyewear|sunglasses|retailer|apparel|footwear|label|manufacturer|designer|luxury/],
   'style-brands': ['brand', /brand|company|shoe|sneaker|clothing|fashion|watch|eyewear|sunglasses|retailer|apparel|footwear|label|manufacturer|designer|luxury/],
 }
 
@@ -118,10 +129,16 @@ export const HINTS = {
 // building or a screenshot, so the official logo is preferred.
 export const LOGO_FIRST = new Set(['internet-apps', 'style-brands', 'restaurants'])
 
+// A catalog may override its slot's defaults: `searchHint` (word added to
+// searches) and `logoFirst` (true for brand lists, e.g. clothing in Gear & Style).
 export function hintsFor(catalog) {
   const sub = catalog.subcategories?.[0]
   const [hint, expect] = HINTS[sub] || ['', /./]
-  return { hint, expect, logoFirst: LOGO_FIRST.has(sub) }
+  return {
+    hint: catalog.searchHint ?? hint,
+    expect,
+    logoFirst: catalog.logoFirst ?? LOGO_FIRST.has(sub),
+  }
 }
 
 // ---- articles ----

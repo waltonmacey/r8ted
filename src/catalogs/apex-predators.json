@@ -1,0 +1,190 @@
+{
+  "id": "apex-predators",
+  "name": "Apex Predators",
+  "tagline": "Top of the food chain. Who wins?",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "lion",
+      "name": "Lion",
+      "wiki": "Lion",
+      "imageFile": "020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+      "imageUrl": "img/c/apex-predators/lion.webp",
+      "imageCredit": "Giles Laurent / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "wiki": "Tiger",
+      "imageFile": "Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+      "imageUrl": "img/c/apex-predators/tiger.webp",
+      "imageCredit": "Charles J. Sharp / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg"
+    },
+    {
+      "id": "great-white-shark",
+      "name": "Great White Shark",
+      "wiki": "Great white shark",
+      "imageFile": "White_shark.jpg",
+      "imageUrl": "img/c/apex-predators/great-white-shark.webp",
+      "imageCredit": "Pterantula (Terry Goss) at en.wikipedia / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "wiki": "Orca",
+      "imageFile": "Killerwhales_jumping.jpg",
+      "imageUrl": "img/c/apex-predators/orca.webp",
+      "imageCredit": "Robert Pittman / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+    },
+    {
+      "id": "polar-bear",
+      "name": "Polar Bear",
+      "wiki": "Polar bear",
+      "imageFile": "Polar_Bear_-_Alaska_(cropped).jpg",
+      "imageUrl": "img/c/apex-predators/polar-bear.webp",
+      "imageCredit": "Alan Wilson / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg"
+    },
+    {
+      "id": "grizzly-bear",
+      "name": "Grizzly Bear",
+      "wiki": "Grizzly bear",
+      "imageFile": "GrizzlyBearJeanBeaufort.jpg",
+      "imageUrl": "img/c/apex-predators/grizzly-bear.webp",
+      "imageCredit": "Jean Beaufort / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GrizzlyBearJeanBeaufort.jpg"
+    },
+    {
+      "id": "saltwater-crocodile",
+      "name": "Saltwater Crocodile",
+      "wiki": "Saltwater crocodile",
+      "imageFile": "SaltwaterCrocodile('Maximo').jpg",
+      "imageUrl": "img/c/apex-predators/saltwater-crocodile.webp",
+      "imageCredit": "Obtained from Molly Ebersold of the St. Augustine Alligator Farm / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SaltwaterCrocodile(%27Maximo%27).jpg"
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "wiki": "Jaguar",
+      "imageFile": "Standing_jaguar.jpg",
+      "imageUrl": "img/c/apex-predators/jaguar.webp",
+      "imageCredit": "USFWS / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+    },
+    {
+      "id": "leopard",
+      "name": "Leopard",
+      "wiki": "Leopard",
+      "imageFile": "African_leopard_male_(cropped).jpg",
+      "imageUrl": "img/c/apex-predators/leopard.webp",
+      "imageCredit": "Sumeet Moghe / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg"
+    },
+    {
+      "id": "gray-wolf",
+      "name": "Gray Wolf",
+      "wiki": "Wolf",
+      "imageFile": "Eurasian_wolf_2.jpg",
+      "imageUrl": "img/c/apex-predators/gray-wolf.webp",
+      "imageCredit": "User:Mas3cf / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+    },
+    {
+      "id": "komodo-dragon",
+      "name": "Komodo Dragon",
+      "wiki": "Komodo dragon",
+      "imageFile": "202306_Varanus_komodoensis.jpg",
+      "imageUrl": "img/c/apex-predators/komodo-dragon.webp",
+      "imageCredit": "James Jolokia (james1203) / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg"
+    },
+    {
+      "id": "bald-eagle",
+      "name": "Bald Eagle",
+      "wiki": "Bald eagle",
+      "imageFile": "Bald_eagle_about_to_fly_in_Alaska_(2016).jpg",
+      "imageUrl": "img/c/apex-predators/bald-eagle.webp",
+      "imageCredit": "Andy Morffew from Itchen Abbas, Hampshire, UK / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+    },
+    {
+      "id": "harpy-eagle",
+      "name": "Harpy Eagle",
+      "wiki": "Harpy eagle",
+      "imageFile": "Harpia_harpyja_001_800.jpg",
+      "imageUrl": "img/c/apex-predators/harpy-eagle.webp",
+      "imageCredit": "http://www.birdphotos.com / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_001_800.jpg"
+    },
+    {
+      "id": "hippopotamus",
+      "name": "Hippopotamus",
+      "wiki": "Hippopotamus",
+      "imageFile": "Chobe_River_Front,_Botswana_(2625496300).jpg",
+      "imageUrl": "img/c/apex-predators/hippopotamus.webp",
+      "imageCredit": "Joachim Huber from Switzerland / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chobe_River_Front,_Botswana_(2625496300).jpg"
+    },
+    {
+      "id": "nile-crocodile",
+      "name": "Nile Crocodile",
+      "wiki": "Nile crocodile",
+      "imageFile": "NileCrocodile.jpg",
+      "imageUrl": "img/c/apex-predators/nile-crocodile.webp",
+      "imageCredit": "Dewet / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg"
+    },
+    {
+      "id": "snow-leopard",
+      "name": "Snow Leopard",
+      "wiki": "Snow leopard",
+      "imageFile": "Irbis4.JPG",
+      "imageUrl": "img/c/apex-predators/snow-leopard.webp",
+      "imageCredit": "Irbis1983 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+    },
+    {
+      "id": "cougar",
+      "name": "Cougar",
+      "wiki": "Cougar",
+      "imageFile": "Mountain_Lion_in_Glacier_National_Park.jpg",
+      "imageUrl": "img/c/apex-predators/cougar.webp",
+      "imageCredit": "National Park Service / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg"
+    },
+    {
+      "id": "spotted-hyena",
+      "name": "Spotted Hyena",
+      "imageFile": "Hiena_manchada_(Crocuta_crocuta),_parque_nacional_Kruger,_Sudáfrica,_2018-07-26,_DD_22.jpg",
+      "imageUrl": "img/c/apex-predators/spotted-hyena.webp",
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hiena_manchada_(Crocuta_crocuta),_parque_nacional_Kruger,_Sud%C3%A1frica,_2018-07-26,_DD_22.jpg"
+    },
+    {
+      "id": "anaconda",
+      "name": "Anaconda",
+      "wiki": "Anaconda",
+      "imageFile": "Eunectes_murinus2.jpg",
+      "imageUrl": "img/c/apex-predators/anaconda.webp",
+      "imageCredit": "LA Dawson / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eunectes_murinus2.jpg"
+    },
+    {
+      "id": "tiger-shark",
+      "name": "Tiger Shark",
+      "wiki": "Tiger shark",
+      "imageFile": "Tiger_shark.jpg",
+      "imageUrl": "img/c/apex-predators/tiger-shark.webp",
+      "imageCredit": "Albert kok / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tiger_shark.jpg"
+    }
+  ]
+}

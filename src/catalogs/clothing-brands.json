@@ -3,8 +3,10 @@
   "name": "Clothing Brands",
   "tagline": "What's actually worth wearing.",
   "subcategories": [
-    "style-brands"
+    "gear-tech"
   ],
+  "searchHint": "brand",
+  "logoFirst": true,
   "grade": "B",
   "items": [
     {

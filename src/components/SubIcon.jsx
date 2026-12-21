@@ -128,6 +128,16 @@ const ICONS = {
       <path d="M4 41 H44" />
     </>
   ),
+  // Placeholder (2026-12-21) until the owner picks icons for the reworked slots.
+  'sights-stops': (
+    <>
+      <circle cx="24" cy="19" r="13" />
+      <circle cx="24" cy="19" r="2.5" />
+      <path d="M24 6 V32 M11 19 H37 M14.8 9.8 L33.2 28.2 M33.2 9.8 L14.8 28.2" />
+      <path d="M24 21.5 L16 42 M24 21.5 L32 42" />
+      <path d="M10 42 H38" />
+    </>
+  ),
   'gear-tech': (
     <>
       <rect x="13" y="14" width="22" height="20" rx="5" />

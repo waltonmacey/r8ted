@@ -29,6 +29,7 @@
 import { firebaseEnabled, getFirebase } from './firebase'
 import { SEED_LISTS } from './seed'
 import { loadCatalogs, upgradeRefs } from './catalogLoader'
+import { resolveSubId } from './taxonomy'
 
 export const LS_KEY = 'r8ted:lists:v1'
 export const GUEST_KEY = 'r8ted:guest-lists:v1'
@@ -281,13 +282,20 @@ function withUpgrades(adapter) {
     ...adapter,
     async getLists() {
       const [lists] = await Promise.all([adapter.getLists(), catalogsReady()])
-      return lists.map(upgradeRefs)
+      return lists.map(upgrade)
     },
     async getList(id) {
       const [list] = await Promise.all([adapter.getList(id), catalogsReady()])
-      return list ? upgradeRefs(list) : list
+      return list ? upgrade(list) : list
     },
   }
+}
+
+// Catalog refs, plus a retired subcategory id mapped to the one that replaced it.
+function upgrade(list) {
+  const next = upgradeRefs(list)
+  const subId = resolveSubId(next.subId)
+  return subId === next.subId ? next : { ...next, subId }
 }
 
 let instance = null
