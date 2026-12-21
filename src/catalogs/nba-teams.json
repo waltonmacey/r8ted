@@ -1,0 +1,370 @@
+{
+  "id": "nba-teams",
+  "name": "NBA Teams",
+  "tagline": "All 30 franchises, banners and all.",
+  "subcategories": [
+    "teams-dynasties"
+  ],
+  "items": [
+    {
+      "id": "boston-celtics",
+      "name": "Boston Celtics",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
+      "imageUrl": "img/c/nba-teams/boston-celtics.webp",
+      "imageCredit": "Boston Celtics badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134860",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#007A33"
+    },
+    {
+      "id": "brooklyn-nets",
+      "name": "Brooklyn Nets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+      "imageUrl": "img/c/nba-teams/brooklyn-nets.webp",
+      "imageCredit": "Brooklyn Nets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134861",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#000000"
+    },
+    {
+      "id": "new-york-knicks",
+      "name": "New York Knicks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
+      "imageUrl": "img/c/nba-teams/new-york-knicks.webp",
+      "imageCredit": "New York Knicks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134862",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#006BB6"
+    },
+    {
+      "id": "philadelphia-76ers",
+      "name": "Philadelphia 76ers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+      "imageUrl": "img/c/nba-teams/philadelphia-76ers.webp",
+      "imageCredit": "Philadelphia 76ers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134863",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "toronto-raptors",
+      "name": "Toronto Raptors",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "imageUrl": "img/c/nba-teams/toronto-raptors.webp",
+      "imageCredit": "Toronto Raptors badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134864",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#000000"
+    },
+    {
+      "id": "chicago-bulls",
+      "name": "Chicago Bulls",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+      "imageUrl": "img/c/nba-teams/chicago-bulls.webp",
+      "imageCredit": "Chicago Bulls badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134870",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#CE1141"
+    },
+    {
+      "id": "cleveland-cavaliers",
+      "name": "Cleveland Cavaliers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
+      "imageUrl": "img/c/nba-teams/cleveland-cavaliers.webp",
+      "imageCredit": "Cleveland Cavaliers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134871",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#860038"
+    },
+    {
+      "id": "detroit-pistons",
+      "name": "Detroit Pistons",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
+      "imageUrl": "img/c/nba-teams/detroit-pistons.webp",
+      "imageCredit": "Detroit Pistons badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134872",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#C8102E"
+    },
+    {
+      "id": "indiana-pacers",
+      "name": "Indiana Pacers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "imageUrl": "img/c/nba-teams/indiana-pacers.webp",
+      "imageCredit": "Indiana Pacers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134873",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#002D62"
+    },
+    {
+      "id": "milwaukee-bucks",
+      "name": "Milwaukee Bucks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+      "imageUrl": "img/c/nba-teams/milwaukee-bucks.webp",
+      "imageCredit": "Milwaukee Bucks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134874",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#00471B"
+    },
+    {
+      "id": "atlanta-hawks",
+      "name": "Atlanta Hawks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "imageUrl": "img/c/nba-teams/atlanta-hawks.webp",
+      "imageCredit": "Atlanta Hawks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134880",
+      "meta": {
+        "division": "Southeast"
+      },
+      "imageGround": "#E03A3E"
+    },
+    {
+      "id": "charlotte-hornets",
+      "name": "Charlotte Hornets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
+      "imageUrl": "img/c/nba-teams/charlotte-hornets.webp",
+      "imageCredit": "Charlotte Hornets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134881",
+      "meta": {
+        "division": "Southeast"
+      },
+      "imageGround": "#1D1160"
+    },
+    {
+      "id": "miami-heat",
+      "name": "Miami Heat",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+      "imageUrl": "img/c/nba-teams/miami-heat.webp",
+      "imageCredit": "Miami Heat badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134882",
+      "meta": {
+        "division": "Southeast"
+      },
+      "imageGround": "#000000"
+    },
+    {
+      "id": "orlando-magic",
+      "name": "Orlando Magic",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
+      "imageUrl": "img/c/nba-teams/orlando-magic.webp",
+      "imageCredit": "Orlando Magic badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134883",
+      "meta": {
+        "division": "Southeast"
+      },
+      "imageGround": "#0077C0"
+    },
+    {
+      "id": "washington-wizards",
+      "name": "Washington Wizards",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
+      "imageUrl": "img/c/nba-teams/washington-wizards.webp",
+      "imageCredit": "Washington Wizards badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134884",
+      "meta": {
+        "division": "Southeast"
+      },
+      "imageGround": "#002B5C"
+    },
+    {
+      "id": "denver-nuggets",
+      "name": "Denver Nuggets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
+      "imageUrl": "img/c/nba-teams/denver-nuggets.webp",
+      "imageCredit": "Denver Nuggets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134885",
+      "meta": {
+        "division": "Northwest"
+      },
+      "imageGround": "#0E2240"
+    },
+    {
+      "id": "minnesota-timberwolves",
+      "name": "Minnesota Timberwolves",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
+      "imageUrl": "img/c/nba-teams/minnesota-timberwolves.webp",
+      "imageCredit": "Minnesota Timberwolves badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134886",
+      "meta": {
+        "division": "Northwest"
+      },
+      "imageGround": "#0C2340"
+    },
+    {
+      "id": "oklahoma-city-thunder",
+      "name": "Oklahoma City Thunder",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+      "imageUrl": "img/c/nba-teams/oklahoma-city-thunder.webp",
+      "imageCredit": "Oklahoma City Thunder badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134887",
+      "meta": {
+        "division": "Northwest"
+      },
+      "imageGround": "#007AC1"
+    },
+    {
+      "id": "portland-trail-blazers",
+      "name": "Portland Trail Blazers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
+      "imageUrl": "img/c/nba-teams/portland-trail-blazers.webp",
+      "imageCredit": "Portland Trail Blazers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134888",
+      "meta": {
+        "division": "Northwest"
+      },
+      "imageGround": "#E03A3E"
+    },
+    {
+      "id": "utah-jazz",
+      "name": "Utah Jazz",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
+      "imageUrl": "img/c/nba-teams/utah-jazz.webp",
+      "imageCredit": "Utah Jazz badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134889",
+      "meta": {
+        "division": "Northwest"
+      },
+      "imageGround": "#F9A01B"
+    },
+    {
+      "id": "golden-state-warriors",
+      "name": "Golden State Warriors",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
+      "imageUrl": "img/c/nba-teams/golden-state-warriors.webp",
+      "imageCredit": "Golden State Warriors badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134865",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#1D428A"
+    },
+    {
+      "id": "los-angeles-clippers",
+      "name": "Los Angeles Clippers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
+      "imageUrl": "img/c/nba-teams/los-angeles-clippers.webp",
+      "imageCredit": "Los Angeles Clippers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134866",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#C8102E"
+    },
+    {
+      "id": "los-angeles-lakers",
+      "name": "Los Angeles Lakers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
+      "imageUrl": "img/c/nba-teams/los-angeles-lakers.webp",
+      "imageCredit": "Los Angeles Lakers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134867",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#FDB927"
+    },
+    {
+      "id": "phoenix-suns",
+      "name": "Phoenix Suns",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
+      "imageUrl": "img/c/nba-teams/phoenix-suns.webp",
+      "imageCredit": "Phoenix Suns badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134868",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#1D1160"
+    },
+    {
+      "id": "sacramento-kings",
+      "name": "Sacramento Kings",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
+      "imageUrl": "img/c/nba-teams/sacramento-kings.webp",
+      "imageCredit": "Sacramento Kings badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134869",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#5A2B81"
+    },
+    {
+      "id": "dallas-mavericks",
+      "name": "Dallas Mavericks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
+      "imageUrl": "img/c/nba-teams/dallas-mavericks.webp",
+      "imageCredit": "Dallas Mavericks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134875",
+      "meta": {
+        "division": "Southwest"
+      },
+      "imageGround": "#00538C"
+    },
+    {
+      "id": "houston-rockets",
+      "name": "Houston Rockets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+      "imageUrl": "img/c/nba-teams/houston-rockets.webp",
+      "imageCredit": "Houston Rockets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134876",
+      "meta": {
+        "division": "Southwest"
+      },
+      "imageGround": "#CE1141"
+    },
+    {
+      "id": "memphis-grizzlies",
+      "name": "Memphis Grizzlies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
+      "imageUrl": "img/c/nba-teams/memphis-grizzlies.webp",
+      "imageCredit": "Memphis Grizzlies badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134877",
+      "meta": {
+        "division": "Southwest"
+      },
+      "imageGround": "#5D76A9"
+    },
+    {
+      "id": "new-orleans-pelicans",
+      "name": "New Orleans Pelicans",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+      "imageUrl": "img/c/nba-teams/new-orleans-pelicans.webp",
+      "imageCredit": "New Orleans Pelicans badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134878",
+      "meta": {
+        "division": "Southwest"
+      },
+      "imageGround": "#002B5C"
+    },
+    {
+      "id": "san-antonio-spurs",
+      "name": "San Antonio Spurs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+      "imageUrl": "img/c/nba-teams/san-antonio-spurs.webp",
+      "imageCredit": "San Antonio Spurs badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134879",
+      "meta": {
+        "division": "Southwest"
+      },
+      "imageGround": "#000000"
+    }
+  ]
+}

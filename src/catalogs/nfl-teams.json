@@ -1,0 +1,394 @@
+{
+  "id": "nfl-teams",
+  "name": "NFL Teams",
+  "tagline": "All 32. Who has the best franchise?",
+  "subcategories": [
+    "teams-dynasties"
+  ],
+  "items": [
+    {
+      "id": "buffalo-bills",
+      "name": "Buffalo Bills",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/j4r1tn1784714823.png",
+      "imageUrl": "img/c/nfl-teams/buffalo-bills.webp",
+      "imageCredit": "Buffalo Bills badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134918",
+      "meta": {
+        "division": "AFC East"
+      },
+      "imageGround": "#00338D"
+    },
+    {
+      "id": "miami-dolphins",
+      "name": "Miami Dolphins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/e803xt1784722221.png",
+      "imageUrl": "img/c/nfl-teams/miami-dolphins.webp",
+      "imageCredit": "Miami Dolphins badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134919",
+      "meta": {
+        "division": "AFC East"
+      },
+      "imageGround": "#008E97"
+    },
+    {
+      "id": "new-england-patriots",
+      "name": "New England Patriots",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xtwxyt1421431860.png",
+      "imageUrl": "img/c/nfl-teams/new-england-patriots.webp",
+      "imageCredit": "New England Patriots badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134920",
+      "meta": {
+        "division": "AFC East"
+      },
+      "imageGround": "#002244"
+    },
+    {
+      "id": "new-york-jets",
+      "name": "New York Jets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/6bnwoc1784751677.png",
+      "imageUrl": "img/c/nfl-teams/new-york-jets.webp",
+      "imageCredit": "New York Jets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134921",
+      "meta": {
+        "division": "AFC East"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "baltimore-ravens",
+      "name": "Baltimore Ravens",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/einz3p1546172463.png",
+      "imageUrl": "img/c/nfl-teams/baltimore-ravens.webp",
+      "imageCredit": "Baltimore Ravens badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134922",
+      "meta": {
+        "division": "AFC North"
+      },
+      "imageGround": "#231076"
+    },
+    {
+      "id": "cincinnati-bengals",
+      "name": "Cincinnati Bengals",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/h1ce8y1784717263.png",
+      "imageUrl": "img/c/nfl-teams/cincinnati-bengals.webp",
+      "imageCredit": "Cincinnati Bengals badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134923",
+      "meta": {
+        "division": "AFC North"
+      },
+      "imageGround": "#FB4F14"
+    },
+    {
+      "id": "cleveland-browns",
+      "name": "Cleveland Browns",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/g7qhkz1784717593.png",
+      "imageUrl": "img/c/nfl-teams/cleveland-browns.webp",
+      "imageCredit": "Cleveland Browns badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134924",
+      "meta": {
+        "division": "AFC North"
+      },
+      "imageGround": "#FB4F14"
+    },
+    {
+      "id": "pittsburgh-steelers",
+      "name": "Pittsburgh Steelers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/2975411515853129.png",
+      "imageUrl": "img/c/nfl-teams/pittsburgh-steelers.webp",
+      "imageCredit": "Pittsburgh Steelers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134925",
+      "meta": {
+        "division": "AFC North"
+      },
+      "imageGround": "#FFB612"
+    },
+    {
+      "id": "houston-texans",
+      "name": "Houston Texans",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/o71ce41784719551.png",
+      "imageUrl": "img/c/nfl-teams/houston-texans.webp",
+      "imageCredit": "Houston Texans badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134926",
+      "meta": {
+        "division": "AFC South"
+      },
+      "imageGround": "#03202F"
+    },
+    {
+      "id": "indianapolis-colts",
+      "name": "Indianapolis Colts",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/im99lm1784720368.png",
+      "imageUrl": "img/c/nfl-teams/indianapolis-colts.webp",
+      "imageCredit": "Indianapolis Colts badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134927",
+      "meta": {
+        "division": "AFC South"
+      },
+      "imageGround": "#002C5F"
+    },
+    {
+      "id": "jacksonville-jaguars",
+      "name": "Jacksonville Jaguars",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/0mrsd41546427902.png",
+      "imageUrl": "img/c/nfl-teams/jacksonville-jaguars.webp",
+      "imageCredit": "Jacksonville Jaguars badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134928",
+      "meta": {
+        "division": "AFC South"
+      },
+      "imageGround": "#006778"
+    },
+    {
+      "id": "tennessee-titans",
+      "name": "Tennessee Titans",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/3td0f41779180767.png",
+      "imageUrl": "img/c/nfl-teams/tennessee-titans.webp",
+      "imageCredit": "Tennessee Titans badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134929",
+      "meta": {
+        "division": "AFC South"
+      },
+      "imageGround": "#4495D2"
+    },
+    {
+      "id": "denver-broncos",
+      "name": "Denver Broncos",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/zy3m9v1784718707.png",
+      "imageUrl": "img/c/nfl-teams/denver-broncos.webp",
+      "imageCredit": "Denver Broncos badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134930",
+      "meta": {
+        "division": "AFC West"
+      },
+      "imageGround": "#002244"
+    },
+    {
+      "id": "kansas-city-chiefs",
+      "name": "Kansas City Chiefs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/n58gp51784720929.png",
+      "imageUrl": "img/c/nfl-teams/kansas-city-chiefs.webp",
+      "imageCredit": "Kansas City Chiefs badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134931",
+      "meta": {
+        "division": "AFC West"
+      },
+      "imageGround": "#E31837"
+    },
+    {
+      "id": "las-vegas-raiders",
+      "name": "Las Vegas Raiders",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/4t8xtk1784721179.png",
+      "imageUrl": "img/c/nfl-teams/las-vegas-raiders.webp",
+      "imageCredit": "Las Vegas Raiders badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134932",
+      "meta": {
+        "division": "AFC West"
+      },
+      "imageGround": "#000000"
+    },
+    {
+      "id": "los-angeles-chargers",
+      "name": "Los Angeles Chargers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wmi40u1784721460.png",
+      "imageUrl": "img/c/nfl-teams/los-angeles-chargers.webp",
+      "imageCredit": "Los Angeles Chargers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135908",
+      "meta": {
+        "division": "AFC West"
+      },
+      "imageGround": "#0073CF"
+    },
+    {
+      "id": "dallas-cowboys",
+      "name": "Dallas Cowboys",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/76ew3c1784718447.png",
+      "imageUrl": "img/c/nfl-teams/dallas-cowboys.webp",
+      "imageCredit": "Dallas Cowboys badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134934",
+      "meta": {
+        "division": "NFC East"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "new-york-giants",
+      "name": "New York Giants",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/i9muak1784751331.png",
+      "imageUrl": "img/c/nfl-teams/new-york-giants.webp",
+      "imageCredit": "New York Giants badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134935",
+      "meta": {
+        "division": "NFC East"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "philadelphia-eagles",
+      "name": "Philadelphia Eagles",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/pnpybf1515852421.png",
+      "imageUrl": "img/c/nfl-teams/philadelphia-eagles.webp",
+      "imageCredit": "Philadelphia Eagles badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134936",
+      "meta": {
+        "division": "NFC East"
+      },
+      "imageGround": "#004C54"
+    },
+    {
+      "id": "washington-commanders",
+      "name": "Washington Commanders",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/rn0c7v1643826119.png",
+      "imageUrl": "img/c/nfl-teams/washington-commanders.webp",
+      "imageCredit": "Washington Commanders badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134937",
+      "meta": {
+        "division": "NFC East"
+      },
+      "imageGround": "#5A1414"
+    },
+    {
+      "id": "chicago-bears",
+      "name": "Chicago Bears",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/0m51zd1784716955.png",
+      "imageUrl": "img/c/nfl-teams/chicago-bears.webp",
+      "imageCredit": "Chicago Bears badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134938",
+      "meta": {
+        "division": "NFC North"
+      },
+      "imageGround": "#0B162A"
+    },
+    {
+      "id": "detroit-lions",
+      "name": "Detroit Lions",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/lgsgkr1546168257.png",
+      "imageUrl": "img/c/nfl-teams/detroit-lions.webp",
+      "imageCredit": "Detroit Lions badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134939",
+      "meta": {
+        "division": "NFC North"
+      },
+      "imageGround": "#005A8B"
+    },
+    {
+      "id": "green-bay-packers",
+      "name": "Green Bay Packers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/uwbfw01784719173.png",
+      "imageUrl": "img/c/nfl-teams/green-bay-packers.webp",
+      "imageCredit": "Green Bay Packers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134940",
+      "meta": {
+        "division": "NFC North"
+      },
+      "imageGround": "#203731"
+    },
+    {
+      "id": "minnesota-vikings",
+      "name": "Minnesota Vikings",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/nyp3ev1784722510.png",
+      "imageUrl": "img/c/nfl-teams/minnesota-vikings.webp",
+      "imageCredit": "Minnesota Vikings badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134941",
+      "meta": {
+        "division": "NFC North"
+      },
+      "imageGround": "#4F2683"
+    },
+    {
+      "id": "atlanta-falcons",
+      "name": "Atlanta Falcons",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/9ucfd41784714178.png",
+      "imageUrl": "img/c/nfl-teams/atlanta-falcons.webp",
+      "imageCredit": "Atlanta Falcons badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134942",
+      "meta": {
+        "division": "NFC South"
+      },
+      "imageGround": "#A71930"
+    },
+    {
+      "id": "carolina-panthers",
+      "name": "Carolina Panthers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/kbqini1784716157.png",
+      "imageUrl": "img/c/nfl-teams/carolina-panthers.webp",
+      "imageCredit": "Carolina Panthers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134943",
+      "meta": {
+        "division": "NFC South"
+      },
+      "imageGround": "#0085CA"
+    },
+    {
+      "id": "new-orleans-saints",
+      "name": "New Orleans Saints",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/nd46c71537821337.png",
+      "imageUrl": "img/c/nfl-teams/new-orleans-saints.webp",
+      "imageCredit": "New Orleans Saints badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134944",
+      "meta": {
+        "division": "NFC South"
+      },
+      "imageGround": "#9F8958"
+    },
+    {
+      "id": "tampa-bay-buccaneers",
+      "name": "Tampa Bay Buccaneers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/2dfpdl1537820969.png",
+      "imageUrl": "img/c/nfl-teams/tampa-bay-buccaneers.webp",
+      "imageCredit": "Tampa Bay Buccaneers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134945",
+      "meta": {
+        "division": "NFC South"
+      },
+      "imageGround": "#D50A0A"
+    },
+    {
+      "id": "arizona-cardinals",
+      "name": "Arizona Cardinals",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/i1g1wg1784712239.png",
+      "imageUrl": "img/c/nfl-teams/arizona-cardinals.webp",
+      "imageCredit": "Arizona Cardinals badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134946",
+      "meta": {
+        "division": "NFC West"
+      },
+      "imageGround": "#97233F"
+    },
+    {
+      "id": "los-angeles-rams",
+      "name": "Los Angeles Rams",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ojw15x1784721865.png",
+      "imageUrl": "img/c/nfl-teams/los-angeles-rams.webp",
+      "imageCredit": "Los Angeles Rams badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135907",
+      "meta": {
+        "division": "NFC West"
+      },
+      "imageGround": "#FFD100"
+    },
+    {
+      "id": "san-francisco-49ers",
+      "name": "San Francisco 49ers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/bqbtg61539537328.png",
+      "imageUrl": "img/c/nfl-teams/san-francisco-49ers.webp",
+      "imageCredit": "San Francisco 49ers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134948",
+      "meta": {
+        "division": "NFC West"
+      },
+      "imageGround": "#AA0000"
+    },
+    {
+      "id": "seattle-seahawks",
+      "name": "Seattle Seahawks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/1t84c51784752684.png",
+      "imageUrl": "img/c/nfl-teams/seattle-seahawks.webp",
+      "imageCredit": "Seattle Seahawks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134949",
+      "meta": {
+        "division": "NFC West"
+      },
+      "imageGround": "#002244"
+    }
+  ]
+}

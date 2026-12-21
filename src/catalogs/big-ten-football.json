@@ -1,0 +1,226 @@
+{
+  "id": "big-ten-football",
+  "name": "Big Ten Football",
+  "tagline": "Coast to coast now. All 18 programs.",
+  "subcategories": [
+    "teams-dynasties"
+  ],
+  "items": [
+    {
+      "id": "illinois-fighting-illini",
+      "name": "Illinois Fighting Illini",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/qmgdlg1564336005.png",
+      "imageUrl": "img/c/big-ten-football/illinois-fighting-illini.webp",
+      "imageCredit": "Illinois badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136896",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#13294B"
+    },
+    {
+      "id": "indiana-hoosiers",
+      "name": "Indiana Hoosiers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/pwcsog1564336028.png",
+      "imageUrl": "img/c/big-ten-football/indiana-hoosiers.webp",
+      "imageCredit": "Indiana badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136897",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "iowa-hawkeyes",
+      "name": "Iowa Hawkeyes",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/hl927m1740945744.png",
+      "imageUrl": "img/c/big-ten-football/iowa-hawkeyes.webp",
+      "imageCredit": "Iowa badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136898",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#1C1C1C"
+    },
+    {
+      "id": "maryland-terrapins",
+      "name": "Maryland Terrapins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/n5usgw1738413354.png",
+      "imageUrl": "img/c/big-ten-football/maryland-terrapins.webp",
+      "imageCredit": "Maryland badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136910",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#E03A3E"
+    },
+    {
+      "id": "michigan-wolverines",
+      "name": "Michigan Wolverines",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/17dz0w1666300696.png",
+      "imageUrl": "img/c/big-ten-football/michigan-wolverines.webp",
+      "imageCredit": "Michigan badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136915",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#00274C"
+    },
+    {
+      "id": "michigan-state-spartans",
+      "name": "Michigan State Spartans",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wbzj2y1720216394.png",
+      "imageUrl": "img/c/big-ten-football/michigan-state-spartans.webp",
+      "imageCredit": "Michigan State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148636",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "minnesota-golden-gophers",
+      "name": "Minnesota Golden Gophers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/yi3r291564336279.png",
+      "imageUrl": "img/c/big-ten-football/minnesota-golden-gophers.webp",
+      "imageCredit": "Minnesota badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136918",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#7A0019"
+    },
+    {
+      "id": "nebraska-cornhuskers",
+      "name": "Nebraska Cornhuskers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ji985m1666432245.png",
+      "imageUrl": "img/c/big-ten-football/nebraska-cornhuskers.webp",
+      "imageCredit": "Nebraska badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136923",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#E41C38"
+    },
+    {
+      "id": "northwestern-wildcats",
+      "name": "Northwestern Wildcats",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/k26rrt1642618418.png",
+      "imageUrl": "img/c/big-ten-football/northwestern-wildcats.webp",
+      "imageCredit": "Northwestern badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136932",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "ohio-state-buckeyes",
+      "name": "Ohio State Buckeyes",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/71u21z1721419924.png",
+      "imageUrl": "img/c/big-ten-football/ohio-state-buckeyes.webp",
+      "imageCredit": "Ohio State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148647",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#BB0000"
+    },
+    {
+      "id": "oregon-ducks",
+      "name": "Oregon Ducks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/p7qmdy1564336566.png",
+      "imageUrl": "img/c/big-ten-football/oregon-ducks.webp",
+      "imageCredit": "Oregon badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136938",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#FEE123"
+    },
+    {
+      "id": "penn-state-nittany-lions",
+      "name": "Penn State Nittany Lions",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/f8vg3q1721417889.png",
+      "imageUrl": "img/c/big-ten-football/penn-state-nittany-lions.webp",
+      "imageCredit": "Penn State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148649",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#041E42"
+    },
+    {
+      "id": "purdue-boilermakers",
+      "name": "Purdue Boilermakers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/mgmssw1641184671.png",
+      "imageUrl": "img/c/big-ten-football/purdue-boilermakers.webp",
+      "imageCredit": "Purdue badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136942",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#1C1C1C"
+    },
+    {
+      "id": "rutgers-scarlet-knights",
+      "name": "Rutgers Scarlet Knights",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/5vmsmr1564336642.png",
+      "imageUrl": "img/c/big-ten-football/rutgers-scarlet-knights.webp",
+      "imageCredit": "Rutgers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136944",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#CC0033"
+    },
+    {
+      "id": "ucla-bruins",
+      "name": "UCLA Bruins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/dd0bea1567109356.png",
+      "imageUrl": "img/c/big-ten-football/ucla-bruins.webp",
+      "imageCredit": "UCLA badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136873",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#FFD100"
+    },
+    {
+      "id": "usc-trojans",
+      "name": "USC Trojans",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/4403h51564337013.png",
+      "imageUrl": "img/c/big-ten-football/usc-trojans.webp",
+      "imageCredit": "USC badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136950",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#990000"
+    },
+    {
+      "id": "washington-huskies",
+      "name": "Washington Huskies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/9smu951564337111.png",
+      "imageUrl": "img/c/big-ten-football/washington-huskies.webp",
+      "imageCredit": "Washington badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136974",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#4B2E83"
+    },
+    {
+      "id": "wisconsin-badgers",
+      "name": "Wisconsin Badgers",
+      "imageFile": "Wisconsin_Badgers_logo.svg",
+      "imageUrl": "img/c/big-ten-football/wisconsin-badgers.webp",
+      "imageCredit": "Board of Regents of the University of Wisconsin System / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wisconsin_Badgers_logo.svg",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    }
+  ]
+}

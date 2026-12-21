@@ -1,0 +1,635 @@
+{
+  "id": "college-football-programs",
+  "name": "College Football Programs",
+  "tagline": "The SEC, Big Ten and ACC, plus Notre Dame.",
+  "subcategories": [
+    "teams-dynasties"
+  ],
+  "maxItems": 60,
+  "items": [
+    {
+      "id": "alabama-crimson-tide",
+      "name": "Alabama Crimson Tide",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/9phwqo1564335442.png",
+      "imageUrl": "img/c/college-football-programs/alabama-crimson-tide.webp",
+      "imageCredit": "Alabama badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136168",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#9E1B32"
+    },
+    {
+      "id": "arkansas-razorbacks",
+      "name": "Arkansas Razorbacks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ld6vr01564335507.png",
+      "imageUrl": "img/c/college-football-programs/arkansas-razorbacks.webp",
+      "imageCredit": "Arkansas badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136173",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#9D2235"
+    },
+    {
+      "id": "auburn-tigers",
+      "name": "Auburn Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/tfd71j1564335548.png",
+      "imageUrl": "img/c/college-football-programs/auburn-tigers.webp",
+      "imageCredit": "Auburn badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136864",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#0C2340"
+    },
+    {
+      "id": "florida-gators",
+      "name": "Florida Gators",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/13ybv61564335868.png",
+      "imageUrl": "img/c/college-football-programs/florida-gators.webp",
+      "imageCredit": "Florida badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136887",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#0021A5"
+    },
+    {
+      "id": "georgia-bulldogs",
+      "name": "Georgia Bulldogs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/so7nct1641185101.png",
+      "imageUrl": "img/c/college-football-programs/georgia-bulldogs.webp",
+      "imageCredit": "Georgia badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/137104",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#BA0C2F"
+    },
+    {
+      "id": "kentucky-wildcats",
+      "name": "Kentucky Wildcats",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/zbfves1564336111.png",
+      "imageUrl": "img/c/college-football-programs/kentucky-wildcats.webp",
+      "imageCredit": "Kentucky badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136903",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#0033A0"
+    },
+    {
+      "id": "lsu-tigers",
+      "name": "LSU Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/jcj91i1564336177.png",
+      "imageUrl": "img/c/college-football-programs/lsu-tigers.webp",
+      "imageCredit": "LSU badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136905",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "mississippi-state-bulldogs",
+      "name": "Mississippi State Bulldogs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/76t8hm1720336193.png",
+      "imageUrl": "img/c/college-football-programs/mississippi-state-bulldogs.webp",
+      "imageCredit": "Mississippi State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136920",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#660000"
+    },
+    {
+      "id": "missouri-tigers",
+      "name": "Missouri Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/v6yj6j1583938260.png",
+      "imageUrl": "img/c/college-football-programs/missouri-tigers.webp",
+      "imageCredit": "Missouri badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138507",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#222222"
+    },
+    {
+      "id": "oklahoma-sooners",
+      "name": "Oklahoma Sooners",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/8mom0n1583961135.png",
+      "imageUrl": "img/c/college-football-programs/oklahoma-sooners.webp",
+      "imageCredit": "Oklahoma badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138591",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "ole-miss-rebels",
+      "name": "Ole Miss Rebels",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/l74mp21564336550.png",
+      "imageUrl": "img/c/college-football-programs/ole-miss-rebels.webp",
+      "imageCredit": "Ole Miss badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136919",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "south-carolina-gamecocks",
+      "name": "South Carolina Gamecocks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/pe9me11584717267.png",
+      "imageUrl": "img/c/college-football-programs/south-carolina-gamecocks.webp",
+      "imageCredit": "South Carolina badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138508",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#73000A"
+    },
+    {
+      "id": "tennessee-volunteers",
+      "name": "Tennessee Volunteers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/3ph0z91564336782.png",
+      "imageUrl": "img/c/college-football-programs/tennessee-volunteers.webp",
+      "imageCredit": "Tennessee badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136957",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "texas-longhorns",
+      "name": "Texas Longhorns",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ji7fzc1583873324.png",
+      "imageUrl": "img/c/college-football-programs/texas-longhorns.webp",
+      "imageCredit": "Texas badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138594",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "texas-am-aggies",
+      "name": "Texas A&M Aggies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/tsu3lj1564336806.png",
+      "imageUrl": "img/c/college-football-programs/texas-am-aggies.webp",
+      "imageCredit": "Texas A and M badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136959",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#500000"
+    },
+    {
+      "id": "vanderbilt-commodores",
+      "name": "Vanderbilt Commodores",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wv46q31586289942.png",
+      "imageUrl": "img/c/college-football-programs/vanderbilt-commodores.webp",
+      "imageCredit": "Vanderbilt badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138511",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#1C1C1C"
+    },
+    {
+      "id": "illinois-fighting-illini",
+      "name": "Illinois Fighting Illini",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/qmgdlg1564336005.png",
+      "imageUrl": "img/c/college-football-programs/illinois-fighting-illini.webp",
+      "imageCredit": "Illinois badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136896",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#13294B"
+    },
+    {
+      "id": "indiana-hoosiers",
+      "name": "Indiana Hoosiers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/pwcsog1564336028.png",
+      "imageUrl": "img/c/college-football-programs/indiana-hoosiers.webp",
+      "imageCredit": "Indiana badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136897",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "iowa-hawkeyes",
+      "name": "Iowa Hawkeyes",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/hl927m1740945744.png",
+      "imageUrl": "img/c/college-football-programs/iowa-hawkeyes.webp",
+      "imageCredit": "Iowa badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136898",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#1C1C1C"
+    },
+    {
+      "id": "maryland-terrapins",
+      "name": "Maryland Terrapins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/n5usgw1738413354.png",
+      "imageUrl": "img/c/college-football-programs/maryland-terrapins.webp",
+      "imageCredit": "Maryland badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136910",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#E03A3E"
+    },
+    {
+      "id": "michigan-wolverines",
+      "name": "Michigan Wolverines",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/17dz0w1666300696.png",
+      "imageUrl": "img/c/college-football-programs/michigan-wolverines.webp",
+      "imageCredit": "Michigan badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136915",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#00274C"
+    },
+    {
+      "id": "michigan-state-spartans",
+      "name": "Michigan State Spartans",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wbzj2y1720216394.png",
+      "imageUrl": "img/c/college-football-programs/michigan-state-spartans.webp",
+      "imageCredit": "Michigan State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148636",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "minnesota-golden-gophers",
+      "name": "Minnesota Golden Gophers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/yi3r291564336279.png",
+      "imageUrl": "img/c/college-football-programs/minnesota-golden-gophers.webp",
+      "imageCredit": "Minnesota badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136918",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#7A0019"
+    },
+    {
+      "id": "nebraska-cornhuskers",
+      "name": "Nebraska Cornhuskers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ji985m1666432245.png",
+      "imageUrl": "img/c/college-football-programs/nebraska-cornhuskers.webp",
+      "imageCredit": "Nebraska badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136923",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#E41C38"
+    },
+    {
+      "id": "northwestern-wildcats",
+      "name": "Northwestern Wildcats",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/k26rrt1642618418.png",
+      "imageUrl": "img/c/college-football-programs/northwestern-wildcats.webp",
+      "imageCredit": "Northwestern badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136932",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "ohio-state-buckeyes",
+      "name": "Ohio State Buckeyes",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/71u21z1721419924.png",
+      "imageUrl": "img/c/college-football-programs/ohio-state-buckeyes.webp",
+      "imageCredit": "Ohio State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148647",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#BB0000"
+    },
+    {
+      "id": "oregon-ducks",
+      "name": "Oregon Ducks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/p7qmdy1564336566.png",
+      "imageUrl": "img/c/college-football-programs/oregon-ducks.webp",
+      "imageCredit": "Oregon badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136938",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#FEE123"
+    },
+    {
+      "id": "penn-state-nittany-lions",
+      "name": "Penn State Nittany Lions",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/f8vg3q1721417889.png",
+      "imageUrl": "img/c/college-football-programs/penn-state-nittany-lions.webp",
+      "imageCredit": "Penn State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148649",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#041E42"
+    },
+    {
+      "id": "purdue-boilermakers",
+      "name": "Purdue Boilermakers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/mgmssw1641184671.png",
+      "imageUrl": "img/c/college-football-programs/purdue-boilermakers.webp",
+      "imageCredit": "Purdue badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136942",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#1C1C1C"
+    },
+    {
+      "id": "rutgers-scarlet-knights",
+      "name": "Rutgers Scarlet Knights",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/5vmsmr1564336642.png",
+      "imageUrl": "img/c/college-football-programs/rutgers-scarlet-knights.webp",
+      "imageCredit": "Rutgers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136944",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#CC0033"
+    },
+    {
+      "id": "ucla-bruins",
+      "name": "UCLA Bruins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/dd0bea1567109356.png",
+      "imageUrl": "img/c/college-football-programs/ucla-bruins.webp",
+      "imageCredit": "UCLA badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136873",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#FFD100"
+    },
+    {
+      "id": "usc-trojans",
+      "name": "USC Trojans",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/4403h51564337013.png",
+      "imageUrl": "img/c/college-football-programs/usc-trojans.webp",
+      "imageCredit": "USC badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136950",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#990000"
+    },
+    {
+      "id": "washington-huskies",
+      "name": "Washington Huskies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/9smu951564337111.png",
+      "imageUrl": "img/c/college-football-programs/washington-huskies.webp",
+      "imageCredit": "Washington badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136974",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#4B2E83"
+    },
+    {
+      "id": "wisconsin-badgers",
+      "name": "Wisconsin Badgers",
+      "imageFile": "Wisconsin_Badgers_logo.svg",
+      "imageUrl": "img/c/college-football-programs/wisconsin-badgers.webp",
+      "imageCredit": "Board of Regents of the University of Wisconsin System / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wisconsin_Badgers_logo.svg",
+      "meta": {
+        "conference": "Big Ten"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "boston-college-eagles",
+      "name": "Boston College Eagles",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/f93dro1720214353.png",
+      "imageUrl": "img/c/college-football-programs/boston-college-eagles.webp",
+      "imageCredit": "Boston College badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148614",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#98002E"
+    },
+    {
+      "id": "california-golden-bears",
+      "name": "California Golden Bears",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/l4qxzs1564335666.png",
+      "imageUrl": "img/c/college-football-programs/california-golden-bears.webp",
+      "imageCredit": "California badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136872",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#FDB515"
+    },
+    {
+      "id": "clemson-tigers",
+      "name": "Clemson Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/uj6mri1564335728.png",
+      "imageUrl": "img/c/college-football-programs/clemson-tigers.webp",
+      "imageCredit": "Clemson badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136878",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#522D80"
+    },
+    {
+      "id": "duke-blue-devils",
+      "name": "Duke Blue Devils",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/lw480n1564335789.png",
+      "imageUrl": "img/c/college-football-programs/duke-blue-devils.webp",
+      "imageCredit": "Duke badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136883",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "florida-state-seminoles",
+      "name": "Florida State Seminoles",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/e5uzkd1642618216.png",
+      "imageUrl": "img/c/college-football-programs/florida-state-seminoles.webp",
+      "imageCredit": "Florida State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136889",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#782F40"
+    },
+    {
+      "id": "georgia-tech-yellow-jackets",
+      "name": "Georgia Tech Yellow Jackets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/djodog1642631369.png",
+      "imageUrl": "img/c/college-football-programs/georgia-tech-yellow-jackets.webp",
+      "imageCredit": "Georgia Tech badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136893",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#003057"
+    },
+    {
+      "id": "louisville-cardinals",
+      "name": "Louisville Cardinals",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/eb6qjl1564336166.png",
+      "imageUrl": "img/c/college-football-programs/louisville-cardinals.webp",
+      "imageCredit": "Louisville badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136908",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#AD0000"
+    },
+    {
+      "id": "miami-hurricanes",
+      "name": "Miami Hurricanes",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/0kqdcr1564336226.png",
+      "imageUrl": "img/c/college-football-programs/miami-hurricanes.webp",
+      "imageCredit": "Miami (FL) badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136913",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#005030"
+    },
+    {
+      "id": "nc-state-wolfpack",
+      "name": "NC State Wolfpack",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ruwa1o1641184063.png",
+      "imageUrl": "img/c/college-football-programs/nc-state-wolfpack.webp",
+      "imageCredit": "NC State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136929",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#CC0000"
+    },
+    {
+      "id": "north-carolina-tar-heels",
+      "name": "North Carolina Tar Heels",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/bo1lhk1584718020.png",
+      "imageUrl": "img/c/college-football-programs/north-carolina-tar-heels.webp",
+      "imageCredit": "North Carolina badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138617",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#4B9CD3"
+    },
+    {
+      "id": "pittsburgh-panthers",
+      "name": "Pittsburgh Panthers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/x3hydm1568478796.png",
+      "imageUrl": "img/c/college-football-programs/pittsburgh-panthers.webp",
+      "imageCredit": "Pittsburgh badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136941",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#003594"
+    },
+    {
+      "id": "smu-mustangs",
+      "name": "SMU Mustangs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/csw4ek1564336678.png",
+      "imageUrl": "img/c/college-football-programs/smu-mustangs.webp",
+      "imageCredit": "SMU badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136951",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#0033A0"
+    },
+    {
+      "id": "stanford-cardinal",
+      "name": "Stanford Cardinal",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/47vwmx1564336739.png",
+      "imageUrl": "img/c/college-football-programs/stanford-cardinal.webp",
+      "imageCredit": "Stanford badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136953",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#8C1515"
+    },
+    {
+      "id": "syracuse-orange",
+      "name": "Syracuse Orange",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/0y48xp1584716205.png",
+      "imageUrl": "img/c/college-football-programs/syracuse-orange.webp",
+      "imageCredit": "Syracuse badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138621",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#D44500"
+    },
+    {
+      "id": "virginia-cavaliers",
+      "name": "Virginia Cavaliers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/2cvvb01641184446.png",
+      "imageUrl": "img/c/college-football-programs/virginia-cavaliers.webp",
+      "imageCredit": "Virginia badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136971",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "virginia-tech-hokies",
+      "name": "Virginia Tech Hokies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/hwesp71564337090.png",
+      "imageUrl": "img/c/college-football-programs/virginia-tech-hokies.webp",
+      "imageCredit": "Virginia Tech badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136972",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#630031"
+    },
+    {
+      "id": "wake-forest-demon-deacons",
+      "name": "Wake Forest Demon Deacons",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/isj3r11564337101.png",
+      "imageUrl": "img/c/college-football-programs/wake-forest-demon-deacons.webp",
+      "imageCredit": "Wake Forest badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136973",
+      "meta": {
+        "conference": "ACC"
+      },
+      "imageGround": "#1C1C1C"
+    },
+    {
+      "id": "notre-dame-fighting-irish",
+      "name": "Notre Dame Fighting Irish",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xxpl7d1721383675.png",
+      "imageUrl": "img/c/college-football-programs/notre-dame-fighting-irish.webp",
+      "imageCredit": "Notre Dame badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148646",
+      "meta": {
+        "conference": "Independent"
+      },
+      "imageGround": "#0C2340"
+    }
+  ]
+}

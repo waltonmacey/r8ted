@@ -30,9 +30,12 @@ const WH = 675
 // on a plain ground rather than cropped.
 export const isLogo = (file) => /\.svg$/i.test(file) || /logo|wordmark|icon|emblem|symbol|badge|flag_of|cutout|\/render\//i.test(file)
 
-async function logoOnGround(buf, width, height) {
+// `ground`, a hex color such as a team's, replaces the automatic dark or
+// light ground and leaves a little more room around the logo.
+async function logoOnGround(buf, width, height, ground) {
+  const scale = ground ? 0.72 : 0.8
   const inner = await sharp(buf, { density: 300 })
-    .resize(Math.round(width * 0.8), Math.round(height * 0.8), { fit: 'inside', withoutEnlargement: false })
+    .resize(Math.round(width * scale), Math.round(height * scale), { fit: 'inside', withoutEnlargement: false })
     .png()
     .toBuffer()
   // A mostly dark logo (Uber, Kith) disappears on the dark ground, so it gets
@@ -46,7 +49,7 @@ async function logoOnGround(buf, width, height) {
     weight += a
   }
   const dark = weight > 0 && lum / weight < 90
-  return sharp({ create: { width, height, channels: 4, background: dark ? '#ecebe7' : '#1c1c1e' } }).composite([
+  return sharp({ create: { width, height, channels: 4, background: ground || (dark ? '#ecebe7' : '#1c1c1e') } }).composite([
     { input: inner, gravity: 'center' },
   ])
 }
@@ -64,11 +67,11 @@ async function cropWide(buf, focus) {
   return sharp(data).extract({ left: 0, top, width: info.width, height }).resize(WW, WH)
 }
 
-async function writeImage(buf, file, dest, logo = isLogo(file)) {
+async function writeImage(buf, file, dest, logo = isLogo(file), ground) {
   fs.mkdirSync(path.dirname(dest), { recursive: true })
-  const card = logo ? await logoOnGround(buf, W, H) : sharp(buf).resize(W, H, { fit: 'cover', position: sharp.strategy.attention })
+  const card = logo ? await logoOnGround(buf, W, H, ground) : sharp(buf).resize(W, H, { fit: 'cover', position: sharp.strategy.attention })
   await card.webp({ quality: 78 }).toFile(dest)
-  const wide = logo ? await logoOnGround(buf, WW, WH) : sharp(buf).resize(WW, WH, { fit: 'cover', position: sharp.strategy.attention })
+  const wide = logo ? await logoOnGround(buf, WW, WH, ground) : sharp(buf).resize(WW, WH, { fit: 'cover', position: sharp.strategy.attention })
   await wide.webp({ quality: 64 }).toFile(wideOf(dest))
 }
 
@@ -106,7 +109,7 @@ export async function applyImage(catId, item, file, info = null) {
   const dest = path.join(ROOT, 'public', rel)
   const current = item.imageFile === file && item.imageUrl === rel && fs.existsSync(dest) && fs.existsSync(wideOf(dest))
   if (!current) {
-    await writeImage(await original(catId, item.id, file, info?.thumb), file, dest)
+    await writeImage(await original(catId, item.id, file, info?.thumb), file, dest, isLogo(file), item.imageGround)
     // The focus belongs to the old picture. The same picture rebuilt keeps it.
     if (item.imageFile !== file) delete item.wideFocus
     else if (typeof item.wideFocus === 'number') await recropWide(catId, item)

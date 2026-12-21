@@ -1,0 +1,202 @@
+{
+  "id": "sec-football",
+  "name": "SEC Football",
+  "tagline": "It just means more. All 16 programs.",
+  "subcategories": [
+    "teams-dynasties"
+  ],
+  "items": [
+    {
+      "id": "alabama-crimson-tide",
+      "name": "Alabama Crimson Tide",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/9phwqo1564335442.png",
+      "imageUrl": "img/c/sec-football/alabama-crimson-tide.webp",
+      "imageCredit": "Alabama badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136168",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#9E1B32"
+    },
+    {
+      "id": "arkansas-razorbacks",
+      "name": "Arkansas Razorbacks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ld6vr01564335507.png",
+      "imageUrl": "img/c/sec-football/arkansas-razorbacks.webp",
+      "imageCredit": "Arkansas badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136173",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#9D2235"
+    },
+    {
+      "id": "auburn-tigers",
+      "name": "Auburn Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/tfd71j1564335548.png",
+      "imageUrl": "img/c/sec-football/auburn-tigers.webp",
+      "imageCredit": "Auburn badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136864",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#0C2340"
+    },
+    {
+      "id": "florida-gators",
+      "name": "Florida Gators",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/13ybv61564335868.png",
+      "imageUrl": "img/c/sec-football/florida-gators.webp",
+      "imageCredit": "Florida badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136887",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#0021A5"
+    },
+    {
+      "id": "georgia-bulldogs",
+      "name": "Georgia Bulldogs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/so7nct1641185101.png",
+      "imageUrl": "img/c/sec-football/georgia-bulldogs.webp",
+      "imageCredit": "Georgia badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/137104",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#BA0C2F"
+    },
+    {
+      "id": "kentucky-wildcats",
+      "name": "Kentucky Wildcats",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/zbfves1564336111.png",
+      "imageUrl": "img/c/sec-football/kentucky-wildcats.webp",
+      "imageCredit": "Kentucky badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136903",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#0033A0"
+    },
+    {
+      "id": "lsu-tigers",
+      "name": "LSU Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/jcj91i1564336177.png",
+      "imageUrl": "img/c/sec-football/lsu-tigers.webp",
+      "imageCredit": "LSU badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136905",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "mississippi-state-bulldogs",
+      "name": "Mississippi State Bulldogs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/76t8hm1720336193.png",
+      "imageUrl": "img/c/sec-football/mississippi-state-bulldogs.webp",
+      "imageCredit": "Mississippi State badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136920",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#660000"
+    },
+    {
+      "id": "missouri-tigers",
+      "name": "Missouri Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/v6yj6j1583938260.png",
+      "imageUrl": "img/c/sec-football/missouri-tigers.webp",
+      "imageCredit": "Missouri badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138507",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#222222"
+    },
+    {
+      "id": "oklahoma-sooners",
+      "name": "Oklahoma Sooners",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/8mom0n1583961135.png",
+      "imageUrl": "img/c/sec-football/oklahoma-sooners.webp",
+      "imageCredit": "Oklahoma badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138591",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "ole-miss-rebels",
+      "name": "Ole Miss Rebels",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/l74mp21564336550.png",
+      "imageUrl": "img/c/sec-football/ole-miss-rebels.webp",
+      "imageCredit": "Ole Miss badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136919",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "south-carolina-gamecocks",
+      "name": "South Carolina Gamecocks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/pe9me11584717267.png",
+      "imageUrl": "img/c/sec-football/south-carolina-gamecocks.webp",
+      "imageCredit": "South Carolina badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138508",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#73000A"
+    },
+    {
+      "id": "tennessee-volunteers",
+      "name": "Tennessee Volunteers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/3ph0z91564336782.png",
+      "imageUrl": "img/c/sec-football/tennessee-volunteers.webp",
+      "imageCredit": "Tennessee badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136957",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "texas-longhorns",
+      "name": "Texas Longhorns",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ji7fzc1583873324.png",
+      "imageUrl": "img/c/sec-football/texas-longhorns.webp",
+      "imageCredit": "Texas badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138594",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "texas-am-aggies",
+      "name": "Texas A&M Aggies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/tsu3lj1564336806.png",
+      "imageUrl": "img/c/sec-football/texas-am-aggies.webp",
+      "imageCredit": "Texas A and M badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/136959",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#500000"
+    },
+    {
+      "id": "vanderbilt-commodores",
+      "name": "Vanderbilt Commodores",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wv46q31586289942.png",
+      "imageUrl": "img/c/sec-football/vanderbilt-commodores.webp",
+      "imageCredit": "Vanderbilt badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/138511",
+      "meta": {
+        "conference": "SEC"
+      },
+      "imageGround": "#1C1C1C"
+    }
+  ]
+}

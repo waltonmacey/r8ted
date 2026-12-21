@@ -58,7 +58,11 @@ for (const f of files) {
     continue;
   }
   if (cat.items.length < 10) warn(f, `only ${cat.items.length} items (guide says 10 to 20)`);
-  if (cat.items.length > 25) err(f, `${cat.items.length} items exceeds hard ceiling of 25`);
+  // 32 fits a whole pro league. A catalog may set its own higher maxItems
+  // (the combined college list), capped at 64.
+  const ceiling = cat.maxItems === undefined ? 32 : cat.maxItems;
+  if (!Number.isInteger(ceiling) || ceiling < 32 || ceiling > 64) err(f, `maxItems ${cat.maxItems} must be a whole number from 32 to 64`);
+  if (cat.items.length > ceiling) err(f, `${cat.items.length} items exceeds the ceiling of ${ceiling}`);
   const names = new Set();
   const itemIds = new Set();
   let withMeta = 0;

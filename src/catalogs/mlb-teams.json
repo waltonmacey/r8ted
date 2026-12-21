@@ -1,0 +1,370 @@
+{
+  "id": "mlb-teams",
+  "name": "MLB Teams",
+  "tagline": "All 30 clubs, from the Yankees to the Rays.",
+  "subcategories": [
+    "teams-dynasties"
+  ],
+  "items": [
+    {
+      "id": "baltimore-orioles",
+      "name": "Baltimore Orioles",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ytywvu1431257088.png",
+      "imageUrl": "img/c/mlb-teams/baltimore-orioles.webp",
+      "imageCredit": "Baltimore Orioles badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135251",
+      "meta": {
+        "division": "AL East"
+      },
+      "imageGround": "#DF4601"
+    },
+    {
+      "id": "boston-red-sox",
+      "name": "Boston Red Sox",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/stpsus1425120215.png",
+      "imageUrl": "img/c/mlb-teams/boston-red-sox.webp",
+      "imageCredit": "Boston Red Sox badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135252",
+      "meta": {
+        "division": "AL East"
+      },
+      "imageGround": "#BD3039"
+    },
+    {
+      "id": "new-york-yankees",
+      "name": "New York Yankees",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wqwwxx1423478766.png",
+      "imageUrl": "img/c/mlb-teams/new-york-yankees.webp",
+      "imageCredit": "New York Yankees badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135260",
+      "meta": {
+        "division": "AL East"
+      },
+      "imageGround": "#003087"
+    },
+    {
+      "id": "tampa-bay-rays",
+      "name": "Tampa Bay Rays",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/littyt1554031623.png",
+      "imageUrl": "img/c/mlb-teams/tampa-bay-rays.webp",
+      "imageCredit": "Tampa Bay Rays badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135263",
+      "meta": {
+        "division": "AL East"
+      },
+      "imageGround": "#092C5C"
+    },
+    {
+      "id": "toronto-blue-jays",
+      "name": "Toronto Blue Jays",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/f9zk3l1617527686.png",
+      "imageUrl": "img/c/mlb-teams/toronto-blue-jays.webp",
+      "imageCredit": "Toronto Blue Jays badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135265",
+      "meta": {
+        "division": "AL East"
+      },
+      "imageGround": "#134A8E"
+    },
+    {
+      "id": "chicago-white-sox",
+      "name": "Chicago White Sox",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/yyz5dh1554140884.png",
+      "imageUrl": "img/c/mlb-teams/chicago-white-sox.webp",
+      "imageCredit": "Chicago White Sox badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135253",
+      "meta": {
+        "division": "AL Central"
+      },
+      "imageGround": "#27251F"
+    },
+    {
+      "id": "cleveland-guardians",
+      "name": "Cleveland Guardians",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/3zvzao1640964590.png",
+      "imageUrl": "img/c/mlb-teams/cleveland-guardians.webp",
+      "imageCredit": "Cleveland Guardians badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135254",
+      "meta": {
+        "division": "AL Central"
+      },
+      "imageGround": "#00385D"
+    },
+    {
+      "id": "detroit-tigers",
+      "name": "Detroit Tigers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/9dib6o1554032173.png",
+      "imageUrl": "img/c/mlb-teams/detroit-tigers.webp",
+      "imageCredit": "Detroit Tigers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135255",
+      "meta": {
+        "division": "AL Central"
+      },
+      "imageGround": "#0C2340"
+    },
+    {
+      "id": "kansas-city-royals",
+      "name": "Kansas City Royals",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ii3rz81554031260.png",
+      "imageUrl": "img/c/mlb-teams/kansas-city-royals.webp",
+      "imageCredit": "Kansas City Royals badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135257",
+      "meta": {
+        "division": "AL Central"
+      },
+      "imageGround": "#004687"
+    },
+    {
+      "id": "minnesota-twins",
+      "name": "Minnesota Twins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/necd5v1521905719.png",
+      "imageUrl": "img/c/mlb-teams/minnesota-twins.webp",
+      "imageCredit": "Minnesota Twins badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135259",
+      "meta": {
+        "division": "AL Central"
+      },
+      "imageGround": "#002B5C"
+    },
+    {
+      "id": "athletics",
+      "name": "Athletics",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/cyvrv31741640777.png",
+      "imageUrl": "img/c/mlb-teams/athletics.webp",
+      "imageCredit": "Athletics badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135261",
+      "meta": {
+        "division": "AL West"
+      },
+      "imageGround": "#003831"
+    },
+    {
+      "id": "houston-astros",
+      "name": "Houston Astros",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/miwigx1521893583.png",
+      "imageUrl": "img/c/mlb-teams/houston-astros.webp",
+      "imageCredit": "Houston Astros badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135256",
+      "meta": {
+        "division": "AL West"
+      },
+      "imageGround": "#002D62"
+    },
+    {
+      "id": "los-angeles-angels",
+      "name": "Los Angeles Angels",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/vswsvx1432577476.png",
+      "imageUrl": "img/c/mlb-teams/los-angeles-angels.webp",
+      "imageCredit": "Los Angeles Angels badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135258",
+      "meta": {
+        "division": "AL West"
+      },
+      "imageGround": "#BA0021"
+    },
+    {
+      "id": "seattle-mariners",
+      "name": "Seattle Mariners",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/39x9ph1521903933.png",
+      "imageUrl": "img/c/mlb-teams/seattle-mariners.webp",
+      "imageCredit": "Seattle Mariners badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135262",
+      "meta": {
+        "division": "AL West"
+      },
+      "imageGround": "#0C2C56"
+    },
+    {
+      "id": "texas-rangers",
+      "name": "Texas Rangers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/qt9qki1521893151.png",
+      "imageUrl": "img/c/mlb-teams/texas-rangers.webp",
+      "imageCredit": "Texas Rangers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135264",
+      "meta": {
+        "division": "AL West"
+      },
+      "imageGround": "#003278"
+    },
+    {
+      "id": "atlanta-braves",
+      "name": "Atlanta Braves",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/yjs76e1617811496.png",
+      "imageUrl": "img/c/mlb-teams/atlanta-braves.webp",
+      "imageCredit": "Atlanta Braves badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135268",
+      "meta": {
+        "division": "NL East"
+      },
+      "imageGround": "#CE1141"
+    },
+    {
+      "id": "miami-marlins",
+      "name": "Miami Marlins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/0722fs1546001701.png",
+      "imageUrl": "img/c/mlb-teams/miami-marlins.webp",
+      "imageCredit": "Miami Marlins badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135273",
+      "meta": {
+        "division": "NL East"
+      },
+      "imageGround": "#00A3E0"
+    },
+    {
+      "id": "new-york-mets",
+      "name": "New York Mets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/rxqspq1431540337.png",
+      "imageUrl": "img/c/mlb-teams/new-york-mets.webp",
+      "imageCredit": "New York Mets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135275",
+      "meta": {
+        "division": "NL East"
+      },
+      "imageGround": "#002D72"
+    },
+    {
+      "id": "philadelphia-phillies",
+      "name": "Philadelphia Phillies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/3xrldf1617528682.png",
+      "imageUrl": "img/c/mlb-teams/philadelphia-phillies.webp",
+      "imageCredit": "Philadelphia Phillies badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135276",
+      "meta": {
+        "division": "NL East"
+      },
+      "imageGround": "#E81828"
+    },
+    {
+      "id": "washington-nationals",
+      "name": "Washington Nationals",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wpqrut1423694764.png",
+      "imageUrl": "img/c/mlb-teams/washington-nationals.webp",
+      "imageCredit": "Washington Nationals badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135281",
+      "meta": {
+        "division": "NL East"
+      },
+      "imageGround": "#AB0003"
+    },
+    {
+      "id": "chicago-cubs",
+      "name": "Chicago Cubs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wxbe071521892391.png",
+      "imageUrl": "img/c/mlb-teams/chicago-cubs.webp",
+      "imageCredit": "Chicago Cubs badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135269",
+      "meta": {
+        "division": "NL Central"
+      },
+      "imageGround": "#0E3386"
+    },
+    {
+      "id": "cincinnati-reds",
+      "name": "Cincinnati Reds",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wspusr1431538832.png",
+      "imageUrl": "img/c/mlb-teams/cincinnati-reds.webp",
+      "imageCredit": "Cincinnati Reds badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135270",
+      "meta": {
+        "division": "NL Central"
+      },
+      "imageGround": "#C6011F"
+    },
+    {
+      "id": "milwaukee-brewers",
+      "name": "Milwaukee Brewers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/08kh2a1595775193.png",
+      "imageUrl": "img/c/mlb-teams/milwaukee-brewers.webp",
+      "imageCredit": "Milwaukee Brewers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135274",
+      "meta": {
+        "division": "NL Central"
+      },
+      "imageGround": "#FFC52F"
+    },
+    {
+      "id": "pittsburgh-pirates",
+      "name": "Pittsburgh Pirates",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/kw6uqr1617527138.png",
+      "imageUrl": "img/c/mlb-teams/pittsburgh-pirates.webp",
+      "imageCredit": "Pittsburgh Pirates badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135277",
+      "meta": {
+        "division": "NL Central"
+      },
+      "imageGround": "#27251F"
+    },
+    {
+      "id": "st-louis-cardinals",
+      "name": "St. Louis Cardinals",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/uvyvyr1424003273.png",
+      "imageUrl": "img/c/mlb-teams/st-louis-cardinals.webp",
+      "imageCredit": "St. Louis Cardinals badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135280",
+      "meta": {
+        "division": "NL Central"
+      },
+      "imageGround": "#C41E3A"
+    },
+    {
+      "id": "arizona-diamondbacks",
+      "name": "Arizona Diamondbacks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xe5wlo1713861863.png",
+      "imageUrl": "img/c/mlb-teams/arizona-diamondbacks.webp",
+      "imageCredit": "Arizona Diamondbacks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135267",
+      "meta": {
+        "division": "NL West"
+      },
+      "imageGround": "#A71930"
+    },
+    {
+      "id": "colorado-rockies",
+      "name": "Colorado Rockies",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/r7q6ko1687608395.png",
+      "imageUrl": "img/c/mlb-teams/colorado-rockies.webp",
+      "imageCredit": "Colorado Rockies badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135271",
+      "meta": {
+        "division": "NL West"
+      },
+      "imageGround": "#333366"
+    },
+    {
+      "id": "los-angeles-dodgers",
+      "name": "Los Angeles Dodgers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/32uxn21778269451.png",
+      "imageUrl": "img/c/mlb-teams/los-angeles-dodgers.webp",
+      "imageCredit": "Los Angeles Dodgers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135272",
+      "meta": {
+        "division": "NL West"
+      },
+      "imageGround": "#A5ACAF"
+    },
+    {
+      "id": "san-diego-padres",
+      "name": "San Diego Padres",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/6wt1cn1617527530.png",
+      "imageUrl": "img/c/mlb-teams/san-diego-padres.webp",
+      "imageCredit": "San Diego Padres badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135278",
+      "meta": {
+        "division": "NL West"
+      },
+      "imageGround": "#2F241D"
+    },
+    {
+      "id": "san-francisco-giants",
+      "name": "San Francisco Giants",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ov3qi41778132254.png",
+      "imageUrl": "img/c/mlb-teams/san-francisco-giants.webp",
+      "imageCredit": "San Francisco Giants badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135279",
+      "meta": {
+        "division": "NL West"
+      },
+      "imageGround": "#1C1C1C"
+    }
+  ]
+}

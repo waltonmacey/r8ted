@@ -94,7 +94,7 @@ export const DOMAINS = [
       {
         id: 'teams-dynasties',
         name: 'Teams & Dynasties',
-        scope: 'Specific squads, eras, and runs, not franchises as institutions',
+        scope: 'Teams and programs, plus great squads, eras and runs',
         defaultScoreLabels: ['Talent', 'Dominance', 'Signature Moments', 'Legacy'],
       },
     ],

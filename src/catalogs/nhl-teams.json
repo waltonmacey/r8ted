@@ -1,0 +1,394 @@
+{
+  "id": "nhl-teams",
+  "name": "NHL Teams",
+  "tagline": "All 32 clubs, Original Six included.",
+  "subcategories": [
+    "teams-dynasties"
+  ],
+  "items": [
+    {
+      "id": "boston-bruins",
+      "name": "Boston Bruins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/b1r86e1720023232.png",
+      "imageUrl": "img/c/nhl-teams/boston-bruins.webp",
+      "imageCredit": "Boston Bruins badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134830",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#FFB81C"
+    },
+    {
+      "id": "buffalo-sabres",
+      "name": "Buffalo Sabres",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/3m3jhp1619536655.png",
+      "imageUrl": "img/c/nhl-teams/buffalo-sabres.webp",
+      "imageCredit": "Buffalo Sabres badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134831",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#003087"
+    },
+    {
+      "id": "detroit-red-wings",
+      "name": "Detroit Red Wings",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/1c24ow1546544080.png",
+      "imageUrl": "img/c/nhl-teams/detroit-red-wings.webp",
+      "imageCredit": "Detroit Red Wings badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134832",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#CE1126"
+    },
+    {
+      "id": "florida-panthers",
+      "name": "Florida Panthers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/8qtaz11547158220.png",
+      "imageUrl": "img/c/nhl-teams/florida-panthers.webp",
+      "imageCredit": "Florida Panthers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134833",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#041E42"
+    },
+    {
+      "id": "montreal-canadiens",
+      "name": "Montreal Canadiens",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/stpryx1421791753.png",
+      "imageUrl": "img/c/nhl-teams/montreal-canadiens.webp",
+      "imageCredit": "Montreal Canadiens badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134834",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#AF1E2D"
+    },
+    {
+      "id": "ottawa-senators",
+      "name": "Ottawa Senators",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/2tc1qy1619536592.png",
+      "imageUrl": "img/c/nhl-teams/ottawa-senators.webp",
+      "imageCredit": "Ottawa Senators badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134835",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#000000"
+    },
+    {
+      "id": "tampa-bay-lightning",
+      "name": "Tampa Bay Lightning",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/swysut1421791822.png",
+      "imageUrl": "img/c/nhl-teams/tampa-bay-lightning.webp",
+      "imageCredit": "Tampa Bay Lightning badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134836",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "toronto-maple-leafs",
+      "name": "Toronto Maple Leafs",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/mxig4p1570129307.png",
+      "imageUrl": "img/c/nhl-teams/toronto-maple-leafs.webp",
+      "imageCredit": "Toronto Maple Leafs badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134837",
+      "meta": {
+        "division": "Atlantic"
+      },
+      "imageGround": "#F2F2F2"
+    },
+    {
+      "id": "carolina-hurricanes",
+      "name": "Carolina Hurricanes",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/v07m3x1547232585.png",
+      "imageUrl": "img/c/nhl-teams/carolina-hurricanes.webp",
+      "imageCredit": "Carolina Hurricanes badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134838",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#CE1126"
+    },
+    {
+      "id": "columbus-blue-jackets",
+      "name": "Columbus Blue Jackets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ssytwt1421792535.png",
+      "imageUrl": "img/c/nhl-teams/columbus-blue-jackets.webp",
+      "imageCredit": "Columbus Blue Jackets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134839",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#002654"
+    },
+    {
+      "id": "new-jersey-devils",
+      "name": "New Jersey Devils",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/z4rsvp1619536740.png",
+      "imageUrl": "img/c/nhl-teams/new-jersey-devils.webp",
+      "imageCredit": "New Jersey Devils badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134840",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#CE1126"
+    },
+    {
+      "id": "new-york-islanders",
+      "name": "New York Islanders",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/hqn8511619536714.png",
+      "imageUrl": "img/c/nhl-teams/new-york-islanders.webp",
+      "imageCredit": "New York Islanders badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134841",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#00539B"
+    },
+    {
+      "id": "new-york-rangers",
+      "name": "New York Rangers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/ts2nhq1763454676.png",
+      "imageUrl": "img/c/nhl-teams/new-york-rangers.webp",
+      "imageCredit": "New York Rangers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134842",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#0038A8"
+    },
+    {
+      "id": "philadelphia-flyers",
+      "name": "Philadelphia Flyers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/qxxppp1421794965.png",
+      "imageUrl": "img/c/nhl-teams/philadelphia-flyers.webp",
+      "imageCredit": "Philadelphia Flyers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134843",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#F74902"
+    },
+    {
+      "id": "pittsburgh-penguins",
+      "name": "Pittsburgh Penguins",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/dsj3on1546192477.png",
+      "imageUrl": "img/c/nhl-teams/pittsburgh-penguins.webp",
+      "imageCredit": "Pittsburgh Penguins badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134844",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#000000"
+    },
+    {
+      "id": "washington-capitals",
+      "name": "Washington Capitals",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/99ca9a1638974052.png",
+      "imageUrl": "img/c/nhl-teams/washington-capitals.webp",
+      "imageCredit": "Washington Capitals badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134845",
+      "meta": {
+        "division": "Metropolitan"
+      },
+      "imageGround": "#C8102E"
+    },
+    {
+      "id": "chicago-blackhawks",
+      "name": "Chicago Blackhawks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/tuwyvr1422041801.png",
+      "imageUrl": "img/c/nhl-teams/chicago-blackhawks.webp",
+      "imageCredit": "Chicago Blackhawks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134854",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#CF0A2C"
+    },
+    {
+      "id": "colorado-avalanche",
+      "name": "Colorado Avalanche",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/wqutut1421173572.png",
+      "imageUrl": "img/c/nhl-teams/colorado-avalanche.webp",
+      "imageCredit": "Colorado Avalanche badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134855",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#6F263D"
+    },
+    {
+      "id": "dallas-stars",
+      "name": "Dallas Stars",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/qrvywq1422042125.png",
+      "imageUrl": "img/c/nhl-teams/dallas-stars.webp",
+      "imageCredit": "Dallas Stars badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134856",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#006847"
+    },
+    {
+      "id": "minnesota-wild",
+      "name": "Minnesota Wild",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/swtsxs1422042685.png",
+      "imageUrl": "img/c/nhl-teams/minnesota-wild.webp",
+      "imageCredit": "Minnesota Wild badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134857",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#154734"
+    },
+    {
+      "id": "nashville-predators",
+      "name": "Nashville Predators",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/twqyvy1422052908.png",
+      "imageUrl": "img/c/nhl-teams/nashville-predators.webp",
+      "imageCredit": "Nashville Predators badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134858",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#FFB81C"
+    },
+    {
+      "id": "st-louis-blues",
+      "name": "St. Louis Blues",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/dgi8dy1794428378.png",
+      "imageUrl": "img/c/nhl-teams/st-louis-blues.webp",
+      "imageCredit": "St. Louis Blues badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134859",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#0070B9"
+    },
+    {
+      "id": "utah-mammoth",
+      "name": "Utah Mammoth",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/w5m2ab1746690303.png",
+      "imageUrl": "img/c/nhl-teams/utah-mammoth.webp",
+      "imageCredit": "Utah Mammoth badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/148494",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#010101"
+    },
+    {
+      "id": "winnipeg-jets",
+      "name": "Winnipeg Jets",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/bwn9hr1547233611.png",
+      "imageUrl": "img/c/nhl-teams/winnipeg-jets.webp",
+      "imageCredit": "Winnipeg Jets badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134851",
+      "meta": {
+        "division": "Central"
+      },
+      "imageGround": "#041E42"
+    },
+    {
+      "id": "anaheim-ducks",
+      "name": "Anaheim Ducks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/1d465t1719573796.png",
+      "imageUrl": "img/c/nhl-teams/anaheim-ducks.webp",
+      "imageCredit": "Anaheim Ducks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134846",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#CF4520"
+    },
+    {
+      "id": "calgary-flames",
+      "name": "Calgary Flames",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/v8vkk11619536610.png",
+      "imageUrl": "img/c/nhl-teams/calgary-flames.webp",
+      "imageCredit": "Calgary Flames badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134848",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#D2001C"
+    },
+    {
+      "id": "edmonton-oilers",
+      "name": "Edmonton Oilers",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/uxxsyw1421618428.png",
+      "imageUrl": "img/c/nhl-teams/edmonton-oilers.webp",
+      "imageCredit": "Edmonton Oilers badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134849",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#041E42"
+    },
+    {
+      "id": "los-angeles-kings",
+      "name": "Los Angeles Kings",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/w408rg1719220748.png",
+      "imageUrl": "img/c/nhl-teams/los-angeles-kings.webp",
+      "imageCredit": "Los Angeles Kings badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134852",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#111111"
+    },
+    {
+      "id": "san-jose-sharks",
+      "name": "San Jose Sharks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/yui7871546193006.png",
+      "imageUrl": "img/c/nhl-teams/san-jose-sharks.webp",
+      "imageCredit": "San Jose Sharks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134853",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#006D75"
+    },
+    {
+      "id": "seattle-kraken",
+      "name": "Seattle Kraken",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/zsx49m1595775836.png",
+      "imageUrl": "img/c/nhl-teams/seattle-kraken.webp",
+      "imageCredit": "Seattle Kraken badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/140082",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#99D9D9"
+    },
+    {
+      "id": "vancouver-canucks",
+      "name": "Vancouver Canucks",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/xqxxpw1421875519.png",
+      "imageUrl": "img/c/nhl-teams/vancouver-canucks.webp",
+      "imageCredit": "Vancouver Canucks badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/134850",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#00205B"
+    },
+    {
+      "id": "vegas-golden-knights",
+      "name": "Vegas Golden Knights",
+      "imageFile": "https://r2.thesportsdb.com/images/media/team/badge/7fd4521619536689.png",
+      "imageUrl": "img/c/nhl-teams/vegas-golden-knights.webp",
+      "imageCredit": "Vegas Golden Knights badge / via TheSportsDB",
+      "imageSource": "https://www.thesportsdb.com/team/135913",
+      "meta": {
+        "division": "Pacific"
+      },
+      "imageGround": "#B4975A"
+    }
+  ]
+}
