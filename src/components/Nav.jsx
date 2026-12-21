@@ -76,6 +76,18 @@ export default function Nav() {
           {/* Admin links make way for the domain icons on phones. */}
           {canEdit && (
             <NavLink
+              to="/admin/review"
+              className={({ isActive }) =>
+                `focus-ring hidden font-body text-label-mono sm:inline ${
+                  isActive ? 'text-secondary-container' : 'text-on-surface-variant hover:text-secondary-container'
+                }`
+              }
+            >
+              Review
+            </NavLink>
+          )}
+          {canEdit && (
+            <NavLink
               to="/admin/images"
               className={({ isActive }) =>
                 `focus-ring hidden font-body text-label-mono sm:inline ${

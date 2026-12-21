@@ -58,6 +58,7 @@ const ScorePass = page(() => import('./pages/ScorePass'))
 const Credits = page(() => import('./pages/Credits'), { catalogs: true })
 const AdminNotes = page(() => import('./pages/AdminNotes'), { catalogs: true })
 const AdminImages = page(() => import('./pages/AdminImages'), { catalogs: true })
+const AdminReview = page(() => import('./pages/AdminReview'), { catalogs: true })
 const Curate = page(() => import('./pages/Curate'))
 const NoteAnywhere = page(() => import('./components/NoteAnywhere'), { catalogs: true })
 
@@ -121,6 +122,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/score/:listId" element={<ScorePass />} />
             <Route path="/credits" element={<Credits />} />
             <Route path="/admin/images" element={<AdminImages />} />
+            <Route path="/admin/review" element={<AdminReview />} />
             <Route path="/admin/curate" element={<Curate />} />
             <Route path="/admin/curate/:catalogId" element={<Curate />} />
           </Routes>

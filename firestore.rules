@@ -63,6 +63,27 @@ service cloud.firestore {
       allow delete: if isAdmin() || (signedIn() && resource.data.ownerId == request.auth.uid);
     }
 
+    // List reviews from #/admin/review (December 2026). The admin's grade,
+    // flags and note per catalog are private; the grade alone is copied to
+    // catalogGrades, which anyone may read so the site can order topics by it.
+    function validGrade(g) {
+      return g == null || g in ['A', 'B', 'C', 'D', 'F'];
+    }
+    match /catalogReviews/{catalogId} {
+      allow read: if isAdmin();
+      allow write: if isAdmin()
+        && request.resource.data.keys().hasOnly(['grade', 'flags', 'note', 'updatedAt'])
+        && validGrade(request.resource.data.grade)
+        && request.resource.data.flags is list && request.resource.data.flags.size() <= 10
+        && request.resource.data.note is string && request.resource.data.note.size() <= 1000;
+    }
+    match /catalogGrades/{catalogId} {
+      allow read: if true;
+      allow write: if isAdmin()
+        && request.resource.data.keys().hasOnly(['grade', 'updatedAt'])
+        && validGrade(request.resource.data.grade);
+    }
+
     // Public profile: just the handle.
     match /users/{uid} {
       allow read: if true;
