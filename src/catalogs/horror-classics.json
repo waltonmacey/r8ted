@@ -1,0 +1,250 @@
+{
+  "id": "horror-classics",
+  "name": "Horror Classics",
+  "tagline": "Lights on. Rank them anyway.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "psycho",
+      "name": "Psycho",
+      "imageFile": "https://image.tmdb.org/t/p/original/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+      "imageUrl": "img/c/horror-classics/psycho.webp",
+      "imageCredit": "Psycho (1960) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/539",
+      "meta": {
+        "year": "1960",
+        "director": "Alfred Hitchcock"
+      }
+    },
+    {
+      "id": "the-exorcist",
+      "name": "The Exorcist",
+      "imageFile": "https://image.tmdb.org/t/p/original/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+      "imageUrl": "img/c/horror-classics/the-exorcist.webp",
+      "imageCredit": "The Exorcist (1973) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9552",
+      "meta": {
+        "year": "1973",
+        "director": "William Friedkin"
+      }
+    },
+    {
+      "id": "halloween",
+      "name": "Halloween",
+      "imageFile": "https://image.tmdb.org/t/p/original/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
+      "imageUrl": "img/c/horror-classics/halloween.webp",
+      "imageCredit": "Halloween (1978) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/948",
+      "meta": {
+        "year": "1978",
+        "director": "John Carpenter"
+      }
+    },
+    {
+      "id": "the-shining",
+      "name": "The Shining",
+      "imageFile": "https://image.tmdb.org/t/p/original/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+      "imageUrl": "img/c/horror-classics/the-shining.webp",
+      "imageCredit": "The Shining (1980) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/694",
+      "meta": {
+        "year": "1980",
+        "director": "Stanley Kubrick"
+      }
+    },
+    {
+      "id": "alien",
+      "name": "Alien",
+      "imageFile": "https://image.tmdb.org/t/p/original/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+      "imageUrl": "img/c/horror-classics/alien.webp",
+      "imageCredit": "Alien (1979) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/348",
+      "meta": {
+        "year": "1979",
+        "director": "Ridley Scott"
+      }
+    },
+    {
+      "id": "a-nightmare-on-elm-street",
+      "name": "A Nightmare on Elm Street",
+      "imageFile": "https://image.tmdb.org/t/p/original/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg",
+      "imageUrl": "img/c/horror-classics/a-nightmare-on-elm-street.webp",
+      "imageCredit": "A Nightmare on Elm Street (1984) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/377",
+      "meta": {
+        "year": "1984",
+        "director": "Wes Craven"
+      }
+    },
+    {
+      "id": "the-texas-chain-saw-massacre",
+      "name": "The Texas Chain Saw Massacre",
+      "imageFile": "https://image.tmdb.org/t/p/original/mpgkRPH1GNkMCgdPk2OMyHzAks7.jpg",
+      "imageUrl": "img/c/horror-classics/the-texas-chain-saw-massacre.webp",
+      "imageCredit": "The Texas Chain Saw Massacre (1974) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/30497",
+      "meta": {
+        "year": "1974",
+        "director": "Tobe Hooper"
+      }
+    },
+    {
+      "id": "jaws",
+      "name": "Jaws",
+      "imageFile": "https://image.tmdb.org/t/p/original/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+      "imageUrl": "img/c/horror-classics/jaws.webp",
+      "imageCredit": "Jaws (1975) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/578",
+      "meta": {
+        "year": "1975",
+        "director": "Steven Spielberg"
+      }
+    },
+    {
+      "id": "the-thing",
+      "name": "The Thing",
+      "imageFile": "https://image.tmdb.org/t/p/original/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+      "imageUrl": "img/c/horror-classics/the-thing.webp",
+      "imageCredit": "The Thing (1982) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1091",
+      "meta": {
+        "year": "1982",
+        "director": "John Carpenter"
+      }
+    },
+    {
+      "id": "night-of-the-living-dead",
+      "name": "Night of the Living Dead",
+      "imageFile": "https://image.tmdb.org/t/p/original/cnVAhFo8S8tVQL91RKmK53ZoXUD.jpg",
+      "imageUrl": "img/c/horror-classics/night-of-the-living-dead.webp",
+      "imageCredit": "Night of the Living Dead (1968) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10331",
+      "meta": {
+        "year": "1968",
+        "director": "George A. Romero"
+      }
+    },
+    {
+      "id": "rosemary-s-baby",
+      "name": "Rosemary's Baby",
+      "imageFile": "https://image.tmdb.org/t/p/original/kKvQ0pyMnJweWVz2Pwbyeivq5Zk.jpg",
+      "imageUrl": "img/c/horror-classics/rosemary-s-baby.webp",
+      "imageCredit": "Rosemary's Baby (1968) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/805",
+      "meta": {
+        "year": "1968",
+        "director": "Roman Polanski"
+      }
+    },
+    {
+      "id": "scream",
+      "name": "Scream",
+      "imageFile": "https://image.tmdb.org/t/p/original/lr9ZIrmuwVmZhpZuTCW8D9g0ZJe.jpg",
+      "imageUrl": "img/c/horror-classics/scream.webp",
+      "imageCredit": "Scream (1996) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/4232",
+      "meta": {
+        "year": "1996",
+        "director": "Wes Craven"
+      }
+    },
+    {
+      "id": "get-out",
+      "name": "Get Out",
+      "imageFile": "https://image.tmdb.org/t/p/original/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+      "imageUrl": "img/c/horror-classics/get-out.webp",
+      "imageCredit": "Get Out (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/419430",
+      "meta": {
+        "year": "2017",
+        "director": "Jordan Peele"
+      }
+    },
+    {
+      "id": "the-silence-of-the-lambs",
+      "name": "The Silence of the Lambs",
+      "imageFile": "https://image.tmdb.org/t/p/original/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+      "imageUrl": "img/c/horror-classics/the-silence-of-the-lambs.webp",
+      "imageCredit": "The Silence of the Lambs (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/274",
+      "meta": {
+        "year": "1991",
+        "director": "Jonathan Demme"
+      }
+    },
+    {
+      "id": "poltergeist",
+      "name": "Poltergeist",
+      "imageFile": "https://image.tmdb.org/t/p/original/4eMN3GANH5GG4kXdHkrTZEUuQ9M.jpg",
+      "imageUrl": "img/c/horror-classics/poltergeist.webp",
+      "imageCredit": "Poltergeist (1982) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/609",
+      "meta": {
+        "year": "1982",
+        "director": "Tobe Hooper"
+      }
+    },
+    {
+      "id": "hereditary",
+      "name": "Hereditary",
+      "imageFile": "https://image.tmdb.org/t/p/original/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+      "imageUrl": "img/c/horror-classics/hereditary.webp",
+      "imageCredit": "Hereditary (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/493922",
+      "meta": {
+        "year": "2018",
+        "director": "Ari Aster"
+      }
+    },
+    {
+      "id": "the-ring",
+      "name": "The Ring",
+      "imageFile": "https://image.tmdb.org/t/p/original/AeRpUynJKDpJveklBJipOYrVxCS.jpg",
+      "imageUrl": "img/c/horror-classics/the-ring.webp",
+      "imageCredit": "The Ring (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/565",
+      "meta": {
+        "year": "2002",
+        "director": "Gore Verbinski"
+      }
+    },
+    {
+      "id": "friday-the-13th",
+      "name": "Friday the 13th",
+      "imageFile": "https://image.tmdb.org/t/p/original/uGGpnWHOmWTARVN9wbC1nPxNgps.jpg",
+      "imageUrl": "img/c/horror-classics/friday-the-13th.webp",
+      "imageCredit": "Friday the 13th (1980) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/4488",
+      "meta": {
+        "year": "1980",
+        "director": "Sean S. Cunningham"
+      }
+    },
+    {
+      "id": "carrie",
+      "name": "Carrie",
+      "imageFile": "https://image.tmdb.org/t/p/original/8tT1rqlsTguyfUBMrbHR9cv1rxM.jpg",
+      "imageUrl": "img/c/horror-classics/carrie.webp",
+      "imageCredit": "Carrie (1976) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/7340",
+      "meta": {
+        "year": "1976",
+        "director": "Brian De Palma"
+      }
+    },
+    {
+      "id": "the-conjuring",
+      "name": "The Conjuring",
+      "imageFile": "https://image.tmdb.org/t/p/original/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+      "imageUrl": "img/c/horror-classics/the-conjuring.webp",
+      "imageCredit": "The Conjuring (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/138843",
+      "meta": {
+        "year": "2013",
+        "director": "James Wan"
+      }
+    }
+  ]
+}

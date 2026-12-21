@@ -1,0 +1,120 @@
+{
+  "id": "streaming-services",
+  "name": "Streaming Services",
+  "tagline": "Which one would you cancel last?",
+  "subcategories": [
+    "internet-apps"
+  ],
+  "searchHint": "",
+  "logoFirst": true,
+  "items": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "wiki": "Netflix",
+      "imageFile": "Netflix_2015_logo.svg",
+      "imageUrl": "img/c/streaming-services/netflix.webp",
+      "imageCredit": "TM/®Netflix Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg"
+    },
+    {
+      "id": "disney",
+      "name": "Disney+",
+      "wiki": "Disney+",
+      "imageFile": "Disney+_2024.svg",
+      "imageUrl": "img/c/streaming-services/disney.webp",
+      "imageCredit": "Disney Enterprises, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Disney%2B_2024.svg"
+    },
+    {
+      "id": "hbo-max",
+      "name": "HBO Max",
+      "wiki": "HBO Max",
+      "imageFile": "HBO_Max_(2025).svg",
+      "imageUrl": "img/c/streaming-services/hbo-max.webp",
+      "imageCredit": "Original: Skydance Corporation Vector: LucasJance2006 and Lee6597 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HBO_Max_(2025).svg"
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "wiki": "Hulu",
+      "imageFile": "Hulu_logo_(2018).svg",
+      "imageUrl": "img/c/streaming-services/hulu.webp",
+      "imageCredit": "Hulu, LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hulu_logo_(2018).svg"
+    },
+    {
+      "id": "prime-video",
+      "name": "Prime Video",
+      "wiki": "Amazon Prime Video",
+      "imageFile": "Prime_Video_logo_(2024).svg",
+      "imageUrl": "img/c/streaming-services/prime-video.webp",
+      "imageCredit": "Amazon.com, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Prime_Video_logo_(2024).svg"
+    },
+    {
+      "id": "apple-tv",
+      "name": "Apple TV+",
+      "wiki": "Apple TV (streaming service)",
+      "imageFile": "Apple_TV_logo.svg",
+      "imageUrl": "img/c/streaming-services/apple-tv.webp",
+      "imageCredit": "Apple Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Apple_TV_logo.svg"
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock",
+      "wiki": "Peacock (streaming service)",
+      "imageFile": "NBCUniversal_Peacock_Logo_(2026).svg",
+      "imageUrl": "img/c/streaming-services/peacock.webp",
+      "imageCredit": "NBCUniversal / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NBCUniversal_Peacock_Logo_(2026).svg"
+    },
+    {
+      "id": "paramount",
+      "name": "Paramount+",
+      "wiki": "Paramount+",
+      "imageFile": "Paramount_Plus.svg",
+      "imageUrl": "img/c/streaming-services/paramount.webp",
+      "imageCredit": "Skydance Corporation, Skydance - Loyalkaspar / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Paramount_Plus.svg"
+    },
+    {
+      "id": "youtube-tv",
+      "name": "YouTube TV",
+      "wiki": "YouTube TV",
+      "imageFile": "YouTube_TV_logo_2024.svg",
+      "imageUrl": "img/c/streaming-services/youtube-tv.webp",
+      "imageCredit": "YouTube / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:YouTube_TV_logo_2024.svg"
+    },
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "wiki": "Crunchyroll",
+      "imageFile": "Crunchyroll_2024.svg",
+      "imageUrl": "img/c/streaming-services/crunchyroll.webp",
+      "imageCredit": "Crunchyroll / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Crunchyroll_2024.svg"
+    },
+    {
+      "id": "tubi",
+      "name": "Tubi",
+      "wiki": "Tubi",
+      "imageFile": "Tubi_logo.svg",
+      "imageUrl": "img/c/streaming-services/tubi.webp",
+      "imageCredit": "Fox Corporation / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tubi_logo.svg"
+    },
+    {
+      "id": "pluto-tv",
+      "name": "Pluto TV",
+      "wiki": "Pluto TV",
+      "imageFile": "Pluto_TV_logo_2024.svg",
+      "imageUrl": "img/c/streaming-services/pluto-tv.webp",
+      "imageCredit": "Paramount Global Streaming / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pluto_TV_logo_2024.svg"
+    }
+  ]
+}

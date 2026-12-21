@@ -1,0 +1,182 @@
+{
+  "id": "halloween-candy",
+  "name": "Halloween Candy",
+  "tagline": "Trade it, hoard it, rank it.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "searchHint": "candy",
+  "items": [
+    {
+      "id": "reese-s-peanut-butter-cups",
+      "name": "Reese's Peanut Butter Cups",
+      "wiki": "Reese's Peanut Butter Cups",
+      "imageFile": "Reese's_logo.svg",
+      "imageUrl": "img/c/halloween-candy/reese-s-peanut-butter-cups.webp",
+      "imageCredit": "The Hershey Company / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reese%27s_logo.svg"
+    },
+    {
+      "id": "kit-kat",
+      "name": "Kit Kat",
+      "wiki": "Kit Kats in Japan",
+      "imageFile": "2020-03-14_05_53_23_A_Kit_Kat_bar_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "imageUrl": "img/c/halloween-candy/kit-kat.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020-03-14_05_53_23_A_Kit_Kat_bar_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+    },
+    {
+      "id": "snickers",
+      "name": "Snickers",
+      "wiki": "Snickers",
+      "imageFile": "Snickers-broken.png",
+      "imageUrl": "img/c/halloween-candy/snickers.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Snickers-broken.png"
+    },
+    {
+      "id": "m-and-m-s",
+      "name": "M&M's",
+      "wiki": "M&M's",
+      "imageFile": "Plain-M&Ms-Pile.jpg",
+      "imageUrl": "img/c/halloween-candy/m-and-m-s.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Plain-M%26Ms-Pile.jpg"
+    },
+    {
+      "id": "twix",
+      "name": "Twix",
+      "wiki": "Twix",
+      "imageFile": "Twix_brand_logo.png",
+      "imageUrl": "img/c/halloween-candy/twix.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Twix_brand_logo.png"
+    },
+    {
+      "id": "butterfinger",
+      "name": "Butterfinger",
+      "wiki": "Butterfinger",
+      "imageFile": "Butterfinger-broken.JPG",
+      "imageUrl": "img/c/halloween-candy/butterfinger.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Butterfinger-broken.JPG"
+    },
+    {
+      "id": "milky-way",
+      "name": "Milky Way",
+      "wiki": "Milky Way (chocolate bar)",
+      "imageFile": "Milky-Way-Bars-USUK-Whole.jpg",
+      "imageUrl": "img/c/halloween-candy/milky-way.webp",
+      "imageCredit": "Evan-Amos / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Milky-Way-Bars-USUK-Whole.jpg"
+    },
+    {
+      "id": "3-musketeers",
+      "name": "3 Musketeers",
+      "wiki": "3 Musketeers (chocolate bar)",
+      "imageFile": "3_musketeers_bar_logo.png",
+      "imageUrl": "img/c/halloween-candy/3-musketeers.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3_musketeers_bar_logo.png"
+    },
+    {
+      "id": "hershey-bar",
+      "name": "Hershey bar",
+      "wiki": "Hershey bar",
+      "imageFile": "Hershey-bar-open.JPG",
+      "imageUrl": "img/c/halloween-candy/hershey-bar.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hershey-bar-open.JPG"
+    },
+    {
+      "id": "starburst",
+      "name": "Starburst",
+      "wiki": "Starburst (candy)",
+      "imageFile": "Starburst-Candies.jpg",
+      "imageUrl": "img/c/halloween-candy/starburst.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Starburst-Candies.jpg"
+    },
+    {
+      "id": "sour-patch-kids",
+      "name": "Sour Patch Kids",
+      "wiki": "Sour Patch Kids",
+      "imageFile": "Sour-Patch-Kids.jpg",
+      "imageUrl": "img/c/halloween-candy/sour-patch-kids.webp",
+      "imageCredit": "Evan-Amos / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sour-Patch-Kids.jpg"
+    },
+    {
+      "id": "nerds",
+      "name": "Nerds",
+      "wiki": "Nerds (candy)",
+      "imageFile": "Nerds-Candies.jpg",
+      "imageUrl": "img/c/halloween-candy/nerds.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nerds-Candies.jpg"
+    },
+    {
+      "id": "tootsie-roll",
+      "name": "Tootsie Roll",
+      "wiki": "Tootsie Roll",
+      "imageFile": "Tootsie-Roll-WU.jpg",
+      "imageUrl": "img/c/halloween-candy/tootsie-roll.webp",
+      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tootsie-Roll-WU.jpg"
+    },
+    {
+      "id": "candy-corn",
+      "name": "Candy corn",
+      "wiki": "Candy corn",
+      "imageFile": "Candy-Corn.jpg",
+      "imageUrl": "img/c/halloween-candy/candy-corn.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Candy-Corn.jpg"
+    },
+    {
+      "id": "almond-joy",
+      "name": "Almond Joy",
+      "wiki": "Almond Joy",
+      "imageFile": "Almond-joy-broken.jpg",
+      "imageUrl": "img/c/halloween-candy/almond-joy.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Almond-joy-broken.jpg"
+    },
+    {
+      "id": "laffy-taffy",
+      "name": "Laffy Taffy",
+      "wiki": "Laffy Taffy",
+      "imageFile": "Laffy-Taffy-Slab.jpg",
+      "imageUrl": "img/c/halloween-candy/laffy-taffy.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Laffy-Taffy-Slab.jpg"
+    },
+    {
+      "id": "milk-duds",
+      "name": "Milk Duds",
+      "wiki": "Milk Duds",
+      "imageFile": "MilkDudsinawhitebowl.jpg",
+      "imageUrl": "img/c/halloween-candy/milk-duds.webp",
+      "imageCredit": "Memo Sett / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MilkDudsinawhitebowl.jpg"
+    },
+    {
+      "id": "swedish-fish",
+      "name": "Swedish Fish",
+      "wiki": "Swedish Fish",
+      "imageFile": "Swedishfish.jpg",
+      "imageUrl": "img/c/halloween-candy/swedish-fish.webp",
+      "imageCredit": "Thetorpedodog (talk · contribs) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Swedishfish.jpg"
+    },
+    {
+      "id": "smarties",
+      "name": "Smarties",
+      "wiki": "Smarties (tablet candy)",
+      "imageFile": "Giant-Smarties-US.jpg",
+      "imageUrl": "img/c/halloween-candy/smarties.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Giant-Smarties-US.jpg"
+    }
+  ]
+}

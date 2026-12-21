@@ -1,0 +1,250 @@
+{
+  "id": "game-shows",
+  "name": "Game Shows",
+  "tagline": "Come on down. Rank them.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "items": [
+    {
+      "id": "jeopardy",
+      "name": "Jeopardy!",
+      "imageFile": "https://image.tmdb.org/t/p/original/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "imageUrl": "img/c/game-shows/jeopardy.webp",
+      "imageCredit": "Jeopardy! (1984) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2912",
+      "meta": {
+        "years": "1984-",
+        "network": "Syndication"
+      }
+    },
+    {
+      "id": "wheel-of-fortune",
+      "name": "Wheel of Fortune",
+      "imageFile": "https://image.tmdb.org/t/p/original/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+      "imageUrl": "img/c/game-shows/wheel-of-fortune.webp",
+      "imageCredit": "Wheel of Fortune (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2778",
+      "meta": {
+        "years": "1983-",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "the-price-is-right",
+      "name": "The Price Is Right",
+      "imageFile": "https://image.tmdb.org/t/p/original/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
+      "imageUrl": "img/c/game-shows/the-price-is-right.webp",
+      "imageCredit": "The Price Is Right (1972) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2051",
+      "meta": {
+        "years": "1972-",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "family-feud",
+      "name": "Family Feud",
+      "imageFile": "https://image.tmdb.org/t/p/original/3zY84ROdDLkJ8hzcsujRCauDGoX.jpg",
+      "imageUrl": "img/c/game-shows/family-feud.webp",
+      "imageCredit": "Family Feud (1976) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/296239",
+      "meta": {
+        "years": "1976-1981",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "who-wants-to-be-a-millionaire",
+      "name": "Who Wants to Be a Millionaire",
+      "imageFile": "https://image.tmdb.org/t/p/original/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+      "imageUrl": "img/c/game-shows/who-wants-to-be-a-millionaire.webp",
+      "imageCredit": "Who Wants to Be a Millionaire? (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2225",
+      "meta": {
+        "years": "1999-2009",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "deal-or-no-deal",
+      "name": "Deal or No Deal",
+      "imageFile": "https://image.tmdb.org/t/p/original/bWi2Lw8adsHbYsVj09a1IYOkqP1.jpg",
+      "imageUrl": "img/c/game-shows/deal-or-no-deal.webp",
+      "imageCredit": "Deal or No Deal (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4946",
+      "meta": {
+        "years": "2005-2019",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "match-game",
+      "name": "Match Game",
+      "imageFile": "https://image.tmdb.org/t/p/original/yO1yfYyHemDZAJyLNLz3tCiaNC8.jpg",
+      "imageUrl": "img/c/game-shows/match-game.webp",
+      "imageCredit": "Match Game (1973) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/9",
+      "meta": {
+        "years": "1973-1979",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "hollywood-squares",
+      "name": "Hollywood Squares",
+      "imageFile": "https://image.tmdb.org/t/p/original/vHwgcxGQH8KpgTL4KEV4eG2IAn8.jpg",
+      "imageUrl": "img/c/game-shows/hollywood-squares.webp",
+      "imageCredit": "Hollywood Squares (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/221468",
+      "meta": {
+        "years": "1998-2004",
+        "network": "Syndication"
+      }
+    },
+    {
+      "id": "let-s-make-a-deal",
+      "name": "Let's Make a Deal",
+      "imageFile": "https://image.tmdb.org/t/p/original/9e2zBDDJNzwKymAWDuLhgViPc06.jpg",
+      "imageUrl": "img/c/game-shows/let-s-make-a-deal.webp",
+      "imageCredit": "Let's Make a Deal (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/114439",
+      "meta": {
+        "years": "2009-",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "password",
+      "name": "Password",
+      "imageFile": "https://image.tmdb.org/t/p/original/ofxDvvIJi5A0HaChmtK6HT3nOJj.jpg",
+      "imageUrl": "img/c/game-shows/password.webp",
+      "imageCredit": "Password (1961) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/5018",
+      "meta": {
+        "years": "1961-1966",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "weakest-link",
+      "name": "Weakest Link",
+      "imageFile": "https://image.tmdb.org/t/p/original/lQfqWnTBoe195usn86qB28G39TT.jpg",
+      "imageUrl": "img/c/game-shows/weakest-link.webp",
+      "imageCredit": "The Weakest Link (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/118484",
+      "meta": {
+        "years": "2001-",
+        "network": "Skai"
+      }
+    },
+    {
+      "id": "supermarket-sweep",
+      "name": "Supermarket Sweep",
+      "imageFile": "https://image.tmdb.org/t/p/original/9jQz2wx6wwxaEsro0rbP0vA5bNS.jpg",
+      "imageUrl": "img/c/game-shows/supermarket-sweep.webp",
+      "imageCredit": "Supermarket Sweep (1990) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/6425",
+      "meta": {
+        "years": "1990",
+        "network": "Lifetime"
+      }
+    },
+    {
+      "id": "double-dare",
+      "name": "Double Dare",
+      "imageFile": "https://image.tmdb.org/t/p/original/qD0kfOEfrYlvcfQaMEZAjejVzGO.jpg",
+      "imageUrl": "img/c/game-shows/double-dare.webp",
+      "imageCredit": "Double Dare (1986) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4058",
+      "meta": {
+        "years": "1986-",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "legends-of-the-hidden-temple",
+      "name": "Legends of the Hidden Temple",
+      "imageFile": "https://image.tmdb.org/t/p/original/7P72UBzxHyjLoI1NMMj9O1Fl6mr.jpg",
+      "imageUrl": "img/c/game-shows/legends-of-the-hidden-temple.webp",
+      "imageCredit": "Legends of the Hidden Temple (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/363",
+      "meta": {
+        "years": "1993-1995",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "are-you-smarter-than-a-5th-grader",
+      "name": "Are You Smarter Than a 5th Grader?",
+      "imageFile": "https://image.tmdb.org/t/p/original/bohAK2y1EmIsZzKDwNjwmunC7c6.jpg",
+      "imageUrl": "img/c/game-shows/are-you-smarter-than-a-5th-grader.webp",
+      "imageCredit": "Are You Smarter Than a 5th Grader? (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/5592",
+      "meta": {
+        "years": "2007",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "minute-to-win-it",
+      "name": "Minute to Win It",
+      "imageFile": "https://image.tmdb.org/t/p/original/vWScZaqHsKfOrVVn5jq0gVJziBV.jpg",
+      "imageUrl": "img/c/game-shows/minute-to-win-it.webp",
+      "imageCredit": "Minute to Win It (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/32412",
+      "meta": {
+        "years": "2010-2011",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "wipeout",
+      "name": "Wipeout",
+      "imageFile": "https://image.tmdb.org/t/p/original/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+      "imageUrl": "img/c/game-shows/wipeout.webp",
+      "imageCredit": "Wipeout (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/5583",
+      "meta": {
+        "years": "2008-2014",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "fear-factor",
+      "name": "Fear Factor",
+      "imageFile": "https://image.tmdb.org/t/p/original/A9FxroNWtOxiApMPxOHbZUWJoaB.jpg",
+      "imageUrl": "img/c/game-shows/fear-factor.webp",
+      "imageCredit": "Fear Factor (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/320",
+      "meta": {
+        "years": "2001-2012",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "the-chase",
+      "name": "The Chase",
+      "imageFile": "https://image.tmdb.org/t/p/original/55tooSCzrb8sqBDtBCAzaQgb8pM.jpg",
+      "imageUrl": "img/c/game-shows/the-chase.webp",
+      "imageCredit": "The Chase (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/54807",
+      "meta": {
+        "years": "2013-2015",
+        "network": "Game Show Network"
+      }
+    },
+    {
+      "id": "press-your-luck",
+      "name": "Press Your Luck",
+      "imageFile": "https://image.tmdb.org/t/p/original/5HVWYNUUKt8YfoVnDKaaXL8e6oq.jpg",
+      "imageUrl": "img/c/game-shows/press-your-luck.webp",
+      "imageCredit": "Press Your Luck (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3784",
+      "meta": {
+        "years": "1983-2003",
+        "network": "CBS"
+      }
+    }
+  ]
+}

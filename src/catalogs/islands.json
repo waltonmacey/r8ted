@@ -1,0 +1,191 @@
+{
+  "id": "islands",
+  "name": "Islands",
+  "tagline": "Pick your paradise.",
+  "subcategories": [
+    "cities-travel"
+  ],
+  "searchHint": "island",
+  "items": [
+    {
+      "id": "maui",
+      "name": "Maui",
+      "wiki": "Maui",
+      "imageFile": "Big_waves_at_Makena_Beach_(Big_Beach)_(30799850077).jpg",
+      "imageUrl": "img/c/islands/maui.webp",
+      "imageCredit": "dronepicr / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Big_waves_at_Makena_Beach_(Big_Beach)_(30799850077).jpg"
+    },
+    {
+      "id": "kauai",
+      "name": "Kauai",
+      "wiki": "Kauai County, Hawaii",
+      "imageFile": "Na_Pali_Coast_taken_from_Helicopter.jpg",
+      "imageUrl": "img/c/islands/kauai.webp",
+      "imageCredit": "JAFactsDude / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Na_Pali_Coast_taken_from_Helicopter.jpg"
+    },
+    {
+      "id": "oahu",
+      "name": "Oahu",
+      "wiki": "Honolulu",
+      "imageFile": "2022_Views_from_Diamond_Head_02.jpg",
+      "imageUrl": "img/c/islands/oahu.webp",
+      "imageCredit": "Farragutful / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Views_from_Diamond_Head_02.jpg"
+    },
+    {
+      "id": "bora-bora",
+      "name": "Bora Bora",
+      "wiki": "Bora Bora",
+      "imageFile": "Bora_Bora_ISS006.jpg",
+      "imageUrl": "img/c/islands/bora-bora.webp",
+      "imageCredit": "NASA Johnson Space Center / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bora_Bora_ISS006.jpg"
+    },
+    {
+      "id": "santorini",
+      "name": "Santorini",
+      "wiki": "Santorini",
+      "imageFile": "1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+      "imageUrl": "img/c/islands/santorini.webp",
+      "imageCredit": "Giles Laurent / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "wiki": "Bali",
+      "imageFile": "Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg",
+      "imageUrl": "img/c/islands/bali.webp",
+      "imageCredit": "CEphoto, Uwe Aranas / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg"
+    },
+    {
+      "id": "mykonos",
+      "name": "Mykonos",
+      "wiki": "Mykonos",
+      "imageFile": "Against_Greek_skies,_one_of_the_Mykonos_Island_Windmills,_Chora._Cyclades,_Agean_Sea,_Greece.jpg",
+      "imageUrl": "img/c/islands/mykonos.webp",
+      "imageCredit": "Mstyslav Chernov / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Against_Greek_skies,_one_of_the_Mykonos_Island_Windmills,_Chora._Cyclades,_Agean_Sea,_Greece.jpg"
+    },
+    {
+      "id": "capri",
+      "name": "Capri",
+      "wiki": "Capri",
+      "imageFile": "Italie_2020_(49608950896).jpg",
+      "imageUrl": "img/c/islands/capri.webp",
+      "imageCredit": "Nicolas Buffler from Guilherand Granges, France / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Italie_2020_(49608950896).jpg"
+    },
+    {
+      "id": "sicily",
+      "name": "Sicily",
+      "wiki": "Sicily",
+      "imageFile": "Taormina_BW_2025-04-27_09-32-30.jpg",
+      "imageUrl": "img/c/islands/sicily.webp",
+      "imageCredit": "Berthold Werner / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Taormina_BW_2025-04-27_09-32-30.jpg"
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "wiki": "Iceland",
+      "imageFile": "Kirkjufell,_Iceland,_20230505_1403_5195.jpg",
+      "imageUrl": "img/c/islands/iceland.webp",
+      "imageCredit": "Jakub Hałun / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kirkjufell,_Iceland,_20230505_1403_5195.jpg"
+    },
+    {
+      "id": "tahiti",
+      "name": "Tahiti",
+      "wiki": "Tahiti",
+      "imageFile": "Hotelhibiscus.jpg",
+      "imageUrl": "img/c/islands/tahiti.webp",
+      "imageCredit": "Robert Preinfalk / CC BY 2.0 de / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hotelhibiscus.jpg"
+    },
+    {
+      "id": "fiji",
+      "name": "Fiji",
+      "wiki": "Fiji",
+      "imageFile": "Fiji_Public_Beach.jpg",
+      "imageUrl": "img/c/islands/fiji.webp",
+      "imageCredit": "Keith Yahl / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fiji_Public_Beach.jpg"
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "wiki": "Maldives",
+      "imageFile": "Resort_in_the_Maldives_-_June_2017.jpg",
+      "imageUrl": "img/c/islands/maldives.webp",
+      "imageCredit": "Hotel Kaesong / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Resort_in_the_Maldives_-_June_2017.jpg"
+    },
+    {
+      "id": "jamaica",
+      "name": "Jamaica",
+      "wiki": "Jamaica",
+      "imageFile": "Doctors-Cave-Beach.jpg",
+      "imageUrl": "img/c/islands/jamaica.webp",
+      "imageCredit": "en:User:Op. Deo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Doctors-Cave-Beach.jpg"
+    },
+    {
+      "id": "aruba",
+      "name": "Aruba",
+      "wiki": "Aruba",
+      "imageFile": "Mangrove_tree_(Conocarpus_erectus)_at_Eagle_Beach,_Aruba_2019.jpg",
+      "imageUrl": "img/c/islands/aruba.webp",
+      "imageCredit": "SIryn / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mangrove_tree_(Conocarpus_erectus)_at_Eagle_Beach,_Aruba_2019.jpg"
+    },
+    {
+      "id": "puerto-rico",
+      "name": "Puerto Rico",
+      "wiki": "Culebra, Puerto Rico",
+      "imageFile": "Entrance_to_Culebra's_Ensenada_Honda.jpg",
+      "imageUrl": "img/c/islands/puerto-rico.webp",
+      "imageCredit": "Bryan Vincent / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Entrance_to_Culebra%27s_Ensenada_Honda.jpg"
+    },
+    {
+      "id": "key-west",
+      "name": "Key West",
+      "wiki": "Key West",
+      "imageFile": "Southernmost_point_buoy,_NE_view.jpg",
+      "imageUrl": "img/c/islands/key-west.webp",
+      "imageCredit": "Radomianin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Southernmost_point_buoy,_NE_view.jpg"
+    },
+    {
+      "id": "nantucket",
+      "name": "Nantucket",
+      "wiki": "Nantucket",
+      "imageFile": "Nantucket-08-2004.jpg",
+      "imageUrl": "img/c/islands/nantucket.webp",
+      "imageCredit": "The original uploader was Bobak at English Wikipedia. / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nantucket-08-2004.jpg"
+    },
+    {
+      "id": "martha-s-vineyard",
+      "name": "Martha's Vineyard",
+      "wiki": "Martha's Vineyard",
+      "imageFile": "Marthasvineyard-Aquinnah-cliffs-summer.jpeg",
+      "imageUrl": "img/c/islands/martha-s-vineyard.webp",
+      "imageCredit": "Alex Wilcox Cheek / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marthasvineyard-Aquinnah-cliffs-summer.jpeg"
+    },
+    {
+      "id": "mallorca",
+      "name": "Mallorca",
+      "wiki": "Mallorca",
+      "imageFile": "Cap_Formentor.jpg",
+      "imageUrl": "img/c/islands/mallorca.webp",
+      "imageCredit": "de:Benutzer:ch ivk / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cap_Formentor.jpg"
+    }
+  ]
+}

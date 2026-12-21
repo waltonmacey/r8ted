@@ -1,0 +1,122 @@
+{
+  "id": "disney-princesses",
+  "name": "Disney Princesses",
+  "tagline": "Royalty, ranked.",
+  "subcategories": [
+    "characters"
+  ],
+  "items": [
+    {
+      "id": "snow-white",
+      "name": "Snow White",
+      "imageFile": "https://image.tmdb.org/t/p/original/3VAHfuNb6Z7UiW12iYKANSPBl8m.jpg",
+      "imageUrl": "img/c/disney-princesses/snow-white.webp",
+      "imageCredit": "Snow White and the Seven Dwarfs (1938) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/408"
+    },
+    {
+      "id": "cinderella",
+      "name": "Cinderella",
+      "imageFile": "https://image.tmdb.org/t/p/original/4nssBcQUBadCTBjrAkX46mVEKts.jpg",
+      "imageUrl": "img/c/disney-princesses/cinderella.webp",
+      "imageCredit": "Cinderella (1950) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11224"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "imageFile": "https://image.tmdb.org/t/p/original/pO9YMLSmj3essVSWSGygjGxX6Kw.jpg",
+      "imageUrl": "img/c/disney-princesses/aurora.webp",
+      "imageCredit": "Sleeping Beauty (1959) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10882"
+    },
+    {
+      "id": "ariel",
+      "name": "Ariel",
+      "imageFile": "https://image.tmdb.org/t/p/original/plcZXvI310FkbwIptvd6rqk63LP.jpg",
+      "imageUrl": "img/c/disney-princesses/ariel.webp",
+      "imageCredit": "The Little Mermaid (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10144"
+    },
+    {
+      "id": "belle",
+      "name": "Belle",
+      "imageFile": "https://image.tmdb.org/t/p/original/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+      "imageUrl": "img/c/disney-princesses/belle.webp",
+      "imageCredit": "Beauty and the Beast (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10020"
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine",
+      "imageFile": "https://image.tmdb.org/t/p/original/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
+      "imageUrl": "img/c/disney-princesses/jasmine.webp",
+      "imageCredit": "Aladdin (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/812"
+    },
+    {
+      "id": "pocahontas",
+      "name": "Pocahontas",
+      "imageFile": "https://image.tmdb.org/t/p/original/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg",
+      "imageUrl": "img/c/disney-princesses/pocahontas.webp",
+      "imageCredit": "Pocahontas (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10530"
+    },
+    {
+      "id": "mulan",
+      "name": "Mulan",
+      "imageFile": "https://image.tmdb.org/t/p/original/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+      "imageUrl": "img/c/disney-princesses/mulan.webp",
+      "imageCredit": "Mulan (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10674"
+    },
+    {
+      "id": "tiana",
+      "name": "Tiana",
+      "imageFile": "https://image.tmdb.org/t/p/original/yprv5PbnEksoVj2v6XEnDBg9joR.jpg",
+      "imageUrl": "img/c/disney-princesses/tiana.webp",
+      "imageCredit": "The Princess and the Frog (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10198"
+    },
+    {
+      "id": "rapunzel",
+      "name": "Rapunzel",
+      "imageFile": "https://image.tmdb.org/t/p/original/ym7Kst6a4uodryxqbGOxmewF235.jpg",
+      "imageUrl": "img/c/disney-princesses/rapunzel.webp",
+      "imageCredit": "Tangled (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/38757"
+    },
+    {
+      "id": "merida",
+      "name": "Merida",
+      "imageFile": "https://image.tmdb.org/t/p/original/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg",
+      "imageUrl": "img/c/disney-princesses/merida.webp",
+      "imageCredit": "Brave (2012) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/62177"
+    },
+    {
+      "id": "elsa",
+      "name": "Elsa",
+      "imageFile": "https://image.tmdb.org/t/p/original/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "imageUrl": "img/c/disney-princesses/elsa.webp",
+      "imageCredit": "Frozen (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/109445"
+    },
+    {
+      "id": "moana",
+      "name": "Moana",
+      "imageFile": "https://image.tmdb.org/t/p/original/m5MDZOIFEFlxGiLuAzWzFSsWcye.jpg",
+      "imageUrl": "img/c/disney-princesses/moana.webp",
+      "imageCredit": "Moana (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/277834"
+    },
+    {
+      "id": "raya",
+      "name": "Raya",
+      "imageFile": "https://image.tmdb.org/t/p/original/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
+      "imageUrl": "img/c/disney-princesses/raya.webp",
+      "imageCredit": "Raya and the Last Dragon (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/527774"
+    }
+  ]
+}

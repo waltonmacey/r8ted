@@ -1,0 +1,191 @@
+{
+  "id": "castles",
+  "name": "Castles",
+  "tagline": "Moats, towers and bragging rights.",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "castle",
+  "items": [
+    {
+      "id": "neuschwanstein-castle",
+      "name": "Neuschwanstein Castle",
+      "wiki": "Neuschwanstein Castle",
+      "imageFile": "Schloss_Neuschwanstein_(45_mm).jpg",
+      "imageUrl": "img/c/castles/neuschwanstein-castle.webp",
+      "imageCredit": "AuHaidhausen / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+    },
+    {
+      "id": "windsor-castle",
+      "name": "Windsor Castle",
+      "wiki": "Windsor Castle",
+      "imageFile": "Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+      "imageUrl": "img/c/castles/windsor-castle.webp",
+      "imageCredit": "Diliff / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg"
+    },
+    {
+      "id": "edinburgh-castle",
+      "name": "Edinburgh Castle",
+      "wiki": "Edinburgh Castle",
+      "imageFile": "Edinburgh_Castle_from_Esplanade_20211019.jpg",
+      "imageUrl": "img/c/castles/edinburgh-castle.webp",
+      "imageCredit": "Daniel Kraft / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg"
+    },
+    {
+      "id": "prague-castle",
+      "name": "Prague Castle",
+      "wiki": "Prague Castle",
+      "imageFile": "Karlův_most_Praha,_Staré_Město_20170810_007.jpg",
+      "imageUrl": "img/c/castles/prague-castle.webp",
+      "imageCredit": "Tilman2007 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Praha,_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg"
+    },
+    {
+      "id": "himeji-castle",
+      "name": "Himeji Castle",
+      "wiki": "Himeji Castle",
+      "imageFile": "Himeji_castle_in_may_2015.jpg",
+      "imageUrl": "img/c/castles/himeji-castle.webp",
+      "imageCredit": "Nikos Kitsakis / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
+    },
+    {
+      "id": "mont-saint-michel",
+      "name": "Mont-Saint-Michel",
+      "wiki": "Mont-Saint-Michel",
+      "imageFile": "Mont-Saint-Michel_vu_du_ciel.jpg",
+      "imageUrl": "img/c/castles/mont-saint-michel.webp",
+      "imageCredit": "Amaustan / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg"
+    },
+    {
+      "id": "chateau-de-chambord",
+      "name": "Château de Chambord",
+      "wiki": "Château de Chambord",
+      "imageFile": "Aerial_image_of_Château_de_Chambord_(view_from_the_southeast).jpg",
+      "imageUrl": "img/c/castles/chateau-de-chambord.webp",
+      "imageCredit": "Carsten Steger / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Ch%C3%A2teau_de_Chambord_(view_from_the_southeast).jpg"
+    },
+    {
+      "id": "bran-castle",
+      "name": "Bran Castle",
+      "wiki": "Bran Castle",
+      "imageFile": "Castelul_Bran2.jpg",
+      "imageUrl": "img/c/castles/bran-castle.webp",
+      "imageCredit": "Dobre Cezar / CC BY-SA 3.0 ro / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Castelul_Bran2.jpg"
+    },
+    {
+      "id": "alhambra",
+      "name": "Alhambra",
+      "wiki": "Alhambra",
+      "imageFile": "Granada_-_View_from_Mirador_de_San_Nicolás_-_02.jpg",
+      "imageUrl": "img/c/castles/alhambra.webp",
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
+    },
+    {
+      "id": "eilean-donan",
+      "name": "Eilean Donan",
+      "wiki": "Eilean Donan",
+      "imageFile": "Eilean_Donan_Castle,_Scotland_-_Jan_2011.jpg",
+      "imageUrl": "img/c/castles/eilean-donan.webp",
+      "imageCredit": "Diliff / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eilean_Donan_Castle,_Scotland_-_Jan_2011.jpg"
+    },
+    {
+      "id": "hohenzollern-castle",
+      "name": "Hohenzollern Castle",
+      "wiki": "Hohenzollern Castle",
+      "imageFile": "Burg_Hohenzollern_10-2016.jpg",
+      "imageUrl": "img/c/castles/hohenzollern-castle.webp",
+      "imageCredit": "A.Savin / FAL / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Burg_Hohenzollern_10-2016.jpg"
+    },
+    {
+      "id": "pena-palace",
+      "name": "Pena Palace",
+      "wiki": "Pena Palace",
+      "imageFile": "Sintra_-_Palacio_da_Pena_(20332995770).jpg",
+      "imageUrl": "img/c/castles/pena-palace.webp",
+      "imageCredit": "Singa Hitam / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sintra_-_Palacio_da_Pena_(20332995770).jpg"
+    },
+    {
+      "id": "chateau-de-chenonceau",
+      "name": "Château de Chenonceau",
+      "wiki": "Château de Chenonceau",
+      "imageFile": "Chateau_de_Chenonceau_2008E_(adjusted2).jpg",
+      "imageUrl": "img/c/castles/chateau-de-chenonceau.webp",
+      "imageCredit": "It is a derivative work of Ra-smit's photo. / GFDL / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chateau_de_Chenonceau_2008E_(adjusted2).jpg"
+    },
+    {
+      "id": "hearst-castle",
+      "name": "Hearst Castle",
+      "wiki": "Hearst Castle",
+      "imageFile": "Hearst_Castle_Casa_Grande_September_2012_panorama_2.jpg",
+      "imageUrl": "img/c/castles/hearst-castle.webp",
+      "imageCredit": "King of Hearts / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hearst_Castle_Casa_Grande_September_2012_panorama_2.jpg"
+    },
+    {
+      "id": "biltmore-estate",
+      "name": "Biltmore Estate",
+      "wiki": "Biltmore Estate",
+      "imageFile": "Biltmore_Estate,_2012.jpg",
+      "imageUrl": "img/c/castles/biltmore-estate.webp",
+      "imageCredit": "Blake Lewis / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Biltmore_Estate,_2012.jpg"
+    },
+    {
+      "id": "warwick-castle",
+      "name": "Warwick Castle",
+      "wiki": "Warwick Castle",
+      "imageFile": "Warwick_Castle_May_2016.jpg",
+      "imageUrl": "img/c/castles/warwick-castle.webp",
+      "imageCredit": "DeFacto / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Warwick_Castle_May_2016.jpg"
+    },
+    {
+      "id": "conwy-castle",
+      "name": "Conwy Castle",
+      "wiki": "Conwy Castle",
+      "imageFile": "Conwy_Castle,_water_view1.jpg",
+      "imageUrl": "img/c/castles/conwy-castle.webp",
+      "imageCredit": "Andrew Woodvine / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Conwy_Castle,_water_view1.jpg"
+    },
+    {
+      "id": "matsumoto-castle",
+      "name": "Matsumoto Castle",
+      "wiki": "Matsumoto Castle",
+      "imageFile": "Matsumoto_Castle_Keep_Tower.jpg",
+      "imageUrl": "img/c/castles/matsumoto-castle.webp",
+      "imageCredit": "Lightning toothed whale (稲妻ノ歯鯨) This photo was taken with Canon EOS 500D / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Keep_Tower.jpg"
+    },
+    {
+      "id": "kronborg",
+      "name": "Kronborg",
+      "wiki": "Kronborg",
+      "imageFile": "Kronborg_April_2026_10.jpg",
+      "imageUrl": "img/c/castles/kronborg.webp",
+      "imageCredit": "ArildV / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kronborg_April_2026_10.jpg"
+    },
+    {
+      "id": "chateau-frontenac",
+      "name": "Château Frontenac",
+      "wiki": "Château",
+      "imageFile": "2016-11_Château_Frontenac_06.jpg",
+      "imageUrl": "img/c/castles/chateau-frontenac.webp",
+      "imageCredit": "0x010C / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016-11_Ch%C3%A2teau_Frontenac_06.jpg"
+    }
+  ]
+}

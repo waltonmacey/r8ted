@@ -1,0 +1,142 @@
+{
+  "id": "star-wars-films",
+  "name": "Star Wars Films",
+  "tagline": "A long time ago, a ranking began.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "star-wars",
+      "name": "A New Hope",
+      "imageFile": "https://image.tmdb.org/t/p/original/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "imageUrl": "img/c/star-wars-films/star-wars.webp",
+      "imageCredit": "Star Wars (1977) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11",
+      "meta": {
+        "year": "1977",
+        "director": "George Lucas"
+      }
+    },
+    {
+      "id": "the-empire-strikes-back",
+      "name": "The Empire Strikes Back",
+      "imageFile": "https://image.tmdb.org/t/p/original/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+      "imageUrl": "img/c/star-wars-films/the-empire-strikes-back.webp",
+      "imageCredit": "The Empire Strikes Back (1980) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1891",
+      "meta": {
+        "year": "1980",
+        "director": "Irvin Kershner"
+      }
+    },
+    {
+      "id": "return-of-the-jedi",
+      "name": "Return of the Jedi",
+      "imageFile": "https://image.tmdb.org/t/p/original/jQYlydvHm3kUix1f8prMucrplhm.jpg",
+      "imageUrl": "img/c/star-wars-films/return-of-the-jedi.webp",
+      "imageCredit": "Return of the Jedi (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1892",
+      "meta": {
+        "year": "1983",
+        "director": "Richard Marquand"
+      }
+    },
+    {
+      "id": "star-wars-episode-i-the-phantom-menace",
+      "name": "The Phantom Menace",
+      "imageFile": "https://image.tmdb.org/t/p/original/6wkfovpn7Eq8dYNKaG5PY3q2oq6.jpg",
+      "imageUrl": "img/c/star-wars-films/star-wars-episode-i-the-phantom-menace.webp",
+      "imageCredit": "Star Wars: Episode I - The Phantom Menace (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1893",
+      "meta": {
+        "year": "1999",
+        "director": "George Lucas"
+      }
+    },
+    {
+      "id": "star-wars-episode-ii-attack-of-the-clones",
+      "name": "Attack of the Clones",
+      "imageFile": "https://image.tmdb.org/t/p/original/oZNPzxqM2s5DyVWab09NTQScDQt.jpg",
+      "imageUrl": "img/c/star-wars-films/star-wars-episode-ii-attack-of-the-clones.webp",
+      "imageCredit": "Star Wars: Episode II - Attack of the Clones (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1894",
+      "meta": {
+        "year": "2002",
+        "director": "George Lucas"
+      }
+    },
+    {
+      "id": "star-wars-episode-iii-revenge-of-the-sith",
+      "name": "Revenge of the Sith",
+      "imageFile": "https://image.tmdb.org/t/p/original/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg",
+      "imageUrl": "img/c/star-wars-films/star-wars-episode-iii-revenge-of-the-sith.webp",
+      "imageCredit": "Star Wars: Episode III - Revenge of the Sith (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/1895",
+      "meta": {
+        "year": "2005",
+        "director": "George Lucas"
+      }
+    },
+    {
+      "id": "star-wars-the-force-awakens",
+      "name": "The Force Awakens",
+      "imageFile": "https://image.tmdb.org/t/p/original/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
+      "imageUrl": "img/c/star-wars-films/star-wars-the-force-awakens.webp",
+      "imageCredit": "Star Wars: The Force Awakens (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/140607",
+      "meta": {
+        "year": "2015",
+        "director": "J.J. Abrams"
+      }
+    },
+    {
+      "id": "rogue-one",
+      "name": "Rogue One",
+      "imageFile": "https://image.tmdb.org/t/p/original/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
+      "imageUrl": "img/c/star-wars-films/rogue-one.webp",
+      "imageCredit": "Rogue One: A Star Wars Story (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/330459",
+      "meta": {
+        "year": "2016",
+        "director": "Gareth Edwards"
+      }
+    },
+    {
+      "id": "star-wars-the-last-jedi",
+      "name": "The Last Jedi",
+      "imageFile": "https://image.tmdb.org/t/p/original/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg",
+      "imageUrl": "img/c/star-wars-films/star-wars-the-last-jedi.webp",
+      "imageCredit": "Star Wars: The Last Jedi (2017) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/181808",
+      "meta": {
+        "year": "2017",
+        "director": "Rian Johnson"
+      }
+    },
+    {
+      "id": "solo-a-star-wars-story",
+      "name": "Solo",
+      "imageFile": "https://image.tmdb.org/t/p/original/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
+      "imageUrl": "img/c/star-wars-films/solo-a-star-wars-story.webp",
+      "imageCredit": "Solo: A Star Wars Story (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/348350",
+      "meta": {
+        "year": "2018",
+        "director": "Ron Howard"
+      }
+    },
+    {
+      "id": "star-wars-the-rise-of-skywalker",
+      "name": "The Rise of Skywalker",
+      "imageFile": "https://image.tmdb.org/t/p/original/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+      "imageUrl": "img/c/star-wars-films/star-wars-the-rise-of-skywalker.webp",
+      "imageCredit": "Star Wars: The Rise of Skywalker (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/181812",
+      "meta": {
+        "year": "2019",
+        "director": "J.J. Abrams"
+      }
+    }
+  ]
+}

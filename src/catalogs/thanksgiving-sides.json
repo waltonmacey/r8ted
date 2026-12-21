@@ -1,0 +1,155 @@
+{
+  "id": "thanksgiving-sides",
+  "name": "Thanksgiving Sides",
+  "tagline": "The turkey is fine. The sides are the point.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "stuffing",
+      "name": "Stuffing",
+      "wiki": "Stuffing",
+      "imageFile": "Stuffing_for_Thanksgiving_Dinner.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/stuffing.webp",
+      "imageCredit": "Dorevabelfiore / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stuffing_for_Thanksgiving_Dinner.jpg"
+    },
+    {
+      "id": "mashed-potatoes",
+      "name": "Mashed potatoes",
+      "wiki": "Mashed potato",
+      "imageFile": "Sous_vide_mashed_potatoes.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/mashed-potatoes.webp",
+      "imageCredit": "sousvideguy / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sous_vide_mashed_potatoes.jpg"
+    },
+    {
+      "id": "gravy",
+      "name": "Gravy",
+      "wiki": "Gravy",
+      "imageFile": "Wine_sauces_on_the_sauceboat.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/gravy.webp",
+      "imageCredit": "Peachyeung316 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wine_sauces_on_the_sauceboat.jpg"
+    },
+    {
+      "id": "cranberry-sauce",
+      "name": "Cranberry sauce",
+      "wiki": "Cranberry sauce",
+      "imageFile": "Cranberry_Sauce_(3617909597).jpg",
+      "imageUrl": "img/c/thanksgiving-sides/cranberry-sauce.webp",
+      "imageCredit": "Veganbaking.net from USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cranberry_Sauce_(3617909597).jpg"
+    },
+    {
+      "id": "green-bean-casserole",
+      "name": "Green bean casserole",
+      "wiki": "Green bean casserole",
+      "imageFile": "Green_bean_casserole.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/green-bean-casserole.webp",
+      "imageCredit": "Rick Kimpel from Spring, TX, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Green_bean_casserole.jpg"
+    },
+    {
+      "id": "sweet-potato-casserole",
+      "name": "Sweet potato casserole",
+      "wiki": "Sweet potato",
+      "imageFile": "Ipomoea_batatas_006.JPG",
+      "imageUrl": "img/c/thanksgiving-sides/sweet-potato-casserole.webp",
+      "imageCredit": "Llez / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG"
+    },
+    {
+      "id": "macaroni-and-cheese",
+      "name": "Macaroni and cheese",
+      "wiki": "Macaroni and cheese",
+      "imageFile": "Original_Mac_n_Cheese_.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/macaroni-and-cheese.webp",
+      "imageCredit": "Texasfoodgawker / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Original_Mac_n_Cheese_.jpg"
+    },
+    {
+      "id": "dinner-roll",
+      "name": "Dinner roll",
+      "wiki": "Bread roll",
+      "imageFile": "Bread_rolls_at_a_bakery_(cropped).jpg",
+      "imageUrl": "img/c/thanksgiving-sides/dinner-roll.webp",
+      "imageCredit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Tamron 28-75mm f/2.8 / GFDL 1.2 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bread_rolls_at_a_bakery_(cropped).jpg"
+    },
+    {
+      "id": "cornbread",
+      "name": "Cornbread",
+      "wiki": "Cornbread",
+      "imageFile": "Skillet_cornbread_(cropped).jpg",
+      "imageUrl": "img/c/thanksgiving-sides/cornbread.webp",
+      "imageCredit": "Zankopedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skillet_cornbread_(cropped).jpg"
+    },
+    {
+      "id": "creamed-corn",
+      "name": "Creamed corn",
+      "wiki": "Creamed corn",
+      "imageFile": "Creamed_corn.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/creamed-corn.webp",
+      "imageCredit": "Unknown author / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Creamed_corn.jpg"
+    },
+    {
+      "id": "deviled-eggs",
+      "name": "Deviled eggs",
+      "wiki": "Deviled egg",
+      "imageFile": "0.2014_Ostereier_zum_Frühstück,_Beskiden,_Nowotaniec.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/deviled-eggs.webp",
+      "imageCredit": "Silar / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:0.2014_Ostereier_zum_Fr%C3%BChst%C3%BCck,_Beskiden,_Nowotaniec.jpg"
+    },
+    {
+      "id": "brussels-sprouts",
+      "name": "Brussels sprouts",
+      "wiki": "Brussels sprout",
+      "imageFile": "Brussels_sprout_closeup.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/brussels-sprouts.webp",
+      "imageCredit": "Eric Hunt / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brussels_sprout_closeup.jpg"
+    },
+    {
+      "id": "collard-greens",
+      "name": "Collard greens",
+      "wiki": "Collard Greens (song)",
+      "imageFile": "Collard_greens_on_a_stovetop.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/collard-greens.webp",
+      "imageCredit": "Nolabob / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Collard_greens_on_a_stovetop.jpg"
+    },
+    {
+      "id": "candied-yams",
+      "name": "Candied yams",
+      "wiki": "Candied sweet potatoes",
+      "imageFile": "CandiedCamotesMX.JPG",
+      "imageUrl": "img/c/thanksgiving-sides/candied-yams.webp",
+      "imageCredit": "Thelmadatter / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CandiedCamotesMX.JPG"
+    },
+    {
+      "id": "pumpkin-pie",
+      "name": "Pumpkin pie",
+      "wiki": "Pumpkin pie",
+      "imageFile": "Pumpkin-Pie-Whole-Slice.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/pumpkin-pie.webp",
+      "imageCredit": "Evan-Amos / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pumpkin-Pie-Whole-Slice.jpg"
+    },
+    {
+      "id": "pecan-pie",
+      "name": "Pecan pie",
+      "wiki": "Pecan pie",
+      "imageFile": "My_first_pecan_pie!.jpg",
+      "imageUrl": "img/c/thanksgiving-sides/pecan-pie.webp",
+      "imageCredit": "Librarygroover / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:My_first_pecan_pie!.jpg"
+    }
+  ]
+}

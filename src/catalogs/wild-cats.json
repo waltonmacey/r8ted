@@ -1,0 +1,155 @@
+{
+  "id": "wild-cats",
+  "name": "Wild Cats",
+  "tagline": "Every cat that does not need you.",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "lion",
+      "name": "Lion",
+      "wiki": "Lion",
+      "imageFile": "020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+      "imageUrl": "img/c/wild-cats/lion.webp",
+      "imageCredit": "Giles Laurent / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "wiki": "Tiger",
+      "imageFile": "Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+      "imageUrl": "img/c/wild-cats/tiger.webp",
+      "imageCredit": "Charles J. Sharp / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg"
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "wiki": "Jaguar",
+      "imageFile": "Standing_jaguar.jpg",
+      "imageUrl": "img/c/wild-cats/jaguar.webp",
+      "imageCredit": "USFWS / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+    },
+    {
+      "id": "leopard",
+      "name": "Leopard",
+      "wiki": "Leopard",
+      "imageFile": "African_leopard_male_(cropped).jpg",
+      "imageUrl": "img/c/wild-cats/leopard.webp",
+      "imageCredit": "Sumeet Moghe / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg"
+    },
+    {
+      "id": "snow-leopard",
+      "name": "Snow Leopard",
+      "wiki": "Snow leopard",
+      "imageFile": "Irbis4.JPG",
+      "imageUrl": "img/c/wild-cats/snow-leopard.webp",
+      "imageCredit": "Irbis1983 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+    },
+    {
+      "id": "cheetah",
+      "name": "Cheetah",
+      "wiki": "Cheetah",
+      "imageFile": "Male_cheetah_facing_left_in_South_Africa.jpg",
+      "imageUrl": "img/c/wild-cats/cheetah.webp",
+      "imageCredit": "AfricanConservation / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+    },
+    {
+      "id": "cougar",
+      "name": "Cougar",
+      "wiki": "Cougar",
+      "imageFile": "Mountain_Lion_in_Glacier_National_Park.jpg",
+      "imageUrl": "img/c/wild-cats/cougar.webp",
+      "imageCredit": "National Park Service / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg"
+    },
+    {
+      "id": "clouded-leopard",
+      "name": "Clouded Leopard",
+      "wiki": "Clouded leopard",
+      "imageFile": "Neofelis_nebulosa,_Clouded_leopard.jpg",
+      "imageUrl": "img/c/wild-cats/clouded-leopard.webp",
+      "imageCredit": "Rushenb / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Neofelis_nebulosa,_Clouded_leopard.jpg"
+    },
+    {
+      "id": "eurasian-lynx",
+      "name": "Eurasian Lynx",
+      "wiki": "Eurasian lynx",
+      "imageFile": "Lynx_Nationalpark_Bayerischer_Wald_01.jpg",
+      "imageUrl": "img/c/wild-cats/eurasian-lynx.webp",
+      "imageCredit": "Aconcagua (talk) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg"
+    },
+    {
+      "id": "bobcat",
+      "name": "Bobcat",
+      "wiki": "Bobcat",
+      "imageFile": "Bobcat_at_Columbus_Zoo_Boo.jpg",
+      "imageUrl": "img/c/wild-cats/bobcat.webp",
+      "imageCredit": "Becker1999 (Paul and Cathy) / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bobcat_at_Columbus_Zoo_Boo.jpg"
+    },
+    {
+      "id": "caracal",
+      "name": "Caracal",
+      "wiki": "Caracal",
+      "imageFile": "Caracal_on_the_road,_early_morning_in_Kgalagadi_(36173878220)_(cropped).jpg",
+      "imageUrl": "img/c/wild-cats/caracal.webp",
+      "imageCredit": "Derek Keats / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Caracal_on_the_road,_early_morning_in_Kgalagadi_(36173878220)_(cropped).jpg"
+    },
+    {
+      "id": "serval",
+      "name": "Serval",
+      "wiki": "Serval",
+      "imageFile": "Servalcropped.png",
+      "imageUrl": "img/c/wild-cats/serval.webp",
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Servalcropped.png"
+    },
+    {
+      "id": "ocelot",
+      "name": "Ocelot",
+      "wiki": "Ocelot",
+      "imageFile": "016_Ocelot_in_Encontro_das_Águas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "imageUrl": "img/c/wild-cats/ocelot.webp",
+      "imageCredit": "Giles Laurent / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "sand-cat",
+      "name": "Sand Cat",
+      "wiki": "Sand cat",
+      "imageFile": "Persian_sand_CAT.jpg",
+      "imageUrl": "img/c/wild-cats/sand-cat.webp",
+      "imageCredit": "Payman sazesh / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Persian_sand_CAT.jpg"
+    },
+    {
+      "id": "fishing-cat",
+      "name": "Fishing Cat",
+      "wiki": "Fishing cat",
+      "imageFile": "Prionailurus_viverrinus_01.jpg",
+      "imageUrl": "img/c/wild-cats/fishing-cat.webp",
+      "imageCredit": "Kelinahandbasket / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Prionailurus_viverrinus_01.jpg"
+    },
+    {
+      "id": "black-footed-cat",
+      "name": "Black-footed Cat",
+      "wiki": "Black-footed cat",
+      "imageFile": "Zoo_Wuppertal_Schwarzfusskatze.jpg",
+      "imageUrl": "img/c/wild-cats/black-footed-cat.webp",
+      "imageCredit": "Patrick Ch. Apfeld, derivative editing by Poke2001 / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zoo_Wuppertal_Schwarzfusskatze.jpg"
+    }
+  ]
+}

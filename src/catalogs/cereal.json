@@ -1,0 +1,191 @@
+{
+  "id": "cereal",
+  "name": "Cereal",
+  "tagline": "The breakfast aisle's biggest debate.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "searchHint": "cereal",
+  "items": [
+    {
+      "id": "cheerios",
+      "name": "Cheerios",
+      "wiki": "Cheerios",
+      "imageFile": "Cheerios_with_Happy_Heart_Shapes.jpg",
+      "imageUrl": "img/c/cereal/cheerios.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cheerios_with_Happy_Heart_Shapes.jpg"
+    },
+    {
+      "id": "honey-nut-cheerios",
+      "name": "Honey Nut Cheerios",
+      "wiki": "Honey Nut Cheerios",
+      "imageFile": "General_Mills_Honey_Nut_Cheerios,_with_milk.jpg",
+      "imageUrl": "img/c/cereal/honey-nut-cheerios.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:General_Mills_Honey_Nut_Cheerios,_with_milk.jpg"
+    },
+    {
+      "id": "frosted-flakes",
+      "name": "Frosted Flakes",
+      "wiki": "Frosted Flakes",
+      "imageFile": "Frostedflakes_brand_logo.png",
+      "imageUrl": "img/c/cereal/frosted-flakes.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Frostedflakes_brand_logo.png"
+    },
+    {
+      "id": "lucky-charms",
+      "name": "Lucky Charms",
+      "wiki": "Lucky Charms",
+      "imageFile": "Lucky_charms_brand_logo.png",
+      "imageUrl": "img/c/cereal/lucky-charms.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lucky_charms_brand_logo.png"
+    },
+    {
+      "id": "cinnamon-toast-crunch",
+      "name": "Cinnamon Toast Crunch",
+      "wiki": "Cinnamon Toast Crunch",
+      "imageFile": "Cinnamon_toastcrunch_logo.png",
+      "imageUrl": "img/c/cereal/cinnamon-toast-crunch.webp",
+      "imageCredit": "General Mills / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cinnamon_toastcrunch_logo.png"
+    },
+    {
+      "id": "froot-loops",
+      "name": "Froot Loops",
+      "wiki": "Froot Loops",
+      "imageFile": "Froot-Loops-Cereal-Bowl.jpg",
+      "imageUrl": "img/c/cereal/froot-loops.webp",
+      "imageCredit": "Evan-Amos / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Froot-Loops-Cereal-Bowl.jpg"
+    },
+    {
+      "id": "cap-n-crunch",
+      "name": "Cap'n Crunch",
+      "wiki": "Cap'n Crunch",
+      "imageFile": "Capcrunch_textlogo.png",
+      "imageUrl": "img/c/cereal/cap-n-crunch.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Capcrunch_textlogo.png"
+    },
+    {
+      "id": "cocoa-puffs",
+      "name": "Cocoa Puffs",
+      "wiki": "Cocoa Puffs",
+      "imageFile": "General_Mills_Cocoa_Puffs_–_Naturally_Flavored_Frosted_Corn_Puffs,_with_milk.jpg",
+      "imageUrl": "img/c/cereal/cocoa-puffs.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:General_Mills_Cocoa_Puffs_%E2%80%93_Naturally_Flavored_Frosted_Corn_Puffs,_with_milk.jpg"
+    },
+    {
+      "id": "reese-s-puffs",
+      "name": "Reese's Puffs",
+      "wiki": "Reese's Puffs",
+      "imageFile": "Reeses_Puffs_logo.png",
+      "imageUrl": "img/c/cereal/reese-s-puffs.webp",
+      "imageCredit": "Hershey Company / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reeses_Puffs_logo.png"
+    },
+    {
+      "id": "apple-jacks",
+      "name": "Apple Jacks",
+      "wiki": "Apple Jacks",
+      "imageFile": "Kellogg's_Apple_Jacks_–_Sweetened_Cereal_with_Apple_&_Cinnamon,_with_milk.jpg",
+      "imageUrl": "img/c/cereal/apple-jacks.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kellogg%27s_Apple_Jacks_%E2%80%93_Sweetened_Cereal_with_Apple_%26_Cinnamon,_with_milk.jpg"
+    },
+    {
+      "id": "rice-krispies",
+      "name": "Rice Krispies",
+      "wiki": "Rice Krispies",
+      "imageFile": "Rice_Krispies_logo.svg",
+      "imageUrl": "img/c/cereal/rice-krispies.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rice_Krispies_logo.svg"
+    },
+    {
+      "id": "frosted-mini-wheats",
+      "name": "Frosted Mini-Wheats",
+      "wiki": "Frosted Mini-Wheats",
+      "imageFile": "Frosted_Mini-Wheats_logo.svg",
+      "imageUrl": "img/c/cereal/frosted-mini-wheats.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Frosted_Mini-Wheats_logo.svg"
+    },
+    {
+      "id": "raisin-bran",
+      "name": "Raisin Bran",
+      "wiki": "Raisin bran",
+      "imageFile": "Raisin-Bran-Bowl.jpg",
+      "imageUrl": "img/c/cereal/raisin-bran.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Raisin-Bran-Bowl.jpg"
+    },
+    {
+      "id": "corn-flakes",
+      "name": "Corn Flakes",
+      "wiki": "Corn flakes",
+      "imageFile": "Kellogg's_Corn_Flakes,_with_milk.jpg",
+      "imageUrl": "img/c/cereal/corn-flakes.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kellogg%27s_Corn_Flakes,_with_milk.jpg"
+    },
+    {
+      "id": "fruity-pebbles",
+      "name": "Fruity Pebbles",
+      "wiki": "Pebbles (cereal)",
+      "imageFile": "Fruity_Pebbles_cereal_with_milk.png",
+      "imageUrl": "img/c/cereal/fruity-pebbles.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fruity_Pebbles_cereal_with_milk.png"
+    },
+    {
+      "id": "golden-grahams",
+      "name": "Golden Grahams",
+      "wiki": "Golden Grahams",
+      "imageFile": "Golden_Grahams_cereal,_with_milk.jpg",
+      "imageUrl": "img/c/cereal/golden-grahams.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Golden_Grahams_cereal,_with_milk.jpg"
+    },
+    {
+      "id": "honey-bunches-of-oats",
+      "name": "Honey Bunches of Oats",
+      "wiki": "Honey Bunches of Oats",
+      "imageFile": "Post_Honey_Bunches_of_Oats_–_Sweetened_Cereal_with_Oats_&_Honey,_with_milk.jpg",
+      "imageUrl": "img/c/cereal/honey-bunches-of-oats.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Post_Honey_Bunches_of_Oats_%E2%80%93_Sweetened_Cereal_with_Oats_%26_Honey,_with_milk.jpg"
+    },
+    {
+      "id": "trix",
+      "name": "Trix",
+      "wiki": "Trix (cereal)",
+      "imageFile": "Trix_brand_logo.png",
+      "imageUrl": "img/c/cereal/trix.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trix_brand_logo.png"
+    },
+    {
+      "id": "count-chocula",
+      "name": "Count Chocula",
+      "wiki": "Monster cereals",
+      "imageFile": "General_Mills_–_Count_Chocula_–_Chocolatey_Cereal_with_Monster_Marshmallows,_with_milk.jpg",
+      "imageUrl": "img/c/cereal/count-chocula.webp",
+      "imageCredit": "Th78blue / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:General_Mills_%E2%80%93_Count_Chocula_%E2%80%93_Chocolatey_Cereal_with_Monster_Marshmallows,_with_milk.jpg"
+    },
+    {
+      "id": "special-k",
+      "name": "Special K",
+      "wiki": "Special K",
+      "imageFile": "Specialk_brand_logo.png",
+      "imageUrl": "img/c/cereal/special-k.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Specialk_brand_logo.png"
+    }
+  ]
+}

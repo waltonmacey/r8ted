@@ -1,0 +1,192 @@
+{
+  "id": "grocery-stores",
+  "name": "Grocery Stores",
+  "tagline": "Where you shop says everything.",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "",
+  "logoFirst": true,
+  "items": [
+    {
+      "id": "trader-joe-s",
+      "name": "Trader Joe's",
+      "wiki": "Trader Joe's",
+      "imageFile": "Trader_Joes_Logo.svg",
+      "imageUrl": "img/c/grocery-stores/trader-joe-s.webp",
+      "imageCredit": "Trader Joe's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trader_Joes_Logo.svg"
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "wiki": "Costco",
+      "imageFile": "Costco_Wholesale_logo_2010-10-26.svg",
+      "imageUrl": "img/c/grocery-stores/costco.webp",
+      "imageCredit": "Costco Wholesale / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_logo_2010-10-26.svg"
+    },
+    {
+      "id": "aldi",
+      "name": "Aldi",
+      "wiki": "Aldi",
+      "imageFile": "AldiNord-WorldwideLogo.svg",
+      "imageUrl": "img/c/grocery-stores/aldi.webp",
+      "imageCredit": "Adrio / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AldiNord-WorldwideLogo.svg"
+    },
+    {
+      "id": "publix",
+      "name": "Publix",
+      "wiki": "Publix",
+      "imageFile": "Publix_Retail_Logo.png",
+      "imageUrl": "img/c/grocery-stores/publix.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Publix_Retail_Logo.png"
+    },
+    {
+      "id": "h-e-b",
+      "name": "H-E-B",
+      "wiki": "H-E-B",
+      "imageFile": "HEB_logo.svg",
+      "imageUrl": "img/c/grocery-stores/h-e-b.webp",
+      "imageCredit": "HEB Grocery Company, LP / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HEB_logo.svg"
+    },
+    {
+      "id": "wegmans",
+      "name": "Wegmans",
+      "wiki": "Wegmans",
+      "imageFile": "WegmansLogo.svg",
+      "imageUrl": "img/c/grocery-stores/wegmans.webp",
+      "imageCredit": "Wegmans Food Markets / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WegmansLogo.svg"
+    },
+    {
+      "id": "kroger",
+      "name": "Kroger",
+      "wiki": "Kroger",
+      "imageFile": "Kroger_logo_(1961-2019).svg",
+      "imageUrl": "img/c/grocery-stores/kroger.webp",
+      "imageCredit": "Kroger / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kroger_logo_(1961-2019).svg"
+    },
+    {
+      "id": "whole-foods-market",
+      "name": "Whole Foods Market",
+      "wiki": "Whole Foods Market",
+      "imageFile": "Whole_Foods_Market_logo.svg",
+      "imageUrl": "img/c/grocery-stores/whole-foods-market.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Whole_Foods_Market_logo.svg"
+    },
+    {
+      "id": "target",
+      "name": "Target",
+      "wiki": "Target Corporation",
+      "imageFile": "Target_logo.svg",
+      "imageUrl": "img/c/grocery-stores/target.webp",
+      "imageCredit": "The original uploader was bob vaans from vans refrigaton at English Wikipedia. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Target_logo.svg"
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "wiki": "Walmart",
+      "imageFile": "Walmart_logo_(2025).svg",
+      "imageUrl": "img/c/grocery-stores/walmart.webp",
+      "imageCredit": "Walmart / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Walmart_logo_(2025).svg"
+    },
+    {
+      "id": "sam-s-club",
+      "name": "Sam's Club",
+      "wiki": "Sam's Club",
+      "imageFile": "Sam's_Club_logo_2026.svg",
+      "imageUrl": "img/c/grocery-stores/sam-s-club.webp",
+      "imageCredit": "Walmart / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sam%27s_Club_logo_2026.svg"
+    },
+    {
+      "id": "safeway",
+      "name": "Safeway",
+      "wiki": "Safeway",
+      "imageFile": "Safeway_Logo.svg",
+      "imageUrl": "img/c/grocery-stores/safeway.webp",
+      "imageCredit": "Safeway / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Safeway_Logo.svg"
+    },
+    {
+      "id": "sprouts-farmers-market",
+      "name": "Sprouts Farmers Market",
+      "wiki": "Sprouts Farmers Market",
+      "imageFile": "Sprouts_Farmers_Market_Logo.png",
+      "imageUrl": "img/c/grocery-stores/sprouts-farmers-market.webp",
+      "imageCredit": "SproutsFM / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sprouts_Farmers_Market_Logo.png"
+    },
+    {
+      "id": "meijer",
+      "name": "Meijer",
+      "wiki": "Meijer",
+      "imageFile": "Meijer_logo.svg",
+      "imageUrl": "img/c/grocery-stores/meijer.webp",
+      "imageCredit": "Meijer, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Meijer_logo.svg"
+    },
+    {
+      "id": "hy-vee",
+      "name": "Hy-Vee",
+      "wiki": "Hy-Vee",
+      "imageFile": "Hy-Vee_logo.svg",
+      "imageUrl": "img/c/grocery-stores/hy-vee.webp",
+      "imageCredit": "Hy-Vee, Inc. / PD / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hy-Vee_logo.svg"
+    },
+    {
+      "id": "food-lion",
+      "name": "Food Lion",
+      "wiki": "Food Lion",
+      "imageFile": "Food_Lion_Blowing_Rock.jpg",
+      "imageUrl": "img/c/grocery-stores/food-lion.webp",
+      "imageCredit": "SunDawn / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Food_Lion_Blowing_Rock.jpg"
+    },
+    {
+      "id": "harris-teeter",
+      "name": "Harris Teeter",
+      "wiki": "Harris Teeter",
+      "imageFile": "Apex_Harris_Teeter.JPG",
+      "imageUrl": "img/c/grocery-stores/harris-teeter.webp",
+      "imageCredit": "Mike8411251995 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Apex_Harris_Teeter.JPG"
+    },
+    {
+      "id": "shoprite",
+      "name": "ShopRite",
+      "wiki": "ShopRite",
+      "imageFile": "ShopRite_Logo.png",
+      "imageUrl": "img/c/grocery-stores/shoprite.webp",
+      "imageCredit": "ShopRite Co. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ShopRite_Logo.png"
+    },
+    {
+      "id": "winn-dixie",
+      "name": "Winn-Dixie",
+      "wiki": "Winn-Dixie",
+      "imageFile": "Wd-logo.jpg",
+      "imageUrl": "img/c/grocery-stores/winn-dixie.webp",
+      "imageCredit": "Winn-Dixie / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wd-logo.jpg"
+    },
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "wiki": "Lidl",
+      "imageFile": "Lidl-Logo.svg",
+      "imageUrl": "img/c/grocery-stores/lidl.webp",
+      "imageCredit": "Lidl Stiftung & Co. KG / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lidl-Logo.svg"
+    }
+  ]
+}

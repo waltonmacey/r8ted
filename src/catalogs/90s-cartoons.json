@@ -1,0 +1,250 @@
+{
+  "id": "90s-cartoons",
+  "name": "90s Cartoons",
+  "tagline": "Saturday mornings, ranked.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "items": [
+    {
+      "id": "rugrats",
+      "name": "Rugrats",
+      "imageFile": "https://image.tmdb.org/t/p/original/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+      "imageUrl": "img/c/90s-cartoons/rugrats.webp",
+      "imageCredit": "Rugrats (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3022",
+      "meta": {
+        "years": "1991-2004",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "hey-arnold",
+      "name": "Hey Arnold!",
+      "imageFile": "https://image.tmdb.org/t/p/original/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
+      "imageUrl": "img/c/90s-cartoons/hey-arnold.webp",
+      "imageCredit": "Hey Arnold! (1996) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/537",
+      "meta": {
+        "years": "1996-2004",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "doug",
+      "name": "Doug",
+      "imageFile": "https://image.tmdb.org/t/p/original/fEzGDVHsUlOhU59EKSePobldyIf.jpg",
+      "imageUrl": "img/c/90s-cartoons/doug.webp",
+      "imageCredit": "Doug (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/384",
+      "meta": {
+        "years": "1991-1999",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "rocko-s-modern-life",
+      "name": "Rocko's Modern Life",
+      "imageFile": "https://image.tmdb.org/t/p/original/ydi5M4Dq10Doi9PPkkN95T8ao7Z.jpg",
+      "imageUrl": "img/c/90s-cartoons/rocko-s-modern-life.webp",
+      "imageCredit": "Rocko's Modern Life (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/657",
+      "meta": {
+        "years": "1993-1996",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "the-ren-and-stimpy-show",
+      "name": "The Ren & Stimpy Show",
+      "imageFile": "https://image.tmdb.org/t/p/original/u4YZhMms48mgP756hniUcw6PQPU.jpg",
+      "imageUrl": "img/c/90s-cartoons/the-ren-and-stimpy-show.webp",
+      "imageCredit": "The Ren & Stimpy Show (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/504",
+      "meta": {
+        "years": "1991-1995",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "animaniacs",
+      "name": "Animaniacs",
+      "imageFile": "https://image.tmdb.org/t/p/original/c1b2UtrhbMOdHKISB2ZvINo9eyc.jpg",
+      "imageUrl": "img/c/90s-cartoons/animaniacs.webp",
+      "imageCredit": "Animaniacs (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/82",
+      "meta": {
+        "years": "1993-1998",
+        "network": "The WB"
+      }
+    },
+    {
+      "id": "batman-the-animated-series",
+      "name": "Batman: The Animated Series",
+      "imageFile": "https://image.tmdb.org/t/p/original/lBomQFW1vlm1yUYMNSbFZ45R4Ox.jpg",
+      "imageUrl": "img/c/90s-cartoons/batman-the-animated-series.webp",
+      "imageCredit": "Batman: The Animated Series (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2098",
+      "meta": {
+        "years": "1992-1995",
+        "network": "Fox Kids"
+      }
+    },
+    {
+      "id": "x-men-the-animated-series",
+      "name": "X-Men: The Animated Series",
+      "imageFile": "https://image.tmdb.org/t/p/original/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
+      "imageUrl": "img/c/90s-cartoons/x-men-the-animated-series.webp",
+      "imageCredit": "X-Men (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4574",
+      "meta": {
+        "years": "1992-1997",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "dexter-s-laboratory",
+      "name": "Dexter's Laboratory",
+      "imageFile": "https://image.tmdb.org/t/p/original/inJJn8lUPWdvdy2h259UnoHWVqC.jpg",
+      "imageUrl": "img/c/90s-cartoons/dexter-s-laboratory.webp",
+      "imageCredit": "Dexter's Laboratory (1996) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4229",
+      "meta": {
+        "years": "1996-2003",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "the-powerpuff-girls",
+      "name": "The Powerpuff Girls",
+      "imageFile": "https://image.tmdb.org/t/p/original/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
+      "imageUrl": "img/c/90s-cartoons/the-powerpuff-girls.webp",
+      "imageCredit": "The Powerpuff Girls (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/607",
+      "meta": {
+        "years": "1998-2005",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "johnny-bravo",
+      "name": "Johnny Bravo",
+      "imageFile": "https://image.tmdb.org/t/p/original/obbdeoOk8XSXzJrWGiBbaeMMSMl.jpg",
+      "imageUrl": "img/c/90s-cartoons/johnny-bravo.webp",
+      "imageCredit": "Johnny Bravo (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2405",
+      "meta": {
+        "years": "1997-2004",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "cow-and-chicken",
+      "name": "Cow and Chicken",
+      "imageFile": "https://image.tmdb.org/t/p/original/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
+      "imageUrl": "img/c/90s-cartoons/cow-and-chicken.webp",
+      "imageCredit": "Cow and Chicken (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3611",
+      "meta": {
+        "years": "1997-1999",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "catdog",
+      "name": "CatDog",
+      "imageFile": "https://image.tmdb.org/t/p/original/fkSCg9negcHAVO3gXohqEidqrsX.jpg",
+      "imageUrl": "img/c/90s-cartoons/catdog.webp",
+      "imageCredit": "CatDog (1998) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1567",
+      "meta": {
+        "years": "1998-2005",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "the-angry-beavers",
+      "name": "The Angry Beavers",
+      "imageFile": "https://image.tmdb.org/t/p/original/9KYUA9tZrVNVXk2LTaYNMqGpHUj.jpg",
+      "imageUrl": "img/c/90s-cartoons/the-angry-beavers.webp",
+      "imageCredit": "The Angry Beavers (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3579",
+      "meta": {
+        "years": "1997-2001",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "pinky-and-the-brain",
+      "name": "Pinky and the Brain",
+      "imageFile": "https://image.tmdb.org/t/p/original/69Hrbgi2qcy8xjcwad94VNHpXLI.jpg",
+      "imageUrl": "img/c/90s-cartoons/pinky-and-the-brain.webp",
+      "imageCredit": "Pinky and the Brain (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2228",
+      "meta": {
+        "years": "1995-1998",
+        "network": "The WB"
+      }
+    },
+    {
+      "id": "gargoyles",
+      "name": "Gargoyles",
+      "imageFile": "https://image.tmdb.org/t/p/original/yDTZYbiRUapeWRJL6EU3ZtLUAYA.jpg",
+      "imageUrl": "img/c/90s-cartoons/gargoyles.webp",
+      "imageCredit": "Gargoyles (1994) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1719",
+      "meta": {
+        "years": "1994-1997",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "recess",
+      "name": "Recess",
+      "imageFile": "https://image.tmdb.org/t/p/original/nRKCxiZROeNaC5H80hVqSqWMYZr.jpg",
+      "imageUrl": "img/c/90s-cartoons/recess.webp",
+      "imageCredit": "Recess (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1546",
+      "meta": {
+        "years": "1997-2001",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "darkwing-duck",
+      "name": "Darkwing Duck",
+      "imageFile": "https://image.tmdb.org/t/p/original/1gJMSXS0gwM8gDJnzVSITcxbQc.jpg",
+      "imageUrl": "img/c/90s-cartoons/darkwing-duck.webp",
+      "imageCredit": "Darkwing Duck (1991) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3319",
+      "meta": {
+        "years": "1991-1992",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "imageFile": "https://image.tmdb.org/t/p/original/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
+      "imageUrl": "img/c/90s-cartoons/arthur.webp",
+      "imageCredit": "Arthur (1996) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2153",
+      "meta": {
+        "years": "1996-2022",
+        "network": "PBS"
+      }
+    },
+    {
+      "id": "the-magic-school-bus",
+      "name": "The Magic School Bus",
+      "imageFile": "https://image.tmdb.org/t/p/original/3A70wxUpplD4V3IcL8WmNFBgAbV.jpg",
+      "imageUrl": "img/c/90s-cartoons/the-magic-school-bus.webp",
+      "imageCredit": "The Magic School Bus (1994) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/7248",
+      "meta": {
+        "years": "1994-1997",
+        "network": "PBS Kids"
+      }
+    }
+  ]
+}

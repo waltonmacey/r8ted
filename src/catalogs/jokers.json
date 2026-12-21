@@ -1,0 +1,58 @@
+{
+  "id": "jokers",
+  "name": "Jokers",
+  "tagline": "Why so serious? Rank them.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "cesar-romero",
+      "name": "Cesar Romero",
+      "imageFile": "https://image.tmdb.org/t/p/original/zzoPxWHnPa0eyfkMLgwbNvdEcVF.jpg",
+      "imageUrl": "img/c/jokers/cesar-romero.webp",
+      "imageCredit": "Batman (1966) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/2661"
+    },
+    {
+      "id": "jack-nicholson",
+      "name": "Jack Nicholson",
+      "imageFile": "https://image.tmdb.org/t/p/original/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+      "imageUrl": "img/c/jokers/jack-nicholson.webp",
+      "imageCredit": "Batman (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/268"
+    },
+    {
+      "id": "mark-hamill",
+      "name": "Mark Hamill",
+      "imageFile": "https://image.tmdb.org/t/p/original/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
+      "imageUrl": "img/c/jokers/mark-hamill.webp",
+      "imageCredit": "Batman: Mask of the Phantasm (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/14919"
+    },
+    {
+      "id": "heath-ledger",
+      "name": "Heath Ledger",
+      "imageFile": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "imageUrl": "img/c/jokers/heath-ledger.webp",
+      "imageCredit": "The Dark Knight (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/155"
+    },
+    {
+      "id": "jared-leto",
+      "name": "Jared Leto",
+      "imageFile": "https://image.tmdb.org/t/p/original/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+      "imageUrl": "img/c/jokers/jared-leto.webp",
+      "imageCredit": "Suicide Squad (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/297761"
+    },
+    {
+      "id": "joaquin-phoenix",
+      "name": "Joaquin Phoenix",
+      "imageFile": "https://image.tmdb.org/t/p/original/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+      "imageUrl": "img/c/jokers/joaquin-phoenix.webp",
+      "imageCredit": "Joker (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/475557"
+    }
+  ]
+}

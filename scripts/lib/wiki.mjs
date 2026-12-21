@@ -378,7 +378,13 @@ export async function fileCandidates(files) {
   return out
 }
 
-const stripHtml = (s) => (s || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", '#39': "'", nbsp: ' ' }
+const stripHtml = (s) =>
+  (s || '')
+    .replace(/<[^>]*>/g, '')
+    .replace(/&(amp|lt|gt|quot|apos|#39|nbsp);/g, (_, e) => ENTITIES[e])
+    .replace(/\s+/g, ' ')
+    .trim()
 
 function toCandidate(p, from) {
   const ii = p.imageinfo[0]

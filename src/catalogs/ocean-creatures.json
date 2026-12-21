@@ -1,0 +1,191 @@
+{
+  "id": "ocean-creatures",
+  "name": "Ocean Creatures",
+  "tagline": "The deep end, ranked.",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "blue-whale",
+      "name": "Blue Whale",
+      "wiki": "Blue whale",
+      "imageFile": "Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "imageUrl": "img/c/ocean-creatures/blue-whale.webp",
+      "imageCredit": "NOAA Photo Library / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+    },
+    {
+      "id": "humpback-whale",
+      "name": "Humpback Whale",
+      "wiki": "Humpback whale",
+      "imageFile": "Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+      "imageUrl": "img/c/ocean-creatures/humpback-whale.webp",
+      "imageCredit": "Juan Cruzado Cortés / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "wiki": "Orca",
+      "imageFile": "Killerwhales_jumping.jpg",
+      "imageUrl": "img/c/ocean-creatures/orca.webp",
+      "imageCredit": "Robert Pittman / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+    },
+    {
+      "id": "bottlenose-dolphin",
+      "name": "Bottlenose Dolphin",
+      "wiki": "Bottlenose dolphin",
+      "imageFile": "Tursiops_truncatus_01.jpg",
+      "imageUrl": "img/c/ocean-creatures/bottlenose-dolphin.webp",
+      "imageCredit": "NASA / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg"
+    },
+    {
+      "id": "great-white-shark",
+      "name": "Great White Shark",
+      "wiki": "Great white shark",
+      "imageFile": "White_shark.jpg",
+      "imageUrl": "img/c/ocean-creatures/great-white-shark.webp",
+      "imageCredit": "Pterantula (Terry Goss) at en.wikipedia / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
+    },
+    {
+      "id": "hammerhead-shark",
+      "name": "Hammerhead Shark",
+      "wiki": "Hammerhead shark",
+      "imageFile": "Scalloped_Hammerhead_Shark_Sphyrna_Lewini_(226845659).jpeg",
+      "imageUrl": "img/c/ocean-creatures/hammerhead-shark.webp",
+      "imageCredit": "Kris Mikael Krister / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scalloped_Hammerhead_Shark_Sphyrna_Lewini_(226845659).jpeg"
+    },
+    {
+      "id": "whale-shark",
+      "name": "Whale Shark",
+      "wiki": "Whale shark",
+      "imageFile": "Similan_Dive_Center_-_great_whale_shark.jpg",
+      "imageUrl": "img/c/ocean-creatures/whale-shark.webp",
+      "imageCredit": "Abe Khao Lak / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg"
+    },
+    {
+      "id": "manta-ray",
+      "name": "Manta Ray",
+      "wiki": "Manta ray",
+      "imageFile": "Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+      "imageUrl": "img/c/ocean-creatures/manta-ray.webp",
+      "imageCredit": "Shiyam ElkCloner / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG"
+    },
+    {
+      "id": "sea-otter",
+      "name": "Sea Otter",
+      "wiki": "Sea otter",
+      "imageFile": "Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg",
+      "imageUrl": "img/c/ocean-creatures/sea-otter.webp",
+      "imageCredit": "Marshal Hedin from San Diego / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg"
+    },
+    {
+      "id": "octopus",
+      "name": "Octopus",
+      "wiki": "Octopus",
+      "imageFile": "Octopus2.jpg",
+      "imageUrl": "img/c/ocean-creatures/octopus.webp",
+      "imageCredit": "albert kok / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg"
+    },
+    {
+      "id": "giant-squid",
+      "name": "Giant Squid",
+      "wiki": "Giant squid",
+      "imageFile": "Giant_squid_Ranheim.jpg",
+      "imageUrl": "img/c/ocean-creatures/giant-squid.webp",
+      "imageCredit": "NTNU Vitenskapsmuseet / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Giant_squid_Ranheim.jpg"
+    },
+    {
+      "id": "green-sea-turtle",
+      "name": "Green Sea Turtle",
+      "wiki": "Green sea turtle",
+      "imageFile": "Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+      "imageUrl": "img/c/ocean-creatures/green-sea-turtle.webp",
+      "imageCredit": "Charles J. Sharp / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+    },
+    {
+      "id": "clownfish",
+      "name": "Clownfish",
+      "wiki": "Clownfish",
+      "imageFile": "Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg",
+      "imageUrl": "img/c/ocean-creatures/clownfish.webp",
+      "imageCredit": "Nick Hobgood / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg"
+    },
+    {
+      "id": "seahorse",
+      "name": "Seahorse",
+      "wiki": "Seahorse",
+      "imageFile": "Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg",
+      "imageUrl": "img/c/ocean-creatures/seahorse.webp",
+      "imageCredit": "Hans Hillewaert / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg"
+    },
+    {
+      "id": "jellyfish",
+      "name": "Jellyfish",
+      "wiki": "Jellyfish",
+      "imageFile": "Jelly_cc11.jpg",
+      "imageUrl": "img/c/ocean-creatures/jellyfish.webp",
+      "imageCredit": "Dan90266 / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg"
+    },
+    {
+      "id": "narwhal",
+      "name": "Narwhal",
+      "wiki": "Narwhal",
+      "imageFile": "Нарвал_в_российской_Арктике.jpg",
+      "imageUrl": "img/c/ocean-creatures/narwhal.webp",
+      "imageCredit": "пресс-служба ПАО \"Газпром нефть\" / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+    },
+    {
+      "id": "walrus",
+      "name": "Walrus",
+      "wiki": "Walrus",
+      "imageFile": "Herd_of_Pacific_walrus_resting.png",
+      "imageUrl": "img/c/ocean-creatures/walrus.webp",
+      "imageCredit": "US Fish and Wildlife Service / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Herd_of_Pacific_walrus_resting.png"
+    },
+    {
+      "id": "manatee",
+      "name": "Manatee",
+      "wiki": "Manatee",
+      "imageFile": "Underwater_photography_on_endangered_mammal_manatee.jpg",
+      "imageUrl": "img/c/ocean-creatures/manatee.webp",
+      "imageCredit": "Ramos Keith, U.S. Fish and Wildlife Service / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Underwater_photography_on_endangered_mammal_manatee.jpg"
+    },
+    {
+      "id": "beluga-whale",
+      "name": "Beluga Whale",
+      "wiki": "Beluga whale",
+      "imageFile": "Oceanogràfic_29102004.jpg",
+      "imageUrl": "img/c/ocean-creatures/beluga-whale.webp",
+      "imageCredit": "Javier Yaya Tur / CIUDAD DE LAS ARTES Y LAS CIENCIAS from Valencia, España / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg"
+    },
+    {
+      "id": "anglerfish",
+      "name": "Anglerfish",
+      "wiki": "Anglerfish",
+      "imageFile": "Melanocetus_johnsonii1.jpg",
+      "imageUrl": "img/c/ocean-creatures/anglerfish.webp",
+      "imageCredit": "Ryan Somma / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Melanocetus_johnsonii1.jpg"
+    }
+  ]
+}

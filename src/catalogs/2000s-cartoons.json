@@ -1,0 +1,250 @@
+{
+  "id": "2000s-cartoons",
+  "name": "2000s Cartoons",
+  "tagline": "After school, before homework.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "items": [
+    {
+      "id": "spongebob-squarepants",
+      "name": "SpongeBob SquarePants",
+      "imageFile": "https://image.tmdb.org/t/p/original/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
+      "imageUrl": "img/c/2000s-cartoons/spongebob-squarepants.webp",
+      "imageCredit": "SpongeBob SquarePants (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/387",
+      "meta": {
+        "years": "1999-",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "avatar-the-last-airbender",
+      "name": "Avatar: The Last Airbender",
+      "imageFile": "https://image.tmdb.org/t/p/original/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+      "imageUrl": "img/c/2000s-cartoons/avatar-the-last-airbender.webp",
+      "imageCredit": "Avatar: The Last Airbender (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/246",
+      "meta": {
+        "years": "2005-2008",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "the-fairly-oddparents",
+      "name": "The Fairly OddParents",
+      "imageFile": "https://image.tmdb.org/t/p/original/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
+      "imageUrl": "img/c/2000s-cartoons/the-fairly-oddparents.webp",
+      "imageCredit": "The Fairly OddParents (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4630",
+      "meta": {
+        "years": "2001-2017",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "danny-phantom",
+      "name": "Danny Phantom",
+      "imageFile": "https://image.tmdb.org/t/p/original/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg",
+      "imageUrl": "img/c/2000s-cartoons/danny-phantom.webp",
+      "imageCredit": "Danny Phantom (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2309",
+      "meta": {
+        "years": "2004-2007",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "kim-possible",
+      "name": "Kim Possible",
+      "imageFile": "https://image.tmdb.org/t/p/original/qsDNX8DPwWydDn9oUIhe1WcTuUH.jpg",
+      "imageUrl": "img/c/2000s-cartoons/kim-possible.webp",
+      "imageCredit": "Kim Possible (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2345",
+      "meta": {
+        "years": "2002-2007",
+        "network": "Disney Channel"
+      }
+    },
+    {
+      "id": "teen-titans",
+      "name": "Teen Titans",
+      "imageFile": "https://image.tmdb.org/t/p/original/txuXDV4tb4xEkE4C6xeYMU4McT.jpg",
+      "imageUrl": "img/c/2000s-cartoons/teen-titans.webp",
+      "imageCredit": "Teen Titans (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/604",
+      "meta": {
+        "years": "2003-2006",
+        "network": "The WB"
+      }
+    },
+    {
+      "id": "codename-kids-next-door",
+      "name": "Codename: Kids Next Door",
+      "imageFile": "https://image.tmdb.org/t/p/original/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
+      "imageUrl": "img/c/2000s-cartoons/codename-kids-next-door.webp",
+      "imageCredit": "Codename: Kids Next Door (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2660",
+      "meta": {
+        "years": "2002-2007",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "foster-s-home-for-imaginary-friends",
+      "name": "Foster's Home for Imaginary Friends",
+      "imageFile": "https://image.tmdb.org/t/p/original/aerZJVODYwji4BnyWrHFmF3JxhX.jpg",
+      "imageUrl": "img/c/2000s-cartoons/foster-s-home-for-imaginary-friends.webp",
+      "imageCredit": "Foster's Home for Imaginary Friends (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1720",
+      "meta": {
+        "years": "2004-2009",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "ed-edd-n-eddy",
+      "name": "Ed, Edd n Eddy",
+      "imageFile": "https://image.tmdb.org/t/p/original/nfKenwmfmdtoXGhaYiDIftrBchw.jpg",
+      "imageUrl": "img/c/2000s-cartoons/ed-edd-n-eddy.webp",
+      "imageCredit": "Ed, Edd n Eddy (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/606",
+      "meta": {
+        "years": "1999-2008",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "courage-the-cowardly-dog",
+      "name": "Courage the Cowardly Dog",
+      "imageFile": "https://image.tmdb.org/t/p/original/uJQsBgzlrgZpjeB5fHBtJQA04nS.jpg",
+      "imageUrl": "img/c/2000s-cartoons/courage-the-cowardly-dog.webp",
+      "imageCredit": "Courage the Cowardly Dog (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2085",
+      "meta": {
+        "years": "1999-2002",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "the-adventures-of-jimmy-neutron-boy-genius",
+      "name": "The Adventures of Jimmy Neutron: Boy Genius",
+      "imageFile": "https://image.tmdb.org/t/p/original/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+      "imageUrl": "img/c/2000s-cartoons/the-adventures-of-jimmy-neutron-boy-genius.webp",
+      "imageCredit": "The Adventures of Jimmy Neutron: Boy Genius (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2129",
+      "meta": {
+        "years": "2002-2006",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "phineas-and-ferb",
+      "name": "Phineas and Ferb",
+      "imageFile": "https://image.tmdb.org/t/p/original/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+      "imageUrl": "img/c/2000s-cartoons/phineas-and-ferb.webp",
+      "imageCredit": "Phineas and Ferb (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1877",
+      "meta": {
+        "years": "2007-",
+        "network": "Disney XD"
+      }
+    },
+    {
+      "id": "samurai-jack",
+      "name": "Samurai Jack",
+      "imageFile": "https://image.tmdb.org/t/p/original/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg",
+      "imageUrl": "img/c/2000s-cartoons/samurai-jack.webp",
+      "imageCredit": "Samurai Jack (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2723",
+      "meta": {
+        "years": "2001-2017",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "justice-league",
+      "name": "Justice League",
+      "imageFile": "https://image.tmdb.org/t/p/original/caIAQIoM9NLZofT8fz8t47W1gYe.jpg",
+      "imageUrl": "img/c/2000s-cartoons/justice-league.webp",
+      "imageCredit": "Justice League (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1618",
+      "meta": {
+        "years": "2001-2004",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "invader-zim",
+      "name": "Invader Zim",
+      "imageFile": "https://image.tmdb.org/t/p/original/7ARG0kS9LD4Xp8eYJoHpbXcRiZp.jpg",
+      "imageUrl": "img/c/2000s-cartoons/invader-zim.webp",
+      "imageCredit": "Invader ZIM (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3793",
+      "meta": {
+        "years": "2001-2006",
+        "network": "Nickelodeon"
+      }
+    },
+    {
+      "id": "chowder",
+      "name": "Chowder",
+      "imageFile": "https://image.tmdb.org/t/p/original/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg",
+      "imageUrl": "img/c/2000s-cartoons/chowder.webp",
+      "imageCredit": "Chowder (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/9907",
+      "meta": {
+        "years": "2007-2010",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "the-grim-adventures-of-billy-and-mandy",
+      "name": "The Grim Adventures of Billy & Mandy",
+      "imageFile": "https://image.tmdb.org/t/p/original/kbFIKt6NGppNr7OOn288A8gBObs.jpg",
+      "imageUrl": "img/c/2000s-cartoons/the-grim-adventures-of-billy-and-mandy.webp",
+      "imageCredit": "The Grim Adventures of Billy and Mandy (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/897",
+      "meta": {
+        "years": "2001-2007",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "ben-10",
+      "name": "Ben 10",
+      "imageFile": "https://image.tmdb.org/t/p/original/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg",
+      "imageUrl": "img/c/2000s-cartoons/ben-10.webp",
+      "imageCredit": "Ben 10 (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4686",
+      "meta": {
+        "years": "2005-2008",
+        "network": "Cartoon Network"
+      }
+    },
+    {
+      "id": "fillmore",
+      "name": "Fillmore!",
+      "imageFile": "https://image.tmdb.org/t/p/original/4Vl2aYjQ1QlrT5QkfbR1aaDZPtf.jpg",
+      "imageUrl": "img/c/2000s-cartoons/fillmore.webp",
+      "imageCredit": "Fillmore! (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1547",
+      "meta": {
+        "years": "2002-2004",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "totally-spies",
+      "name": "Totally Spies!",
+      "imageFile": "https://image.tmdb.org/t/p/original/w4JZDCrWxDhO5wKUeTvVHSzaTDk.jpg",
+      "imageUrl": "img/c/2000s-cartoons/totally-spies.webp",
+      "imageCredit": "Totally Spies! (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2808",
+      "meta": {
+        "years": "2002-",
+        "network": "TF1"
+      }
+    }
+  ]
+}

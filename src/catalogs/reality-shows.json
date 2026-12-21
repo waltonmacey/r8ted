@@ -1,0 +1,250 @@
+{
+  "id": "reality-shows",
+  "name": "Reality Shows",
+  "tagline": "Guilty pleasures, ranked without guilt.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "items": [
+    {
+      "id": "survivor",
+      "name": "Survivor",
+      "imageFile": "https://image.tmdb.org/t/p/original/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+      "imageUrl": "img/c/reality-shows/survivor.webp",
+      "imageCredit": "Survivor (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/14658",
+      "meta": {
+        "years": "2000-",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "the-bachelor",
+      "name": "The Bachelor",
+      "imageFile": "https://image.tmdb.org/t/p/original/6JQpAiVuQYgDoB9Ce3qoO3hMtFF.jpg",
+      "imageUrl": "img/c/reality-shows/the-bachelor.webp",
+      "imageCredit": "The Bachelor (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/355",
+      "meta": {
+        "years": "2002-",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "big-brother",
+      "name": "Big Brother",
+      "imageFile": "https://image.tmdb.org/t/p/original/kvuNuOJSiPSBY1FDQHFGz1PIWUe.jpg",
+      "imageUrl": "img/c/reality-shows/big-brother.webp",
+      "imageCredit": "Big Brother (2000) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/10160",
+      "meta": {
+        "years": "2000-",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "the-amazing-race",
+      "name": "The Amazing Race",
+      "imageFile": "https://image.tmdb.org/t/p/original/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+      "imageUrl": "img/c/reality-shows/the-amazing-race.webp",
+      "imageCredit": "The Amazing Race (2001) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/30957",
+      "meta": {
+        "years": "2001-",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "american-idol",
+      "name": "American Idol",
+      "imageFile": "https://image.tmdb.org/t/p/original/iIlKBCqv5YkjQIWj7hYcFndxoLp.jpg",
+      "imageUrl": "img/c/reality-shows/american-idol.webp",
+      "imageCredit": "American Idol (2002) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3626",
+      "meta": {
+        "years": "2002-2016",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "keeping-up-with-the-kardashians",
+      "name": "Keeping Up with the Kardashians",
+      "imageFile": "https://image.tmdb.org/t/p/original/nddXOC8wYpIDv7giLzjjqIg8WDA.jpg",
+      "imageUrl": "img/c/reality-shows/keeping-up-with-the-kardashians.webp",
+      "imageCredit": "Keeping Up with the Kardashians (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/14814",
+      "meta": {
+        "years": "2007-2021",
+        "network": "E!"
+      }
+    },
+    {
+      "id": "jersey-shore",
+      "name": "Jersey Shore",
+      "imageFile": "https://image.tmdb.org/t/p/original/9ropZHoebQlYX8VziojRplv4smu.jpg",
+      "imageUrl": "img/c/reality-shows/jersey-shore.webp",
+      "imageCredit": "Jersey Shore (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/31343",
+      "meta": {
+        "years": "2009-2012",
+        "network": "MTV"
+      }
+    },
+    {
+      "id": "the-real-world",
+      "name": "The Real World",
+      "imageFile": "https://image.tmdb.org/t/p/original/pqeqlmK1KEBfEfABnPjEr7oXjWL.jpg",
+      "imageUrl": "img/c/reality-shows/the-real-world.webp",
+      "imageCredit": "The Real World (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/5022",
+      "meta": {
+        "years": "1992-2019",
+        "network": "MTV"
+      }
+    },
+    {
+      "id": "top-chef",
+      "name": "Top Chef",
+      "imageFile": "https://image.tmdb.org/t/p/original/z61ri5TRlMCdFLlcdOnyQt4OzAd.jpg",
+      "imageUrl": "img/c/reality-shows/top-chef.webp",
+      "imageCredit": "Top Chef (2006) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/41822",
+      "meta": {
+        "years": "2006-",
+        "network": "Bravo"
+      }
+    },
+    {
+      "id": "project-runway",
+      "name": "Project Runway",
+      "imageFile": "https://image.tmdb.org/t/p/original/586pDee4pRZpGP6sL1l0hDA9Srw.jpg",
+      "imageUrl": "img/c/reality-shows/project-runway.webp",
+      "imageCredit": "Project Runway (2004) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1685",
+      "meta": {
+        "years": "2004-",
+        "network": "Lifetime"
+      }
+    },
+    {
+      "id": "rupaul-s-drag-race",
+      "name": "RuPaul's Drag Race",
+      "imageFile": "https://image.tmdb.org/t/p/original/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+      "imageUrl": "img/c/reality-shows/rupaul-s-drag-race.webp",
+      "imageCredit": "RuPaul's Drag Race (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/8514",
+      "meta": {
+        "years": "2009-",
+        "network": "MTV"
+      }
+    },
+    {
+      "id": "the-great-british-bake-off",
+      "name": "The Great British Bake Off",
+      "imageFile": "https://image.tmdb.org/t/p/original/bNa02AorKSBRfWfVPmsL7SJrdfs.jpg",
+      "imageUrl": "img/c/reality-shows/the-great-british-bake-off.webp",
+      "imageCredit": "The Great British Bake Off (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/34549",
+      "meta": {
+        "years": "2010-2016",
+        "network": "BBC One"
+      }
+    },
+    {
+      "id": "love-island",
+      "name": "Love Island",
+      "imageFile": "https://image.tmdb.org/t/p/original/46gYkk7qMmmacyrYRPesonseQqx.jpg",
+      "imageUrl": "img/c/reality-shows/love-island.webp",
+      "imageCredit": "Love Island (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/90522",
+      "meta": {
+        "years": "2019-2023",
+        "network": "RTL 5"
+      }
+    },
+    {
+      "id": "queer-eye",
+      "name": "Queer Eye",
+      "imageFile": "https://image.tmdb.org/t/p/original/zyuQwYNTkiPpyqiA9XAZuToZRhN.jpg",
+      "imageUrl": "img/c/reality-shows/queer-eye.webp",
+      "imageCredit": "Queer Eye (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/76922",
+      "meta": {
+        "years": "2018-2026",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "shark-tank",
+      "name": "Shark Tank",
+      "imageFile": "https://image.tmdb.org/t/p/original/wztqq3SWfdzcuxvl9oA2HwOXasO.jpg",
+      "imageUrl": "img/c/reality-shows/shark-tank.webp",
+      "imageCredit": "Shark Tank (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/30703",
+      "meta": {
+        "years": "2009-",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "the-real-housewives-of-beverly-hills",
+      "name": "The Real Housewives of Beverly Hills",
+      "imageFile": "https://image.tmdb.org/t/p/original/8ktaCSlCgGDMFzgdYc1LYF6CiWq.jpg",
+      "imageUrl": "img/c/reality-shows/the-real-housewives-of-beverly-hills.webp",
+      "imageCredit": "The Real Housewives of Beverly Hills (2010) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/32390",
+      "meta": {
+        "years": "2010-",
+        "network": "Bravo"
+      }
+    },
+    {
+      "id": "vanderpump-rules",
+      "name": "Vanderpump Rules",
+      "imageFile": "https://image.tmdb.org/t/p/original/qovZ9pIWArGLTOguUFIWPccErqW.jpg",
+      "imageUrl": "img/c/reality-shows/vanderpump-rules.webp",
+      "imageCredit": "Vanderpump Rules (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/61581",
+      "meta": {
+        "years": "2013-",
+        "network": "Bravo"
+      }
+    },
+    {
+      "id": "love-is-blind",
+      "name": "Love Is Blind",
+      "imageFile": "https://image.tmdb.org/t/p/original/8XhV6ke8ltRYoG4SYmibF2bGwrC.jpg",
+      "imageUrl": "img/c/reality-shows/love-is-blind.webp",
+      "imageCredit": "Love Is Blind (2020) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/99353",
+      "meta": {
+        "years": "2020-",
+        "network": "Netflix"
+      }
+    },
+    {
+      "id": "deadliest-catch",
+      "name": "Deadliest Catch",
+      "imageFile": "https://image.tmdb.org/t/p/original/aqF7wHfA2n89zbBqG6DLuDjrHut.jpg",
+      "imageUrl": "img/c/reality-shows/deadliest-catch.webp",
+      "imageCredit": "Deadliest Catch (2005) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2612",
+      "meta": {
+        "years": "2005-",
+        "network": "Discovery"
+      }
+    },
+    {
+      "id": "kitchen-nightmares",
+      "name": "Kitchen Nightmares",
+      "imageFile": "https://image.tmdb.org/t/p/original/10XpD4aEOExWcOg9bxCA28NNsMQ.jpg",
+      "imageUrl": "img/c/reality-shows/kitchen-nightmares.webp",
+      "imageCredit": "Kitchen Nightmares (2007) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/11294",
+      "meta": {
+        "years": "2007-2014",
+        "network": "FOX"
+      }
+    }
+  ]
+}

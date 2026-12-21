@@ -1,0 +1,58 @@
+{
+  "id": "bond-actors",
+  "name": "Bond Actors",
+  "tagline": "Shaken, stirred, ranked.",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "sean-connery",
+      "name": "Sean Connery",
+      "imageFile": "https://image.tmdb.org/t/p/original/hsHVGBINg9bactVjE91wFBgd51J.jpg",
+      "imageUrl": "img/c/bond-actors/sean-connery.webp",
+      "imageCredit": "Goldfinger (1964) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/658"
+    },
+    {
+      "id": "george-lazenby",
+      "name": "George Lazenby",
+      "imageFile": "https://image.tmdb.org/t/p/original/yVzJLLhBwuWJBR9BYEMurShu2WT.jpg",
+      "imageUrl": "img/c/bond-actors/george-lazenby.webp",
+      "imageCredit": "On Her Majesty's Secret Service (1969) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/668"
+    },
+    {
+      "id": "roger-moore",
+      "name": "Roger Moore",
+      "imageFile": "https://image.tmdb.org/t/p/original/3ZxHKFxMYvAko680DsRgAZKWcLi.jpg",
+      "imageUrl": "img/c/bond-actors/roger-moore.webp",
+      "imageCredit": "The Spy Who Loved Me (1977) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/691"
+    },
+    {
+      "id": "timothy-dalton",
+      "name": "Timothy Dalton",
+      "imageFile": "https://image.tmdb.org/t/p/original/1oRlmWX9hewpn2B44wawBjHd7dx.jpg",
+      "imageUrl": "img/c/bond-actors/timothy-dalton.webp",
+      "imageCredit": "The Living Daylights (1987) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/708"
+    },
+    {
+      "id": "pierce-brosnan",
+      "name": "Pierce Brosnan",
+      "imageFile": "https://image.tmdb.org/t/p/original/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
+      "imageUrl": "img/c/bond-actors/pierce-brosnan.webp",
+      "imageCredit": "GoldenEye (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/710"
+    },
+    {
+      "id": "daniel-craig",
+      "name": "Daniel Craig",
+      "imageFile": "https://image.tmdb.org/t/p/original/hJsiNIn1YWQsSW88tNhJwgeDXJn.jpg",
+      "imageUrl": "img/c/bond-actors/daniel-craig.webp",
+      "imageCredit": "Becoming Bond (2006) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/711246"
+    }
+  ]
+}

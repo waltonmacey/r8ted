@@ -1,0 +1,152 @@
+{
+  "id": "ice-cream-flavors",
+  "name": "Ice Cream Flavors",
+  "tagline": "One scoop. Choose wisely.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "searchHint": "ice cream",
+  "items": [
+    {
+      "id": "vanilla-ice-cream",
+      "name": "Vanilla ice cream",
+      "wiki": "Vanilla ice cream",
+      "imageFile": "Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/vanilla-ice-cream.webp",
+      "imageCredit": "Steven Depolo / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg"
+    },
+    {
+      "id": "chocolate-ice-cream",
+      "name": "Chocolate ice cream",
+      "wiki": "Neapolitan ice cream",
+      "imageFile": "Dark_chocolate_chip_ice_cream_cone_-_August_2025_-_Sarah_Stierch_(cropped).jpg",
+      "imageUrl": "img/c/ice-cream-flavors/chocolate-ice-cream.webp",
+      "imageCredit": "Missvain / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dark_chocolate_chip_ice_cream_cone_-_August_2025_-_Sarah_Stierch_(cropped).jpg"
+    },
+    {
+      "id": "strawberry-ice-cream",
+      "name": "Strawberry ice cream",
+      "wiki": "Neapolitan ice cream",
+      "imageFile": "Joe's_Ice_Cream_Strawberry_Ice_Cream_(16288721675).jpg",
+      "imageUrl": "img/c/ice-cream-flavors/strawberry-ice-cream.webp",
+      "imageCredit": "Willis Lam / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Joe%27s_Ice_Cream_Strawberry_Ice_Cream_(16288721675).jpg"
+    },
+    {
+      "id": "mint-chocolate-chip",
+      "name": "Mint chocolate chip",
+      "wiki": "Mint chocolate chip",
+      "imageFile": "2020-04-27_18_23_07_A_spoonful_of_Friendly's_Mint_Chocolate_Chip_Ice_Cream_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/mint-chocolate-chip.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020-04-27_18_23_07_A_spoonful_of_Friendly%27s_Mint_Chocolate_Chip_Ice_Cream_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+    },
+    {
+      "id": "cookies-and-cream",
+      "name": "Cookies and cream",
+      "wiki": "Cookies and cream",
+      "imageFile": "Cookies_and_cream.JPG",
+      "imageUrl": "img/c/ice-cream-flavors/cookies-and-cream.webp",
+      "imageCredit": "BrokenSphere / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cookies_and_cream.JPG"
+    },
+    {
+      "id": "rocky-road",
+      "name": "Rocky road",
+      "wiki": "Rocky road (ice cream)",
+      "imageFile": "Rockyroadicecream.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/rocky-road.webp",
+      "imageCredit": "stu_spivack / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rockyroadicecream.jpg"
+    },
+    {
+      "id": "butter-pecan",
+      "name": "Butter pecan",
+      "wiki": "Butter pecan",
+      "imageFile": "Butter_pecan_caramel_ice_cream.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/butter-pecan.webp",
+      "imageCredit": "kochtopf / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Butter_pecan_caramel_ice_cream.jpg"
+    },
+    {
+      "id": "cookie-dough-ice-cream",
+      "name": "Cookie dough ice cream",
+      "wiki": "Beer ice cream",
+      "imageFile": "Apricot_and_beer_ice_cream.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/cookie-dough-ice-cream.webp",
+      "imageCredit": "stu_spivack / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Apricot_and_beer_ice_cream.jpg"
+    },
+    {
+      "id": "neapolitan-ice-cream",
+      "name": "Neapolitan ice cream",
+      "wiki": "Neapolitan ice cream",
+      "imageFile": "Neapolitan.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/neapolitan-ice-cream.webp",
+      "imageCredit": "No machine-readable author provided. Pschemp assumed (based on copyright claims). / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Neapolitan.jpg"
+    },
+    {
+      "id": "pistachio-ice-cream",
+      "name": "Pistachio ice cream",
+      "wiki": "Neapolitan ice cream",
+      "imageFile": "Gelato_al_Pistacchio.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/pistachio-ice-cream.webp",
+      "imageCredit": "DinaBenedettoFerrandina / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gelato_al_Pistacchio.jpg"
+    },
+    {
+      "id": "coffee-ice-cream",
+      "name": "Coffee ice cream",
+      "wiki": "Ice cream float",
+      "imageFile": "Vegan_Hazelnut_Coffee_Ice_Cream_(5013027435).jpg",
+      "imageUrl": "img/c/ice-cream-flavors/coffee-ice-cream.webp",
+      "imageCredit": "Veganbaking.net from USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vegan_Hazelnut_Coffee_Ice_Cream_(5013027435).jpg"
+    },
+    {
+      "id": "rum-raisin",
+      "name": "Rum raisin",
+      "wiki": "Rum raisin",
+      "imageFile": "MOW_PRIME_Gold_Rum_Raisin_-_2.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/rum-raisin.webp",
+      "imageCredit": "Kyu3 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MOW_PRIME_Gold_Rum_Raisin_-_2.jpg"
+    },
+    {
+      "id": "moose-tracks",
+      "name": "Moose tracks",
+      "wiki": "Moose Tracks",
+      "imageUrl": ""
+    },
+    {
+      "id": "salted-caramel",
+      "name": "Salted caramel",
+      "wiki": "Caramel",
+      "imageFile": "Salted_caramel_ice_cream_(26314112816).jpg",
+      "imageUrl": "img/c/ice-cream-flavors/salted-caramel.webp",
+      "imageCredit": "T.Tseng / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Salted_caramel_ice_cream_(26314112816).jpg"
+    },
+    {
+      "id": "rainbow-sherbet",
+      "name": "Rainbow sherbet",
+      "wiki": "Sherbet (frozen dessert)",
+      "imageFile": "Rainbow_Sherbet_(38251341974).jpg",
+      "imageUrl": "img/c/ice-cream-flavors/rainbow-sherbet.webp",
+      "imageCredit": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rainbow_Sherbet_(38251341974).jpg"
+    },
+    {
+      "id": "spumoni",
+      "name": "Spumoni",
+      "wiki": "Spumoni",
+      "imageFile": "Spumonipic.jpg",
+      "imageUrl": "img/c/ice-cream-flavors/spumoni.webp",
+      "imageCredit": "Gimlifangirl / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Spumonipic.jpg"
+    }
+  ]
+}

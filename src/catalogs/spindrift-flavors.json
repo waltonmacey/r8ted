@@ -1,0 +1,190 @@
+{
+  "id": "spindrift-flavors",
+  "name": "Spindrift Flavors",
+  "tagline": "Real squeezed fruit, real arguments.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "items": [
+    {
+      "id": "raspberry-lime",
+      "name": "Raspberry Lime",
+      "wiki": "Raspberry",
+      "imageFile": "Raspberries_(Rubus_idaeus).jpg",
+      "imageUrl": "img/c/spindrift-flavors/raspberry-lime.webp",
+      "imageCredit": "Ivar Leidus / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg"
+    },
+    {
+      "id": "grapefruit",
+      "name": "Grapefruit",
+      "wiki": "Grapefruit",
+      "imageFile": "Grapefruits_-_whole-halved-segments.jpg",
+      "imageUrl": "img/c/spindrift-flavors/grapefruit.webp",
+      "imageCredit": "Ivar Leidus / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grapefruits_-_whole-halved-segments.jpg"
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "wiki": "Lemon",
+      "imageFile": "Lemon_-_whole_and_split.jpg",
+      "imageUrl": "img/c/spindrift-flavors/lemon.webp",
+      "imageCredit": "Ivar Leidus / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg"
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "wiki": "Lime (fruit)",
+      "imageFile": "Citrus_×_aurantiifolia_(Christm.)_Swingle_(51906868474).jpg",
+      "imageUrl": "img/c/spindrift-flavors/lime.webp",
+      "imageCredit": "Dinesh Valke from Thane, India / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citrus_%C3%97_aurantiifolia_(Christm.)_Swingle_(51906868474).jpg"
+    },
+    {
+      "id": "half-tea-and-half-lemon",
+      "name": "Half Tea & Half Lemon",
+      "wiki": "Iced tea",
+      "imageFile": "Iced_Tea_from_flickr.jpg",
+      "imageUrl": "img/c/spindrift-flavors/half-tea-and-half-lemon.webp",
+      "imageCredit": "Melissa Doroquez / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Iced_Tea_from_flickr.jpg"
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "wiki": "Pineapple",
+      "imageFile": "കൈതച്ചക്ക.jpg",
+      "imageUrl": "img/c/spindrift-flavors/pineapple.webp",
+      "imageCredit": "Suniltg at Malayalam Wikipedia / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg"
+    },
+    {
+      "id": "mango-orange",
+      "name": "Mango Orange",
+      "wiki": "Mango",
+      "imageFile": "Mangos_-_single_and_halved.jpg",
+      "imageUrl": "img/c/spindrift-flavors/mango-orange.webp",
+      "imageCredit": "Ivar Leidus / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+    },
+    {
+      "id": "blood-orange-tangerine",
+      "name": "Blood Orange Tangerine",
+      "wiki": "Blood orange",
+      "imageFile": "BloodOrange.jpg",
+      "imageUrl": "img/c/spindrift-flavors/blood-orange-tangerine.webp",
+      "imageCredit": "Silentcynic / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BloodOrange.jpg"
+    },
+    {
+      "id": "pink-lemonade",
+      "name": "Pink Lemonade",
+      "wiki": "Pink lemonade",
+      "imageFile": "Lemonade_-_27682817724.jpg",
+      "imageUrl": "img/c/spindrift-flavors/pink-lemonade.webp",
+      "imageCredit": "HarshLight / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lemonade_-_27682817724.jpg"
+    },
+    {
+      "id": "nojito",
+      "name": "Nojito",
+      "wiki": "Mojito",
+      "imageFile": "15-09-26-RalfR-WLC-0072.jpg",
+      "imageUrl": "img/c/spindrift-flavors/nojito.webp",
+      "imageCredit": "Ralf Roletschek / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0072.jpg"
+    },
+    {
+      "id": "grapeade",
+      "name": "Grapeade",
+      "wiki": "Grape",
+      "imageFile": "Grapes,_Rostov-on-Don,_Russia.jpg",
+      "imageUrl": "img/c/spindrift-flavors/grapeade.webp",
+      "imageCredit": "Vyacheslav Argenberg / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg"
+    },
+    {
+      "id": "island-punch",
+      "name": "Island Punch",
+      "wiki": "Punch (drink)",
+      "imageFile": "Bowle_Steinhude_2009_20090822_3.JPG",
+      "imageUrl": "img/c/spindrift-flavors/island-punch.webp",
+      "imageCredit": "Politikaner / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bowle_Steinhude_2009_20090822_3.JPG"
+    },
+    {
+      "id": "cranberry-raspberry",
+      "name": "Cranberry Raspberry",
+      "wiki": "Cranberry",
+      "imageFile": "Cranberry_bog.jpg",
+      "imageUrl": "img/c/spindrift-flavors/cranberry-raspberry.webp",
+      "imageCredit": "Photo by Keith Weller / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cranberry_bog.jpg"
+    },
+    {
+      "id": "yuzu-mandarin",
+      "name": "Yuzu Mandarin",
+      "wiki": "Yuzu",
+      "imageFile": "Yuzu_oranges_(6459456959).jpg",
+      "imageUrl": "img/c/spindrift-flavors/yuzu-mandarin.webp",
+      "imageCredit": "Nikita from Russian Federation / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Yuzu_oranges_(6459456959).jpg"
+    },
+    {
+      "id": "fuji-apple",
+      "name": "Fuji Apple",
+      "wiki": "Fuji (apple)",
+      "imageFile": "Apfel-Fuji.jpg",
+      "imageUrl": "img/c/spindrift-flavors/fuji-apple.webp",
+      "imageCredit": "Superbass / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Apfel-Fuji.jpg"
+    },
+    {
+      "id": "lemon-limeade",
+      "name": "Lemon Limeade",
+      "wiki": "Limeade",
+      "imageFile": "Limeade.jpg",
+      "imageUrl": "img/c/spindrift-flavors/lemon-limeade.webp",
+      "imageCredit": "Michael Fludkov / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Limeade.jpg"
+    },
+    {
+      "id": "strawberry-lemonade",
+      "name": "Strawberry Lemonade",
+      "wiki": "Strawberry",
+      "imageFile": "Garden_strawberry_(Fragaria_×_ananassa)_single2.jpg",
+      "imageUrl": "img/c/spindrift-flavors/strawberry-lemonade.webp",
+      "imageCredit": "Ivar Leidus / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg"
+    },
+    {
+      "id": "cosmopolitan",
+      "name": "Cosmopolitan",
+      "wiki": "Cosmopolitan (cocktail)",
+      "imageFile": "Cosmopolitan_(5076906532).jpg",
+      "imageUrl": "img/c/spindrift-flavors/cosmopolitan.webp",
+      "imageCredit": "TheCulinaryGeek from Chicago, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cosmopolitan_(5076906532).jpg"
+    },
+    {
+      "id": "peach-strawberry",
+      "name": "Peach Strawberry",
+      "wiki": "Peach",
+      "imageFile": "Autumn_Red_peaches.jpg",
+      "imageUrl": "img/c/spindrift-flavors/peach-strawberry.webp",
+      "imageCredit": "Jack Dykinga, USDA / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "wiki": "Cherry",
+      "imageFile": "Cherry_season_(48216568227).jpg",
+      "imageUrl": "img/c/spindrift-flavors/cherry.webp",
+      "imageCredit": "spurekar / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg"
+    }
+  ]
+}

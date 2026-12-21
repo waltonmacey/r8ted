@@ -1,0 +1,182 @@
+{
+  "id": "skyscrapers",
+  "name": "Skyscrapers",
+  "tagline": "Taller isn't always better. Or is it?",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "skyscraper",
+  "items": [
+    {
+      "id": "burj-khalifa",
+      "name": "Burj Khalifa",
+      "wiki": "Burj Khalifa",
+      "imageFile": "Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+      "imageUrl": "img/c/skyscrapers/burj-khalifa.webp",
+      "imageCredit": "imran shahabuddin / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+    },
+    {
+      "id": "empire-state-building",
+      "name": "Empire State Building",
+      "wiki": "Empire State Building",
+      "imageFile": "Empire_State_Building_(aerial_view).jpg",
+      "imageUrl": "img/c/skyscrapers/empire-state-building.webp",
+      "imageCredit": "Sam Valadi / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg"
+    },
+    {
+      "id": "one-world-trade-center",
+      "name": "One World Trade Center",
+      "wiki": "One World Trade Center",
+      "imageFile": "Lower_Manhattan_from_Jersey_City_November_2014_panorama_3_cropped.jpg",
+      "imageUrl": "img/c/skyscrapers/one-world-trade-center.webp",
+      "imageCredit": "King of Hearts / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3_cropped.jpg"
+    },
+    {
+      "id": "chrysler-building",
+      "name": "Chrysler Building",
+      "wiki": "Chrysler Building",
+      "imageFile": "Chrysler_Building_Nov_2021.jpg",
+      "imageUrl": "img/c/skyscrapers/chrysler-building.webp",
+      "imageCredit": "Rolf obermaier / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_Nov_2021.jpg"
+    },
+    {
+      "id": "willis-tower",
+      "name": "Willis Tower",
+      "wiki": "Willis Tower",
+      "imageFile": "Sears_Tower,_Wacker_Drive_and_Jackson_Boulevard,_Chicago,_IL_-_54189600901.jpg",
+      "imageUrl": "img/c/skyscrapers/willis-tower.webp",
+      "imageCredit": "w_lemay / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sears_Tower,_Wacker_Drive_and_Jackson_Boulevard,_Chicago,_IL_-_54189600901.jpg"
+    },
+    {
+      "id": "petronas-towers",
+      "name": "Petronas Towers",
+      "wiki": "Petronas Towers",
+      "imageFile": "Kuala_Lumpur_-_panoramio_(18).jpg",
+      "imageUrl": "img/c/skyscrapers/petronas-towers.webp",
+      "imageCredit": "AwOiSoAk KaOsIoWa / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_-_panoramio_(18).jpg"
+    },
+    {
+      "id": "taipei-101",
+      "name": "Taipei 101",
+      "wiki": "Taipei 101",
+      "imageFile": "Taipei_101_from_Xiangshan_20250731.jpg",
+      "imageUrl": "img/c/skyscrapers/taipei-101.webp",
+      "imageCredit": "User:Sinsyuan / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Taipei_101_from_Xiangshan_20250731.jpg"
+    },
+    {
+      "id": "shanghai-tower",
+      "name": "Shanghai Tower",
+      "wiki": "Shanghai Tower",
+      "imageFile": "20191114_Shanghai_Tower_(2).jpg",
+      "imageUrl": "img/c/skyscrapers/shanghai-tower.webp",
+      "imageCredit": "Balon Greyjoy / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20191114_Shanghai_Tower_(2).jpg"
+    },
+    {
+      "id": "the-shard",
+      "name": "The Shard",
+      "wiki": "The Shard",
+      "imageFile": "The_Shard_at_sunset_2017_(cropped).jpg",
+      "imageUrl": "img/c/skyscrapers/the-shard.webp",
+      "imageCredit": "Colin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Shard_at_sunset_2017_(cropped).jpg"
+    },
+    {
+      "id": "space-needle",
+      "name": "Space Needle",
+      "wiki": "Space Needle",
+      "imageFile": "Space_Needle_2011-07-04.jpg",
+      "imageUrl": "img/c/skyscrapers/space-needle.webp",
+      "imageCredit": "Jordon Kalilich / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Space_Needle_2011-07-04.jpg"
+    },
+    {
+      "id": "cn-tower",
+      "name": "CN Tower",
+      "wiki": "CN Tower",
+      "imageFile": "CN_Tower_from_Puente_de_Luz,_Toronto,_Ontario,_2025-08-25_01.jpg",
+      "imageUrl": "img/c/skyscrapers/cn-tower.webp",
+      "imageCredit": "Chris Woodrich / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz,_Toronto,_Ontario,_2025-08-25_01.jpg"
+    },
+    {
+      "id": "flatiron-building",
+      "name": "Flatiron Building",
+      "wiki": "Flatiron Building",
+      "imageFile": "Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg",
+      "imageUrl": "img/c/skyscrapers/flatiron-building.webp",
+      "imageCredit": "Imelenchon (original work) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg"
+    },
+    {
+      "id": "30-st-mary-axe",
+      "name": "30 St Mary Axe",
+      "wiki": "St Helen's (skyscraper)",
+      "imageFile": "30_St_Mary_Axe_from_Leadenhall_Street.jpg",
+      "imageUrl": "img/c/skyscrapers/30-st-mary-axe.webp",
+      "imageCredit": "Aurelien Guichard from London, United Kingdom / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe_from_Leadenhall_Street.jpg"
+    },
+    {
+      "id": "marina-bay-sands",
+      "name": "Marina Bay Sands",
+      "wiki": "Las Vegas Sands",
+      "imageFile": "Marina_Bay_Sands_Hotel_3_(31345110894).jpg",
+      "imageUrl": "img/c/skyscrapers/marina-bay-sands.webp",
+      "imageCredit": "Tony Hisgett from Birmingham, UK / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_Hotel_3_(31345110894).jpg"
+    },
+    {
+      "id": "transamerica-pyramid",
+      "name": "Transamerica Pyramid",
+      "wiki": "Transamerica Pyramid",
+      "imageFile": "Transamerica_Pyramid_from_Coit_Tower.jpg",
+      "imageUrl": "img/c/skyscrapers/transamerica-pyramid.webp",
+      "imageCredit": "Supercarwaar / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_from_Coit_Tower.jpg"
+    },
+    {
+      "id": "lotte-world-tower",
+      "name": "Lotte World Tower",
+      "wiki": "Lotte World Tower",
+      "imageFile": "Lotte_World_Tower_(22074455581).jpg",
+      "imageUrl": "img/c/skyscrapers/lotte-world-tower.webp",
+      "imageCredit": "cloud.shepherd / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_(22074455581).jpg"
+    },
+    {
+      "id": "bank-of-china-tower",
+      "name": "Bank of China Tower",
+      "wiki": "Bank of China Tower (Hong Kong)",
+      "imageFile": "HK_Bank_of_China_Tower_2008_(2).jpg",
+      "imageUrl": "img/c/skyscrapers/bank-of-china-tower.webp",
+      "imageCredit": "WiNG / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HK_Bank_of_China_Tower_2008_(2).jpg"
+    },
+    {
+      "id": "central-park-tower",
+      "name": "Central Park Tower",
+      "wiki": "Central Park Tower",
+      "imageFile": "Central_Park_Tower_at_Dusk,_May_2026.jpg",
+      "imageUrl": "img/c/skyscrapers/central-park-tower.webp",
+      "imageCredit": "Hurstbergn / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Central_Park_Tower_at_Dusk,_May_2026.jpg"
+    },
+    {
+      "id": "merdeka-118",
+      "name": "Merdeka 118",
+      "wiki": "Merdeka",
+      "imageFile": "Merdeka_Tower_20241022_-_full_2.jpg",
+      "imageUrl": "img/c/skyscrapers/merdeka-118.webp",
+      "imageCredit": "Ahmad Ali Karim / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Merdeka_Tower_20241022_-_full_2.jpg"
+    }
+  ]
+}

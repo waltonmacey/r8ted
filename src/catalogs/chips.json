@@ -1,0 +1,155 @@
+{
+  "id": "chips",
+  "name": "Chips",
+  "tagline": "Salty, crunchy, divisive.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "doritos",
+      "name": "Doritos",
+      "wiki": "Doritos",
+      "imageFile": "Nacho_Cheese_Flavor_Doritos_Ready_to_Party.jpg",
+      "imageUrl": "img/c/chips/doritos.webp",
+      "imageCredit": "Larry D. Moore / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nacho_Cheese_Flavor_Doritos_Ready_to_Party.jpg"
+    },
+    {
+      "id": "lay-s",
+      "name": "Lay's",
+      "wiki": "Lay's",
+      "imageFile": "Lay's_2025.svg",
+      "imageUrl": "img/c/chips/lay-s.webp",
+      "imageCredit": "PepsiCo Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lay%27s_2025.svg"
+    },
+    {
+      "id": "pringles",
+      "name": "Pringles",
+      "wiki": "Pringles",
+      "imageFile": "Pringles_logo.png",
+      "imageUrl": "img/c/chips/pringles.webp",
+      "imageCredit": "Pringles / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pringles_logo.png"
+    },
+    {
+      "id": "cheetos",
+      "name": "Cheetos",
+      "wiki": "Cheetos",
+      "imageFile": "Cheetos_logo.svg",
+      "imageUrl": "img/c/chips/cheetos.webp",
+      "imageCredit": "Frito-Lay / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cheetos_logo.svg"
+    },
+    {
+      "id": "fritos",
+      "name": "Fritos",
+      "wiki": "Fritos",
+      "imageFile": "Fritos_on_a_white_background.jpg",
+      "imageUrl": "img/c/chips/fritos.webp",
+      "imageCredit": "Mx. Granger / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fritos_on_a_white_background.jpg"
+    },
+    {
+      "id": "ruffles",
+      "name": "Ruffles",
+      "wiki": "Ruffles (potato chips)",
+      "imageFile": "Opened_bag_of_Ruffles_All_Dressed_potato_chips_(cropped).jpg",
+      "imageUrl": "img/c/chips/ruffles.webp",
+      "imageCredit": "Ser Amantio di Nicolao / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips_(cropped).jpg"
+    },
+    {
+      "id": "tostitos",
+      "name": "Tostitos",
+      "wiki": "Tostitos",
+      "imageFile": "2019-12-16_15_52_18_Tostitos_Bite_Size_tortilla_chips_and_Salsa_Con_Queso_dip_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+      "imageUrl": "img/c/chips/tostitos.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019-12-16_15_52_18_Tostitos_Bite_Size_tortilla_chips_and_Salsa_Con_Queso_dip_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+    },
+    {
+      "id": "funyuns",
+      "name": "Funyuns",
+      "wiki": "Funyuns",
+      "imageFile": "Funyuns_brand_logo.png",
+      "imageUrl": "img/c/chips/funyuns.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Funyuns_brand_logo.png"
+    },
+    {
+      "id": "sun-chips",
+      "name": "Sun Chips",
+      "wiki": "Sun Chips",
+      "imageFile": "2019-01-29_18_45_20_Garden_Salsa_Sun_Chips_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+      "imageUrl": "img/c/chips/sun-chips.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019-01-29_18_45_20_Garden_Salsa_Sun_Chips_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+    },
+    {
+      "id": "kettle-brand",
+      "name": "Kettle Brand",
+      "wiki": "Kettle Foods",
+      "imageFile": "Kettlechips.jpg",
+      "imageUrl": "img/c/chips/kettle-brand.webp",
+      "imageCredit": "Badagnani (talk) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kettlechips.jpg"
+    },
+    {
+      "id": "takis",
+      "name": "Takis",
+      "wiki": "Takis",
+      "imageFile": "Barcel_Guacamole_Takis.jpg",
+      "imageUrl": "img/c/chips/takis.webp",
+      "imageCredit": "Thomson200 / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Barcel_Guacamole_Takis.jpg"
+    },
+    {
+      "id": "cape-cod-potato-chips",
+      "name": "Cape Cod Potato Chips",
+      "wiki": "Cape Cod Potato Chips",
+      "imageFile": "Cape_Cod_potato_chips_2.jpg",
+      "imageUrl": "img/c/chips/cape-cod-potato-chips.webp",
+      "imageCredit": "Phoebe / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cape_Cod_potato_chips_2.jpg"
+    },
+    {
+      "id": "utz",
+      "name": "Utz",
+      "wiki": "Utz Brands",
+      "imageFile": "2020-09-29_21_13_53_A_bag_of_Utz_Ripples_Original_Potato_Chips_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+      "imageUrl": "img/c/chips/utz.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020-09-29_21_13_53_A_bag_of_Utz_Ripples_Original_Potato_Chips_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+    },
+    {
+      "id": "zapp-s",
+      "name": "Zapp's",
+      "wiki": "Zapp's",
+      "imageFile": "Zapp's_Potato_Chips_-_Regular_Flavor,_Voodoo,_Hotter_'N_Hot_Jalapeno,_Cajun_Dill_Gator-Tators,_Voodoo_Heat.jpg",
+      "imageUrl": "img/c/chips/zapp-s.webp",
+      "imageCredit": "Spatms / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zapp%27s_Potato_Chips_-_Regular_Flavor,_Voodoo,_Hotter_%27N_Hot_Jalapeno,_Cajun_Dill_Gator-Tators,_Voodoo_Heat.jpg"
+    },
+    {
+      "id": "sour-cream-and-onion",
+      "name": "Sour cream and onion",
+      "wiki": "Sour cream",
+      "imageFile": "Lay's_Sour_Cream_and_Onion_Potato_Chips,_Canada,_2026-02-15.jpg",
+      "imageUrl": "img/c/chips/sour-cream-and-onion.webp",
+      "imageCredit": "Chris Woodrich / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lay%27s_Sour_Cream_and_Onion_Potato_Chips,_Canada,_2026-02-15.jpg"
+    },
+    {
+      "id": "salt-and-vinegar-chips",
+      "name": "Salt and vinegar chips",
+      "wiki": "Fish and chips",
+      "imageFile": "Fish_and_chips_blackpool.jpg",
+      "imageUrl": "img/c/chips/salt-and-vinegar-chips.webp",
+      "imageCredit": "Matthias Meckel / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg"
+    }
+  ]
+}

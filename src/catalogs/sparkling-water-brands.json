@@ -1,0 +1,147 @@
+{
+  "id": "sparkling-water-brands",
+  "name": "Sparkling Water Brands",
+  "tagline": "Bubbles, ranked. Pick your can.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "searchHint": "sparkling water brand",
+  "logoFirst": true,
+  "items": [
+    {
+      "id": "lacroix",
+      "name": "LaCroix",
+      "wiki": "La Croix Sparkling Water",
+      "imageFile": "Key_Lime_La_Croix.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/lacroix.webp",
+      "imageCredit": "Fauxey / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Key_Lime_La_Croix.jpg"
+    },
+    {
+      "id": "bubly",
+      "name": "Bubly",
+      "wiki": "Bubly Sparkling Water",
+      "imageFile": "Bubly_logo_2018.png",
+      "imageUrl": "img/c/sparkling-water-brands/bubly.webp",
+      "imageCredit": "PepsiCo / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bubly_logo_2018.png"
+    },
+    {
+      "id": "topo-chico",
+      "name": "Topo Chico",
+      "wiki": "Topo Chico",
+      "imageFile": "WEST_-_Handmade_Burgers_-_Stierch_2019_01.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/topo-chico.webp",
+      "imageCredit": "Missvain / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WEST_-_Handmade_Burgers_-_Stierch_2019_01.jpg"
+    },
+    {
+      "id": "perrier",
+      "name": "Perrier",
+      "wiki": "Perrier",
+      "imageFile": "Perrier_logo.svg",
+      "imageUrl": "img/c/sparkling-water-brands/perrier.webp",
+      "imageCredit": "The original uploader was Vargklo at English Wikipedia. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Perrier_logo.svg"
+    },
+    {
+      "id": "san-pellegrino",
+      "name": "San Pellegrino",
+      "wiki": "S.Pellegrino",
+      "imageFile": "Sanpelegrino.svg",
+      "imageUrl": "img/c/sparkling-water-brands/san-pellegrino.webp",
+      "imageCredit": "Sanpellegrino S.p.A. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sanpelegrino.svg"
+    },
+    {
+      "id": "polar-seltzer",
+      "name": "Polar Seltzer",
+      "wiki": "Polar Beverages",
+      "imageFile": "Polar_Seltzer_Cranberry_Lime_1L_Shelved.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/polar-seltzer.webp",
+      "imageCredit": "Mike Mozart / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Polar_Seltzer_Cranberry_Lime_1L_Shelved.jpg"
+    },
+    {
+      "id": "liquid-death",
+      "name": "Liquid Death",
+      "wiki": "Liquid Death",
+      "imageFile": "Liquid-Death-Logo.svg",
+      "imageUrl": "img/c/sparkling-water-brands/liquid-death.webp",
+      "imageCredit": "Liquid Death / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Liquid-Death-Logo.svg"
+    },
+    {
+      "id": "sparkling-ice",
+      "name": "Sparkling Ice",
+      "wiki": "Topo Chico",
+      "imageFile": "SI_Logo_Purple_Soild_Bubbles.png",
+      "imageUrl": "img/c/sparkling-water-brands/sparkling-ice.webp",
+      "imageCredit": "talking Rain / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SI_Logo_Purple_Soild_Bubbles.png"
+    },
+    {
+      "id": "schweppes",
+      "name": "Schweppes",
+      "wiki": "Soft drink",
+      "imageFile": "Schweppes_Products_Tonic_Water_Wild_Berry.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/schweppes.webp",
+      "imageCredit": "Detmar Owen / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Schweppes_Products_Tonic_Water_Wild_Berry.jpg"
+    },
+    {
+      "id": "canada-dry",
+      "name": "Canada Dry",
+      "wiki": "Keurig Dr Pepper",
+      "imageFile": "Canada_dry_crop.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/canada-dry.webp",
+      "imageCredit": "laszlo burdi; cropped by Beyond My Ken (talk) 05:50, 16 July 2011 (UTC) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Canada_dry_crop.jpg"
+    },
+    {
+      "id": "gerolsteiner",
+      "name": "Gerolsteiner",
+      "wiki": "Gerolsteiner Brunnen",
+      "imageFile": "own:0add11aa6c4d-logo.jpeg",
+      "imageUrl": "img/c/sparkling-water-brands/gerolsteiner.webp",
+      "imageCredit": "Gerolsteiner Brunnen GmbH & Co. KG / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gerolst_oC_300.jpg"
+    },
+    {
+      "id": "mountain-valley-spring-water",
+      "name": "Mountain Valley Spring Water",
+      "wiki": "Mountain Valley Spring Water",
+      "imageFile": "1_liter_glass_on_the_line.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/mountain-valley-spring-water.webp",
+      "imageCredit": "Mtnvalley / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1_liter_glass_on_the_line.jpg"
+    },
+    {
+      "id": "dasani",
+      "name": "Dasani",
+      "wiki": "Dasani",
+      "imageFile": "Dasani_(2024).svg",
+      "imageUrl": "img/c/sparkling-water-brands/dasani.webp",
+      "imageCredit": "Zeebeethedog / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dasani_(2024).svg"
+    },
+    {
+      "id": "saratoga-spring-water",
+      "name": "Saratoga Spring Water",
+      "wiki": "BlueTriton Brands",
+      "imageFile": "Saratoga_pic_nash.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/saratoga-spring-water.webp",
+      "imageCredit": "Loafhouse / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saratoga_pic_nash.jpg"
+    },
+    {
+      "id": "badoit",
+      "name": "Badoit",
+      "wiki": "Badoit",
+      "imageFile": "Logo_Badoit.jpg",
+      "imageUrl": "img/c/sparkling-water-brands/badoit.webp",
+      "imageCredit": "Badoit / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Badoit.jpg"
+    }
+  ]
+}

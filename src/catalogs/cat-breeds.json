@@ -1,0 +1,191 @@
+{
+  "id": "cat-breeds",
+  "name": "Cat Breeds",
+  "tagline": "Aloof, adorable, ranked anyway.",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "cat breed",
+  "items": [
+    {
+      "id": "maine-coon",
+      "name": "Maine Coon",
+      "wiki": "Maine Coon",
+      "imageFile": "Mâle_Black_Silver_Blotched_Tabby.jpeg",
+      "imageUrl": "img/c/cat-breeds/maine-coon.webp",
+      "imageCredit": "Unknown author / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg"
+    },
+    {
+      "id": "siamese",
+      "name": "Siamese",
+      "wiki": "Siamese cat",
+      "imageFile": "Siamese_cat_Vaillante.JPG",
+      "imageUrl": "img/c/cat-breeds/siamese.webp",
+      "imageCredit": "Meekahoo / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG"
+    },
+    {
+      "id": "persian",
+      "name": "Persian",
+      "wiki": "Persian cat",
+      "imageFile": "Persialainen.jpg",
+      "imageUrl": "img/c/cat-breeds/persian.webp",
+      "imageCredit": "The original uploader was Lajoma at Finnish Wikipedia. / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"
+    },
+    {
+      "id": "ragdoll",
+      "name": "Ragdoll",
+      "wiki": "Ragdoll",
+      "imageFile": "Ragdoll_from_Gatil_Ragbelas.jpg",
+      "imageUrl": "img/c/cat-breeds/ragdoll.webp",
+      "imageCredit": "Simone Johnsson / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg"
+    },
+    {
+      "id": "bengal",
+      "name": "Bengal",
+      "wiki": "Bengal cat",
+      "imageFile": "Paintedcats_Red_Star_standing.jpg",
+      "imageUrl": "img/c/cat-breeds/bengal.webp",
+      "imageCredit": "User:Lightburst / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"
+    },
+    {
+      "id": "british-shorthair",
+      "name": "British Shorthair",
+      "wiki": "British Shorthair",
+      "imageFile": "Mystica_from_British_Empire_Cattery.jpg",
+      "imageUrl": "img/c/cat-breeds/british-shorthair.webp",
+      "imageCredit": "BritishEmpire / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
+    },
+    {
+      "id": "sphynx",
+      "name": "Sphynx",
+      "wiki": "Sphynx cat",
+      "imageFile": "Sphynx_-_cat._img_031.jpg",
+      "imageUrl": "img/c/cat-breeds/sphynx.webp",
+      "imageCredit": "Dmitry Makeev / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg"
+    },
+    {
+      "id": "scottish-fold",
+      "name": "Scottish Fold",
+      "wiki": "Scottish Fold",
+      "imageFile": "Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG",
+      "imageUrl": "img/c/cat-breeds/scottish-fold.webp",
+      "imageCredit": "Heikki Siltala / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
+    },
+    {
+      "id": "russian-blue",
+      "name": "Russian Blue",
+      "wiki": "Russian Blue",
+      "imageFile": "Russian_blue_kitten_(cropped).jpg",
+      "imageUrl": "img/c/cat-breeds/russian-blue.webp",
+      "imageCredit": "Anna Utekhina http://kidsphoto.ru/ / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg"
+    },
+    {
+      "id": "abyssinian",
+      "name": "Abyssinian",
+      "wiki": "Abyssinian cat",
+      "imageFile": "Gustav_chocolate.jpg",
+      "imageUrl": "img/c/cat-breeds/abyssinian.webp",
+      "imageCredit": "Karin Langner-Bahmann / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg"
+    },
+    {
+      "id": "norwegian-forest-cat",
+      "name": "Norwegian Forest Cat",
+      "wiki": "Norwegian Forest Cat",
+      "imageFile": "Dalaja-Doll-norvégien-ambre-blotched-tabby_avec-blanc_2008_(cropped).jpg",
+      "imageUrl": "img/c/cat-breeds/norwegian-forest-cat.webp",
+      "imageCredit": "Gangburgondes / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_(cropped).jpg"
+    },
+    {
+      "id": "siberian",
+      "name": "Siberian",
+      "wiki": "Siberian cat",
+      "imageFile": "Samiha's_Siberian_cat_Moon_Pie.jpg",
+      "imageUrl": "img/c/cat-breeds/siberian.webp",
+      "imageCredit": "Floofymarshmallow / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Samiha%27s_Siberian_cat_Moon_Pie.jpg"
+    },
+    {
+      "id": "birman",
+      "name": "Birman",
+      "wiki": "Birman",
+      "imageFile": "Birmanstrofe.jpg",
+      "imageUrl": "img/c/cat-breeds/birman.webp",
+      "imageCredit": "Kristin Kokkersvold / Copyrighted free use / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Birmanstrofe.jpg"
+    },
+    {
+      "id": "devon-rex",
+      "name": "Devon Rex",
+      "wiki": "Devon Rex",
+      "imageFile": "Devon_Rex_Cassini.jpeg",
+      "imageUrl": "img/c/cat-breeds/devon-rex.webp",
+      "imageCredit": "Anna Belial / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Devon_Rex_Cassini.jpeg"
+    },
+    {
+      "id": "exotic-shorthair",
+      "name": "Exotic Shorthair",
+      "wiki": "Exotic Shorthair",
+      "imageFile": "Ginger_Exotic_Shorthair.jpg",
+      "imageUrl": "img/c/cat-breeds/exotic-shorthair.webp",
+      "imageCredit": "Tcm1707 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ginger_Exotic_Shorthair.jpg"
+    },
+    {
+      "id": "american-shorthair",
+      "name": "American Shorthair",
+      "wiki": "American Shorthair",
+      "imageFile": "Jewelkatz_Romeo_Of_Stalker-Bars.jpg",
+      "imageUrl": "img/c/cat-breeds/american-shorthair.webp",
+      "imageCredit": "odin_aka_zero-one / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jewelkatz_Romeo_Of_Stalker-Bars.jpg"
+    },
+    {
+      "id": "savannah",
+      "name": "Savannah",
+      "wiki": "Savannah cat",
+      "imageFile": "Savannah_Cat_portrait.jpg",
+      "imageUrl": "img/c/cat-breeds/savannah.webp",
+      "imageCredit": "Jason Douglas / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Savannah_Cat_portrait.jpg"
+    },
+    {
+      "id": "burmese",
+      "name": "Burmese",
+      "wiki": "Burmese cat",
+      "imageFile": "British_burmese_-_Andel_Alois_at_Cat_show.JPG",
+      "imageUrl": "img/c/cat-breeds/burmese.webp",
+      "imageCredit": "Heikkisiltala / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:British_burmese_-_Andel_Alois_at_Cat_show.JPG"
+    },
+    {
+      "id": "turkish-van",
+      "name": "Turkish Van",
+      "wiki": "Turkish Van",
+      "imageFile": "Turkish_Van_cat_transparent_(cropped).png",
+      "imageUrl": "img/c/cat-breeds/turkish-van.webp",
+      "imageCredit": "Matsu1024 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Turkish_Van_cat_transparent_(cropped).png"
+    },
+    {
+      "id": "egyptian-mau",
+      "name": "Egyptian Mau",
+      "wiki": "Egyptian Mau",
+      "imageFile": "RoyalNefertt_Serket_of_AchetAton.jpg",
+      "imageUrl": "img/c/cat-breeds/egyptian-mau.webp",
+      "imageCredit": "Achet Aton / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RoyalNefertt_Serket_of_AchetAton.jpg"
+    }
+  ]
+}

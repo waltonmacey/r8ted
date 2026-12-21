@@ -1,0 +1,192 @@
+{
+  "id": "road-trip-stops",
+  "name": "Road-Trip Stops",
+  "tagline": "Gas, snacks and hometown pride.",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "",
+  "logoFirst": true,
+  "items": [
+    {
+      "id": "buc-ee-s",
+      "name": "Buc-ee's",
+      "wiki": "Buc-ee's",
+      "imageFile": "Bucees_new_braunfels_2013.jpg",
+      "imageUrl": "img/c/road-trip-stops/buc-ee-s.webp",
+      "imageCredit": "Larry D. Moore / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bucees_new_braunfels_2013.jpg"
+    },
+    {
+      "id": "wawa",
+      "name": "Wawa",
+      "wiki": "Wawa (company)",
+      "imageFile": "Wawa_station_in_Montgomery_County,_Pennsylvania.jpg",
+      "imageUrl": "img/c/road-trip-stops/wawa.webp",
+      "imageCredit": "Montgomery County Planning Commission / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wawa_station_in_Montgomery_County,_Pennsylvania.jpg"
+    },
+    {
+      "id": "sheetz",
+      "name": "Sheetz",
+      "wiki": "Sheetz",
+      "imageFile": "Sheetz_logo.svg",
+      "imageUrl": "img/c/road-trip-stops/sheetz.webp",
+      "imageCredit": "Sheetz / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sheetz_logo.svg"
+    },
+    {
+      "id": "quiktrip",
+      "name": "QuikTrip",
+      "wiki": "QuikTrip",
+      "imageFile": "QuikTrip_new_logo.svg",
+      "imageUrl": "img/c/road-trip-stops/quiktrip.webp",
+      "imageCredit": "QuikTrip / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:QuikTrip_new_logo.svg"
+    },
+    {
+      "id": "love-s",
+      "name": "Love's",
+      "wiki": "Love's",
+      "imageFile": "Love's_logo.svg",
+      "imageUrl": "img/c/road-trip-stops/love-s.webp",
+      "imageCredit": "Love's Travel Stops & Country Stores / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Love%27s_logo.svg"
+    },
+    {
+      "id": "pilot-flying-j",
+      "name": "Pilot Flying J",
+      "wiki": "Pilot Flying J",
+      "imageFile": "FL_52_Flying_J_Pilot_Diesel_Truck_Tanker.JPG",
+      "imageUrl": "img/c/road-trip-stops/pilot-flying-j.webp",
+      "imageCredit": "DanTD / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FL_52_Flying_J_Pilot_Diesel_Truck_Tanker.JPG"
+    },
+    {
+      "id": "casey-s",
+      "name": "Casey's",
+      "wiki": "Casey's",
+      "imageFile": "Casey's_logo.svg",
+      "imageUrl": "img/c/road-trip-stops/casey-s.webp",
+      "imageCredit": "Casey's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Casey%27s_logo.svg"
+    },
+    {
+      "id": "kwik-trip",
+      "name": "Kwik Trip",
+      "wiki": "Kwik Trip",
+      "imageFile": "Kwik_Trip_Logo.svg",
+      "imageUrl": "img/c/road-trip-stops/kwik-trip.webp",
+      "imageCredit": "Original: Kwik Trip Vector: Phillipsevan9 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kwik_Trip_Logo.svg"
+    },
+    {
+      "id": "racetrac",
+      "name": "RaceTrac",
+      "wiki": "RaceTrac",
+      "imageFile": "RaceTrac_logo.png",
+      "imageUrl": "img/c/road-trip-stops/racetrac.webp",
+      "imageCredit": "RaceTrac Petroleum / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RaceTrac_logo.png"
+    },
+    {
+      "id": "royal-farms",
+      "name": "Royal Farms",
+      "wiki": "Royal Farms",
+      "imageFile": "Royal_Farms_logo.svg",
+      "imageUrl": "img/c/road-trip-stops/royal-farms.webp",
+      "imageCredit": "Royal Farms / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Royal_Farms_logo.svg"
+    },
+    {
+      "id": "maverik",
+      "name": "Maverik",
+      "wiki": "Maverik Center",
+      "imageFile": "Maverik_Tulare,_California.jpg",
+      "imageUrl": "img/c/road-trip-stops/maverik.webp",
+      "imageCredit": "TaurusEmerald / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maverik_Tulare,_California.jpg"
+    },
+    {
+      "id": "circle-k",
+      "name": "Circle K",
+      "wiki": "Circle K",
+      "imageFile": "Circle_K_logo_2015.svg",
+      "imageUrl": "img/c/road-trip-stops/circle-k.webp",
+      "imageCredit": "Circle K / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Circle_K_logo_2015.svg"
+    },
+    {
+      "id": "7-eleven",
+      "name": "7-Eleven",
+      "wiki": "7-Eleven",
+      "imageFile": "7-Eleven_logo_2021.svg",
+      "imageUrl": "img/c/road-trip-stops/7-eleven.webp",
+      "imageCredit": "Seven & I Holdings / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:7-Eleven_logo_2021.svg"
+    },
+    {
+      "id": "speedway",
+      "name": "Speedway",
+      "wiki": "Speedway (store)",
+      "imageFile": "Speedway_LLC_logo.svg",
+      "imageUrl": "img/c/road-trip-stops/speedway.webp",
+      "imageCredit": "Speedway, LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Speedway_LLC_logo.svg"
+    },
+    {
+      "id": "stewart-s-shops",
+      "name": "Stewart's Shops",
+      "wiki": "Stewart's Shops",
+      "imageFile": "2018-09-09_14_24_32_New_Stewart's_Shops_along_New_York_State_Route_22_in_Berlin,_Rensselaer_County,_New_York.jpg",
+      "imageUrl": "img/c/road-trip-stops/stewart-s-shops.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018-09-09_14_24_32_New_Stewart%27s_Shops_along_New_York_State_Route_22_in_Berlin,_Rensselaer_County,_New_York.jpg"
+    },
+    {
+      "id": "cumberland-farms",
+      "name": "Cumberland Farms",
+      "wiki": "Cumberland Farms",
+      "imageFile": "Cumberland_Farms_logo.svg",
+      "imageUrl": "img/c/road-trip-stops/cumberland-farms.webp",
+      "imageCredit": "Cumberland Farms / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cumberland_Farms_logo.svg"
+    },
+    {
+      "id": "holiday-stationstores",
+      "name": "Holiday Stationstores",
+      "wiki": "Holiday Stationstores",
+      "imageFile": "HolidayConvenienceEagleRiverWisconsinUS45.jpg",
+      "imageUrl": "img/c/road-trip-stops/holiday-stationstores.webp",
+      "imageCredit": "Royalbroil / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HolidayConvenienceEagleRiverWisconsinUS45.jpg"
+    },
+    {
+      "id": "thorntons",
+      "name": "Thorntons",
+      "wiki": "Thorntons",
+      "imageFile": "Thorntons_in_Hamilton,_OH.jpg",
+      "imageUrl": "img/c/road-trip-stops/thorntons.webp",
+      "imageCredit": "ThorntonsInc71 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Thorntons_in_Hamilton,_OH.jpg"
+    },
+    {
+      "id": "wall-drug",
+      "name": "Wall Drug",
+      "wiki": "Wall Drug",
+      "imageFile": "Wall_Drug_Ext._Day.jpg",
+      "imageUrl": "img/c/road-trip-stops/wall-drug.webp",
+      "imageCredit": "BakedintheHole / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wall_Drug_Ext._Day.jpg"
+    },
+    {
+      "id": "south-of-the-border",
+      "name": "South of the Border",
+      "wiki": "South of the Border (attraction)",
+      "imageFile": "South_of_the_Border_(attraction)_1.jpg",
+      "imageUrl": "img/c/road-trip-stops/south-of-the-border.webp",
+      "imageCredit": "Leonard J. DeFrancisci / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:South_of_the_Border_(attraction)_1.jpg"
+    }
+  ]
+}

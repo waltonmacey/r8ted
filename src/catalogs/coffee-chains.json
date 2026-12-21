@@ -1,0 +1,120 @@
+{
+  "id": "coffee-chains",
+  "name": "Coffee Chains",
+  "tagline": "Your order says a lot about you.",
+  "subcategories": [
+    "restaurants"
+  ],
+  "searchHint": "coffee",
+  "logoFirst": true,
+  "items": [
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "wiki": "Starbucks",
+      "imageFile": "Starbucks_coffee_wordmark.png",
+      "imageUrl": "img/c/coffee-chains/starbucks.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Starbucks_coffee_wordmark.png"
+    },
+    {
+      "id": "dunkin",
+      "name": "Dunkin'",
+      "wiki": "Dunkin' Donuts",
+      "imageFile": "Dunkin'_2022.svg",
+      "imageUrl": "img/c/coffee-chains/dunkin.webp",
+      "imageCredit": "Dunkin' Donuts, LLC / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dunkin%27_2022.svg"
+    },
+    {
+      "id": "dutch-bros-coffee",
+      "name": "Dutch Bros. Coffee",
+      "wiki": "Dutch Bros Coffee",
+      "imageFile": "Dutch_Bros_Coffee_wordmark.svg",
+      "imageUrl": "img/c/coffee-chains/dutch-bros-coffee.webp",
+      "imageCredit": "Dutch Bros. Coffee / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dutch_Bros_Coffee_wordmark.svg"
+    },
+    {
+      "id": "tim-hortons",
+      "name": "Tim Hortons",
+      "wiki": "Tim Hortons",
+      "imageFile": "Tim_Hortons_Logo.svg",
+      "imageUrl": "img/c/coffee-chains/tim-hortons.webp",
+      "imageCredit": "Tim Hortons / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_Logo.svg"
+    },
+    {
+      "id": "peet-s-coffee",
+      "name": "Peet's Coffee",
+      "wiki": "Peet's Coffee",
+      "imageFile": "Peet's_Coffee_logo.svg",
+      "imageUrl": "img/c/coffee-chains/peet-s-coffee.webp",
+      "imageCredit": "Peet's Coffee / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peet%27s_Coffee_logo.svg"
+    },
+    {
+      "id": "caribou-coffee",
+      "name": "Caribou Coffee",
+      "wiki": "Caribou Coffee",
+      "imageFile": "2011-0418-CaribouCoffeeFirstStore.jpg",
+      "imageUrl": "img/c/coffee-chains/caribou-coffee.webp",
+      "imageCredit": "Bobak Ha'Eri / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011-0418-CaribouCoffeeFirstStore.jpg"
+    },
+    {
+      "id": "scooter-s-coffee",
+      "name": "Scooter's Coffee",
+      "wiki": "Scooter's Coffee",
+      "imageFile": "Scooter's_Coffee_location_in_Sweetwater,_Tennessee_03.jpg",
+      "imageUrl": "img/c/coffee-chains/scooter-s-coffee.webp",
+      "imageCredit": "Harrison Keely / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scooter%27s_Coffee_location_in_Sweetwater,_Tennessee_03.jpg"
+    },
+    {
+      "id": "biggby-coffee",
+      "name": "Biggby Coffee",
+      "wiki": "Biggby Coffee",
+      "imageFile": "Biggby_Coffee_logo.svg",
+      "imageUrl": "img/c/coffee-chains/biggby-coffee.webp",
+      "imageCredit": "Biggby Coffee / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Biggby_Coffee_logo.svg"
+    },
+    {
+      "id": "philz-coffee",
+      "name": "Philz Coffee",
+      "wiki": "Philz Coffee",
+      "imageFile": "Philz_Coffee_-_24th-Folsom_-_SF,_CA.jpg",
+      "imageUrl": "img/c/coffee-chains/philz-coffee.webp",
+      "imageCredit": "Eric Heath from Los Altos, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Philz_Coffee_-_24th-Folsom_-_SF,_CA.jpg"
+    },
+    {
+      "id": "blue-bottle-coffee",
+      "name": "Blue Bottle Coffee",
+      "wiki": "Blue Bottle Coffee",
+      "imageFile": "Blue_Bottle_Mint_Plaza_(14764565700).jpg",
+      "imageUrl": "img/c/coffee-chains/blue-bottle-coffee.webp",
+      "imageCredit": "Christopher Michel / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Blue_Bottle_Mint_Plaza_(14764565700).jpg"
+    },
+    {
+      "id": "costa-coffee",
+      "name": "Costa Coffee",
+      "wiki": "Costa Coffee",
+      "imageFile": "Costa_Coffee_Logo_white_on_red.png",
+      "imageUrl": "img/c/coffee-chains/costa-coffee.webp",
+      "imageCredit": "Anonoymous work for hire for CHI Polska / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Costa_Coffee_Logo_white_on_red.png"
+    },
+    {
+      "id": "krispy-kreme",
+      "name": "Krispy Kreme",
+      "wiki": "Krispy Kreme",
+      "imageFile": "Logo.KrispyKreme.svg",
+      "imageUrl": "img/c/coffee-chains/krispy-kreme.webp",
+      "imageCredit": "Krispy Kreme / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo.KrispyKreme.svg"
+    }
+  ]
+}

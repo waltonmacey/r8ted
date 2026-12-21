@@ -1,0 +1,191 @@
+{
+  "id": "birds",
+  "name": "Birds",
+  "tagline": "Feathered, fierce and fabulous.",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "bird",
+  "items": [
+    {
+      "id": "bald-eagle",
+      "name": "Bald Eagle",
+      "wiki": "Bald eagle",
+      "imageFile": "Bald_eagle_about_to_fly_in_Alaska_(2016).jpg",
+      "imageUrl": "img/c/birds/bald-eagle.webp",
+      "imageCredit": "Andy Morffew from Itchen Abbas, Hampshire, UK / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+    },
+    {
+      "id": "peregrine-falcon",
+      "name": "Peregrine Falcon",
+      "wiki": "Peregrine falcon",
+      "imageFile": "Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+      "imageUrl": "img/c/birds/peregrine-falcon.webp",
+      "imageCredit": "Mykola Swarnyk / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg"
+    },
+    {
+      "id": "snowy-owl",
+      "name": "Snowy Owl",
+      "wiki": "Snowy owl",
+      "imageFile": "SnowyOwlAmericanBlackDuck.jpg",
+      "imageUrl": "img/c/birds/snowy-owl.webp",
+      "imageCredit": "Chuck Homler d/b/a Focus On Wildlife / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg"
+    },
+    {
+      "id": "great-horned-owl",
+      "name": "Great Horned Owl",
+      "wiki": "Great horned owl",
+      "imageFile": "Bubo_virginianus_06.jpg",
+      "imageUrl": "img/c/birds/great-horned-owl.webp",
+      "imageCredit": "Greg Hume / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bubo_virginianus_06.jpg"
+    },
+    {
+      "id": "indian-peafowl",
+      "name": "Indian Peafowl",
+      "wiki": "Indian peafowl",
+      "imageFile": "Peacock_on_tree_(52077240794).jpg",
+      "imageUrl": "img/c/birds/indian-peafowl.webp",
+      "imageCredit": "Kandukuru Nagarjun from Bangalore, India / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
+    },
+    {
+      "id": "northern-cardinal",
+      "name": "Northern Cardinal",
+      "wiki": "Northern cardinal",
+      "imageFile": "Male_northern_cardinal_in_Central_Park_(52612).jpg",
+      "imageUrl": "img/c/birds/northern-cardinal.webp",
+      "imageCredit": "Rhododendrites / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Male_northern_cardinal_in_Central_Park_(52612).jpg"
+    },
+    {
+      "id": "blue-jay",
+      "name": "Blue Jay",
+      "wiki": "Blue jay",
+      "imageFile": "Blue_jay_in_PP_(30960).jpg",
+      "imageUrl": "img/c/birds/blue-jay.webp",
+      "imageCredit": "Rhododendrites / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_PP_(30960).jpg"
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo",
+      "wiki": "Flamingo",
+      "imageFile": "Flamingos_Laguna_Colorada.jpg",
+      "imageUrl": "img/c/birds/flamingo.webp",
+      "imageCredit": "Valdiney Pimenta / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flamingos_Laguna_Colorada.jpg"
+    },
+    {
+      "id": "emperor-penguin",
+      "name": "Emperor Penguin",
+      "wiki": "Emperor penguin",
+      "imageFile": "Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+      "imageUrl": "img/c/birds/emperor-penguin.webp",
+      "imageCredit": "Ian Duffy from UK / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+    },
+    {
+      "id": "atlantic-puffin",
+      "name": "Atlantic Puffin",
+      "wiki": "Atlantic puffin",
+      "imageFile": "Puffin_(Fratercula_arctica).jpg",
+      "imageUrl": "img/c/birds/atlantic-puffin.webp",
+      "imageCredit": "Charles J. Sharp / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+    },
+    {
+      "id": "toucan",
+      "name": "Toucan",
+      "wiki": "Toucan",
+      "imageFile": "006_Toco_toucan_in_Encontro_das_Águas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "imageUrl": "img/c/birds/toucan.webp",
+      "imageCredit": "Giles Laurent / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "scarlet-macaw",
+      "name": "Scarlet Macaw",
+      "wiki": "Scarlet macaw",
+      "imageFile": "Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg",
+      "imageUrl": "img/c/birds/scarlet-macaw.webp",
+      "imageCredit": "Charles J. Sharp / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg"
+    },
+    {
+      "id": "hummingbird",
+      "name": "Hummingbird",
+      "wiki": "Hummingbird",
+      "imageFile": "Male_Ruby-Throated_Hummingbird_Hovering.jpg",
+      "imageUrl": "img/c/birds/hummingbird.webp",
+      "imageCredit": "Pslawinski / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Male_Ruby-Throated_Hummingbird_Hovering.jpg"
+    },
+    {
+      "id": "kingfisher",
+      "name": "Kingfisher",
+      "wiki": "Kingfisher",
+      "imageFile": "Alcedo_azurea_-_Julatten.jpg",
+      "imageUrl": "img/c/birds/kingfisher.webp",
+      "imageCredit": "JJ Harrison (https://www.jjharrison.com.au/) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alcedo_azurea_-_Julatten.jpg"
+    },
+    {
+      "id": "ostrich",
+      "name": "Ostrich",
+      "wiki": "Ostrich",
+      "imageFile": "Struthio_Diversity.jpg",
+      "imageUrl": "img/c/birds/ostrich.webp",
+      "imageCredit": "PaleoNeolitic (montage creator) Diego Delso ninara / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Struthio_Diversity.jpg"
+    },
+    {
+      "id": "pelican",
+      "name": "Pelican",
+      "wiki": "Pelican",
+      "imageFile": "Pelikan_Walvis_Bay.jpg",
+      "imageUrl": "img/c/birds/pelican.webp",
+      "imageCredit": "Rui Ornelas from Lisboa, Portugal / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg"
+    },
+    {
+      "id": "red-tailed-hawk",
+      "name": "Red-tailed Hawk",
+      "wiki": "Red-tailed hawk",
+      "imageFile": "Red-tailed_Hawk_(45812546121).jpg",
+      "imageUrl": "img/c/birds/red-tailed-hawk.webp",
+      "imageCredit": "Becky Matsubara from El Sobrante, California / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red-tailed_Hawk_(45812546121).jpg"
+    },
+    {
+      "id": "barn-owl",
+      "name": "Barn Owl",
+      "wiki": "New Caledonian barn owl",
+      "imageFile": "American_Barn_Owl_(Tyto_furcata_guatemalae),_Orange_Walk.jpg",
+      "imageUrl": "img/c/birds/barn-owl.webp",
+      "imageCredit": "Charles J. Sharp / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:American_Barn_Owl_(Tyto_furcata_guatemalae),_Orange_Walk.jpg"
+    },
+    {
+      "id": "mandarin-duck",
+      "name": "Mandarin Duck",
+      "wiki": "Mandarin duck",
+      "imageFile": "Pair_of_mandarin_ducks.jpg",
+      "imageUrl": "img/c/birds/mandarin-duck.webp",
+      "imageCredit": "Francis C. Franklin / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pair_of_mandarin_ducks.jpg"
+    },
+    {
+      "id": "shoebill",
+      "name": "Shoebill",
+      "wiki": "Shoebill",
+      "imageFile": "Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg",
+      "imageUrl": "img/c/birds/shoebill.webp",
+      "imageCredit": "Bob Owen / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg"
+    }
+  ]
+}

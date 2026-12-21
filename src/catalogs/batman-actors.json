@@ -1,0 +1,74 @@
+{
+  "id": "batman-actors",
+  "name": "Batman Actors",
+  "tagline": "Who wore the cowl best?",
+  "subcategories": [
+    "movies"
+  ],
+  "items": [
+    {
+      "id": "adam-west",
+      "name": "Adam West",
+      "imageFile": "https://image.tmdb.org/t/p/original/zzoPxWHnPa0eyfkMLgwbNvdEcVF.jpg",
+      "imageUrl": "img/c/batman-actors/adam-west.webp",
+      "imageCredit": "Batman (1966) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/2661"
+    },
+    {
+      "id": "michael-keaton",
+      "name": "Michael Keaton",
+      "imageFile": "https://image.tmdb.org/t/p/original/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+      "imageUrl": "img/c/batman-actors/michael-keaton.webp",
+      "imageCredit": "Batman (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/268"
+    },
+    {
+      "id": "val-kilmer",
+      "name": "Val Kilmer",
+      "imageFile": "https://image.tmdb.org/t/p/original/i0fJS8M5UKoETjjJ0zwUiKaR8tr.jpg",
+      "imageUrl": "img/c/batman-actors/val-kilmer.webp",
+      "imageCredit": "Batman Forever (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/414"
+    },
+    {
+      "id": "george-clooney",
+      "name": "George Clooney",
+      "imageFile": "https://image.tmdb.org/t/p/original/i7hEUpDuMN2LOrCEifFyGSHZQSY.jpg",
+      "imageUrl": "img/c/batman-actors/george-clooney.webp",
+      "imageCredit": "Batman & Robin (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/415"
+    },
+    {
+      "id": "christian-bale",
+      "name": "Christian Bale",
+      "imageFile": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "imageUrl": "img/c/batman-actors/christian-bale.webp",
+      "imageCredit": "The Dark Knight (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/155"
+    },
+    {
+      "id": "ben-affleck",
+      "name": "Ben Affleck",
+      "imageFile": "https://image.tmdb.org/t/p/original/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
+      "imageUrl": "img/c/batman-actors/ben-affleck.webp",
+      "imageCredit": "Batman v Superman: Dawn of Justice (2016) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/209112"
+    },
+    {
+      "id": "robert-pattinson",
+      "name": "Robert Pattinson",
+      "imageFile": "https://image.tmdb.org/t/p/original/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "imageUrl": "img/c/batman-actors/robert-pattinson.webp",
+      "imageCredit": "The Batman (2022) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/414906"
+    },
+    {
+      "id": "kevin-conroy",
+      "name": "Kevin Conroy",
+      "imageFile": "https://image.tmdb.org/t/p/original/lBomQFW1vlm1yUYMNSbFZ45R4Ox.jpg",
+      "imageUrl": "img/c/batman-actors/kevin-conroy.webp",
+      "imageCredit": "Batman: The Animated Series (1992) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2098"
+    }
+  ]
+}

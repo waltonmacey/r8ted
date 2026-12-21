@@ -1,0 +1,191 @@
+{
+  "id": "movie-cars",
+  "name": "Movie Cars",
+  "tagline": "The cars that stole the scene.",
+  "subcategories": [
+    "gear-tech"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "delorean-time-machine",
+      "name": "DeLorean time machine",
+      "wiki": "DeLorean time machine",
+      "imageFile": "DeLorean_Replica_Kovacs_Time_Machine.png",
+      "imageUrl": "img/c/movie-cars/delorean-time-machine.webp",
+      "imageCredit": "Dwurban / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DeLorean_Replica_Kovacs_Time_Machine.png"
+    },
+    {
+      "id": "batmobile",
+      "name": "Batmobile",
+      "wiki": "Batmobile",
+      "imageFile": "Batman_with_his_new_Batmobile_(2445955296).jpg",
+      "imageUrl": "img/c/movie-cars/batmobile.webp",
+      "imageCredit": "Syed Abdul Khaliq from Shah Alam, Malaysia / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Batman_with_his_new_Batmobile_(2445955296).jpg"
+    },
+    {
+      "id": "ecto-1",
+      "name": "Ecto-1",
+      "wiki": "Ectomobile",
+      "imageFile": "Ecto-1_in_San_Diego.jpg",
+      "imageUrl": "img/c/movie-cars/ecto-1.webp",
+      "imageCredit": "Pop culture geek / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ecto-1_in_San_Diego.jpg"
+    },
+    {
+      "id": "general-lee",
+      "name": "General Lee",
+      "wiki": "General Lee (car)",
+      "imageFile": "General_lee.jpg",
+      "imageUrl": "img/c/movie-cars/general-lee.webp",
+      "imageCredit": "The original uploader was Schmendrick at English Wikipedia. / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:General_lee.jpg"
+    },
+    {
+      "id": "kitt",
+      "name": "KITT",
+      "wiki": "KITT",
+      "imageFile": "Ertl_Company,_KITT,_1_to_25_scale_toy_model,_9.jpg",
+      "imageUrl": "img/c/movie-cars/kitt.webp",
+      "imageCredit": "Morn / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ertl_Company,_KITT,_1_to_25_scale_toy_model,_9.jpg"
+    },
+    {
+      "id": "herbie",
+      "name": "Herbie",
+      "wiki": "Herbie",
+      "imageFile": "Herbie_car.jpg",
+      "imageUrl": "img/c/movie-cars/herbie.webp",
+      "imageCredit": "Panamaherbie at English Wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Herbie_car.jpg"
+    },
+    {
+      "id": "bumblebee",
+      "name": "Bumblebee",
+      "wiki": "Bumblebee",
+      "imageFile": "BumblebeeCamaro-02.jpg",
+      "imageUrl": "img/c/movie-cars/bumblebee.webp",
+      "imageCredit": "Kevin Ward from Eastpointe, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BumblebeeCamaro-02.jpg"
+    },
+    {
+      "id": "eleanor",
+      "name": "Eleanor",
+      "wiki": "Eleanor",
+      "imageFile": "Ford_Mustang_-_Shelby_GT500_Eleanor_(1967)_01.jpg",
+      "imageUrl": "img/c/movie-cars/eleanor.webp",
+      "imageCredit": "Kev22 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_-_Shelby_GT500_Eleanor_(1967)_01.jpg"
+    },
+    {
+      "id": "bullitt-mustang",
+      "name": "Bullitt Mustang",
+      "wiki": "Bullitt",
+      "imageFile": "Bullitt_Mustang.jpg",
+      "imageUrl": "img/c/movie-cars/bullitt-mustang.webp",
+      "imageCredit": "J-Ham2000 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bullitt_Mustang.jpg"
+    },
+    {
+      "id": "mystery-machine",
+      "name": "Mystery Machine",
+      "wiki": "Mystery Machine (band)",
+      "imageFile": "Scooby_Doo_Mystery_Machine_van_2.jpg",
+      "imageUrl": "img/c/movie-cars/mystery-machine.webp",
+      "imageCredit": "James St. John / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scooby_Doo_Mystery_Machine_van_2.jpg"
+    },
+    {
+      "id": "aston-martin-db5",
+      "name": "Aston Martin DB5",
+      "wiki": "Aston Martin DB5",
+      "imageFile": "Aston_Martin_DB5_(Skyfall).jpg",
+      "imageUrl": "img/c/movie-cars/aston-martin-db5.webp",
+      "imageCredit": "DeFacto / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg"
+    },
+    {
+      "id": "pursuit-special",
+      "name": "Pursuit Special",
+      "wiki": "Pursuit Special",
+      "imageFile": "Ford_XB_Falcon_Coupe_Mad_Max_interceptor_replica_crop.jpg",
+      "imageUrl": "img/c/movie-cars/pursuit-special.webp",
+      "imageCredit": "Tamsin Slater / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_XB_Falcon_Coupe_Mad_Max_interceptor_replica_crop.jpg"
+    },
+    {
+      "id": "ferrari-250-gt-california",
+      "name": "Ferrari 250 GT California",
+      "wiki": "Ferrari 250 GT California Spyder",
+      "imageFile": "Ferrari_250_California_Spyder_SWB.jpg",
+      "imageUrl": "img/c/movie-cars/ferrari-250-gt-california.webp",
+      "imageCredit": "richebets / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_250_California_Spyder_SWB.jpg"
+    },
+    {
+      "id": "mini-cooper",
+      "name": "Mini Cooper",
+      "wiki": "Mini Cooper",
+      "imageFile": "1962_Morris_Mini_Cooper_1.jpg",
+      "imageUrl": "img/c/movie-cars/mini-cooper.webp",
+      "imageCredit": "Calreyn88 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Morris_Mini_Cooper_1.jpg"
+    },
+    {
+      "id": "dodge-charger",
+      "name": "Dodge Charger",
+      "wiki": "Dodge Charger",
+      "imageFile": "1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_&_Car_Cruise).jpg",
+      "imageUrl": "img/c/movie-cars/dodge-charger.webp",
+      "imageCredit": "MercurySable99 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg"
+    },
+    {
+      "id": "toyota-supra",
+      "name": "Toyota Supra",
+      "wiki": "Toyota Supra",
+      "imageFile": "2020_Toyota_GR_Supra_(United_States).png",
+      "imageUrl": "img/c/movie-cars/toyota-supra.webp",
+      "imageCredit": "Gold Pony / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_(United_States).png"
+    },
+    {
+      "id": "bluesmobile",
+      "name": "Bluesmobile",
+      "wiki": "Bluesmobile",
+      "imageFile": "Bluesmobile_at_House_of_Blues_Dallas_-_3-4_view.jpg",
+      "imageUrl": "img/c/movie-cars/bluesmobile.webp",
+      "imageCredit": "DowntownMe / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bluesmobile_at_House_of_Blues_Dallas_-_3-4_view.jpg"
+    },
+    {
+      "id": "ford-gran-torino",
+      "name": "Ford Gran Torino",
+      "wiki": "Ford Torino",
+      "imageFile": "1970_ford_torino_cobra_sportsroof_chiolero.jpg",
+      "imageUrl": "img/c/movie-cars/ford-gran-torino.webp",
+      "imageCredit": "Caprice 96 at English Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_ford_torino_cobra_sportsroof_chiolero.jpg"
+    },
+    {
+      "id": "lamborghini-countach",
+      "name": "Lamborghini Countach",
+      "wiki": "Lamborghini Countach",
+      "imageFile": "Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg",
+      "imageUrl": "img/c/movie-cars/lamborghini-countach.webp",
+      "imageCredit": "Brian Snelson from Hockley, Essex, England / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg"
+    },
+    {
+      "id": "plymouth-fury",
+      "name": "Plymouth Fury",
+      "wiki": "Plymouth Fury",
+      "imageFile": "1959_Plymouth_Sport_Fury_photo-14_(cropped).JPG",
+      "imageUrl": "img/c/movie-cars/plymouth-fury.webp",
+      "imageCredit": "AlfvanBeem / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1959_Plymouth_Sport_Fury_photo-14_(cropped).JPG"
+    }
+  ]
+}

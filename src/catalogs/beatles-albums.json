@@ -1,0 +1,153 @@
+{
+  "id": "beatles-albums",
+  "name": "Beatles Albums",
+  "tagline": "Thirteen albums. Fab debate.",
+  "subcategories": [
+    "music-audio"
+  ],
+  "items": [
+    {
+      "id": "please-please-me",
+      "name": "Please Please Me",
+      "imageFile": "https://coverartarchive.org/release-group/de208292-8db5-3aed-a14a-b37a84d8c521/front-1200",
+      "imageUrl": "img/c/beatles-albums/please-please-me.webp",
+      "imageCredit": "Please Please Me by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/de208292-8db5-3aed-a14a-b37a84d8c521",
+      "meta": {
+        "year": "1963"
+      }
+    },
+    {
+      "id": "with-the-beatles",
+      "name": "With the Beatles",
+      "imageFile": "https://coverartarchive.org/release-group/a63dc65f-09f2-359b-a10e-648f00ecd96c/front-1200",
+      "imageUrl": "img/c/beatles-albums/with-the-beatles.webp",
+      "imageCredit": "With The Beatles by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/a63dc65f-09f2-359b-a10e-648f00ecd96c",
+      "meta": {
+        "year": "1963"
+      }
+    },
+    {
+      "id": "a-hard-day-s-night",
+      "name": "A Hard Day's Night",
+      "imageFile": "https://coverartarchive.org/release-group/06281c4d-112d-33b0-a25b-df63b420eae7/front-1200",
+      "imageUrl": "img/c/beatles-albums/a-hard-day-s-night.webp",
+      "imageCredit": "A Hard Day’s Night by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/06281c4d-112d-33b0-a25b-df63b420eae7",
+      "meta": {
+        "year": "1964"
+      }
+    },
+    {
+      "id": "beatles-for-sale",
+      "name": "Beatles for Sale",
+      "imageFile": "https://coverartarchive.org/release-group/f50a3b6f-27f0-3832-bd3f-3568dc557d95/front-1200",
+      "imageUrl": "img/c/beatles-albums/beatles-for-sale.webp",
+      "imageCredit": "Beatles for Sale by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/f50a3b6f-27f0-3832-bd3f-3568dc557d95",
+      "meta": {
+        "year": "1964"
+      }
+    },
+    {
+      "id": "help",
+      "name": "Help!",
+      "imageFile": "https://coverartarchive.org/release-group/0d44e1cb-c6e0-3453-8b68-4d2082f05421/front-1200",
+      "imageUrl": "img/c/beatles-albums/help.webp",
+      "imageCredit": "Help! by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/0d44e1cb-c6e0-3453-8b68-4d2082f05421",
+      "meta": {
+        "year": "1965"
+      }
+    },
+    {
+      "id": "rubber-soul",
+      "name": "Rubber Soul",
+      "imageFile": "https://coverartarchive.org/release-group/dca03435-8adb-30a5-ba82-5a162267ff38/front-1200",
+      "imageUrl": "img/c/beatles-albums/rubber-soul.webp",
+      "imageCredit": "Rubber Soul by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/dca03435-8adb-30a5-ba82-5a162267ff38",
+      "meta": {
+        "year": "1965"
+      }
+    },
+    {
+      "id": "revolver",
+      "name": "Revolver",
+      "imageFile": "https://coverartarchive.org/release-group/72d15666-99a7-321e-b1f3-a3f8c09dff9f/front-1200",
+      "imageUrl": "img/c/beatles-albums/revolver.webp",
+      "imageCredit": "Revolver by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/72d15666-99a7-321e-b1f3-a3f8c09dff9f",
+      "meta": {
+        "year": "1966"
+      }
+    },
+    {
+      "id": "sgt-pepper-s-lonely-hearts-club-band",
+      "name": "Sgt. Pepper's Lonely Hearts Club Band",
+      "imageFile": "https://coverartarchive.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3/front-1200",
+      "imageUrl": "img/c/beatles-albums/sgt-pepper-s-lonely-hearts-club-band.webp",
+      "imageCredit": "Sgt. Pepper’s Lonely Hearts Club Band by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3",
+      "meta": {
+        "year": "1967"
+      }
+    },
+    {
+      "id": "magical-mystery-tour",
+      "name": "Magical Mystery Tour",
+      "imageFile": "https://coverartarchive.org/release-group/6e514645-fbee-34ac-97e0-c2120a4a5644/front-1200",
+      "imageUrl": "img/c/beatles-albums/magical-mystery-tour.webp",
+      "imageCredit": "Magical Mystery Tour by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/6e514645-fbee-34ac-97e0-c2120a4a5644",
+      "meta": {
+        "year": "1967"
+      }
+    },
+    {
+      "id": "the-white-album",
+      "name": "The White Album",
+      "imageFile": "https://coverartarchive.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3/front-1200",
+      "imageUrl": "img/c/beatles-albums/the-white-album.webp",
+      "imageCredit": "The Beatles (White Album) by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3",
+      "meta": {
+        "year": "1968"
+      }
+    },
+    {
+      "id": "yellow-submarine",
+      "name": "Yellow Submarine",
+      "imageFile": "https://coverartarchive.org/release-group/8d5f4b07-7e2e-4ffa-ac90-e4772c4d8525/front-1200",
+      "imageUrl": "img/c/beatles-albums/yellow-submarine.webp",
+      "imageCredit": "Yellow Submarine by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/8d5f4b07-7e2e-4ffa-ac90-e4772c4d8525",
+      "meta": {
+        "year": "1969"
+      }
+    },
+    {
+      "id": "abbey-road",
+      "name": "Abbey Road",
+      "imageFile": "https://coverartarchive.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d/front-1200",
+      "imageUrl": "img/c/beatles-albums/abbey-road.webp",
+      "imageCredit": "Abbey Road by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d",
+      "meta": {
+        "year": "1969"
+      }
+    },
+    {
+      "id": "let-it-be",
+      "name": "Let It Be",
+      "imageFile": "https://coverartarchive.org/release-group/bff544a7-56e0-3ed6-9e0f-3b676cca9111/front-1200",
+      "imageUrl": "img/c/beatles-albums/let-it-be.webp",
+      "imageCredit": "Let It Be by The Beatles cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/bff544a7-56e0-3ed6-9e0f-3b676cca9111",
+      "meta": {
+        "year": "1970"
+      }
+    }
+  ]
+}

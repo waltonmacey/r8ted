@@ -1,0 +1,191 @@
+{
+  "id": "wonders-of-the-world",
+  "name": "Wonders of the World",
+  "tagline": "Built by people. Still standing.",
+  "subcategories": [
+    "sights-stops"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "great-wall-of-china",
+      "name": "Great Wall of China",
+      "wiki": "Great Wall of China",
+      "imageFile": "The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/great-wall-of-china.webp",
+      "imageCredit": "Severin.stalder / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+    },
+    {
+      "id": "petra",
+      "name": "Petra",
+      "wiki": "Petra",
+      "imageFile": "Al_Deir_Petra.JPG",
+      "imageUrl": "img/c/wonders-of-the-world/petra.webp",
+      "imageCredit": "Azurfrog / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG"
+    },
+    {
+      "id": "christ-the-redeemer",
+      "name": "Christ the Redeemer",
+      "wiki": "Christ the Redeemer (statue)",
+      "imageFile": "Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/christ-the-redeemer.webp",
+      "imageCredit": "Arne Müseler / CC BY-SA 3.0 de / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+    },
+    {
+      "id": "machu-picchu",
+      "name": "Machu Picchu",
+      "wiki": "Machu Picchu",
+      "imageFile": "Machu_Picchu,_2023_(012).jpg",
+      "imageUrl": "img/c/wonders-of-the-world/machu-picchu.webp",
+      "imageCredit": "Draceane / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+    },
+    {
+      "id": "chichen-itza",
+      "name": "Chichen Itza",
+      "wiki": "Chichen Itza",
+      "imageFile": "Chichen_Itza_3.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/chichen-itza.webp",
+      "imageCredit": "Daniel Schwen / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+    },
+    {
+      "id": "colosseum",
+      "name": "Colosseum",
+      "wiki": "Colosseum",
+      "imageFile": "Colosseo_2020.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/colosseum.webp",
+      "imageCredit": "FeaturedPics / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+    },
+    {
+      "id": "taj-mahal",
+      "name": "Taj Mahal",
+      "wiki": "Taj Mahal",
+      "imageFile": "Taj_Mahal_(Edited).jpeg",
+      "imageUrl": "img/c/wonders-of-the-world/taj-mahal.webp",
+      "imageCredit": "Yann; edited by Jim Carter / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+    },
+    {
+      "id": "great-pyramid-of-giza",
+      "name": "Great Pyramid of Giza",
+      "wiki": "Great Pyramid of Giza",
+      "imageFile": "Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/great-pyramid-of-giza.webp",
+      "imageCredit": "Douwe C. van der Zee / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+    },
+    {
+      "id": "stonehenge",
+      "name": "Stonehenge",
+      "wiki": "Stonehenge",
+      "imageFile": "Stonehenge2007_07_30.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/stonehenge.webp",
+      "imageCredit": "garethwiscombe / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+    },
+    {
+      "id": "eiffel-tower",
+      "name": "Eiffel Tower",
+      "wiki": "Eiffel Tower",
+      "imageFile": "Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+      "imageUrl": "img/c/wonders-of-the-world/eiffel-tower.webp",
+      "imageCredit": "Benh LIEU SONG / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+    },
+    {
+      "id": "angkor-wat",
+      "name": "Angkor Wat",
+      "wiki": "Angkor Wat",
+      "imageFile": "Angkor_Wat.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/angkor-wat.webp",
+      "imageCredit": "Bjørn Christian Tørrissen / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+    },
+    {
+      "id": "acropolis-of-athens",
+      "name": "Acropolis of Athens",
+      "wiki": "Acropolis of Athens",
+      "imageFile": "1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/acropolis-of-athens.webp",
+      "imageCredit": "Giles Laurent / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "statue-of-liberty",
+      "name": "Statue of Liberty",
+      "wiki": "Statue of Liberty",
+      "imageFile": "Front_view_of_Statue_of_Liberty_(cropped).jpg",
+      "imageUrl": "img/c/wonders-of-the-world/statue-of-liberty.webp",
+      "imageCredit": "AskALotl / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+    },
+    {
+      "id": "sagrada-familia",
+      "name": "Sagrada Família",
+      "wiki": "Sagrada Família",
+      "imageFile": "Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/sagrada-familia.webp",
+      "imageCredit": "ProtoplasmaKid / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
+    },
+    {
+      "id": "sydney-opera-house",
+      "name": "Sydney Opera House",
+      "wiki": "Sydney Opera House",
+      "imageFile": "Sydney_opera_house_side_view.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/sydney-opera-house.webp",
+      "imageCredit": "Mfield, Matthew Field, http://www.photography.mattfield.com / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg"
+    },
+    {
+      "id": "golden-gate-bridge",
+      "name": "Golden Gate Bridge",
+      "wiki": "Golden Gate Bridge",
+      "imageFile": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/golden-gate-bridge.webp",
+      "imageCredit": "Frank Schulenburg / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+    },
+    {
+      "id": "mount-rushmore",
+      "name": "Mount Rushmore",
+      "wiki": "Mount Rushmore",
+      "imageFile": "Mount_Rushmore_detail_view_(100MP).jpg",
+      "imageUrl": "img/c/wonders-of-the-world/mount-rushmore.webp",
+      "imageCredit": "Thomas Wolf, www.foto-tw.de / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_(100MP).jpg"
+    },
+    {
+      "id": "neuschwanstein-castle",
+      "name": "Neuschwanstein Castle",
+      "wiki": "Neuschwanstein Castle",
+      "imageFile": "Schloss_Neuschwanstein_(45_mm).jpg",
+      "imageUrl": "img/c/wonders-of-the-world/neuschwanstein-castle.webp",
+      "imageCredit": "AuHaidhausen / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+    },
+    {
+      "id": "hagia-sophia",
+      "name": "Hagia Sophia",
+      "wiki": "Hagia Sophia",
+      "imageFile": "Hagia_Sophia_(228968325).jpeg",
+      "imageUrl": "img/c/wonders-of-the-world/hagia-sophia.webp",
+      "imageCredit": "Adli Wahid / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg"
+    },
+    {
+      "id": "forbidden-city",
+      "name": "Forbidden City",
+      "wiki": "Forbidden City",
+      "imageFile": "The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+      "imageUrl": "img/c/wonders-of-the-world/forbidden-city.webp",
+      "imageCredit": "Pixelflake / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+    }
+  ]
+}

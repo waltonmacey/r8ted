@@ -1,0 +1,191 @@
+{
+  "id": "waterfalls",
+  "name": "Waterfalls",
+  "tagline": "Where the water drops, ranked.",
+  "subcategories": [
+    "outdoors-parks"
+  ],
+  "searchHint": "waterfall",
+  "items": [
+    {
+      "id": "niagara-falls",
+      "name": "Niagara Falls",
+      "wiki": "Niagara Falls",
+      "imageFile": "3Falls_Niagara.jpg",
+      "imageUrl": "img/c/waterfalls/niagara-falls.webp",
+      "imageCredit": "Saffron Blaze / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg"
+    },
+    {
+      "id": "victoria-falls",
+      "name": "Victoria Falls",
+      "wiki": "Victoria Falls",
+      "imageFile": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
+      "imageUrl": "img/c/waterfalls/victoria-falls.webp",
+      "imageCredit": "Diego Delso / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg"
+    },
+    {
+      "id": "iguazu-falls",
+      "name": "Iguazu Falls",
+      "wiki": "Iguazu Falls",
+      "imageFile": "Aerial_Foz_de_Iguaçu_26_Nov_2005.jpg",
+      "imageUrl": "img/c/waterfalls/iguazu-falls.webp",
+      "imageCredit": "Mariordo (Mario Roberto Durán Ortiz) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg"
+    },
+    {
+      "id": "angel-falls",
+      "name": "Angel Falls",
+      "wiki": "Angel Falls",
+      "imageFile": "SaltoAngel1.jpg",
+      "imageUrl": "img/c/waterfalls/angel-falls.webp",
+      "imageCredit": "Rich Childs / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SaltoAngel1.jpg"
+    },
+    {
+      "id": "yosemite-falls",
+      "name": "Yosemite Falls",
+      "wiki": "Yosemite Falls",
+      "imageFile": "Yosemite_falls_winter_2010.JPG",
+      "imageUrl": "img/c/waterfalls/yosemite-falls.webp",
+      "imageCredit": "chensiyuan / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Yosemite_falls_winter_2010.JPG"
+    },
+    {
+      "id": "multnomah-falls",
+      "name": "Multnomah Falls",
+      "wiki": "Multnomah Falls",
+      "imageFile": "Multnomah_Falls_on_2_August_2012.jpg",
+      "imageUrl": "img/c/waterfalls/multnomah-falls.webp",
+      "imageCredit": "John Fowler from Placitas, NM, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Multnomah_Falls_on_2_August_2012.jpg"
+    },
+    {
+      "id": "gullfoss",
+      "name": "Gullfoss",
+      "wiki": "Gullfoss",
+      "imageFile": "Gullfoss_from_the_Air_(cropped).jpg",
+      "imageUrl": "img/c/waterfalls/gullfoss.webp",
+      "imageCredit": "Nickspix / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gullfoss_from_the_Air_(cropped).jpg"
+    },
+    {
+      "id": "skogafoss",
+      "name": "Skógafoss",
+      "wiki": "Skógafoss",
+      "imageFile": "2008-05-24_35_Skógafoss.jpg",
+      "imageUrl": "img/c/waterfalls/skogafoss.webp",
+      "imageCredit": "Hansueli Krapf / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-05-24_35_Sk%C3%B3gafoss.jpg"
+    },
+    {
+      "id": "seljalandsfoss",
+      "name": "Seljalandsfoss",
+      "wiki": "Seljalandsfoss",
+      "imageFile": "Seljalandsfoss,_Iceland,_20230501_1326_3927.jpg",
+      "imageUrl": "img/c/waterfalls/seljalandsfoss.webp",
+      "imageCredit": "Jakub Hałun / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Seljalandsfoss,_Iceland,_20230501_1326_3927.jpg"
+    },
+    {
+      "id": "plitvice-lakes",
+      "name": "Plitvice Lakes",
+      "wiki": "Plitvice Lakes National Park",
+      "imageFile": "View_in_Plitvice_Lakes_National_Park.jpg",
+      "imageUrl": "img/c/waterfalls/plitvice-lakes.webp",
+      "imageCredit": "Zysko serhii / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:View_in_Plitvice_Lakes_National_Park.jpg"
+    },
+    {
+      "id": "havasu-falls",
+      "name": "Havasu Falls",
+      "wiki": "Havasu Falls",
+      "imageFile": "New_havasu_falls.JPG",
+      "imageUrl": "img/c/waterfalls/havasu-falls.webp",
+      "imageCredit": "Gonzo fan2007 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:New_havasu_falls.JPG"
+    },
+    {
+      "id": "kaieteur-falls",
+      "name": "Kaieteur Falls",
+      "wiki": "Kaieteur Falls",
+      "imageFile": "GuyanaKaieteurFalls2004.jpg",
+      "imageUrl": "img/c/waterfalls/kaieteur-falls.webp",
+      "imageCredit": "Sorenriise at English Wikipedia / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GuyanaKaieteurFalls2004.jpg"
+    },
+    {
+      "id": "dettifoss",
+      "name": "Dettifoss",
+      "wiki": "Dettifoss",
+      "imageFile": "Dettifoss_TimBekaert.JPG",
+      "imageUrl": "img/c/waterfalls/dettifoss.webp",
+      "imageCredit": "Tbc / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dettifoss_TimBekaert.JPG"
+    },
+    {
+      "id": "sutherland-falls",
+      "name": "Sutherland Falls",
+      "wiki": "Sutherland Falls",
+      "imageFile": "Sutherland_Falls_2011.jpg",
+      "imageUrl": "img/c/waterfalls/sutherland-falls.webp",
+      "imageCredit": "Javier Sánchez Portero / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sutherland_Falls_2011.jpg"
+    },
+    {
+      "id": "kegon-falls",
+      "name": "Kegon Falls",
+      "wiki": "Kegon Falls",
+      "imageFile": "Lake_chuzenji_and_kegon_waterfall.jpg",
+      "imageUrl": "img/c/waterfalls/kegon-falls.webp",
+      "imageCredit": "Uraomote yamaneko / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lake_chuzenji_and_kegon_waterfall.jpg"
+    },
+    {
+      "id": "rhine-falls",
+      "name": "Rhine Falls",
+      "wiki": "Rhine Falls",
+      "imageFile": "SBB_RABe_514_DTZ_Rheinfall.jpg",
+      "imageUrl": "img/c/waterfalls/rhine-falls.webp",
+      "imageCredit": "Kabelleger / David Gubler / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SBB_RABe_514_DTZ_Rheinfall.jpg"
+    },
+    {
+      "id": "bridalveil-fall",
+      "name": "Bridalveil Fall",
+      "wiki": "Bridalveil Fall",
+      "imageFile": "Bridelveil_Falls_Yosemite.jpg",
+      "imageUrl": "img/c/waterfalls/bridalveil-fall.webp",
+      "imageCredit": "Asamudra / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bridelveil_Falls_Yosemite.jpg"
+    },
+    {
+      "id": "lower-yellowstone-falls",
+      "name": "Lower Yellowstone Falls",
+      "wiki": "Yellowstone Falls",
+      "imageFile": "Grand_Canyon_of_the_Yellowstone_1_(8044058776).jpg",
+      "imageUrl": "img/c/waterfalls/lower-yellowstone-falls.webp",
+      "imageCredit": "Tony Hisgett from Birmingham, UK / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_1_(8044058776).jpg"
+    },
+    {
+      "id": "akaka-falls",
+      "name": "Akaka Falls",
+      "wiki": "ʻAkaka Falls State Park",
+      "imageFile": "Akaka_falls_dllu.jpg",
+      "imageUrl": "img/c/waterfalls/akaka-falls.webp",
+      "imageCredit": "Dllu / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Akaka_falls_dllu.jpg"
+    },
+    {
+      "id": "ruby-falls",
+      "name": "Ruby Falls",
+      "wiki": "Ruby Falls",
+      "imageFile": "RubyExt2.JPG",
+      "imageUrl": "img/c/waterfalls/ruby-falls.webp",
+      "imageCredit": "Oydman (talk) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RubyExt2.JPG"
+    }
+  ]
+}
