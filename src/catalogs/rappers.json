@@ -158,11 +158,14 @@
     {
       "id": "scarface",
       "name": "Scarface",
+      "imageFile": "Scarface_(rapper)_(cropped).jpg",
+      "imageUrl": "img/c/rappers/scarface.webp",
+      "imageCredit": "Jeremy Perez Photos. / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scarface_(rapper)_(cropped).jpg",
       "meta": {
         "origin": "Houston, TX",
         "era": "1991-"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "snoop-dogg",

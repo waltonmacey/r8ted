@@ -62,30 +62,26 @@
     {
       "id": "jackbox-party-pack",
       "name": "Jackbox Party Pack",
+      "imageFile": "The_Jackbox_Party_Pack_5_(2018)_logo_official_(SGDB_101844).png",
+      "imageUrl": "img/c/party-games/jackbox-party-pack.webp",
+      "imageCredit": "The Jackbox Party Pack 5 (uploaded by HayBombYT) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Jackbox_Party_Pack_5_(2018)_logo_official_(SGDB_101844).png",
       "meta": {
         "players": "3-8",
         "format": "Phones + screen"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "werewolf-mafia",
       "name": "Werewolf / Mafia",
+      "imageFile": "Are_you_a_werewolf?.jpg",
+      "imageUrl": "img/c/party-games/werewolf-mafia.webp",
+      "imageCredit": "Benny Mazur / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Are_you_a_werewolf%3F.jpg",
       "meta": {
         "players": "7+",
         "format": "Social deduction"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "heads-up",
-      "name": "Heads Up!",
-      "noImage": true,
-      "meta": {
-        "players": "4+",
-        "format": "Phone"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "never-have-i-ever",
@@ -114,24 +110,6 @@
       }
     },
     {
-      "id": "two-truths-and-a-lie",
-      "name": "Two Truths and a Lie",
-      "meta": {
-        "players": "4+",
-        "format": "Icebreaker"
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": "catchphrase",
-      "name": "Catchphrase",
-      "meta": {
-        "players": "6+",
-        "format": "Word guessing"
-      },
-      "imageUrl": ""
-    },
-    {
       "id": "pictionary",
       "name": "Pictionary",
       "wiki": "Pictionary",
@@ -142,6 +120,45 @@
       "meta": {
         "players": "6+",
         "format": "Drawing"
+      }
+    },
+    {
+      "id": "twister",
+      "name": "Twister",
+      "wiki": "Twister (video game)",
+      "imageFile": "E3_2011_-_IndieCade_Twister_race_(5831107414).jpg",
+      "imageUrl": "img/c/party-games/twister.webp",
+      "imageCredit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:E3_2011_-_IndieCade_Twister_race_(5831107414).jpg",
+      "meta": {
+        "players": "2-4",
+        "format": "Physical"
+      }
+    },
+    {
+      "id": "jenga",
+      "name": "Jenga",
+      "wiki": "Jenga",
+      "imageFile": "Jenga_distorted.jpg",
+      "imageUrl": "img/c/party-games/jenga.webp",
+      "imageCredit": "Guma89 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jenga_distorted.jpg",
+      "meta": {
+        "players": "2+",
+        "format": "Stacking"
+      }
+    },
+    {
+      "id": "musical-chairs",
+      "name": "Musical Chairs",
+      "wiki": "Musical chairs",
+      "imageFile": "Musical_chairs_Lawn_Jam_Our_Community_Place_Harrisonburg_VA_June_2008.jpg",
+      "imageUrl": "img/c/party-games/musical-chairs.webp",
+      "imageCredit": "Artaxerxes / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Musical_chairs_Lawn_Jam_Our_Community_Place_Harrisonburg_VA_June_2008.jpg",
+      "meta": {
+        "players": "5+",
+        "format": "Physical"
       }
     }
   ]

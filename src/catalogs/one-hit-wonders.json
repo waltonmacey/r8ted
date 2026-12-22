@@ -10,111 +10,146 @@
     {
       "id": "take-on-me",
       "name": "Take On Me",
+      "imageFile": "A-ha_1984.jpg",
+      "imageUrl": "img/c/one-hit-wonders/take-on-me.webp",
+      "imageCredit": "Sheila Rock, restored by Adam Cuerden / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A-ha_1984.jpg",
       "meta": {
         "artist": "a-ha",
         "year": "1985"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "tainted-love",
       "name": "Tainted Love",
-      "noImage": true,
+      "imageFile": "Soft_Cell_(1983_Sire_publicity_photo)_01.jpg",
+      "imageUrl": "img/c/one-hit-wonders/tainted-love.webp",
+      "imageCredit": "Distributed by Sire Records / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Soft_Cell_(1983_Sire_publicity_photo)_01.jpg",
       "meta": {
         "artist": "Soft Cell",
         "year": "1981"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "come-on-eileen",
       "name": "Come On Eileen",
+      "imageFile": "Dexys2012.jpg",
+      "imageUrl": "img/c/one-hit-wonders/come-on-eileen.webp",
+      "imageCredit": "Egghead06 / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dexys2012.jpg",
       "meta": {
         "artist": "Dexys Midnight Runners",
         "year": "1982"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "ice-ice-baby",
       "name": "Ice Ice Baby",
+      "imageFile": "Vanilla_Ice_2010_(cropped).jpg",
+      "imageUrl": "img/c/one-hit-wonders/ice-ice-baby.webp",
+      "imageCredit": "Rick Marshall / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_2010_(cropped).jpg",
       "meta": {
         "artist": "Vanilla Ice",
         "year": "1990"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "macarena",
       "name": "Macarena",
+      "imageFile": "Los_del_Río.jpg",
+      "imageUrl": "img/c/one-hit-wonders/macarena.webp",
+      "imageCredit": "Paconi / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Los_del_R%C3%ADo.jpg",
       "meta": {
         "artist": "Los del Rio",
         "year": "1995"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "mambo-no-5",
       "name": "Mambo No. 5",
+      "imageFile": "Lou_Bega_-_2018111210128_2018-04-21_30_Jahre_Radio_Regenbogen_-_Sven_-_1D_X_MK_II_-_0516_-_AK8I7268_(cropped).jpg",
+      "imageUrl": "img/c/one-hit-wonders/mambo-no-5.webp",
+      "imageCredit": "Sven Mandel / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lou_Bega_-_2018111210128_2018-04-21_30_Jahre_Radio_Regenbogen_-_Sven_-_1D_X_MK_II_-_0516_-_AK8I7268_(cropped).jpg",
       "meta": {
         "artist": "Lou Bega",
         "year": "1999"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "who-let-the-dogs-out",
       "name": "Who Let the Dogs Out",
+      "imageFile": "BahaMenJun10.jpg",
+      "imageUrl": "img/c/one-hit-wonders/who-let-the-dogs-out.webp",
+      "imageCredit": "Rusty Boxcars at https://www.flickr.com/photos/rustyboxcars/ / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BahaMenJun10.jpg",
       "meta": {
         "artist": "Baha Men",
         "year": "2000"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "bitter-sweet-symphony",
       "name": "Bitter Sweet Symphony",
+      "imageFile": "Verve.JPG",
+      "imageUrl": "img/c/one-hit-wonders/bitter-sweet-symphony.webp",
+      "imageCredit": "Danny Lechanteur / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Verve.JPG",
       "meta": {
         "artist": "The Verve",
         "year": "1997"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "somebody-that-i-used-to-know",
       "name": "Somebody That I Used to Know",
+      "imageFile": "Gotye_live.jpg",
+      "imageUrl": "img/c/one-hit-wonders/somebody-that-i-used-to-know.webp",
+      "imageCredit": "Ka5hmir at English Wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gotye_live.jpg",
       "meta": {
         "artist": "Gotye",
         "year": "2011"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "closing-time",
       "name": "Closing Time",
+      "imageFile": "Semisonic_-_First_Avenue_-_1-28-2023_-_017.jpg",
+      "imageUrl": "img/c/one-hit-wonders/closing-time.webp",
+      "imageCredit": "erintheredmc / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Semisonic_-_First_Avenue_-_1-28-2023_-_017.jpg",
       "meta": {
         "artist": "Semisonic",
         "year": "1998"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "blue-da-ba-dee",
       "name": "Blue (Da Ba Dee)",
+      "imageFile": "Eiffel_65_(cropped).jpg",
+      "imageUrl": "img/c/one-hit-wonders/blue-da-ba-dee.webp",
+      "imageCredit": "Liguria Pics / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eiffel_65_(cropped).jpg",
       "meta": {
         "artist": "Eiffel 65",
         "year": "1998"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "kiss-me",
       "name": "Kiss Me",
+      "imageFile": "Leigh_Nash_-_May,_2025.jpg",
+      "imageUrl": "img/c/one-hit-wonders/kiss-me.webp",
+      "imageCredit": "Michael Cohn / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leigh_Nash_-_May,_2025.jpg",
       "meta": {
         "artist": "Sixpence None the Richer",
         "year": "1997"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

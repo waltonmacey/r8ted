@@ -10,20 +10,26 @@
     {
       "id": "new-york-slice",
       "name": "New York Slice",
+      "imageFile": "NewYorkSlices.jpg",
+      "imageUrl": "img/c/pizza-styles/new-york-slice.webp",
+      "imageCredit": "Lizard10979 / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NewYorkSlices.jpg",
       "meta": {
         "origin": "New York City",
         "signature": "Foldable, wide"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "chicago-deep-dish",
       "name": "Chicago Deep Dish",
+      "imageFile": "Chicago-Style_Stuffed_Pizza.jpg",
+      "imageUrl": "img/c/pizza-styles/chicago-deep-dish.webp",
+      "imageCredit": "Олександр Дячук / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicago-Style_Stuffed_Pizza.jpg",
       "meta": {
         "origin": "Chicago",
         "signature": "Sauce on top"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "detroit-style",
@@ -55,10 +61,10 @@
       "id": "sicilian",
       "name": "Sicilian",
       "wiki": "Sicilian pizza",
-      "imageFile": "Sfincione_palermitano.jpg",
+      "imageFile": "Sfincione_palermitano_2.jpg",
       "imageUrl": "img/c/pizza-styles/sicilian.webp",
       "imageCredit": "Rino Porrovecchio / CC BY-SA 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano_2.jpg",
       "meta": {
         "origin": "Sicily / NYC",
         "signature": "Thick square"
@@ -80,11 +86,14 @@
     {
       "id": "new-haven-apizza",
       "name": "New Haven Apizza",
+      "imageFile": "Sally's_apizza_half_tomato_half_with_cheese_(72126).jpg",
+      "imageUrl": "img/c/pizza-styles/new-haven-apizza.webp",
+      "imageCredit": "Rhododendrites / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sally%27s_apizza_half_tomato_half_with_cheese_(72126).jpg",
       "meta": {
         "origin": "New Haven, CT",
         "signature": "Coal-fired, charred"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "california-style",
@@ -102,38 +111,47 @@
     {
       "id": "grandma-pie",
       "name": "Grandma Pie",
+      "imageFile": "A_grandma_pizza_in_Boca_Raton,_FL.jpg",
+      "imageUrl": "img/c/pizza-styles/grandma-pie.webp",
+      "imageCredit": "Gatorfan252525 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A_grandma_pizza_in_Boca_Raton,_FL.jpg",
       "meta": {
         "origin": "Long Island, NY",
         "signature": "Thin square, pan"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "tavern-style",
       "name": "Tavern Style",
+      "imageFile": "Chicago_thin_crust_pizza.jpg",
+      "imageUrl": "img/c/pizza-styles/tavern-style.webp",
+      "imageCredit": "Shsilver at en.wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chicago_thin_crust_pizza.jpg",
       "meta": {
         "origin": "Chicago",
         "signature": "Cracker thin, party cut"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "roman-al-taglio",
       "name": "Roman Al Taglio",
+      "imageFile": "Pizza_al_taglio.jpg",
+      "imageUrl": "img/c/pizza-styles/roman-al-taglio.webp",
+      "imageCredit": "Shoebill2 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pizza_al_taglio.jpg",
       "meta": {
         "origin": "Rome",
         "signature": "Rectangular, by weight"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "greek-style",
       "name": "Greek Style",
       "wiki": "Greek-style fish",
-      "imageFile": "Ryba_po_grecku.jpg",
+      "imageFile": "Greek_Style_Pizza.jpg",
       "imageUrl": "img/c/pizza-styles/greek-style.webp",
-      "imageCredit": "Steifer z Szadółek / CC BY 2.5 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Ryba_po_grecku.jpg",
+      "imageCredit": "Davidwbaker / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Greek_Style_Pizza.jpg",
       "meta": {
         "origin": "New England",
         "signature": "Oiled pan, chewy"

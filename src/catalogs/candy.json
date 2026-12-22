@@ -114,11 +114,14 @@
     {
       "id": "butterfinger",
       "name": "Butterfinger",
+      "imageFile": "2019-02-07_11_26_11_A_Butterfinger_broken_in_two_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "imageUrl": "img/c/candy/butterfinger.webp",
+      "imageCredit": "Famartin / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019-02-07_11_26_11_A_Butterfinger_broken_in_two_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
       "meta": {
         "maker": "Ferrara",
         "introduced": "1923"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "starburst",

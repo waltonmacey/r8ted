@@ -9,15 +9,15 @@
     {
       "id": "cesar-romero",
       "name": "Cesar Romero",
-      "imageFile": "https://image.tmdb.org/t/p/original/zzoPxWHnPa0eyfkMLgwbNvdEcVF.jpg",
+      "imageFile": "Bat_risas_figurita_51.jpg",
       "imageUrl": "img/c/jokers/cesar-romero.webp",
-      "imageCredit": "Batman (1966) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/2661"
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bat_risas_figurita_51.jpg"
     },
     {
       "id": "jack-nicholson",
       "name": "Jack Nicholson",
-      "imageFile": "https://image.tmdb.org/t/p/original/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/1eW1MBemXWbamKzzaJWQcvoSVOP.jpg",
       "imageUrl": "img/c/jokers/jack-nicholson.webp",
       "imageCredit": "Batman (1989) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/268"
@@ -33,7 +33,7 @@
     {
       "id": "heath-ledger",
       "name": "Heath Ledger",
-      "imageFile": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/t7Y5sxSpWQiuve5RDdbU2HTdJCO.jpg",
       "imageUrl": "img/c/jokers/heath-ledger.webp",
       "imageCredit": "The Dark Knight (2008) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/155"
@@ -41,9 +41,9 @@
     {
       "id": "jared-leto",
       "name": "Jared Leto",
-      "imageFile": "https://image.tmdb.org/t/p/original/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+      "imageFile": "own:09a5ddbf485d.jpeg",
       "imageUrl": "img/c/jokers/jared-leto.webp",
-      "imageCredit": "Suicide Squad (2016) poster / via TMDB",
+      "imageCredit": "Suicide Squad (2016) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/297761"
     },
     {

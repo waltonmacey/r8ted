@@ -5,29 +5,30 @@
   "subcategories": [
     "characters"
   ],
+  "grade": "D",
   "items": [
     {
       "id": "maleficent",
       "name": "Maleficent",
-      "imageFile": "https://image.tmdb.org/t/p/original/pO9YMLSmj3essVSWSGygjGxX6Kw.jpg",
+      "imageFile": "own:7a155a4f205d.jpeg",
       "imageUrl": "img/c/disney-villains/maleficent.webp",
-      "imageCredit": "Sleeping Beauty (1959) poster / via TMDB",
+      "imageCredit": "Sleeping Beauty (1959) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/10882"
     },
     {
       "id": "ursula",
       "name": "Ursula",
-      "imageFile": "https://image.tmdb.org/t/p/original/plcZXvI310FkbwIptvd6rqk63LP.jpg",
+      "imageFile": "own:b0ffee88b010.jpeg",
       "imageUrl": "img/c/disney-villains/ursula.webp",
-      "imageCredit": "The Little Mermaid (1989) poster / via TMDB",
+      "imageCredit": "The Little Mermaid (1989) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/10144"
     },
     {
       "id": "scar",
       "name": "Scar",
-      "imageFile": "https://image.tmdb.org/t/p/original/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "imageFile": "own:f360c5efaf60.jpeg",
       "imageUrl": "img/c/disney-villains/scar.webp",
-      "imageCredit": "The Lion King (1994) poster / via TMDB",
+      "imageCredit": "The Lion King (1994) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/8587"
     },
     {
@@ -41,15 +42,15 @@
     {
       "id": "cruella-de-vil",
       "name": "Cruella de Vil",
-      "imageFile": "https://image.tmdb.org/t/p/original/kSlYq6FrBUviGSEh8v4L9nrSnBT.jpg",
+      "imageFile": "own:33c494543a21.jpeg",
       "imageUrl": "img/c/disney-villains/cruella-de-vil.webp",
-      "imageCredit": "One Hundred and One Dalmatians (1961) poster / via TMDB",
+      "imageCredit": "One Hundred and One Dalmatians (1961) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/12230"
     },
     {
       "id": "hades",
       "name": "Hades",
-      "imageFile": "https://image.tmdb.org/t/p/original/dK9rNoC97tgX3xXg5zdxFisdfcp.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/gxIsZFFSgYXCRCA6ZpK41wXCNVC.jpg",
       "imageUrl": "img/c/disney-villains/hades.webp",
       "imageCredit": "Hercules (1997) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/11970"
@@ -65,17 +66,17 @@
     {
       "id": "captain-hook",
       "name": "Captain Hook",
-      "imageFile": "https://image.tmdb.org/t/p/original/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg",
+      "imageFile": "own:a37cfecdd3c1.jpeg",
       "imageUrl": "img/c/disney-villains/captain-hook.webp",
-      "imageCredit": "Peter Pan (1953) poster / via TMDB",
+      "imageCredit": "Peter Pan (1953) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/10693"
     },
     {
       "id": "the-evil-queen",
       "name": "The Evil Queen",
-      "imageFile": "https://image.tmdb.org/t/p/original/3VAHfuNb6Z7UiW12iYKANSPBl8m.jpg",
+      "imageFile": "own:b098627b187e.jpeg",
       "imageUrl": "img/c/disney-villains/the-evil-queen.webp",
-      "imageCredit": "Snow White and the Seven Dwarfs (1938) poster / via TMDB",
+      "imageCredit": "Snow White and the Seven Dwarfs (1938) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/408"
     },
     {
@@ -89,7 +90,7 @@
     {
       "id": "frollo",
       "name": "Frollo",
-      "imageFile": "https://image.tmdb.org/t/p/original/hImMgT9B27evYSRmfztqdDtX6qi.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/hrY7ycc7xVPgsPEzP7csVLJ3JFx.jpg",
       "imageUrl": "img/c/disney-villains/frollo.webp",
       "imageCredit": "The Hunchback of Notre Dame (1996) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/10545"
@@ -105,19 +106,18 @@
     {
       "id": "dr-facilier",
       "name": "Dr. Facilier",
-      "imageFile": "https://image.tmdb.org/t/p/original/yprv5PbnEksoVj2v6XEnDBg9joR.jpg",
+      "imageFile": "own:5e61fa2bfebc.jpeg",
       "imageUrl": "img/c/disney-villains/dr-facilier.webp",
-      "imageCredit": "The Princess and the Frog (2009) poster / via TMDB",
+      "imageCredit": "The Princess and the Frog (2009) still / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/10198"
     },
     {
       "id": "shan-yu",
       "name": "Shan Yu",
-      "imageFile": "https://image.tmdb.org/t/p/original/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/iAw1GaPl4BigZRI9uAB2EfElpbs.jpg",
       "imageUrl": "img/c/disney-villains/shan-yu.webp",
       "imageCredit": "Mulan (1998) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/10674"
     }
-  ],
-  "grade": "D"
+  ]
 }

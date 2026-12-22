@@ -23,11 +23,14 @@
     {
       "id": "backpacking",
       "name": "Backpacking",
+      "imageFile": "Backpacking_in_Grand_Teton_NP-NPS.jpg",
+      "imageUrl": "img/c/outdoor-activities/backpacking.webp",
+      "imageCredit": "National Park Service / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Backpacking_in_Grand_Teton_NP-NPS.jpg",
       "meta": {
         "gear load": "Heavy",
         "season": "Spring to fall"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "camping",
@@ -58,11 +61,14 @@
     {
       "id": "kayaking",
       "name": "Kayaking",
+      "imageFile": "Man_kayaking_on_a_lake.jpg",
+      "imageUrl": "img/c/outdoor-activities/kayaking.webp",
+      "imageCredit": "HappinessWithout / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Man_kayaking_on_a_lake.jpg",
       "meta": {
         "gear load": "Heavy",
         "season": "Warm months"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "mountain-biking",
@@ -93,11 +99,14 @@
     {
       "id": "trail-running",
       "name": "Trail Running",
+      "imageFile": "Trail_running_moscow.jpg",
+      "imageUrl": "img/c/outdoor-activities/trail-running.webp",
+      "imageCredit": "ValeryGL / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trail_running_moscow.jpg",
       "meta": {
         "gear load": "Light",
         "season": "Year round"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "hunting",
@@ -115,29 +124,38 @@
     {
       "id": "skiing",
       "name": "Skiing",
+      "imageFile": "Skier-carving-a-turn.jpg",
+      "imageUrl": "img/c/outdoor-activities/skiing.webp",
+      "imageCredit": "Me / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skier-carving-a-turn.jpg",
       "meta": {
         "gear load": "Heavy",
         "season": "Winter"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "canoeing",
       "name": "Canoeing",
+      "imageFile": "Canoe_Lake_in_Algonquin_Provincial_Park,_Ontario,_Canada.jpg",
+      "imageUrl": "img/c/outdoor-activities/canoeing.webp",
+      "imageCredit": "Yrkidding17 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Canoe_Lake_in_Algonquin_Provincial_Park,_Ontario,_Canada.jpg",
       "meta": {
         "gear load": "Heavy",
         "season": "Warm months"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "birding",
       "name": "Birding",
+      "imageFile": "Birdwatching_with_grandpa_Claytor_Lake_State_Park_Virginia_(16589750059).jpg",
+      "imageUrl": "img/c/outdoor-activities/birding.webp",
+      "imageCredit": "vastateparksstaff / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Birdwatching_with_grandpa_Claytor_Lake_State_Park_Virginia_(16589750059).jpg",
       "meta": {
         "gear load": "Light",
         "season": "Year round"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

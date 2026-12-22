@@ -53,6 +53,14 @@
       "imageUrl": "img/c/bond-actors/daniel-craig.webp",
       "imageCredit": "Becoming Bond (2006) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/711246"
+    },
+    {
+      "id": "robert-pattinson",
+      "name": "Robert Pattinson",
+      "imageFile": "Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_02.jpg",
+      "imageUrl": "img/c/bond-actors/robert-pattinson.webp",
+      "imageCredit": "Maximilian Bühn / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_02.jpg"
     }
   ]
 }
