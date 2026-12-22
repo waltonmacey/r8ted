@@ -67,33 +67,9 @@
       }
     },
     {
-      "id": "frozen",
-      "name": "Frozen",
-      "imageFile": "https://image.tmdb.org/t/p/original/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
-      "imageUrl": "img/c/disney-animated/frozen.webp",
-      "imageCredit": "Frozen (2013) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/109445",
-      "meta": {
-        "year": "2013",
-        "director": "Chris Buck, Jennifer Lee"
-      }
-    },
-    {
-      "id": "moana",
-      "name": "Moana",
-      "imageFile": "https://image.tmdb.org/t/p/original/m5MDZOIFEFlxGiLuAzWzFSsWcye.jpg",
-      "imageUrl": "img/c/disney-animated/moana.webp",
-      "imageCredit": "Moana (2016) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/277834",
-      "meta": {
-        "year": "2016",
-        "director": "Ron Clements, John Musker"
-      }
-    },
-    {
       "id": "mulan",
       "name": "Mulan",
-      "imageFile": "https://image.tmdb.org/t/p/original/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+      "imageFile": "https://image.tmdb.org/t/p/original/ne7AwCHXG76SGPSvHexG5fDzxht.jpg",
       "imageUrl": "img/c/disney-animated/mulan.webp",
       "imageCredit": "Mulan (1998) poster / via TMDB",
       "imageSource": "https://www.themoviedb.org/movie/10674",
@@ -112,18 +88,6 @@
       "meta": {
         "year": "2010",
         "director": "Nathan Greno, Byron Howard"
-      }
-    },
-    {
-      "id": "zootopia",
-      "name": "Zootopia",
-      "imageFile": "https://image.tmdb.org/t/p/original/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
-      "imageUrl": "img/c/disney-animated/zootopia.webp",
-      "imageCredit": "Zootopia (2016) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/269149",
-      "meta": {
-        "year": "2016",
-        "director": "Byron Howard, Rich Moore"
       }
     },
     {
@@ -175,18 +139,6 @@
       }
     },
     {
-      "id": "encanto",
-      "name": "Encanto",
-      "imageFile": "https://image.tmdb.org/t/p/original/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
-      "imageUrl": "img/c/disney-animated/encanto.webp",
-      "imageCredit": "Encanto (2021) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/568124",
-      "meta": {
-        "year": "2021",
-        "director": "Jared Bush, Byron Howard"
-      }
-    },
-    {
       "id": "hercules",
       "name": "Hercules",
       "imageFile": "https://image.tmdb.org/t/p/original/dK9rNoC97tgX3xXg5zdxFisdfcp.jpg",
@@ -196,6 +148,162 @@
       "meta": {
         "year": "1997",
         "director": "Ron Clements, John Musker"
+      }
+    },
+    {
+      "id": "peter-pan",
+      "name": "Peter Pan",
+      "imageFile": "https://image.tmdb.org/t/p/original/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg",
+      "imageUrl": "img/c/disney-animated/peter-pan.webp",
+      "imageCredit": "Peter Pan (1953) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10693",
+      "meta": {
+        "year": "1953",
+        "director": "Clyde Geronimi, Wilfred Jackson"
+      }
+    },
+    {
+      "id": "sleeping-beauty",
+      "name": "Sleeping Beauty",
+      "imageFile": "https://image.tmdb.org/t/p/original/pO9YMLSmj3essVSWSGygjGxX6Kw.jpg",
+      "imageUrl": "img/c/disney-animated/sleeping-beauty.webp",
+      "imageCredit": "Sleeping Beauty (1959) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10882",
+      "meta": {
+        "year": "1959",
+        "director": "Clyde Geronimi"
+      }
+    },
+    {
+      "id": "the-sword-in-the-stone",
+      "name": "The Sword in the Stone",
+      "imageFile": "https://image.tmdb.org/t/p/original/7lyeeuhGAJSNXYEW34S8mJ1bwI8.jpg",
+      "imageUrl": "img/c/disney-animated/the-sword-in-the-stone.webp",
+      "imageCredit": "The Sword in the Stone (1963) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9078",
+      "meta": {
+        "year": "1963",
+        "director": "Wolfgang Reitherman"
+      }
+    },
+    {
+      "id": "robin-hood",
+      "name": "Robin Hood",
+      "imageFile": "https://image.tmdb.org/t/p/original/x9AvkYek0bGdxQSZ8W3lAjGrREm.jpg",
+      "imageUrl": "img/c/disney-animated/robin-hood.webp",
+      "imageCredit": "Robin Hood (1973) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11886",
+      "meta": {
+        "year": "1973",
+        "director": "Wolfgang Reitherman"
+      }
+    },
+    {
+      "id": "pocahontas",
+      "name": "Pocahontas",
+      "imageFile": "https://image.tmdb.org/t/p/original/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg",
+      "imageUrl": "img/c/disney-animated/pocahontas.webp",
+      "imageCredit": "Pocahontas (1995) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10530",
+      "meta": {
+        "year": "1995",
+        "director": "Mike Gabriel, Eric Goldberg"
+      }
+    },
+    {
+      "id": "the-princess-and-the-frog",
+      "name": "The Princess and the Frog",
+      "imageFile": "https://image.tmdb.org/t/p/original/yprv5PbnEksoVj2v6XEnDBg9joR.jpg",
+      "imageUrl": "img/c/disney-animated/the-princess-and-the-frog.webp",
+      "imageCredit": "The Princess and the Frog (2009) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10198",
+      "meta": {
+        "year": "2009",
+        "director": "Ron Clements, John Musker"
+      }
+    },
+    {
+      "id": "bambi",
+      "name": "Bambi",
+      "imageFile": "https://image.tmdb.org/t/p/original/wV9e2y4myJ4KMFsyFfWYcUOawyK.jpg",
+      "imageUrl": "img/c/disney-animated/bambi.webp",
+      "imageCredit": "Bambi (1942) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/3170",
+      "meta": {
+        "year": "1942",
+        "director": "David Hand"
+      }
+    },
+    {
+      "id": "dumbo",
+      "name": "Dumbo",
+      "imageFile": "https://image.tmdb.org/t/p/original/hKDdllslMtsU9JixAv5HR9biXlp.jpg",
+      "imageUrl": "img/c/disney-animated/dumbo.webp",
+      "imageCredit": "Dumbo (1941) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/11360",
+      "meta": {
+        "year": "1941",
+        "director": "Ben Sharpsteen, Jack Kinney"
+      }
+    },
+    {
+      "id": "lady-and-the-tramp",
+      "name": "Lady and the Tramp",
+      "imageFile": "https://image.tmdb.org/t/p/original/340NcWz9SQXWQyf4oicMxjbrLOb.jpg",
+      "imageUrl": "img/c/disney-animated/lady-and-the-tramp.webp",
+      "imageCredit": "Lady and the Tramp (1955) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10340",
+      "meta": {
+        "year": "1955",
+        "director": "Clyde Geronimi, Wilfred Jackson"
+      }
+    },
+    {
+      "id": "one-hundred-and-one-dalmatians",
+      "name": "One Hundred and One Dalmatians",
+      "imageFile": "https://image.tmdb.org/t/p/original/kSlYq6FrBUviGSEh8v4L9nrSnBT.jpg",
+      "imageUrl": "img/c/disney-animated/one-hundred-and-one-dalmatians.webp",
+      "imageCredit": "One Hundred and One Dalmatians (1961) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/12230",
+      "meta": {
+        "year": "1961",
+        "director": "Clyde Geronimi, Hamilton Luske"
+      }
+    },
+    {
+      "id": "alice-in-wonderland",
+      "name": "Alice in Wonderland",
+      "imageFile": "https://image.tmdb.org/t/p/original/20cvfwfaFqNbe9Fc3VEHJuPRxmn.jpg",
+      "imageUrl": "img/c/disney-animated/alice-in-wonderland.webp",
+      "imageCredit": "Alice in Wonderland (1951) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/12092",
+      "meta": {
+        "year": "1951",
+        "director": "Clyde Geronimi, Wilfred Jackson"
+      }
+    },
+    {
+      "id": "tarzan",
+      "name": "Tarzan",
+      "imageFile": "https://image.tmdb.org/t/p/original/bTvHlcqiOjGa3lFtbrTLTM3zasY.jpg",
+      "imageUrl": "img/c/disney-animated/tarzan.webp",
+      "imageCredit": "Tarzan (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/37135",
+      "meta": {
+        "year": "1999",
+        "director": "Chris Buck, Kevin Lima"
+      }
+    },
+    {
+      "id": "the-hunchback-of-notre-dame",
+      "name": "The Hunchback of Notre Dame",
+      "imageFile": "https://image.tmdb.org/t/p/original/hImMgT9B27evYSRmfztqdDtX6qi.jpg",
+      "imageUrl": "img/c/disney-animated/the-hunchback-of-notre-dame.webp",
+      "imageCredit": "The Hunchback of Notre Dame (1996) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/10545",
+      "meta": {
+        "year": "1996",
+        "director": "Gary Trousdale, Kirk Wise"
       }
     }
   ]
