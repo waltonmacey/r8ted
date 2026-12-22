@@ -5,18 +5,18 @@
   "subcategories": [
     "gear-tech"
   ],
+  "grade": "B",
   "searchHint": "brand",
   "logoFirst": true,
-  "grade": "B",
   "items": [
     {
       "id": "levi-s",
       "name": "Levi's",
       "wiki": "Levi Strauss & Co.",
-      "imageFile": "Levi's_logo.svg",
+      "imageFile": "Levi's_501_Two_Horses_patch_(2025-12-19)_5.jpg",
       "imageUrl": "img/c/clothing-brands/levi-s.webp",
-      "imageCredit": "Levi Strauss & Co. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Levi%27s_logo.svg",
+      "imageCredit": "Olgierd Rudak / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Levi%27s_501_Two_Horses_patch_(2025-12-19)_5.jpg",
       "meta": {
         "founded": "1853",
         "country": "United States"
@@ -39,10 +39,10 @@
       "id": "nike",
       "name": "Nike",
       "wiki": "Nike, Inc.",
-      "imageFile": "Logo_NIKE.svg",
+      "imageFile": "Nike_Cortez.jpg",
       "imageUrl": "img/c/clothing-brands/nike.webp",
-      "imageCredit": "Carolyn Davidson, Nike / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
+      "imageCredit": "LeDroider / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nike_Cortez.jpg",
       "meta": {
         "founded": "1964",
         "country": "United States"
@@ -65,10 +65,10 @@
       "id": "carhartt",
       "name": "Carhartt",
       "wiki": "Carhartt",
-      "imageFile": "Carhartt_logo.svg",
+      "imageFile": "Carhartt_Hooded_Jacket_(9808828856).jpg",
       "imageUrl": "img/c/clothing-brands/carhartt.webp",
-      "imageCredit": "Carhartt / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Carhartt_logo.svg",
+      "imageCredit": "Eli Duke from Portland, OR, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Carhartt_Hooded_Jacket_(9808828856).jpg",
       "meta": {
         "founded": "1889",
         "country": "United States"
@@ -91,10 +91,10 @@
       "id": "the-north-face",
       "name": "The North Face",
       "wiki": "The North Face",
-      "imageFile": "TheNorthFace_logo.svg",
+      "imageFile": "Tanuki_jacket,_Düsseldorf,_February_2026.jpg",
       "imageUrl": "img/c/clothing-brands/the-north-face.webp",
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:TheNorthFace_logo.svg",
+      "imageCredit": "Kürschner (talk) 16:53, 21 February 2026 (UTC) / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tanuki_jacket,_D%C3%BCsseldorf,_February_2026.jpg",
       "meta": {
         "founded": "1966",
         "country": "United States"
@@ -104,10 +104,10 @@
       "id": "l-l-bean",
       "name": "L.L. Bean",
       "wiki": "L.L.Bean",
-      "imageFile": "L.L.Bean_wordmark.svg",
+      "imageFile": "BeanBoots.jpg",
       "imageUrl": "img/c/clothing-brands/l-l-bean.webp",
-      "imageCredit": "L.L. Bean, Inc. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:L.L.Bean_wordmark.svg",
+      "imageCredit": "Tom Fish · geo.fish · Fish Eye / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BeanBoots.jpg",
       "meta": {
         "founded": "1912",
         "country": "United States"
@@ -143,10 +143,10 @@
       "id": "adidas",
       "name": "Adidas",
       "wiki": "Adidas",
-      "imageFile": "Adidas_2022_logo.svg",
+      "imageFile": "Des_Superstar_Nigo_Bearfoot_en_2015..jpg",
       "imageUrl": "img/c/clothing-brands/adidas.webp",
-      "imageCredit": "Adidas / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg",
+      "imageCredit": "HI 622 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Des_Superstar_Nigo_Bearfoot_en_2015..jpg",
       "meta": {
         "founded": "1949",
         "country": "Germany"

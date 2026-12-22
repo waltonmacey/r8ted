@@ -5,7 +5,6 @@
   "subcategories": [
     "gear-tech"
   ],
-  "grade": "F",
   "items": [
     {
       "id": "sony-wh-1000xm5",
@@ -19,48 +18,62 @@
     {
       "id": "apple-airpods-pro",
       "name": "Apple AirPods Pro",
+      "imageFile": "AirPods_Pro_case.jpg",
+      "imageUrl": "img/c/headphones/apple-airpods-pro.webp",
+      "imageCredit": "— aconcagua (talk) / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_case.jpg",
       "meta": {
         "type": "In-ear ANC",
         "maker": "Apple"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "bose-quietcomfort",
       "name": "Bose QuietComfort",
+      "imageFile": "Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones.jpg",
+      "imageUrl": "img/c/headphones/bose-quietcomfort.webp",
+      "imageCredit": "Florian Fuchs / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones.jpg",
       "meta": {
         "type": "Over-ear ANC",
         "maker": "Bose"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "sennheiser-hd-600",
       "name": "Sennheiser HD 600",
+      "imageFile": "Sennheiser_HD650_headphones.jpg",
+      "imageUrl": "img/c/headphones/sennheiser-hd-600.webp",
+      "imageCredit": "Lucasbosch / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sennheiser_HD650_headphones.jpg",
       "meta": {
         "type": "Open-back wired",
         "maker": "Sennheiser"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "audio-technica-ath-m50x",
       "name": "Audio-Technica ATH-M50x",
-      "noImage": true,
+      "imageFile": "Audio_Technica_ATH-M50_Headphones.jpg",
+      "imageUrl": "img/c/headphones/audio-technica-ath-m50x.webp",
+      "imageCredit": "Fletcher6 / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audio_Technica_ATH-M50_Headphones.jpg",
       "meta": {
         "type": "Closed-back wired",
         "maker": "Audio-Technica"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "beats-studio-pro",
       "name": "Beats Studio Pro",
+      "imageFile": "Beats_Studio_by_Dr._Dre_(6240025176).jpg",
+      "imageUrl": "img/c/headphones/beats-studio-pro.webp",
+      "imageCredit": "bfishadow from Beijing, China / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beats_Studio_by_Dr._Dre_(6240025176).jpg",
       "meta": {
         "type": "Over-ear ANC",
         "maker": "Beats"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "airpods-max",
@@ -78,20 +91,26 @@
     {
       "id": "sennheiser-hd-800s",
       "name": "Sennheiser HD 800S",
+      "imageFile": "Senhheiser_HD800_-_Hifi_Kopfhörer_-_04.jpg",
+      "imageUrl": "img/c/headphones/sennheiser-hd-800s.webp",
+      "imageCredit": "DYVER / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Senhheiser_HD800_-_Hifi_Kopfh%C3%B6rer_-_04.jpg",
       "meta": {
         "type": "Open-back wired",
         "maker": "Sennheiser"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "shure-se535",
       "name": "Shure SE535",
+      "imageFile": "Shure_E2Cs.jpg",
+      "imageUrl": "img/c/headphones/shure-se535.webp",
+      "imageCredit": "No machine-readable author provided. Nrbelex assumed (based on copyright claims). / CC BY 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shure_E2Cs.jpg",
       "meta": {
         "type": "In-ear monitor",
         "maker": "Shure"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "beyerdynamic-dt-770",
@@ -118,11 +137,38 @@
     {
       "id": "koss-porta-pro",
       "name": "Koss Porta Pro",
+      "imageFile": "CreativeTools.se_-_PackshotCreator_-_Koss_PortaPro_(5077907339).jpg",
+      "imageUrl": "img/c/headphones/koss-porta-pro.webp",
+      "imageCredit": "Creative Tools from Halmstad, Sweden / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CreativeTools.se_-_PackshotCreator_-_Koss_PortaPro_(5077907339).jpg",
       "meta": {
         "type": "On-ear wired",
         "maker": "Koss"
-      },
-      "imageUrl": ""
+      }
+    },
+    {
+      "id": "sony-mdr-7506",
+      "name": "Sony MDR-7506",
+      "imageFile": "Sony_MDR-7506_20100706.jpg",
+      "imageUrl": "img/c/headphones/sony-mdr-7506.webp",
+      "imageCredit": "ycarppi (talk) / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sony_MDR-7506_20100706.jpg",
+      "meta": {
+        "type": "Over-ear studio",
+        "maker": "Sony"
+      }
+    },
+    {
+      "id": "grado-sr80",
+      "name": "Grado SR80",
+      "imageFile": "Grado_Labs_headphones.jpg",
+      "imageUrl": "img/c/headphones/grado-sr80.webp",
+      "imageCredit": "Jud McCranie / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grado_Labs_headphones.jpg",
+      "meta": {
+        "type": "Open-back",
+        "maker": "Grado"
+      }
     }
   ]
 }

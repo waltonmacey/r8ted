@@ -5,7 +5,6 @@
   "subcategories": [
     "teams-dynasties"
   ],
-  "grade": "D",
   "items": [
     {
       "id": "1980s-san-francisco-49ers",
@@ -70,29 +69,38 @@
     {
       "id": "1970s-miami-dolphins",
       "name": "1970s Miami Dolphins",
+      "imageFile": "Professional_athletes_Chris_Evert,_tennis_player_at_left,_and_Miami_Dolphins_quarterback_Bob_Griese,_right,_with_a_representative_from_S&H_Green_Stamps-_Fort_Lauderdale,_Florida_(3877493249).jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1970s-miami-dolphins.webp",
+      "imageCredit": "Florida Memory / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Professional_athletes_Chris_Evert,_tennis_player_at_left,_and_Miami_Dolphins_quarterback_Bob_Griese,_right,_with_a_representative_from_S%26H_Green_Stamps-_Fort_Lauderdale,_Florida_(3877493249).jpg",
       "meta": {
         "span": "1971-1973",
         "titles": "2 Super Bowls, 17-0"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1980s-washington-redskins",
       "name": "1980s Washington Redskins",
+      "imageFile": "JohnRiggins1983TrainingCamp.jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1980s-washington-redskins.webp",
+      "imageCredit": "Ted Van Pelt / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JohnRiggins1983TrainingCamp.jpg",
       "meta": {
         "span": "1982-1991",
         "titles": "3 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1990s-denver-broncos",
       "name": "1990s Denver Broncos",
+      "imageFile": "Terrell_Davis_1-31-05_050131-N-8102J-020.jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1990s-denver-broncos.webp",
+      "imageCredit": "Photographer's Mate 1st Class Aviation Warfare Systems Operator Toiete Jackson, USAF / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Terrell_Davis_1-31-05_050131-N-8102J-020.jpg",
       "meta": {
         "span": "1997-1998",
         "titles": "2 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "2020s-kansas-city-chiefs",
@@ -109,11 +117,14 @@
     {
       "id": "1980s-new-york-giants",
       "name": "1980s New York Giants",
+      "imageFile": "Lawrence_Taylor_WH_2025.jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1980s-new-york-giants.webp",
+      "imageCredit": "The White House / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lawrence_Taylor_WH_2025.jpg",
       "meta": {
         "span": "1986-1990",
         "titles": "2 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1950s-60s-cleveland-browns",

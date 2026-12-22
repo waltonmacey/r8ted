@@ -5,25 +5,30 @@
   "subcategories": [
     "gear-tech"
   ],
-  "grade": "F",
   "items": [
     {
       "id": "cast-iron-skillet",
       "name": "Cast Iron Skillet",
+      "imageFile": "Cornbread_in_cast_iron_pan.jpg",
+      "imageUrl": "img/c/kitchen-tools/cast-iron-skillet.webp",
+      "imageCredit": "Douglas P Perkins (Douglaspperkins (talk)) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cornbread_in_cast_iron_pan.jpg",
       "meta": {
         "type": "Cookware",
         "note": "Lasts generations"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "chef-s-knife",
       "name": "Chef's Knife",
+      "imageFile": "Chefs_knifes_on_a_wooden_cutting_board.jpg",
+      "imageUrl": "img/c/kitchen-tools/chef-s-knife.webp",
+      "imageCredit": "T. Bjornstad / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chefs_knifes_on_a_wooden_cutting_board.jpg",
       "meta": {
         "type": "Cutlery",
         "note": "The one tool to buy well"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "instant-pot",
@@ -41,47 +46,62 @@
     {
       "id": "dutch-oven",
       "name": "Dutch Oven",
+      "imageFile": "Loewy.jpg",
+      "imageUrl": "img/c/kitchen-tools/dutch-oven.webp",
+      "imageCredit": "Guy Goemans / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Loewy.jpg",
       "meta": {
         "type": "Cookware",
         "note": "Braises and bread"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "stand-mixer",
       "name": "Stand Mixer",
+      "imageFile": "Red_KitchenAid_Artisan.jpg",
+      "imageUrl": "img/c/kitchen-tools/stand-mixer.webp",
+      "imageCredit": "BenFrantzDale / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red_KitchenAid_Artisan.jpg",
       "meta": {
         "type": "Appliance",
         "note": "KitchenAid standard"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "immersion-blender",
       "name": "Immersion Blender",
+      "imageFile": "Blender_(immersion).png",
+      "imageUrl": "img/c/kitchen-tools/immersion-blender.webp",
+      "imageCredit": "Fluous / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Blender_(immersion).png",
       "meta": {
         "type": "Appliance",
         "note": "Blends in the pot"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "digital-thermometer",
       "name": "Digital Thermometer",
+      "imageFile": "Proper_Food_Safety_Behaviors-Appliences_and_Thermometers_(20120106-OC-AMW-0080).jpg",
+      "imageUrl": "img/c/kitchen-tools/digital-thermometer.webp",
+      "imageCredit": "USDAgov / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Proper_Food_Safety_Behaviors-Appliences_and_Thermometers_(20120106-OC-AMW-0080).jpg",
       "meta": {
         "type": "Measurement",
         "note": "Thermapen class"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "sheet-pan",
       "name": "Sheet Pan",
+      "imageFile": "Making_potato_wedges.jpg",
+      "imageUrl": "img/c/kitchen-tools/sheet-pan.webp",
+      "imageCredit": "W.carter / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Making_potato_wedges.jpg",
       "meta": {
         "type": "Bakeware",
         "note": "Half sheet workhorse"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "microplane",
@@ -112,20 +132,26 @@
     {
       "id": "kitchen-scale",
       "name": "Kitchen Scale",
+      "imageFile": "2023_Elektroniczna_waga_kuchenna.jpg",
+      "imageUrl": "img/c/kitchen-tools/kitchen-scale.webp",
+      "imageCredit": "Jacek Halicki / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Elektroniczna_waga_kuchenna.jpg",
       "meta": {
         "type": "Measurement",
         "note": "Baking by weight"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "wooden-spoon",
       "name": "Wooden Spoon",
+      "imageFile": "Set_of_seven_handcrafted_made_in_India_wooden_kitchen_utensils.jpg",
+      "imageUrl": "img/c/kitchen-tools/wooden-spoon.webp",
+      "imageCredit": "Badhan.kv / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Set_of_seven_handcrafted_made_in_India_wooden_kitchen_utensils.jpg",
       "meta": {
         "type": "Prep",
         "note": "Never scratches"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

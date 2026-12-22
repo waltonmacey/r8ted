@@ -5,18 +5,18 @@
   "subcategories": [
     "gear-tech"
   ],
+  "grade": "C",
   "searchHint": "brand",
   "logoFirst": true,
-  "grade": "C",
   "items": [
     {
       "id": "rolex",
       "name": "Rolex",
       "wiki": "Rolex",
-      "imageFile": "Logo_da_Rolex.png",
+      "imageFile": "The_Rolex_Submariner_Professional.JPG",
       "imageUrl": "img/c/watch-brands/rolex.webp",
-      "imageCredit": "Hans Wilsdorf / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_da_Rolex.png",
+      "imageCredit": "Dr.K. (talk) 17:56, 28 January 2007 (UTC) / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Rolex_Submariner_Professional.JPG",
       "meta": {
         "founded": "1905",
         "country": "Switzerland"
@@ -26,10 +26,10 @@
       "id": "omega",
       "name": "Omega",
       "wiki": "Omega SA",
-      "imageFile": "Omega_Logo.svg",
+      "imageFile": "OMEGA-Speedmaster-Professional-Front.jpg",
       "imageUrl": "img/c/watch-brands/omega.webp",
-      "imageCredit": "Omega / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Omega_Logo.svg",
+      "imageCredit": "Torsten Bolten / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:OMEGA-Speedmaster-Professional-Front.jpg",
       "meta": {
         "founded": "1848",
         "country": "Switzerland"
@@ -39,10 +39,10 @@
       "id": "seiko",
       "name": "Seiko",
       "wiki": "Seiko",
-      "imageFile": "Seiko_logo.svg",
+      "imageFile": "Seiko_SKX007.jpg",
       "imageUrl": "img/c/watch-brands/seiko.webp",
-      "imageCredit": "Seiko / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Seiko_logo.svg",
+      "imageCredit": "Ashley Pomeroy / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Seiko_SKX007.jpg",
       "meta": {
         "founded": "1881",
         "country": "Japan"
@@ -52,10 +52,10 @@
       "id": "patek-philippe",
       "name": "Patek Philippe",
       "wiki": "Patek Philippe",
-      "imageFile": "Patek_Philippe_Logo2.png",
+      "imageFile": "Patek-Philippe-Nautilus-5711-1A-010-1.jpg",
       "imageUrl": "img/c/watch-brands/patek-philippe.webp",
-      "imageCredit": "Patek Philippe SA / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Patek_Philippe_Logo2.png",
+      "imageCredit": "Patek Philippe SA / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Patek-Philippe-Nautilus-5711-1A-010-1.jpg",
       "meta": {
         "founded": "1839",
         "country": "Switzerland"
@@ -65,10 +65,10 @@
       "id": "audemars-piguet",
       "name": "Audemars Piguet",
       "wiki": "Audemars Piguet",
-      "imageFile": "Logo_Audemars_Piguet.svg",
+      "imageFile": "Audemars_Piguet_Royal_Oak_Tradition_d'Excellence_4,_ref._25969,_risalente_al_2004.jpg",
       "imageUrl": "img/c/watch-brands/audemars-piguet.webp",
-      "imageCredit": "Audemars Piguet / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Audemars_Piguet.svg",
+      "imageCredit": "EMore98 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audemars_Piguet_Royal_Oak_Tradition_d%27Excellence_4,_ref._25969,_risalente_al_2004.jpg",
       "meta": {
         "founded": "1875",
         "country": "Switzerland"
@@ -78,10 +78,10 @@
       "id": "tudor",
       "name": "Tudor",
       "wiki": "Tudor Watches",
-      "imageFile": "Tudor_(Uhrenmarke)_logo.svg",
+      "imageFile": "Tudor_Black_Bay_58_ref._M79018V,_primo_modello_di_casa_Tudor_interamente_in_oro.jpg",
       "imageUrl": "img/c/watch-brands/tudor.webp",
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tudor_(Uhrenmarke)_logo.svg",
+      "imageCredit": "EMore98 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tudor_Black_Bay_58_ref._M79018V,_primo_modello_di_casa_Tudor_interamente_in_oro.jpg",
       "meta": {
         "founded": "1926",
         "country": "Switzerland"
@@ -91,10 +91,10 @@
       "id": "grand-seiko",
       "name": "Grand Seiko",
       "wiki": "Grand Seiko",
-      "imageFile": "Grand_Seiko_Logo.svg",
+      "imageFile": "Grand_Seiko.JPG",
       "imageUrl": "img/c/watch-brands/grand-seiko.webp",
-      "imageCredit": "Seiko Holdings Corporation / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Grand_Seiko_Logo.svg",
+      "imageCredit": "STSPP / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grand_Seiko.JPG",
       "meta": {
         "founded": "1960",
         "country": "Japan"
@@ -104,10 +104,10 @@
       "id": "cartier",
       "name": "Cartier",
       "wiki": "Cartier (brand)",
-      "imageFile": "Cartier_logo.svg",
+      "imageFile": "Tank_Americaine,_designed_by_Louis_Cartier,_1917_-_Design_Museum,_Kensington_-_London_-_DSC01588.jpg",
       "imageUrl": "img/c/watch-brands/cartier.webp",
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Cartier_logo.svg",
+      "imageCredit": "Daderot / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tank_Americaine,_designed_by_Louis_Cartier,_1917_-_Design_Museum,_Kensington_-_London_-_DSC01588.jpg",
       "meta": {
         "founded": "1847",
         "country": "France"
@@ -117,10 +117,10 @@
       "id": "casio",
       "name": "Casio",
       "wiki": "Casio",
-      "imageFile": "Casio_logo.svg",
+      "imageFile": "Casio_F-91W_5051.jpg",
       "imageUrl": "img/c/watch-brands/casio.webp",
-      "imageCredit": "Tkgd2007 / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Casio_logo.svg",
+      "imageCredit": "Ashley Pomeroy / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Casio_F-91W_5051.jpg",
       "meta": {
         "founded": "1946",
         "country": "Japan"
@@ -130,10 +130,10 @@
       "id": "tag-heuer",
       "name": "Tag Heuer",
       "wiki": "TAG Heuer",
-      "imageFile": "TAG_Heuer_logo.svg",
+      "imageFile": "TAG_Heuer_Monaco,_2020.jpg",
       "imageUrl": "img/c/watch-brands/tag-heuer.webp",
-      "imageCredit": "TAG Heuer / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:TAG_Heuer_logo.svg",
+      "imageCredit": "EMore98 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TAG_Heuer_Monaco,_2020.jpg",
       "meta": {
         "founded": "1860",
         "country": "Switzerland"
@@ -143,10 +143,10 @@
       "id": "iwc",
       "name": "IWC",
       "wiki": "IWC Schaffhausen",
-      "imageFile": "International_Watch_Company_logo.svg",
+      "imageFile": "Cal98290_(46597728654).jpg",
       "imageUrl": "img/c/watch-brands/iwc.webp",
-      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:International_Watch_Company_logo.svg",
+      "imageCredit": "Rolf Dietrich Brecher from Germany / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cal98290_(46597728654).jpg",
       "meta": {
         "founded": "1868",
         "country": "Switzerland"
@@ -156,10 +156,10 @@
       "id": "timex",
       "name": "Timex",
       "wiki": "Timex Group USA",
-      "imageFile": "Timex_Logo.png",
+      "imageFile": "Timex_Triathlon_Watch.jpg",
       "imageUrl": "img/c/watch-brands/timex.webp",
-      "imageCredit": "Timex Group USA / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Timex_Logo.png",
+      "imageCredit": "HuckleCat / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Timex_Triathlon_Watch.jpg",
       "meta": {
         "founded": "1854",
         "country": "United States"
@@ -169,10 +169,10 @@
       "id": "breitling",
       "name": "Breitling",
       "wiki": "Breitling SA",
-      "imageFile": "Logo_Breitling_2018_1884_P.png",
+      "imageFile": "Breitling_Navitimer_slide_rule.jpg",
       "imageUrl": "img/c/watch-brands/breitling.webp",
-      "imageCredit": "Antoine Beu / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Breitling_2018_1884_P.png",
+      "imageCredit": "Torsten Bolten / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Breitling_Navitimer_slide_rule.jpg",
       "meta": {
         "founded": "1884",
         "country": "Switzerland"
@@ -182,10 +182,10 @@
       "id": "longines",
       "name": "Longines",
       "wiki": "Longines",
-      "imageFile": "Longines_wordmark_logo.svg",
+      "imageFile": "Longines_Sidereal_Time_Weems.jpg",
       "imageUrl": "img/c/watch-brands/longines.webp",
-      "imageCredit": "Longines Watch Co. Francillon Ltd. / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Longines_wordmark_logo.svg",
+      "imageCredit": "Longines183 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Longines_Sidereal_Time_Weems.jpg",
       "meta": {
         "founded": "1832",
         "country": "Switzerland"
@@ -195,10 +195,10 @@
       "id": "panerai",
       "name": "Panerai",
       "wiki": "Panerai",
-      "imageFile": "Panerai_logo.svg",
+      "imageFile": "Panerai_MG_0593.JPG",
       "imageUrl": "img/c/watch-brands/panerai.webp",
-      "imageCredit": "Officine Panerai / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Panerai_logo.svg",
+      "imageCredit": "Rama / CC BY-SA 2.0 fr / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Panerai_MG_0593.JPG",
       "meta": {
         "founded": "1860",
         "country": "Italy"
@@ -208,10 +208,10 @@
       "id": "tissot",
       "name": "Tissot",
       "wiki": "Tissot",
-      "imageFile": "Tissot_Logo_(2023).png",
+      "imageFile": "Tissot_chronograph_watch_on_black_background.jpg",
       "imageUrl": "img/c/watch-brands/tissot.webp",
-      "imageCredit": "Tissot SA / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Tissot_Logo_(2023).png",
+      "imageCredit": "File:Diagonal lines (35421879586).jpg: Ralf Steinberger from Milan, Berlin + Munich, Italy + Germany derivative work: Pi / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tissot_chronograph_watch_on_black_background.jpg",
       "meta": {
         "founded": "1853",
         "country": "Switzerland"
@@ -221,10 +221,10 @@
       "id": "citizen",
       "name": "Citizen",
       "wiki": "Citizen Watch",
-      "imageFile": "Citizen_logo.svg",
+      "imageFile": "Citizen_Eco-Drive_Diver's_200m_-_Diving_watch_(cropped_to_watch_casing).jpg",
       "imageUrl": "img/c/watch-brands/citizen.webp",
-      "imageCredit": "Unknown authorUnknown author Marsupilami at de.wikipedia / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Citizen_logo.svg",
+      "imageCredit": "Pittigrilli / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citizen_Eco-Drive_Diver%27s_200m_-_Diving_watch_(cropped_to_watch_casing).jpg",
       "meta": {
         "founded": "1918",
         "country": "Japan"
@@ -234,10 +234,10 @@
       "id": "swatch",
       "name": "Swatch",
       "wiki": "Swatch",
-      "imageFile": "Swatch_Logo_RGB.svg",
+      "imageFile": "Swatch-1985_hg.jpg",
       "imageUrl": "img/c/watch-brands/swatch.webp",
-      "imageCredit": "Swatch / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Swatch_Logo_RGB.svg",
+      "imageCredit": "Hannes Grobe/Hannes Grobe (talk) / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Swatch-1985_hg.jpg",
       "meta": {
         "founded": "1983",
         "country": "Switzerland"
