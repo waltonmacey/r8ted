@@ -56,6 +56,7 @@ const Arrange = page(() => import('./pages/Arrange'))
 const DuelSession = page(() => import('./pages/DuelSession'))
 const ScorePass = page(() => import('./pages/ScorePass'))
 const Credits = page(() => import('./pages/Credits'), { catalogs: true })
+const Settings = page(() => import('./pages/Settings'))
 const AdminNotes = page(() => import('./pages/AdminNotes'), { catalogs: true })
 const AdminImages = page(() => import('./pages/AdminImages'), { catalogs: true })
 const AdminReview = page(() => import('./pages/AdminReview'), { catalogs: true })
@@ -121,6 +122,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/session/:listId" element={<DuelSession />} />
             <Route path="/score/:listId" element={<ScorePass />} />
             <Route path="/credits" element={<Credits />} />
+            <Route path="/settings" element={<Settings />} />
             <Route path="/admin/images" element={<AdminImages />} />
             <Route path="/admin/review" element={<AdminReview />} />
             <Route path="/admin/curate" element={<Curate />} />
