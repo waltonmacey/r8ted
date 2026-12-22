@@ -5,7 +5,6 @@
   "subcategories": [
     "teams-dynasties"
   ],
-  "grade": "D",
   "items": [
     {
       "id": "1995-96-chicago-bulls",
@@ -107,11 +106,14 @@
     {
       "id": "1988-89-detroit-pistons",
       "name": "1988-89 Detroit Pistons",
+      "imageFile": "Isiah-thomas_detroit-v-new-york_1985.jpg",
+      "imageUrl": "img/c/nba-title-teams/1988-89-detroit-pistons.webp",
+      "imageCredit": "RickDikeman / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isiah-thomas_detroit-v-new-york_1985.jpg",
       "meta": {
         "record": "63-19",
         "note": "Bad Boys"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "2013-14-san-antonio-spurs",
