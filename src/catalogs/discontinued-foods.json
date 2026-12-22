@@ -1,0 +1,218 @@
+{
+  "id": "discontinued-foods",
+  "name": "Discontinued Foods",
+  "tagline": "Gone, but never forgotten. Some came back.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "grade": "F",
+  "searchHint": "",
+  "items": [
+    {
+      "id": "crystal-pepsi",
+      "name": "Crystal Pepsi",
+      "wiki": "Crystal Pepsi",
+      "imageFile": "Crystal_Pepsi_20oz.jpg",
+      "imageUrl": "img/c/discontinued-foods/crystal-pepsi.webp",
+      "imageCredit": "Smuckola / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Crystal_Pepsi_20oz.jpg",
+      "meta": {
+        "type": "Clear cola",
+        "era": "1990s"
+      }
+    },
+    {
+      "id": "surge-drink",
+      "name": "Surge",
+      "wiki": "Surge (drink)",
+      "meta": {
+        "type": "Citrus soda",
+        "era": "1990s"
+      }
+    },
+    {
+      "id": "hi-c-ecto-cooler",
+      "name": "Hi-C Ecto Cooler",
+      "wiki": "Hi-C",
+      "meta": {
+        "type": "Juice box",
+        "era": "1980s-90s"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pepsi-blue",
+      "name": "Pepsi Blue",
+      "wiki": "Pepsi Blue",
+      "imageFile": "2021_Pepsi_Blue_20_oz_bottle.png",
+      "imageUrl": "img/c/discontinued-foods/pepsi-blue.webp",
+      "imageCredit": "Hostagecat / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Pepsi_Blue_20_oz_bottle.png",
+      "meta": {
+        "type": "Berry cola",
+        "era": "2000s"
+      }
+    },
+    {
+      "id": "ok-soda",
+      "name": "OK Soda",
+      "wiki": "OK Soda",
+      "imageFile": "OK_Soda_Original_4.jpg",
+      "imageUrl": "img/c/discontinued-foods/ok-soda.webp",
+      "imageCredit": "TeemPlayer / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:OK_Soda_Original_4.jpg",
+      "meta": {
+        "type": "Soda",
+        "era": "1990s"
+      }
+    },
+    {
+      "id": "orbitz-drink",
+      "name": "Orbitz",
+      "wiki": "Orbitz (drink)",
+      "imageFile": "Bottle_of_orbitz_drink.jpg",
+      "imageUrl": "img/c/discontinued-foods/orbitz-drink.webp",
+      "imageCredit": "Scott Schiller / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bottle_of_orbitz_drink.jpg",
+      "meta": {
+        "type": "Drink with floating balls",
+        "era": "1990s"
+      }
+    },
+    {
+      "id": "josta",
+      "name": "Josta",
+      "wiki": "Josta",
+      "meta": {
+        "type": "Energy soda",
+        "era": "1990s"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "3d-doritos",
+      "name": "3D Doritos",
+      "wiki": "Doritos",
+      "meta": {
+        "type": "Chips",
+        "era": "1990s"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "heinz-ez-squirt",
+      "name": "Heinz EZ Squirt",
+      "wiki": "Heinz Tomato Ketchup",
+      "meta": {
+        "type": "Colored ketchup",
+        "era": "2000s"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "squeezit",
+      "name": "Squeezit",
+      "wiki": "Squeezit",
+      "imageFile": "Squeezeit-wingnut.jpg",
+      "imageUrl": "img/c/discontinued-foods/squeezit.webp",
+      "imageCredit": "ZolHaj / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Squeezeit-wingnut.jpg",
+      "meta": {
+        "type": "Juice drink",
+        "era": "1980s-90s"
+      }
+    },
+    {
+      "id": "kudos-granola-bar",
+      "name": "Kudos",
+      "wiki": "Kudos (granola bar)",
+      "imageFile": "Kudos_brand_logo.png",
+      "imageUrl": "img/c/discontinued-foods/kudos-granola-bar.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kudos_brand_logo.png",
+      "meta": {
+        "type": "Snack bar",
+        "era": "1980s-90s"
+      }
+    },
+    {
+      "id": "life-savers-holes",
+      "name": "Life Savers Holes",
+      "wiki": "Life Savers",
+      "meta": {
+        "type": "Candy",
+        "era": "1990s"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "altoids-sours",
+      "name": "Altoids Sours",
+      "wiki": "Altoids",
+      "meta": {
+        "type": "Candy",
+        "era": "2000s"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "fruit-stripe",
+      "name": "Fruit Stripe",
+      "wiki": "Fruit Stripe",
+      "imageFile": "Fruit-Stipe-Gum-Sticks.jpg",
+      "imageUrl": "img/c/discontinued-foods/fruit-stripe.webp",
+      "imageCredit": "Evan-Amos / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fruit-Stipe-Gum-Sticks.jpg",
+      "meta": {
+        "type": "Gum",
+        "era": "Gone in 2024"
+      }
+    },
+    {
+      "id": "arch-deluxe",
+      "name": "Arch Deluxe",
+      "wiki": "Arch Deluxe",
+      "imageFile": "Arch-deluxe-header.png",
+      "imageUrl": "img/c/discontinued-foods/arch-deluxe.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Arch-deluxe-header.png",
+      "meta": {
+        "type": "McDonald's burger",
+        "era": "1990s"
+      }
+    },
+    {
+      "id": "dunkaroos",
+      "name": "Dunkaroos",
+      "wiki": "Dunkaroos",
+      "imageFile": "32._DUNKAROOS!_(3626901761).jpg",
+      "imageUrl": "img/c/discontinued-foods/dunkaroos.webp",
+      "imageCredit": ":kirsch: from Raleigh, US / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:32._DUNKAROOS!_(3626901761).jpg",
+      "meta": {
+        "type": "Cookies and frosting",
+        "era": "1990s"
+      }
+    },
+    {
+      "id": "wow-chips",
+      "name": "WOW Chips",
+      "wiki": "Lay's Wow chips",
+      "meta": {
+        "type": "Fat-free chips",
+        "era": "1990s"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "keebler-magic-middles",
+      "name": "Keebler Magic Middles",
+      "wiki": "Kellogg's",
+      "meta": {
+        "type": "Cookies",
+        "era": "1980s-90s"
+      },
+      "imageUrl": ""
+    }
+  ]
+}

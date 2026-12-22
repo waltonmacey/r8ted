@@ -1,0 +1,271 @@
+{
+  "id": "throwback-chain-restaurants",
+  "name": "Throwback Chain Restaurants",
+  "tagline": "Red roofs, salad bars and birthday parties.",
+  "subcategories": [
+    "restaurants"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "wiki": "Pizza Hut",
+      "imageFile": "Pizza_Hut_(2019).svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/pizza-hut.webp",
+      "imageCredit": "This logo was devised when the chain was still functioning independently, and then carried over into its subsequent acqu / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_(2019).svg",
+      "meta": {
+        "founded": "1958",
+        "known for": "Red roofs, Book It!"
+      }
+    },
+    {
+      "id": "showbiz-pizza-place",
+      "name": "ShowBiz Pizza",
+      "wiki": "ShowBiz Pizza Place",
+      "imageFile": "ShowBiz_Pizza_Place_1980_Logo.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/showbiz-pizza-place.webp",
+      "imageCredit": "{{ShowBiz Pizza Time, Inc}} / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ShowBiz_Pizza_Place_1980_Logo.svg",
+      "meta": {
+        "founded": "1980",
+        "known for": "Animatronic band"
+      }
+    },
+    {
+      "id": "chuck-e-cheese",
+      "name": "Chuck E. Cheese",
+      "wiki": "Chuck E. Cheese",
+      "imageFile": "Chuck_E._Cheese_2019_wordmark.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/chuck-e-cheese.webp",
+      "imageCredit": "CEC Corporation / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chuck_E._Cheese_2019_wordmark.svg",
+      "meta": {
+        "founded": "1977",
+        "known for": "Birthday parties, tokens"
+      }
+    },
+    {
+      "id": "howard-johnson-s",
+      "name": "Howard Johnson's",
+      "wiki": "Howard Johnson's",
+      "imageFile": "HowardJohnson_-_Logo_1996.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/howard-johnson-s.webp",
+      "imageCredit": "Cendant/Wyndham Worldwide / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HowardJohnson_-_Logo_1996.svg",
+      "meta": {
+        "founded": "1925",
+        "known for": "Orange roofs, ice cream"
+      }
+    },
+    {
+      "id": "rainforest-cafe",
+      "name": "Rainforest Cafe",
+      "wiki": "Rainforest Cafe",
+      "imageFile": "Rainforest-cafe-auburn-hills-michigan.jpg",
+      "imageUrl": "img/c/throwback-chain-restaurants/rainforest-cafe.webp",
+      "imageCredit": "Joetregembo / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rainforest-cafe-auburn-hills-michigan.jpg",
+      "meta": {
+        "founded": "1994",
+        "known for": "Thunderstorms indoors"
+      }
+    },
+    {
+      "id": "planet-hollywood",
+      "name": "Planet Hollywood",
+      "wiki": "Planet Hollywood",
+      "imageFile": "Planet_hollywood_disney.jpg",
+      "imageUrl": "img/c/throwback-chain-restaurants/planet-hollywood.webp",
+      "imageCredit": "M.Minderhoud / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Planet_hollywood_disney.jpg",
+      "meta": {
+        "founded": "1991",
+        "known for": "Movie props"
+      }
+    },
+    {
+      "id": "bennigan-s",
+      "name": "Bennigan's",
+      "wiki": "Bennigan's",
+      "imageFile": "Bennigan's_logo_2010.png",
+      "imageUrl": "img/c/throwback-chain-restaurants/bennigan-s.webp",
+      "imageCredit": "Bennigan's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bennigan%27s_logo_2010.png",
+      "meta": {
+        "founded": "1976",
+        "known for": "Monte Cristo sandwich"
+      }
+    },
+    {
+      "id": "chi-chi-s",
+      "name": "Chi-Chi's",
+      "wiki": "Chi-Chi's",
+      "imageFile": "Chi-Chi's_logo.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/chi-chi-s.webp",
+      "imageCredit": "Chi-Chi's restaurant chain / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chi-Chi%27s_logo.svg",
+      "meta": {
+        "founded": "1975",
+        "known for": "Fried ice cream"
+      }
+    },
+    {
+      "id": "kenny-rogers-roasters",
+      "name": "Kenny Rogers Roasters",
+      "wiki": "Kenny Rogers Roasters",
+      "imageFile": "02514jfKenny_Rogers_Roasters_restaurants_in_Bulacanfvf_29.jpg",
+      "imageUrl": "img/c/throwback-chain-restaurants/kenny-rogers-roasters.webp",
+      "imageCredit": "Judgefloro / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:02514jfKenny_Rogers_Roasters_restaurants_in_Bulacanfvf_29.jpg",
+      "meta": {
+        "founded": "1991",
+        "known for": "Rotisserie chicken"
+      }
+    },
+    {
+      "id": "boston-market",
+      "name": "Boston Market",
+      "wiki": "Boston Market",
+      "imageFile": "Boston_Chicken_Hollywood_Florida_(26451508529).jpg",
+      "imageUrl": "img/c/throwback-chain-restaurants/boston-market.webp",
+      "imageCredit": "Phillip Pessar from Miami, USA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Boston_Chicken_Hollywood_Florida_(26451508529).jpg",
+      "meta": {
+        "founded": "1985",
+        "known for": "Rotisserie chicken"
+      }
+    },
+    {
+      "id": "sizzler",
+      "name": "Sizzler",
+      "wiki": "Sizzler",
+      "imageFile": "Sizzler_logo_2024.webp",
+      "imageUrl": "img/c/throwback-chain-restaurants/sizzler.webp",
+      "imageCredit": "Sizzler USA Restaurants, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sizzler_logo_2024.webp",
+      "meta": {
+        "founded": "1958",
+        "known for": "Steak and salad bar"
+      }
+    },
+    {
+      "id": "ponderosa-and-bonanza-steakhouses",
+      "name": "Ponderosa & Bonanza",
+      "wiki": "Ponderosa and Bonanza Steakhouses",
+      "imageFile": "Ponderosa-Bonanza_Steakhouse.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/ponderosa-and-bonanza-steakhouses.webp",
+      "imageCredit": "Ponderosa/Bonanza Steakhouse / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ponderosa-Bonanza_Steakhouse.svg",
+      "meta": {
+        "founded": "1965",
+        "known for": "Steak buffets"
+      }
+    },
+    {
+      "id": "steak-and-ale",
+      "name": "Steak and Ale",
+      "wiki": "Steak and Ale",
+      "imageFile": "Steak_&_Ale.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/steak-and-ale.webp",
+      "imageCredit": "Steak and Ale / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Steak_%26_Ale.svg",
+      "meta": {
+        "founded": "1966",
+        "known for": "Steakhouse dinners"
+      }
+    },
+    {
+      "id": "friendly-s",
+      "name": "Friendly's",
+      "wiki": "Friendly's",
+      "imageFile": "Friendly's_logo.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/friendly-s.webp",
+      "imageCredit": "Friendly's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Friendly%27s_logo.svg",
+      "meta": {
+        "founded": "1935",
+        "known for": "Fribble shakes"
+      }
+    },
+    {
+      "id": "shoney-s",
+      "name": "Shoney's",
+      "wiki": "Shoney's",
+      "imageFile": "Shoney's_Logo.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/shoney-s.webp",
+      "imageCredit": "Shoney's Restaurants / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shoney%27s_Logo.svg",
+      "meta": {
+        "founded": "1947",
+        "known for": "Breakfast bar"
+      }
+    },
+    {
+      "id": "big-boy-restaurants",
+      "name": "Big Boy",
+      "wiki": "Big Boy Restaurants",
+      "imageFile": "Bob's_big_boy_statue_burbank_2013.jpg",
+      "imageUrl": "img/c/throwback-chain-restaurants/big-boy-restaurants.webp",
+      "imageCredit": "Junkyardsparkle / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bob%27s_big_boy_statue_burbank_2013.jpg",
+      "meta": {
+        "founded": "1936",
+        "known for": "The Big Boy statue"
+      }
+    },
+    {
+      "id": "long-john-silver-s",
+      "name": "Long John Silver's",
+      "wiki": "Long John Silver's",
+      "imageFile": "70336Louisville.jpg",
+      "imageUrl": "img/c/throwback-chain-restaurants/long-john-silver-s.webp",
+      "imageCredit": "Masontinal / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:70336Louisville.jpg",
+      "meta": {
+        "founded": "1969",
+        "known for": "Fish and crumbs"
+      }
+    },
+    {
+      "id": "fuddruckers",
+      "name": "Fuddruckers",
+      "wiki": "Fuddruckers",
+      "imageFile": "Logo_of_Fuddruckers.svg",
+      "imageUrl": "img/c/throwback-chain-restaurants/fuddruckers.webp",
+      "imageCredit": "Luby’s Fuddruckers Restaurants, LLC. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_of_Fuddruckers.svg",
+      "meta": {
+        "founded": "1980",
+        "known for": "Build-your-own burgers"
+      }
+    },
+    {
+      "id": "old-country-buffet",
+      "name": "Old Country Buffet",
+      "wiki": "VitaNova Brands",
+      "imageFile": "Old_Country_Buffet_Ann_Arbor.JPG",
+      "imageUrl": "img/c/throwback-chain-restaurants/old-country-buffet.webp",
+      "imageCredit": "Dwight / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Old_Country_Buffet_Ann_Arbor.JPG",
+      "meta": {
+        "founded": "1983",
+        "known for": "All-you-can-eat"
+      }
+    },
+    {
+      "id": "souplantation",
+      "name": "Souplantation",
+      "wiki": "Souplantation and Sweet Tomatoes",
+      "imageFile": "Souplantation-new.png",
+      "imageUrl": "img/c/throwback-chain-restaurants/souplantation.webp",
+      "imageCredit": "Thatguylos / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Souplantation-new.png",
+      "meta": {
+        "founded": "1978",
+        "known for": "Salad and soup buffet"
+      }
+    }
+  ]
+}

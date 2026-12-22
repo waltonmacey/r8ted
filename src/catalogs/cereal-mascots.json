@@ -1,0 +1,178 @@
+{
+  "id": "cereal-mascots",
+  "name": "Cereal Mascots",
+  "tagline": "They're grrreat. Rank them.",
+  "subcategories": [
+    "food-drink"
+  ],
+  "grade": "F",
+  "searchHint": "",
+  "items": [
+    {
+      "id": "tony-the-tiger",
+      "name": "Tony the Tiger",
+      "wiki": "Tony the Tiger",
+      "imageFile": "Tony_the_Tiger_(1955).jpg",
+      "imageUrl": "img/c/cereal-mascots/tony-the-tiger.webp",
+      "imageCredit": "Unknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tony_the_Tiger_(1955).jpg",
+      "meta": {
+        "cereal": "Frosted Flakes",
+        "maker": "Kellogg's"
+      }
+    },
+    {
+      "id": "toucan-sam",
+      "name": "Toucan Sam",
+      "wiki": "Toucan Sam",
+      "meta": {
+        "cereal": "Froot Loops",
+        "maker": "Kellogg's"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "lucky-the-leprechaun",
+      "name": "Lucky the Leprechaun",
+      "wiki": "Leprechaun",
+      "meta": {
+        "cereal": "Lucky Charms",
+        "maker": "General Mills"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "cap-n-crunch",
+      "name": "Cap'n Crunch",
+      "wiki": "Cap'n Crunch",
+      "meta": {
+        "cereal": "Cap'n Crunch",
+        "maker": "Quaker"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "trix-rabbit",
+      "name": "Trix Rabbit",
+      "wiki": "Trix (cereal)",
+      "meta": {
+        "cereal": "Trix",
+        "maker": "General Mills"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "snap-crackle-and-pop",
+      "name": "Snap, Crackle & Pop",
+      "wiki": "Snap, Crackle and Pop",
+      "imageFile": "Rice_Krispies_ad_blotter_circa_1940s.JPG",
+      "imageUrl": "img/c/cereal-mascots/snap-crackle-and-pop.webp",
+      "imageCredit": "Kellogg's / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rice_Krispies_ad_blotter_circa_1940s.JPG",
+      "meta": {
+        "cereal": "Rice Krispies",
+        "maker": "Kellogg's"
+      }
+    },
+    {
+      "id": "count-chocula",
+      "name": "Count Chocula",
+      "wiki": "Count",
+      "meta": {
+        "cereal": "Count Chocula",
+        "maker": "General Mills"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "sonny-the-cuckoo-bird",
+      "name": "Sonny the Cuckoo Bird",
+      "wiki": "Sonny",
+      "meta": {
+        "cereal": "Cocoa Puffs",
+        "maker": "General Mills"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "buzz-the-bee",
+      "name": "Buzz the Bee",
+      "wiki": "Honey Nut Cheerios",
+      "meta": {
+        "cereal": "Honey Nut Cheerios",
+        "maker": "General Mills"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "franken-berry",
+      "name": "Franken Berry",
+      "wiki": "Monster cereals",
+      "meta": {
+        "cereal": "Franken Berry",
+        "maker": "General Mills"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "boo-berry",
+      "name": "Boo Berry",
+      "wiki": "Monster cereals",
+      "meta": {
+        "cereal": "Boo Berry",
+        "maker": "General Mills"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "dig-em-frog",
+      "name": "Dig 'Em Frog",
+      "wiki": "Honey Smacks",
+      "meta": {
+        "cereal": "Honey Smacks",
+        "maker": "Kellogg's"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "cornelius-rooster",
+      "name": "Cornelius Rooster",
+      "wiki": "Kellanova",
+      "meta": {
+        "cereal": "Corn Flakes",
+        "maker": "Kellogg's"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "quisp",
+      "name": "Quisp",
+      "wiki": "Quisp",
+      "meta": {
+        "cereal": "Quisp",
+        "maker": "Quaker"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "sugar-bear",
+      "name": "Sugar Bear",
+      "wiki": "Sugar Bear",
+      "meta": {
+        "cereal": "Golden Crisp",
+        "maker": "Post"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "fred-and-barney",
+      "name": "Fred & Barney",
+      "wiki": "Fred and Barney Meet the Thing",
+      "meta": {
+        "cereal": "Fruity Pebbles",
+        "maker": "Post"
+      },
+      "imageUrl": ""
+    }
+  ]
+}

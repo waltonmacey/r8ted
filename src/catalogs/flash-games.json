@@ -1,0 +1,224 @@
+{
+  "id": "flash-games",
+  "name": "Flash Games",
+  "tagline": "Computer lab legends.",
+  "subcategories": [
+    "gaming-nostalgia"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "club-penguin",
+      "name": "Club Penguin",
+      "wiki": "Club Penguin",
+      "imageFile": "own:c855e4a2f2f6.jpeg",
+      "imageUrl": "img/c/flash-games/club-penguin.webp",
+      "imageCredit": "Club Penguin / via RAWG",
+      "imageSource": "https://rawg.io/games/club-penguin",
+      "meta": {
+        "year": "2005"
+      }
+    },
+    {
+      "id": "neopets",
+      "name": "Neopets",
+      "wiki": "Neopets",
+      "imageFile": "own:e3610d28ba72.jpeg",
+      "imageUrl": "img/c/flash-games/neopets.webp",
+      "imageCredit": "Neopets / via RAWG",
+      "imageSource": "https://rawg.io/games/neopets",
+      "meta": {
+        "year": "1999"
+      }
+    },
+    {
+      "id": "bloons-tower-defense",
+      "name": "Bloons Tower Defense",
+      "wiki": "Bloons Tower Defense",
+      "imageFile": "own:acb2d80406fa.jpeg",
+      "imageUrl": "img/c/flash-games/bloons-tower-defense.webp",
+      "imageCredit": "Bloons TD 5 / via RAWG",
+      "imageSource": "https://rawg.io/games/bloons-td-5",
+      "meta": {
+        "year": "2007"
+      }
+    },
+    {
+      "id": "line-rider",
+      "name": "Line Rider",
+      "wiki": "Line Rider",
+      "imageFile": "own:bbd95549c654.jpeg",
+      "imageUrl": "img/c/flash-games/line-rider.webp",
+      "imageCredit": "Line Rider / via RAWG",
+      "imageSource": "https://rawg.io/games/line-rider-3",
+      "meta": {
+        "year": "2006"
+      }
+    },
+    {
+      "id": "qwop",
+      "name": "QWOP",
+      "wiki": "QWOP",
+      "imageFile": "own:a9374322b0d4.jpeg",
+      "imageUrl": "img/c/flash-games/qwop.webp",
+      "imageCredit": "QWOP mobile / via RAWG",
+      "imageSource": "https://rawg.io/games/qwop",
+      "meta": {
+        "year": "2008"
+      }
+    },
+    {
+      "id": "happy-wheels",
+      "name": "Happy Wheels",
+      "wiki": "Happy Wheels",
+      "imageFile": "own:e872bc3461e0.jpeg",
+      "imageUrl": "img/c/flash-games/happy-wheels.webp",
+      "imageCredit": "Happy Wheels / via RAWG",
+      "imageSource": "https://rawg.io/games/happy-wheels",
+      "meta": {
+        "year": "2010"
+      }
+    },
+    {
+      "id": "the-impossible-quiz",
+      "name": "The Impossible Quiz",
+      "wiki": "The Impossible Quiz",
+      "imageFile": "own:4a6a974c22b6.jpeg",
+      "imageUrl": "img/c/flash-games/the-impossible-quiz.webp",
+      "imageCredit": "The Impossible Quiz / via RAWG",
+      "imageSource": "https://rawg.io/games/the-impossible-quiz-2",
+      "meta": {
+        "year": "2007"
+      }
+    },
+    {
+      "id": "fancy-pants-adventures",
+      "name": "Fancy Pants Adventures",
+      "wiki": "Fancy Pants (video game series)",
+      "imageFile": "own:b1849d58115f.jpeg",
+      "imageUrl": "img/c/flash-games/fancy-pants-adventures.webp",
+      "imageCredit": "The Fancy Pants Adventures: Classic Pack / via RAWG",
+      "imageSource": "https://rawg.io/games/the-fancy-pants-adventures-classic-pack",
+      "meta": {
+        "year": "2006"
+      }
+    },
+    {
+      "id": "alien-hominid",
+      "name": "Alien Hominid",
+      "wiki": "Alien Hominid",
+      "imageFile": "own:bb7476190466.jpeg",
+      "imageUrl": "img/c/flash-games/alien-hominid.webp",
+      "imageCredit": "Alien Hominid HD / via RAWG",
+      "imageSource": "https://rawg.io/games/alien-hominid-hd",
+      "meta": {
+        "year": "2002"
+      }
+    },
+    {
+      "id": "learn-to-fly",
+      "name": "Learn to Fly",
+      "wiki": "Learn to Fly",
+      "imageFile": "own:b7a221fc4488.jpeg",
+      "imageUrl": "img/c/flash-games/learn-to-fly.webp",
+      "imageCredit": "Learn to Fly / via RAWG",
+      "imageSource": "https://rawg.io/games/learn-to-fly",
+      "meta": {
+        "year": "2009"
+      }
+    },
+    {
+      "id": "papa-s-pizzeria",
+      "name": "Papa's Pizzeria",
+      "wiki": "Papa Louie",
+      "imageFile": "own:233ade7cfbec.jpeg",
+      "imageUrl": "img/c/flash-games/papa-s-pizzeria.webp",
+      "imageCredit": "Papa's Pizzeria Deluxe / via RAWG",
+      "imageSource": "https://rawg.io/games/papas-pizzeria-deluxe",
+      "meta": {
+        "year": "2007"
+      }
+    },
+    {
+      "id": "fireboy-and-watergirl",
+      "name": "Fireboy and Watergirl",
+      "wiki": "Fireboy and Watergirl",
+      "imageFile": "own:d95779cf9b26.jpeg",
+      "imageUrl": "img/c/flash-games/fireboy-and-watergirl.webp",
+      "imageCredit": "Fireboy & Watergirl: Elements / via RAWG",
+      "imageSource": "https://rawg.io/games/fireboy-watergirl-elements",
+      "meta": {
+        "year": "2009"
+      }
+    },
+    {
+      "id": "poptropica",
+      "name": "Poptropica",
+      "wiki": "Poptropica",
+      "imageFile": "own:2bc4f30ca231.jpeg",
+      "imageUrl": "img/c/flash-games/poptropica.webp",
+      "imageCredit": "Poptropica / via RAWG",
+      "imageSource": "https://rawg.io/games/poptropica",
+      "meta": {
+        "year": "2007"
+      }
+    },
+    {
+      "id": "robot-unicorn-attack",
+      "name": "Robot Unicorn Attack",
+      "wiki": "Robot Unicorn Attack",
+      "imageUrl": "",
+      "meta": {
+        "year": "2010"
+      }
+    },
+    {
+      "id": "canabalt",
+      "name": "Canabalt",
+      "wiki": "Canabalt",
+      "imageFile": "own:763c068b9333.jpeg",
+      "imageUrl": "img/c/flash-games/canabalt.webp",
+      "imageCredit": "Canabalt / via RAWG",
+      "imageSource": "https://rawg.io/games/canabalt",
+      "meta": {
+        "year": "2009"
+      }
+    },
+    {
+      "id": "crush-the-castle",
+      "name": "Crush the Castle",
+      "wiki": "Crush the Castle",
+      "imageFile": "own:00c2ad3bd2eb.jpeg",
+      "imageUrl": "img/c/flash-games/crush-the-castle.webp",
+      "imageCredit": "Crush the Castle / via RAWG",
+      "imageSource": "https://rawg.io/games/crush-the-castle",
+      "meta": {
+        "year": "2009"
+      }
+    },
+    {
+      "id": "age-of-war",
+      "name": "Age of War",
+      "wiki": "Age of War",
+      "imageFile": "own:a33be6ba2543.jpeg",
+      "imageUrl": "img/c/flash-games/age-of-war.webp",
+      "imageCredit": "Age of War / via RAWG",
+      "imageSource": "https://rawg.io/games/age-of-war",
+      "meta": {
+        "year": "2007"
+      }
+    },
+    {
+      "id": "stick-rpg",
+      "name": "Stick RPG",
+      "wiki": "XGen Studios",
+      "imageFile": "XGenStudios_Logo_Color.svg",
+      "imageUrl": "img/c/flash-games/stick-rpg.webp",
+      "imageCredit": "XGen Studios / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XGenStudios_Logo_Color.svg",
+      "meta": {
+        "year": "2003"
+      }
+    }
+  ]
+}

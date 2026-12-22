@@ -1,0 +1,251 @@
+{
+  "id": "saturday-morning-cartoons",
+  "name": "Saturday Morning Cartoons",
+  "tagline": "Cereal, pajamas, and the good stuff.",
+  "subcategories": [
+    "tv-anime"
+  ],
+  "searchHint": "",
+  "items": [
+    {
+      "id": "scooby-doo-where-are-you",
+      "name": "Scooby-Doo, Where Are You!",
+      "imageFile": "https://image.tmdb.org/t/p/original/lTzUSCtXR77CmGmEHcaxpxu2b4h.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/scooby-doo-where-are-you.webp",
+      "imageCredit": "Scooby-Doo, Where Are You! (1969) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/926",
+      "meta": {
+        "years": "1969-1978",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "the-smurfs",
+      "name": "The Smurfs",
+      "imageFile": "https://image.tmdb.org/t/p/original/cezQyM5cO454vUdLiLOkv78K64D.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/the-smurfs.webp",
+      "imageCredit": "The Smurfs (1981) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/5687",
+      "meta": {
+        "years": "1981-1989",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "the-bugs-bunny-show",
+      "name": "The Bugs Bunny Show",
+      "imageFile": "https://image.tmdb.org/t/p/original/w3UwTFCosMpORWO1M8scqmAGXe7.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/the-bugs-bunny-show.webp",
+      "imageCredit": "The Bugs Bunny Show (1960) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/320066",
+      "meta": {
+        "years": "1960-2000",
+        "network": "ABC, CBS"
+      }
+    },
+    {
+      "id": "super-friends",
+      "name": "Super Friends",
+      "imageFile": "https://image.tmdb.org/t/p/original/3AvUm2Lf7YnEb7yHIJmC87mh0kK.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/super-friends.webp",
+      "imageCredit": "Super Friends (1973) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/936",
+      "meta": {
+        "years": "1973-1985",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "teenage-mutant-ninja-turtles",
+      "name": "Teenage Mutant Ninja Turtles",
+      "imageFile": "https://image.tmdb.org/t/p/original/AaihPizftZo5YCqzEgHMwkceaEo.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/teenage-mutant-ninja-turtles.webp",
+      "imageCredit": "Teenage Mutant Ninja Turtles (1987) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/160",
+      "meta": {
+        "years": "1987-1996",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "muppet-babies",
+      "name": "Muppet Babies",
+      "imageFile": "https://image.tmdb.org/t/p/original/oJc14qy42hABKKWlQwEguFdeTdU.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/muppet-babies.webp",
+      "imageCredit": "Muppet Babies (1984) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/565",
+      "meta": {
+        "years": "1984-1990",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "alvin-and-the-chipmunks",
+      "name": "Alvin and the Chipmunks",
+      "imageFile": "https://image.tmdb.org/t/p/original/rmx8Khnutah9dnbpkYjJZSMzSID.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/alvin-and-the-chipmunks.webp",
+      "imageCredit": "Alvin and the Chipmunks (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2160",
+      "meta": {
+        "years": "1983-1990",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "garfield-and-friends",
+      "name": "Garfield and Friends",
+      "imageFile": "https://image.tmdb.org/t/p/original/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/garfield-and-friends.webp",
+      "imageCredit": "Garfield and Friends (1988) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4606",
+      "meta": {
+        "years": "1988-1994",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "the-real-ghostbusters",
+      "name": "The Real Ghostbusters",
+      "imageFile": "https://image.tmdb.org/t/p/original/kLquadlhGPfpKHkVNRgrq0tzHkL.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/the-real-ghostbusters.webp",
+      "imageCredit": "The Real Ghostbusters (1986) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2286",
+      "meta": {
+        "years": "1986-1991",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "fat-albert-and-the-cosby-kids",
+      "name": "Fat Albert and the Cosby Kids",
+      "imageFile": "https://image.tmdb.org/t/p/original/f3kClXCfyDibYXpdUAxQmtCaKQB.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/fat-albert-and-the-cosby-kids.webp",
+      "imageCredit": "Fat Albert and the Cosby Kids (1972) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/13914",
+      "meta": {
+        "years": "1972-1985",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "schoolhouse-rock",
+      "name": "Schoolhouse Rock!",
+      "imageFile": "https://image.tmdb.org/t/p/original/4HCCVNl90rdcv1SJXCbktmVHTt4.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/schoolhouse-rock.webp",
+      "imageCredit": "Schoolhouse Rock! (1973) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/10077",
+      "meta": {
+        "years": "1973-2009",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "pee-wee-s-playhouse",
+      "name": "Pee-wee's Playhouse",
+      "imageFile": "https://image.tmdb.org/t/p/original/whb9VJJdDlRjJLrRrQl1NkyD3Dc.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/pee-wee-s-playhouse.webp",
+      "imageCredit": "Pee-wee's Playhouse (1986) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4612",
+      "meta": {
+        "years": "1986-1990",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "saved-by-the-bell",
+      "name": "Saved by the Bell",
+      "imageFile": "https://image.tmdb.org/t/p/original/9YC576fs6XQR2pfPDJn4kcmG8T5.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/saved-by-the-bell.webp",
+      "imageCredit": "Saved by the Bell (1989) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4345",
+      "meta": {
+        "years": "1989-1993",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "pokemon",
+      "name": "Pokémon",
+      "imageFile": "https://image.tmdb.org/t/p/original/6SltxNQn0MR4PfimSAU07APqgvx.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/pokemon.webp",
+      "imageCredit": "Pokémon (1997) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/60572",
+      "meta": {
+        "years": "1999-2006",
+        "network": "Kids' WB"
+      }
+    },
+    {
+      "id": "spider-man-and-his-amazing-friends",
+      "name": "Spider-Man and His Amazing Friends",
+      "imageFile": "https://image.tmdb.org/t/p/original/4GjLlD5u8LtkF5XJ75FlPW16fHG.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/spider-man-and-his-amazing-friends.webp",
+      "imageCredit": "Spider-Man and His Amazing Friends (1981) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1269",
+      "meta": {
+        "years": "1981-1983",
+        "network": "NBC"
+      }
+    },
+    {
+      "id": "dungeons-and-dragons",
+      "name": "Dungeons & Dragons",
+      "imageFile": "https://image.tmdb.org/t/p/original/5tn1vNSYhgLAeYioZtobgfDjO5u.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/dungeons-and-dragons.webp",
+      "imageCredit": "Dungeons & Dragons (1983) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/553",
+      "meta": {
+        "years": "1983-1985",
+        "network": "CBS"
+      }
+    },
+    {
+      "id": "disney-s-adventures-of-the-gummi-bears",
+      "name": "Disney's Adventures of the Gummi Bears",
+      "imageFile": "https://image.tmdb.org/t/p/original/6bVHyql7fIA6DA7BTKw9sw4tSIx.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/disney-s-adventures-of-the-gummi-bears.webp",
+      "imageCredit": "Disney's Adventures of the Gummi Bears (1985) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1931",
+      "meta": {
+        "years": "1985-1991",
+        "network": "ABC"
+      }
+    },
+    {
+      "id": "mighty-morphin-power-rangers",
+      "name": "Mighty Morphin Power Rangers",
+      "imageFile": "https://image.tmdb.org/t/p/original/8lnX8RWeGBdEQPOvf2IKoRtKfZO.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/mighty-morphin-power-rangers.webp",
+      "imageCredit": "Power Rangers (1993) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2328",
+      "meta": {
+        "years": "1993-1996",
+        "network": "Fox Kids"
+      }
+    },
+    {
+      "id": "spider-man-the-animated-series",
+      "name": "Spider-Man: The Animated Series",
+      "imageFile": "https://image.tmdb.org/t/p/original/1BX1HZZqDoLDx9Ry4oET6dA9293.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/spider-man-the-animated-series.webp",
+      "imageCredit": "Spider-Man (1994) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/888",
+      "meta": {
+        "years": "1994-1998",
+        "network": "FOX"
+      }
+    },
+    {
+      "id": "bobby-s-world",
+      "name": "Bobby's World",
+      "imageFile": "https://image.tmdb.org/t/p/original/zrcPIkzTim0ICyc6h81LfmBSQgB.jpg",
+      "imageUrl": "img/c/saturday-morning-cartoons/bobby-s-world.webp",
+      "imageCredit": "Bobby's World (1990) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1767",
+      "meta": {
+        "years": "1990-1998",
+        "network": "FOX"
+      }
+    }
+  ]
+}

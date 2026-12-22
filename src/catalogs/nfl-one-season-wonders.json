@@ -1,0 +1,173 @@
+{
+  "id": "nfl-one-season-wonders",
+  "name": "NFL One-Season Wonders",
+  "tagline": "One magical year, then gone.",
+  "subcategories": [
+    "athletes-legends"
+  ],
+  "searchHint": "American football player",
+  "items": [
+    {
+      "id": "peyton-hillis",
+      "name": "Peyton Hillis",
+      "wiki": "Peyton Hillis",
+      "imageFile": "Peyton_Hillis_2012.JPG",
+      "imageUrl": "img/c/nfl-one-season-wonders/peyton-hillis.webp",
+      "imageCredit": "Jeffrey Beall / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peyton_Hillis_2012.JPG",
+      "meta": {
+        "season": "2010, Browns",
+        "stat": "1,177 rush yds, 13 TDs, Madden cover"
+      }
+    },
+    {
+      "id": "drew-bennett",
+      "name": "Drew Bennett",
+      "wiki": "Drew Bennett",
+      "meta": {
+        "season": "2004, Titans",
+        "stat": "1,247 yds, 11 TD catches"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "tim-tebow",
+      "name": "Tim Tebow",
+      "wiki": "Tim Tebow",
+      "imageFile": "Tim_Tebow_Denver_Sports_Authority_Field_2012-01-01.jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/tim-tebow.webp",
+      "imageCredit": "Clemed / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tim_Tebow_Denver_Sports_Authority_Field_2012-01-01.jpg",
+      "meta": {
+        "season": "2011, Broncos",
+        "stat": "Tebowmania, OT playoff win"
+      }
+    },
+    {
+      "id": "matt-flynn",
+      "name": "Matt Flynn",
+      "wiki": "Matt Flynn (American football)",
+      "imageFile": "Matt_Flynn1.jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/matt-flynn.webp",
+      "imageCredit": "Gabriel Cervantes / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Matt_Flynn1.jpg",
+      "meta": {
+        "season": "2011, Packers",
+        "stat": "480 yds, 6 TDs in one game"
+      }
+    },
+    {
+      "id": "robert-griffin-iii",
+      "name": "Robert Griffin III",
+      "wiki": "Robert Griffin III",
+      "imageFile": "Robert_Griffin_III_2022.jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/robert-griffin-iii.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Robert_Griffin_III_2022.jpg",
+      "meta": {
+        "season": "2012, Washington",
+        "stat": "Offensive Rookie of the Year"
+      }
+    },
+    {
+      "id": "nick-foles",
+      "name": "Nick Foles",
+      "wiki": "Nick Foles",
+      "imageFile": "Nick_Foles_Philadelphia_Eagles_Super_Bowl_LII_Victory_Parade_(40140602902)_(cropped1).jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/nick-foles.webp",
+      "imageCredit": "Governor Tom Wolf from Harrisburg, PA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nick_Foles_Philadelphia_Eagles_Super_Bowl_LII_Victory_Parade_(40140602902)_(cropped1).jpg",
+      "meta": {
+        "season": "2013, Eagles",
+        "stat": "27 TDs, 2 INTs"
+      }
+    },
+    {
+      "id": "david-tyree",
+      "name": "David Tyree",
+      "wiki": "David Tyree",
+      "imageFile": "Tyree_Head_Catch_(2245527996)_(cropped).jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/david-tyree.webp",
+      "imageCredit": "Ted Kerwin / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tyree_Head_Catch_(2245527996)_(cropped).jpg",
+      "meta": {
+        "season": "2007, Giants",
+        "stat": "Helmet catch, Super Bowl XLII"
+      }
+    },
+    {
+      "id": "jamal-anderson",
+      "name": "Jamal Anderson",
+      "wiki": "Jamal Anderson",
+      "imageFile": "JamalAnderson.jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/jamal-anderson.webp",
+      "imageCredit": "Chrisjnelson at en.wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JamalAnderson.jpg",
+      "meta": {
+        "season": "1998, Falcons",
+        "stat": "1,846 rush yds, the Dirty Bird"
+      }
+    },
+    {
+      "id": "steve-slaton",
+      "name": "Steve Slaton",
+      "wiki": "Steve Slaton",
+      "imageFile": "Steve_Slaton.JPG",
+      "imageUrl": "img/c/nfl-one-season-wonders/steve-slaton.webp",
+      "imageCredit": "Jeffrey Beall / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Steve_Slaton.JPG",
+      "meta": {
+        "season": "2008, Texans",
+        "stat": "1,282 rush yds as a rookie"
+      }
+    },
+    {
+      "id": "derek-anderson",
+      "name": "Derek Anderson",
+      "wiki": "Derek Anderson (American football)",
+      "imageFile": "Derek_Anderson_Panthers_2014.jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/derek-anderson.webp",
+      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Derek_Anderson_Panthers_2014.jpg",
+      "meta": {
+        "season": "2007, Browns",
+        "stat": "29 TD passes, Pro Bowl"
+      }
+    },
+    {
+      "id": "larry-johnson-american-football",
+      "name": "Larry Johnson",
+      "wiki": "Larry Johnson (American football coach)",
+      "imageFile": "Larry_Johnson_KC_Chiefs.jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/larry-johnson-american-football.webp",
+      "imageCredit": "gamerscoreblog, edited by anetode / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Larry_Johnson_KC_Chiefs.jpg",
+      "meta": {
+        "season": "2006, Chiefs",
+        "stat": "1,789 rush yds, 416 carries"
+      }
+    },
+    {
+      "id": "ickey-woods",
+      "name": "Ickey Woods",
+      "wiki": "Ickey Woods",
+      "imageFile": "Ickey_Woods.jpg",
+      "imageUrl": "img/c/nfl-one-season-wonders/ickey-woods.webp",
+      "imageCredit": "U.S. Navy photo by Photographer’s Mate 3rd Class Summer M. Anderson. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ickey_Woods.jpg",
+      "meta": {
+        "season": "1988, Bengals",
+        "stat": "15 TDs, the Ickey Shuffle"
+      }
+    },
+    {
+      "id": "javon-walker",
+      "name": "Javon Walker",
+      "imageUrl": "",
+      "meta": {
+        "season": "2004, Packers",
+        "stat": "1,382 yds, 12 TDs"
+      }
+    }
+  ]
+}

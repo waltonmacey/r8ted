@@ -1,0 +1,271 @@
+{
+  "id": "fantasy-football-legends",
+  "name": "Fantasy Football Legends",
+  "tagline": "The seasons that won your league.",
+  "subcategories": [
+    "athletes-legends"
+  ],
+  "searchHint": "American football player",
+  "items": [
+    {
+      "id": "ladainian-tomlinson",
+      "name": "LaDainian Tomlinson",
+      "wiki": "LaDainian Tomlinson",
+      "imageFile": "LaDainian_Tomlinson_2017_closeup.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/ladainian-tomlinson.webp",
+      "imageCredit": "original: U.S. Navy MC2 Jesse Monford on behalf of Naval Surface Warriorsderivative: Diddykong1130 / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LaDainian_Tomlinson_2017_closeup.jpg",
+      "meta": {
+        "season": "2006, Chargers",
+        "stat": "31 TDs, 1,815 rush yds"
+      }
+    },
+    {
+      "id": "marshall-faulk",
+      "name": "Marshall Faulk",
+      "wiki": "Marshall Faulk",
+      "imageFile": "Marshall_Faulk_by_Gage_Skidmore.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/marshall-faulk.webp",
+      "imageCredit": "Gage Skidmore / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marshall_Faulk_by_Gage_Skidmore.jpg",
+      "meta": {
+        "season": "2000, Rams",
+        "stat": "26 TDs, 2,189 scrimmage yds"
+      }
+    },
+    {
+      "id": "priest-holmes",
+      "name": "Priest Holmes",
+      "wiki": "Priest Holmes",
+      "imageFile": "Priest_Holmes_speaks_with_soldiers_CROPPED.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/priest-holmes.webp",
+      "imageCredit": "Priest_Holmes_speaks_with_soldiers.jpg: Steve Elliott derivative work: Delaywaves talk • contribs / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Priest_Holmes_speaks_with_soldiers_CROPPED.jpg",
+      "meta": {
+        "season": "2002, Chiefs",
+        "stat": "24 TDs, 2,287 scrimmage yds"
+      }
+    },
+    {
+      "id": "randy-moss",
+      "name": "Randy Moss",
+      "wiki": "Randy Moss",
+      "imageFile": "Randy_Moss_2016.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/randy-moss.webp",
+      "imageCredit": "Keith Allison / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Randy_Moss_2016.jpg",
+      "meta": {
+        "season": "2007, Patriots",
+        "stat": "23 TD catches"
+      }
+    },
+    {
+      "id": "chris-johnson-running-back",
+      "name": "Chris Johnson",
+      "wiki": "Chris Johnson (running back)",
+      "imageFile": "Chris_Johnson_sitting_on_his_helmet_(cropped).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/chris-johnson-running-back.webp",
+      "imageCredit": "AJ Guel / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chris_Johnson_sitting_on_his_helmet_(cropped).jpg",
+      "meta": {
+        "season": "2009, Titans",
+        "stat": "2,006 rush yds"
+      }
+    },
+    {
+      "id": "michael-vick",
+      "name": "Michael Vick",
+      "wiki": "Michael Vick",
+      "imageFile": "Michael_vick_2017_(cropped).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/michael-vick.webp",
+      "imageCredit": "Mass Communication Specialist 2nd Class Justin Wolpert of SURFLANT / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Michael_vick_2017_(cropped).jpg",
+      "meta": {
+        "season": "2010, Eagles",
+        "stat": "3,018 pass, 676 rush yds"
+      }
+    },
+    {
+      "id": "peyton-manning",
+      "name": "Peyton Manning",
+      "wiki": "Peyton Manning",
+      "imageFile": "Peyton_Manning_(51665689271).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/peyton-manning.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peyton_Manning_(51665689271).jpg",
+      "meta": {
+        "season": "2013, Broncos",
+        "stat": "55 TD passes, 5,477 yds"
+      }
+    },
+    {
+      "id": "christian-mccaffrey",
+      "name": "Christian McCaffrey",
+      "wiki": "Christian McCaffrey",
+      "imageFile": "Christian_McCaffrey_2019.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/christian-mccaffrey.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Christian_McCaffrey_2019.jpg",
+      "meta": {
+        "season": "2019, Panthers",
+        "stat": "2,392 scrimmage yds, 116 catches"
+      }
+    },
+    {
+      "id": "patrick-mahomes",
+      "name": "Patrick Mahomes",
+      "wiki": "Patrick Mahomes",
+      "imageFile": "Patrick_Mahomes_(51615475056).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/patrick-mahomes.webp",
+      "imageCredit": "All-Pro Reels from District of Columbia, USA / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Patrick_Mahomes_(51615475056).jpg",
+      "meta": {
+        "season": "2018, Chiefs",
+        "stat": "50 TD passes, 5,097 yds"
+      }
+    },
+    {
+      "id": "tom-brady",
+      "name": "Tom Brady",
+      "wiki": "Tom Brady",
+      "imageFile": "25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/tom-brady.webp",
+      "imageCredit": "Barcex / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg",
+      "meta": {
+        "season": "2007, Patriots",
+        "stat": "50 TD passes"
+      }
+    },
+    {
+      "id": "calvin-johnson",
+      "name": "Calvin Johnson",
+      "wiki": "Calvin Johnson",
+      "imageFile": "Calvin_Johnson_by_Gage_Skidmore.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/calvin-johnson.webp",
+      "imageCredit": "Gage Skidmore / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Calvin_Johnson_by_Gage_Skidmore.jpg",
+      "meta": {
+        "season": "2012, Lions",
+        "stat": "1,964 receiving yds"
+      }
+    },
+    {
+      "id": "adrian-peterson",
+      "name": "Adrian Peterson",
+      "wiki": "Adrian Peterson",
+      "imageFile": "Adrian_Peterson_2026_(cropped).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/adrian-peterson.webp",
+      "imageCredit": "2C2K Photography / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Adrian_Peterson_2026_(cropped).jpg",
+      "meta": {
+        "season": "2012, Vikings",
+        "stat": "2,097 rush yds"
+      }
+    },
+    {
+      "id": "shaun-alexander",
+      "name": "Shaun Alexander",
+      "wiki": "Shaun Alexander",
+      "imageFile": "Shaun_Alexander_2006.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/shaun-alexander.webp",
+      "imageCredit": "Tom McDonald, Jason Fierle. / CC BY-SA 2.5 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shaun_Alexander_2006.jpg",
+      "meta": {
+        "season": "2005, Seahawks",
+        "stat": "28 TDs, 1,880 rush yds"
+      }
+    },
+    {
+      "id": "jerry-rice",
+      "name": "Jerry Rice",
+      "wiki": "Jerry Rice",
+      "imageFile": "Super_Bowl_44_Miami_Florida_NFL_Network_South_Beach_Set_Deon_Sanders_interviews_Jerry_Rice_(4331549867)_(cropped)_-_Jerry_Rice.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/jerry-rice.webp",
+      "imageCredit": "Anthony Quintano from Honolulu, HI, United States / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Super_Bowl_44_Miami_Florida_NFL_Network_South_Beach_Set_Deon_Sanders_interviews_Jerry_Rice_(4331549867)_(cropped)_-_Jerry_Rice.jpg",
+      "meta": {
+        "season": "1995, 49ers",
+        "stat": "1,848 receiving yds"
+      }
+    },
+    {
+      "id": "lamar-jackson",
+      "name": "Lamar Jackson",
+      "wiki": "Lamar Jackson",
+      "imageFile": "149th_Preakness_(53731145142)_(cropped).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/lamar-jackson.webp",
+      "imageCredit": "Maryland GovPics / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:149th_Preakness_(53731145142)_(cropped).jpg",
+      "meta": {
+        "season": "2019, Ravens",
+        "stat": "36 TD passes, 1,206 rush yds"
+      }
+    },
+    {
+      "id": "cooper-kupp",
+      "name": "Cooper Kupp",
+      "wiki": "Cooper Kupp",
+      "imageFile": "Cooper_Kupp.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/cooper-kupp.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cooper_Kupp.jpg",
+      "meta": {
+        "season": "2021, Rams",
+        "stat": "145 catches, 1,947 yds, 16 TDs"
+      }
+    },
+    {
+      "id": "terrell-davis",
+      "name": "Terrell Davis",
+      "wiki": "Terrell Davis",
+      "imageFile": "Terrell_Davis_1-31-05_050131-N-8102J-020.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/terrell-davis.webp",
+      "imageCredit": "Photographer's Mate 1st Class Aviation Warfare Systems Operator Toiete Jackson, USAF / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Terrell_Davis_1-31-05_050131-N-8102J-020.jpg",
+      "meta": {
+        "season": "1998, Broncos",
+        "stat": "2,008 rush yds"
+      }
+    },
+    {
+      "id": "eric-dickerson",
+      "name": "Eric Dickerson",
+      "wiki": "Eric Dickerson",
+      "imageFile": "Eric_Dickerson.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/eric-dickerson.webp",
+      "imageCredit": "Master Sgt. Cohen A. Young / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eric_Dickerson.jpg",
+      "meta": {
+        "season": "1984, Rams",
+        "stat": "2,105 rush yds"
+      }
+    },
+    {
+      "id": "dan-marino",
+      "name": "Dan Marino",
+      "wiki": "Dan Marino",
+      "imageFile": "Danmarino.jpg",
+      "imageUrl": "img/c/fantasy-football-legends/dan-marino.webp",
+      "imageCredit": "Unknown author / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Danmarino.jpg",
+      "meta": {
+        "season": "1984, Dolphins",
+        "stat": "48 TD passes, 5,084 yds"
+      }
+    },
+    {
+      "id": "derrick-henry",
+      "name": "Derrick Henry",
+      "wiki": "Derrick Henry",
+      "imageFile": "Derrick_Henry_OCT2022_(cropped).jpg",
+      "imageUrl": "img/c/fantasy-football-legends/derrick-henry.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Derrick_Henry_OCT2022_(cropped).jpg",
+      "meta": {
+        "season": "2020, Titans",
+        "stat": "2,027 rush yds"
+      }
+    }
+  ]
+}
