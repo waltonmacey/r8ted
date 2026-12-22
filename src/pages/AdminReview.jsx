@@ -117,6 +117,7 @@ export default function AdminReview() {
           <span><strong className="text-on-surface">{counts.ungraded}</strong> ungraded</span>
           <span><strong className="text-tertiary">{counts.flagged}</strong> flagged</span>
           <span><strong className="text-on-surface">{counts.hidden}</strong> hidden on site</span>
+          <CopyReviews rows={rows} />
         </p>
       </div>
       {error && <p className="mt-3 font-body text-sm text-error" role="alert">{error}</p>}
@@ -353,5 +354,39 @@ function ReviewRow({ row, save }) {
         ))}
       </ul>
     </section>
+  )
+}
+
+// Copies every reviewed list (grade, flags, note) as plain text, to paste into
+// a Claude session: the reviews live in Firestore, which only the admin can read.
+function CopyReviews({ rows }) {
+  const [done, setDone] = useState('')
+  const reviewed = rows.filter((r) => r.review && (r.review.grade || r.review.flags?.length || r.review.note))
+  async function copy() {
+    const text = [
+      `R8ted list reviews, copied ${new Date().toISOString().slice(0, 16)} (${reviewed.length} lists)`,
+      ...reviewed.map(({ c, place, review }) =>
+        [
+          `\n## ${c.name} [${c.id}] ${place.domain.name} > ${place.sub.name}`,
+          `grade: ${review.grade || '-'}`,
+          review.flags?.length ? `flags: ${review.flags.join(', ')}` : null,
+          review.note ? `note: ${review.note}` : null,
+        ]
+          .filter(Boolean)
+          .join('\n'),
+      ),
+    ].join('\n')
+    try {
+      await navigator.clipboard.writeText(text)
+      setDone(`Copied ${reviewed.length}`)
+    } catch {
+      setDone('Copy failed')
+    }
+    setTimeout(() => setDone(''), 2500)
+  }
+  return (
+    <button onClick={copy} disabled={!reviewed.length} className="focus-ring font-semibold text-on-surface underline underline-offset-2 disabled:opacity-40">
+      {done || 'Copy reviews for Claude'}
+    </button>
   )
 }
