@@ -1,0 +1,241 @@
+{
+  "id": "pokemon-games",
+  "name": "Pokémon Games",
+  "tagline": "Gotta rank them all.",
+  "subcategories": [
+    "gaming-nostalgia"
+  ],
+  "items": [
+    {
+      "id": "pokemon-red-and-blue",
+      "name": "Pokémon Red & Blue",
+      "imageFile": "own:39224fa78f7f.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-red-and-blue.webp",
+      "imageCredit": "Pokémon Red, Blue, Yellow / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-red",
+      "meta": {
+        "year": "1996",
+        "platform": "Game Boy"
+      }
+    },
+    {
+      "id": "pokemon-gold-and-silver",
+      "name": "Pokémon Gold & Silver",
+      "meta": {
+        "year": "1999",
+        "platform": "Game Boy Color"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pokemon-crystal",
+      "name": "Pokémon Crystal",
+      "meta": {
+        "year": "2000",
+        "platform": "Game Boy Color"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pokemon-ruby-and-sapphire",
+      "name": "Pokémon Ruby & Sapphire",
+      "meta": {
+        "year": "2002",
+        "platform": "Game Boy Advance"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pokemon-firered-and-leafgreen",
+      "name": "Pokémon FireRed & LeafGreen",
+      "imageFile": "own:0cee7c338d5d.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-firered-and-leafgreen.webp",
+      "imageCredit": "Pokémon FireRed, LeafGreen / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-firered",
+      "meta": {
+        "year": "2004",
+        "platform": "Game Boy Advance"
+      }
+    },
+    {
+      "id": "pokemon-emerald",
+      "name": "Pokémon Emerald",
+      "imageFile": "own:3cdc64611d7f.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-emerald.webp",
+      "imageCredit": "Pokémon Ruby, Sapphire, Emerald / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-ruby",
+      "meta": {
+        "year": "2004",
+        "platform": "Game Boy Advance"
+      }
+    },
+    {
+      "id": "pokemon-diamond-and-pearl",
+      "name": "Pokémon Diamond & Pearl",
+      "imageFile": "own:79f73fffdca9.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-diamond-and-pearl.webp",
+      "imageCredit": "Pokémon Diamond, Pearl / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-pearl",
+      "meta": {
+        "year": "2006",
+        "platform": "Nintendo DS"
+      }
+    },
+    {
+      "id": "pokemon-platinum",
+      "name": "Pokémon Platinum",
+      "meta": {
+        "year": "2008",
+        "platform": "Nintendo DS"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pokemon-heartgold-and-soulsilver",
+      "name": "Pokémon HeartGold & SoulSilver",
+      "imageFile": "own:5be69e22e49b.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-heartgold-and-soulsilver.webp",
+      "imageCredit": "Pokémon HeartGold, SoulSilver / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-heartgold-version",
+      "meta": {
+        "year": "2009",
+        "platform": "Nintendo DS"
+      }
+    },
+    {
+      "id": "pokemon-black-and-white",
+      "name": "Pokémon Black & White",
+      "imageFile": "own:091673b8983a.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-black-and-white.webp",
+      "imageCredit": "Pokémon Black, White / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-black-version",
+      "meta": {
+        "year": "2010",
+        "platform": "Nintendo DS"
+      }
+    },
+    {
+      "id": "pokemon-black-2-and-white-2",
+      "name": "Pokémon Black 2 & White 2",
+      "imageFile": "own:c3af6588eddf.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-black-2-and-white-2.webp",
+      "imageCredit": "Pokémon Black 2, White 2 / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-white-version-2",
+      "meta": {
+        "year": "2012",
+        "platform": "Nintendo DS"
+      }
+    },
+    {
+      "id": "pokemon-x-and-y",
+      "name": "Pokémon X & Y",
+      "imageFile": "own:86df339dff7b.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-x-and-y.webp",
+      "imageCredit": "Pokémon X, Y / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-y",
+      "meta": {
+        "year": "2013",
+        "platform": "Nintendo 3DS"
+      }
+    },
+    {
+      "id": "pokemon-omega-ruby-and-alpha-sapphire",
+      "name": "Pokémon Omega Ruby & Alpha Sapphire",
+      "meta": {
+        "year": "2014",
+        "platform": "Nintendo 3DS"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pokemon-sun-and-moon",
+      "name": "Pokémon Sun & Moon",
+      "meta": {
+        "year": "2016",
+        "platform": "Nintendo 3DS"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pokemon-ultra-sun-and-ultra-moon",
+      "name": "Pokémon Ultra Sun & Ultra Moon",
+      "meta": {
+        "year": "2017",
+        "platform": "Nintendo 3DS"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "pokemon-let-s-go-pikachu-and-eevee",
+      "name": "Pokémon: Let's Go, Pikachu! & Eevee!",
+      "imageFile": "own:a5ca126b7d04.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-let-s-go-pikachu-and-eevee.webp",
+      "imageCredit": "Pokémon: Let's Go, Pikachu! and Eevee! / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemontm-lets-go-pikachu-eevee",
+      "meta": {
+        "year": "2018",
+        "platform": "Nintendo Switch"
+      }
+    },
+    {
+      "id": "pokemon-sword-and-shield",
+      "name": "Pokémon Sword & Shield",
+      "imageFile": "own:115e343ec563.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-sword-and-shield.webp",
+      "imageCredit": "Pokémon Sword and Shield / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-2019",
+      "meta": {
+        "year": "2019",
+        "platform": "Nintendo Switch"
+      }
+    },
+    {
+      "id": "pokemon-brilliant-diamond-and-shining-pearl",
+      "name": "Pokémon Brilliant Diamond & Shining Pearl",
+      "imageFile": "own:bef8270d80b4.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-brilliant-diamond-and-shining-pearl.webp",
+      "imageCredit": "Pokémon Brilliant Diamond, Shining Pearl / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-diamond-pearl-2021",
+      "meta": {
+        "year": "2021",
+        "platform": "Nintendo Switch"
+      }
+    },
+    {
+      "id": "pokemon-legends-arceus",
+      "name": "Pokémon Legends: Arceus",
+      "imageFile": "own:79e2f05c9f9f.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-legends-arceus.webp",
+      "imageCredit": "Pokémon Legends: Arceus / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-legends-arceus",
+      "meta": {
+        "year": "2022",
+        "platform": "Nintendo Switch"
+      }
+    },
+    {
+      "id": "pokemon-scarlet-and-violet",
+      "name": "Pokémon Scarlet & Violet",
+      "imageFile": "own:6f0c8024b8cd.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-scarlet-and-violet.webp",
+      "imageCredit": "Pokémon Scarlet and Violet / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-scarletviolet",
+      "meta": {
+        "year": "2022",
+        "platform": "Nintendo Switch"
+      }
+    },
+    {
+      "id": "pokemon-legends-z-a",
+      "name": "Pokémon Legends: Z-A",
+      "imageFile": "own:aebd390bd843.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-legends-z-a.webp",
+      "imageCredit": "Pokémon Legends: Z-A / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-legends-z-a",
+      "meta": {
+        "year": "2025",
+        "platform": "Nintendo Switch"
+      }
+    }
+  ]
+}

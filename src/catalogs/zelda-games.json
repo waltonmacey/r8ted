@@ -5,16 +5,15 @@
   "subcategories": [
     "gaming-nostalgia"
   ],
-  "grade": "D",
   "items": [
     {
       "id": "the-legend-of-zelda",
       "name": "The Legend of Zelda",
       "wiki": "The Legend of Zelda",
-      "imageFile": "Zelda_2017.svg",
+      "imageFile": "own:925f86a3ab19.jpeg",
       "imageUrl": "img/c/zelda-games/the-legend-of-zelda.webp",
-      "imageCredit": "Nintendo / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Zelda_2017.svg",
+      "imageCredit": "The Legend of Zelda / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda",
       "meta": {
         "year": "1986",
         "platform": "NES"
@@ -23,101 +22,134 @@
     {
       "id": "zelda-ii-the-adventure-of-link",
       "name": "Zelda II: The Adventure of Link",
+      "imageFile": "own:b69685d77e96.jpeg",
+      "imageUrl": "img/c/zelda-games/zelda-ii-the-adventure-of-link.webp",
+      "imageCredit": "Zelda II: The Adventure of Link / via RAWG",
+      "imageSource": "https://rawg.io/games/zelda-ii-the-adventure-of-link-2",
       "meta": {
         "year": "1987",
         "platform": "NES"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "a-link-to-the-past",
       "name": "A Link to the Past",
+      "imageFile": "own:fca7c05d7edd.jpeg",
+      "imageUrl": "img/c/zelda-games/a-link-to-the-past.webp",
+      "imageCredit": "The Legend of Zelda: A Link to the Past / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-a-link-to-the-past",
       "meta": {
         "year": "1991",
         "platform": "SNES"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "link-s-awakening",
       "name": "Link's Awakening",
+      "imageFile": "own:8eec7bb48163.jpeg",
+      "imageUrl": "img/c/zelda-games/link-s-awakening.webp",
+      "imageCredit": "The Legend of Zelda: Link's Awakening (2019) / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-links-awakening",
       "meta": {
         "year": "1993",
         "platform": "Game Boy"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "ocarina-of-time",
       "name": "Ocarina of Time",
+      "imageFile": "own:cba71b470d6b.jpeg",
+      "imageUrl": "img/c/zelda-games/ocarina-of-time.webp",
+      "imageCredit": "The Legend of Zelda: Ocarina of Time / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-ocarina-of-time",
       "meta": {
         "year": "1998",
         "platform": "Nintendo 64"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "majora-s-mask",
       "name": "Majora's Mask",
+      "imageFile": "own:9520ee1bb199.jpeg",
+      "imageUrl": "img/c/zelda-games/majora-s-mask.webp",
+      "imageCredit": "The Legend of Zelda: Majora's Mask / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-majoras-mask",
       "meta": {
         "year": "2000",
         "platform": "Nintendo 64"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-wind-waker",
       "name": "The Wind Waker",
+      "imageFile": "own:9185a573a3b3.jpeg",
+      "imageUrl": "img/c/zelda-games/the-wind-waker.webp",
+      "imageCredit": "The Legend of Zelda: The Wind Waker / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-the-wind-waker",
       "meta": {
         "year": "2002",
         "platform": "GameCube"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "twilight-princess",
       "name": "Twilight Princess",
+      "imageFile": "own:75bd92b8b14c.jpeg",
+      "imageUrl": "img/c/zelda-games/twilight-princess.webp",
+      "imageCredit": "The Legend of Zelda: Twilight Princess / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-twilight-princess",
       "meta": {
         "year": "2006",
         "platform": "GameCube / Wii"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "skyward-sword",
       "name": "Skyward Sword",
+      "imageFile": "own:6f7f4a33e33f.jpeg",
+      "imageUrl": "img/c/zelda-games/skyward-sword.webp",
+      "imageCredit": "The Legend of Zelda: Skyward Sword / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-skyward-sword",
       "meta": {
         "year": "2011",
         "platform": "Wii"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "a-link-between-worlds",
       "name": "A Link Between Worlds",
+      "imageFile": "own:75b048a763ae.jpeg",
+      "imageUrl": "img/c/zelda-games/a-link-between-worlds.webp",
+      "imageCredit": "The Legend of Zelda: A Link Between Worlds / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-a-link-between-worlds",
       "meta": {
         "year": "2013",
         "platform": "Nintendo 3DS"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "breath-of-the-wild",
       "name": "Breath of the Wild",
+      "imageFile": "own:2854df8a7249.jpeg",
+      "imageUrl": "img/c/zelda-games/breath-of-the-wild.webp",
+      "imageCredit": "The Legend of Zelda: Breath of the Wild / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-breath-of-the-wild",
       "meta": {
         "year": "2017",
         "platform": "Switch / Wii U"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "tears-of-the-kingdom",
       "name": "Tears of the Kingdom",
+      "imageFile": "own:58aa0432d069.jpeg",
+      "imageUrl": "img/c/zelda-games/tears-of-the-kingdom.webp",
+      "imageCredit": "The Legend of Zelda: Tears of the Kingdom / via RAWG",
+      "imageSource": "https://rawg.io/games/the-legend-of-zelda-breath-of-the-wild-sequel",
       "meta": {
         "year": "2023",
         "platform": "Switch"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }
