@@ -10,110 +10,146 @@
     {
       "id": "illmatic",
       "name": "Illmatic",
+      "imageFile": "https://coverartarchive.org/release-group/28298e2c-4d70-3eed-a0f5-a3280c662b3d/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/illmatic.webp",
+      "imageCredit": "Illmatic by Nas cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/28298e2c-4d70-3eed-a0f5-a3280c662b3d",
       "meta": {
         "artist": "Nas",
         "year": "1994"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-chronic",
       "name": "The Chronic",
+      "imageFile": "https://coverartarchive.org/release-group/ad444843-7160-33d7-b0c9-fc99f2c14a99/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/the-chronic.webp",
+      "imageCredit": "The Chronic by Dr. Dre cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/ad444843-7160-33d7-b0c9-fc99f2c14a99",
       "meta": {
         "artist": "Dr. Dre",
         "year": "1992"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "ready-to-die",
       "name": "Ready to Die",
+      "imageFile": "https://coverartarchive.org/release-group/5afcfeac-118a-35e6-af0d-35ec9003354d/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/ready-to-die.webp",
+      "imageCredit": "Ready to Die by The Notorious B.I.G. cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/5afcfeac-118a-35e6-af0d-35ec9003354d",
       "meta": {
         "artist": "The Notorious B.I.G.",
         "year": "1994"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "good-kid-m-a-a-d-city",
       "name": "good kid, m.A.A.d city",
+      "imageFile": "https://coverartarchive.org/release-group/499c19c8-0dab-4824-884b-6191d145e95b/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/good-kid-m-a-a-d-city.webp",
+      "imageCredit": "good kid, m.A.A.d city by Kendrick Lamar cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/499c19c8-0dab-4824-884b-6191d145e95b",
       "meta": {
         "artist": "Kendrick Lamar",
         "year": "2012"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-blueprint",
       "name": "The Blueprint",
+      "imageFile": "https://coverartarchive.org/release-group/11ae8c9c-27c1-3308-9761-edb87c8f54ea/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/the-blueprint.webp",
+      "imageCredit": "The Blueprint by Jay-Z cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/11ae8c9c-27c1-3308-9761-edb87c8f54ea",
       "meta": {
         "artist": "Jay-Z",
         "year": "2001"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "enter-the-wu-tang-36-chambers",
       "name": "Enter the Wu-Tang (36 Chambers)",
+      "imageFile": "https://coverartarchive.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/enter-the-wu-tang-36-chambers.webp",
+      "imageCredit": "Enter the Wu‐Tang (36 Chambers) by Wu-Tang Clan cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9",
       "meta": {
         "artist": "Wu-Tang Clan",
         "year": "1993"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-marshall-mathers-lp",
       "name": "The Marshall Mathers LP",
+      "imageFile": "https://coverartarchive.org/release-group/b0fa91c8-0996-38f1-ab84-797f58d7c4eb/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/the-marshall-mathers-lp.webp",
+      "imageCredit": "The Marshall Mathers LP by Eminem cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/b0fa91c8-0996-38f1-ab84-797f58d7c4eb",
       "meta": {
         "artist": "Eminem",
         "year": "2000"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "aquemini",
       "name": "Aquemini",
+      "imageFile": "https://coverartarchive.org/release-group/eb655897-6cc5-3fc1-b9ed-5008eb80c682/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/aquemini.webp",
+      "imageCredit": "Aquemini by OutKast cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/eb655897-6cc5-3fc1-b9ed-5008eb80c682",
       "meta": {
         "artist": "OutKast",
         "year": "1998"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "my-beautiful-dark-twisted-fantasy",
       "name": "My Beautiful Dark Twisted Fantasy",
+      "imageFile": "https://coverartarchive.org/release-group/5d6e21e1-deb5-428e-bb42-c2a567f3619b/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/my-beautiful-dark-twisted-fantasy.webp",
+      "imageCredit": "My Beautiful Dark Twisted Fantasy by Kanye West cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/5d6e21e1-deb5-428e-bb42-c2a567f3619b",
       "meta": {
         "artist": "Kanye West",
         "year": "2010"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "paid-in-full",
       "name": "Paid in Full",
+      "imageFile": "https://coverartarchive.org/release-group/e124668d-731c-3d2f-bd38-facf91df5e27/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/paid-in-full.webp",
+      "imageCredit": "Paid in Full by Eric B. & Rakim cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/e124668d-731c-3d2f-bd38-facf91df5e27",
       "meta": {
         "artist": "Eric B. & Rakim",
         "year": "1987"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "all-eyez-on-me",
       "name": "All Eyez on Me",
+      "imageFile": "https://coverartarchive.org/release-group/e2621417-9236-36b4-9f9e-376c416dc4b0/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/all-eyez-on-me.webp",
+      "imageCredit": "All Eyez on Me by 2Pac cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/e2621417-9236-36b4-9f9e-376c416dc4b0",
       "meta": {
         "artist": "2Pac",
         "year": "1996"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "to-pimp-a-butterfly",
       "name": "To Pimp a Butterfly",
+      "imageFile": "https://coverartarchive.org/release-group/d9103c72-3807-4378-9ce7-b6f3e8fdd547/front-1200",
+      "imageUrl": "img/c/hip-hop-albums/to-pimp-a-butterfly.webp",
+      "imageCredit": "To Pimp a Butterfly by Kendrick Lamar cover / via Cover Art Archive",
+      "imageSource": "https://musicbrainz.org/release-group/d9103c72-3807-4378-9ce7-b6f3e8fdd547",
       "meta": {
         "artist": "Kendrick Lamar",
         "year": "2015"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

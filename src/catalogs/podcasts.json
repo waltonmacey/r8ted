@@ -10,29 +10,35 @@
     {
       "id": "the-joe-rogan-experience",
       "name": "The Joe Rogan Experience",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ed/2c/28/ed2c28d6-d22d-e888-f961-03c8f0e54998/mza_14998430693762801306.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/the-joe-rogan-experience.webp",
+      "imageCredit": "The Joe Rogan Experience cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272?uo=4",
       "meta": {
         "host": "Joe Rogan",
         "started": "2009"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "serial",
       "name": "Serial",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/fb/87/9afb8760-0e05-2b3e-24a2-7e14cce74570/mza_14816055607064169808.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/serial.webp",
+      "imageCredit": "Serial cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/serial/id917918570?uo=4",
       "meta": {
         "host": "Sarah Koenig",
         "started": "2014"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "this-american-life",
       "name": "This American Life",
       "wiki": "This American Life",
-      "imageFile": "This_American_Life.svg",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/73/47/b773474c-0534-4e80-480c-b00aa32f25d4/mza_3756570108403768713.png/1200x1200bb.jpg",
       "imageUrl": "img/c/podcasts/this-american-life.webp",
-      "imageCredit": "Erik Jarlsson / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:This_American_Life.svg",
+      "imageCredit": "This American Life cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138?uo=4",
       "meta": {
         "host": "Ira Glass",
         "started": "1995"
@@ -41,30 +47,35 @@
     {
       "id": "radiolab",
       "name": "Radiolab",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2b/b2/4d/2bb24d28-f3bb-916f-6bf3-9e125ba5219b/mza_4476298389845914795.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/radiolab.webp",
+      "imageCredit": "Radiolab cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/radiolab/id152249110?uo=4",
       "meta": {
         "host": "Latif Nasser / Lulu Miller",
         "started": "2002"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "hardcore-history",
       "name": "Hardcore History",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/49/b7/eb/49b7eb32-8f08-6fac-aadb-2f002131fe5f/mza_15196161972010256532.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/hardcore-history.webp",
+      "imageCredit": "Dan Carlin's Hardcore History cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/dan-carlins-hardcore-history/id173001861?uo=4",
       "meta": {
         "host": "Dan Carlin",
         "started": "2006"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "the-bill-simmons-podcast",
       "name": "The Bill Simmons Podcast",
       "wiki": "Bill Simmons",
-      "imageFile": "Connor_Schell._Bill_Simmons,_John_Dahl_and_Raúl_Garza,_May_2011_(3)_(cropped).jpg",
-      "wideFocus": 0.3,
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/1200x1200bb.jpg",
       "imageUrl": "img/c/podcasts/the-bill-simmons-podcast.webp",
-      "imageCredit": "Peabody Awards / CC BY 2.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Connor_Schell._Bill_Simmons,_John_Dahl_and_Ra%C3%BAl_Garza,_May_2011_(3)_(cropped).jpg",
+      "imageCredit": "The Bill Simmons Podcast cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613?uo=4",
       "meta": {
         "host": "Bill Simmons",
         "started": "2007"
@@ -73,40 +84,47 @@
     {
       "id": "planet-money",
       "name": "Planet Money",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/85/df/53/85df5334-0fae-28a9-2bc4-b97b81061d0e/mza_10839245066228881011.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/planet-money.webp",
+      "imageCredit": "Planet Money cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/planet-money/id290783428?uo=4",
       "meta": {
         "host": "NPR",
         "started": "2008"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "smartless",
       "name": "SmartLess",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/93/5f/b1935f9f-35be-9144-e813-626bd8dabfb4/mza_4132654708551836825.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/smartless.webp",
+      "imageCredit": "SmartLess cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/smartless/id1521578868?uo=4",
       "meta": {
         "host": "Bateman / Arnett / Hayes",
         "started": "2020"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "pardon-my-take",
       "name": "Pardon My Take",
-      "noImage": true,
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/pardon-my-take.webp",
+      "imageCredit": "Pardon My Take cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756?uo=4",
       "meta": {
         "host": "Big Cat / PFT Commenter",
         "started": "2016"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "lex-fridman-podcast",
       "name": "Lex Fridman Podcast",
       "wiki": "Lex Fridman",
-      "imageFile": "Lex_Fridman_teaching_at_MIT_in_2018.png",
-      "wideFocus": 0.32,
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/1200x1200bb.jpg",
       "imageUrl": "img/c/podcasts/lex-fridman-podcast.webp",
-      "imageCredit": "lexfridman / CC0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Lex_Fridman_teaching_at_MIT_in_2018.png",
+      "imageCredit": "Lex Fridman Podcast cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584?uo=4",
       "meta": {
         "host": "Lex Fridman",
         "started": "2018"
@@ -115,22 +133,241 @@
     {
       "id": "my-favorite-murder",
       "name": "My Favorite Murder",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/80/b1/1b80b146-8608-f76f-97e7-7a2317549c35/mza_14115126871478479568.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/my-favorite-murder.webp",
+      "imageCredit": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/my-favorite-murder-with-karen-kilgariff-and/id1074507850?uo=4",
       "meta": {
         "host": "Kilgariff / Hardstark",
         "started": "2016"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "acquired",
       "name": "Acquired",
       "wiki": "Acquired",
-      "imageFile": "Acquired_Album_Art.png",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/1200x1200bb.jpg",
       "imageUrl": "img/c/podcasts/acquired.webp",
-      "imageCredit": "ACQ, LLC / Public domain / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Acquired_Album_Art.png",
+      "imageCredit": "Acquired cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/acquired/id1050462261?uo=4",
       "meta": {
         "host": "Gilbert / Rosenthal",
+        "started": "2015"
+      }
+    },
+    {
+      "id": "the-daily",
+      "name": "The Daily",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/64/66/ab6466a9-9a7d-e20e-7a3d-bc5be37d29ce/mza_15084852813176276273.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/the-daily.webp",
+      "imageCredit": "The Daily cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736?uo=4",
+      "meta": {
+        "host": "Michael Barbaro",
+        "started": "2017"
+      }
+    },
+    {
+      "id": "crime-junkie",
+      "name": "Crime Junkie",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/8c/35/04/8c350430-2fbf-98d0-0a25-00b76550ffeb/mza_13445204151221888086.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/crime-junkie.webp",
+      "imageCredit": "Crime Junkie cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189?uo=4",
+      "meta": {
+        "host": "Ashley Flowers",
+        "started": "2017"
+      }
+    },
+    {
+      "id": "call-her-daddy",
+      "name": "Call Her Daddy",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/05/10/91/05109145-8c22-5464-1f20-aaedeab769f8/mza_10276081716633787086.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/call-her-daddy.webp",
+      "imageCredit": "Call Her Daddy cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/call-her-daddy/id1418960261?uo=4",
+      "meta": {
+        "host": "Alex Cooper",
+        "started": "2018"
+      }
+    },
+    {
+      "id": "huberman-lab",
+      "name": "Huberman Lab",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/d3/19/9ad31912-0b5a-a16e-2d7c-9fd074698b9c/mza_8994222203629500925.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/huberman-lab.webp",
+      "imageCredit": "Huberman Lab cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/huberman-lab/id1545953110?uo=4",
+      "meta": {
+        "host": "Andrew Huberman",
+        "started": "2021"
+      }
+    },
+    {
+      "id": "the-mel-robbins-podcast",
+      "name": "The Mel Robbins Podcast",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/the-mel-robbins-podcast.webp",
+      "imageCredit": "The Mel Robbins Podcast cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002?uo=4",
+      "meta": {
+        "host": "Mel Robbins",
+        "started": "2022"
+      }
+    },
+    {
+      "id": "this-past-weekend",
+      "name": "This Past Weekend",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9c/f6/5a/9cf65abb-f8db-fb7b-984f-b4276a1e8c85/mza_2107148709996282347.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/this-past-weekend.webp",
+      "imageCredit": "This Past Weekend w/ Theo Von cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/this-past-weekend-w-theo-von/id1190981360?uo=4",
+      "meta": {
+        "host": "Theo Von",
+        "started": "2016"
+      }
+    },
+    {
+      "id": "new-heights",
+      "name": "New Heights",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/ef/c6/63efc63f-e1b0-1446-4a9d-48bff56f5e49/mza_11767787270623353060.jpeg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/new-heights.webp",
+      "imageCredit": "New Heights with Jason & Travis Kelce cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/new-heights-with-jason-travis-kelce/id1643745036?uo=4",
+      "meta": {
+        "host": "Jason & Travis Kelce",
+        "started": "2022"
+      }
+    },
+    {
+      "id": "stuff-you-should-know",
+      "name": "Stuff You Should Know",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/stuff-you-should-know.webp",
+      "imageCredit": "Stuff You Should Know cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/stuff-you-should-know/id278981407?uo=4",
+      "meta": {
+        "host": "Josh Clark / Chuck Bryant",
+        "started": "2008"
+      }
+    },
+    {
+      "id": "armchair-expert",
+      "name": "Armchair Expert",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/13/8f/f0138f4b-8bc3-0a64-2c11-ef566840f60f/mza_3062409012210474882.jpeg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/armchair-expert.webp",
+      "imageCredit": "Armchair Expert with Dax Shepard cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/armchair-expert-with-dax-shepard/id1345682353?uo=4",
+      "meta": {
+        "host": "Dax Shepard",
+        "started": "2018"
+      }
+    },
+    {
+      "id": "conan-o-brien-needs-a-friend",
+      "name": "Conan O'Brien Needs a Friend",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/02/8a/c6028ab7-bffd-db83-53e4-34a4ea9bef21/mza_16944101310108746053.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/conan-o-brien-needs-a-friend.webp",
+      "imageCredit": "Conan O’Brien Needs A Friend cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/conan-obrien-needs-a-friend/id1438054347?uo=4",
+      "meta": {
+        "host": "Conan O'Brien",
+        "started": "2018"
+      }
+    },
+    {
+      "id": "the-diary-of-a-ceo",
+      "name": "The Diary of a CEO",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/the-diary-of-a-ceo.webp",
+      "imageCredit": "The Diary Of A CEO with Steven Bartlett cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644?uo=4",
+      "meta": {
+        "host": "Steven Bartlett",
+        "started": "2017"
+      }
+    },
+    {
+      "id": "freakonomics-radio",
+      "name": "Freakonomics Radio",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/f7/0c/c5/f70cc540-ce36-d96f-b111-c970aad5505c/mza_17703422762227531425.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/freakonomics-radio.webp",
+      "imageCredit": "Freakonomics Radio cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/freakonomics-radio/id354668519?uo=4",
+      "meta": {
+        "host": "Stephen Dubner",
+        "started": "2010"
+      }
+    },
+    {
+      "id": "morbid",
+      "name": "Morbid",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/morbid.webp",
+      "imageCredit": "Morbid cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/morbid/id1379959217?uo=4",
+      "meta": {
+        "host": "Urquhart / Kelley",
+        "started": "2018"
+      }
+    },
+    {
+      "id": "office-ladies",
+      "name": "Office Ladies",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/ae/ae/7eaeae69-1b09-9aa1-b15c-b9b265d60703/mza_6388951927746251149.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/office-ladies.webp",
+      "imageCredit": "Office Ladies cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/office-ladies/id1480311435?uo=4",
+      "meta": {
+        "host": "Fischer / Kinsey",
+        "started": "2019"
+      }
+    },
+    {
+      "id": "how-i-built-this",
+      "name": "How I Built This",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/15/96/f6/1596f64d-347f-87b6-b5f2-04dcc079a598/mza_10725073278164213531.jpeg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/how-i-built-this.webp",
+      "imageCredit": "How I Built This with Guy Raz cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/how-i-built-this-with-guy-raz/id1150510297?uo=4",
+      "meta": {
+        "host": "Guy Raz",
+        "started": "2016"
+      }
+    },
+    {
+      "id": "the-tim-ferriss-show",
+      "name": "The Tim Ferriss Show",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/18/39/b4/1839b420-7aff-c501-5d0d-af2842fba013/mza_6255154260686997849.jpeg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/the-tim-ferriss-show.webp",
+      "imageCredit": "The Tim Ferriss Show cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/the-tim-ferriss-show/id863897795?uo=4",
+      "meta": {
+        "host": "Tim Ferriss",
+        "started": "2014"
+      }
+    },
+    {
+      "id": "rotten-mango",
+      "name": "Rotten Mango",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/8f/fa/138ffad5-1aee-a955-b73b-6aea47b55197/mza_13457757566766616901.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/rotten-mango.webp",
+      "imageCredit": "Rotten Mango cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/rotten-mango/id1517954480?uo=4",
+      "meta": {
+        "host": "Stephanie Soo",
+        "started": "2020"
+      }
+    },
+    {
+      "id": "hidden-brain",
+      "name": "Hidden Brain",
+      "imageFile": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/18/b8/e218b838-b790-3a33-441f-c3772d9abbbf/mza_6896085647855199484.jpg/1200x1200bb.jpg",
+      "imageUrl": "img/c/podcasts/hidden-brain.webp",
+      "imageCredit": "Hidden Brain cover / via Apple Podcasts",
+      "imageSource": "https://podcasts.apple.com/us/podcast/hidden-brain/id1028908750?uo=4",
+      "meta": {
+        "host": "Shankar Vedantam",
         "started": "2015"
       }
     }
