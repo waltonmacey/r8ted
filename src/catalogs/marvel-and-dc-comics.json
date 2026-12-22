@@ -1,0 +1,250 @@
+{
+  "id": "marvel-and-dc-comics",
+  "name": "Marvel & DC Comics",
+  "tagline": "The runs and graphic novels that made the heroes.",
+  "subcategories": [
+    "books-comics"
+  ],
+  "items": [
+    {
+      "id": "watchmen",
+      "name": "Watchmen",
+      "imageFile": "https://covers.openlibrary.org/b/id/7774899-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/watchmen.webp",
+      "imageCredit": "Watchmen cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL2897798W",
+      "meta": {
+        "author": "Alan Moore",
+        "year": "1986"
+      }
+    },
+    {
+      "id": "the-dark-knight-returns",
+      "name": "The Dark Knight Returns",
+      "imageFile": "https://covers.openlibrary.org/b/id/798170-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/the-dark-knight-returns.webp",
+      "imageCredit": "The Dark Knight returns cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL3577222W",
+      "meta": {
+        "author": "Frank Miller",
+        "year": "1986"
+      }
+    },
+    {
+      "id": "batman-year-one",
+      "name": "Batman: Year One",
+      "imageFile": "https://covers.openlibrary.org/b/id/6462744-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/batman-year-one.webp",
+      "imageCredit": "Batman cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL15016298W",
+      "meta": {
+        "author": "Frank Miller",
+        "year": "1987"
+      }
+    },
+    {
+      "id": "batman-the-killing-joke",
+      "name": "Batman: The Killing Joke",
+      "imageFile": "https://covers.openlibrary.org/b/id/15250296-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/batman-the-killing-joke.webp",
+      "imageCredit": "Batman cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL2897789W",
+      "meta": {
+        "author": "Alan Moore",
+        "year": "1988"
+      }
+    },
+    {
+      "id": "batman-the-long-halloween",
+      "name": "Batman: The Long Halloween",
+      "imageFile": "https://covers.openlibrary.org/b/id/15229762-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/batman-the-long-halloween.webp",
+      "imageCredit": "Batman the Long Halloween cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL44549870W",
+      "meta": {
+        "author": "Jeph Loeb",
+        "year": "1996"
+      }
+    },
+    {
+      "id": "kingdom-come",
+      "name": "Kingdom Come",
+      "imageFile": "https://covers.openlibrary.org/b/id/798157-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/kingdom-come.webp",
+      "imageCredit": "Kingdom Come cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1646670W",
+      "meta": {
+        "author": "Mark Waid",
+        "year": "1996"
+      }
+    },
+    {
+      "id": "all-star-superman",
+      "name": "All-Star Superman",
+      "imageFile": "https://covers.openlibrary.org/b/id/11956378-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/all-star-superman.webp",
+      "imageCredit": "All-star Superman cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL15023038W",
+      "meta": {
+        "author": "Grant Morrison",
+        "year": "2005"
+      }
+    },
+    {
+      "id": "superman-red-son",
+      "name": "Superman: Red Son",
+      "imageFile": "https://covers.openlibrary.org/b/id/15272201-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/superman-red-son.webp",
+      "imageCredit": "Superman: Red Son cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL16535679W",
+      "meta": {
+        "author": "Mark Millar",
+        "year": "2003"
+      }
+    },
+    {
+      "id": "crisis-on-infinite-earths",
+      "name": "Crisis on Infinite Earths",
+      "imageFile": "https://covers.openlibrary.org/b/id/749280-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/crisis-on-infinite-earths.webp",
+      "imageCredit": "Crisis on Infinite Earths cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL2564992W",
+      "meta": {
+        "author": "Marv Wolfman",
+        "year": "1985"
+      }
+    },
+    {
+      "id": "the-death-of-superman",
+      "name": "The Death of Superman",
+      "imageFile": "https://covers.openlibrary.org/b/id/797966-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/the-death-of-superman.webp",
+      "imageCredit": "The Death of Superman cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL18858726W",
+      "meta": {
+        "author": "Dan Jurgens",
+        "year": "1992"
+      }
+    },
+    {
+      "id": "batman-hush",
+      "name": "Batman: Hush",
+      "imageFile": "https://covers.openlibrary.org/b/id/7320019-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/batman-hush.webp",
+      "imageCredit": "Batman Hush cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL818834W",
+      "meta": {
+        "author": "Jeph Loeb",
+        "year": "2002"
+      }
+    },
+    {
+      "id": "the-infinity-gauntlet",
+      "name": "The Infinity Gauntlet",
+      "imageFile": "https://covers.openlibrary.org/b/id/661375-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/the-infinity-gauntlet.webp",
+      "imageCredit": "The infinity gauntlet cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL3038479W",
+      "meta": {
+        "author": "Jim Starlin",
+        "year": "1991"
+      }
+    },
+    {
+      "id": "civil-war",
+      "name": "Civil War",
+      "imageFile": "https://covers.openlibrary.org/b/id/15276264-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/civil-war.webp",
+      "imageCredit": "Civil War cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL17596668W",
+      "meta": {
+        "author": "Mark Millar",
+        "year": "2006"
+      }
+    },
+    {
+      "id": "the-dark-phoenix-saga",
+      "name": "The Dark Phoenix Saga",
+      "imageFile": "https://covers.openlibrary.org/b/id/536343-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/the-dark-phoenix-saga.webp",
+      "imageCredit": "X-Men cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL15915017W",
+      "meta": {
+        "author": "Chris Claremont",
+        "year": "1980"
+      }
+    },
+    {
+      "id": "days-of-future-past",
+      "name": "Days of Future Past",
+      "imageFile": "https://covers.openlibrary.org/b/id/12448506-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/days-of-future-past.webp",
+      "imageCredit": "Days of future past cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL11334996W",
+      "meta": {
+        "author": "Chris Claremont",
+        "year": "1981"
+      }
+    },
+    {
+      "id": "daredevil-born-again",
+      "name": "Daredevil: Born Again",
+      "imageFile": "https://covers.openlibrary.org/b/id/7591097-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/daredevil-born-again.webp",
+      "imageCredit": "Daredevil cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL17444413W",
+      "meta": {
+        "author": "Frank Miller",
+        "year": "1986"
+      }
+    },
+    {
+      "id": "old-man-logan",
+      "name": "Old Man Logan",
+      "imageFile": "https://covers.openlibrary.org/b/id/7465040-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/old-man-logan.webp",
+      "imageCredit": "Old Man Logan cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL17381060W",
+      "meta": {
+        "author": "Mark Millar",
+        "year": "2008"
+      }
+    },
+    {
+      "id": "kraven-s-last-hunt",
+      "name": "Kraven's Last Hunt",
+      "imageFile": "https://covers.openlibrary.org/b/id/12794300-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/kraven-s-last-hunt.webp",
+      "imageCredit": "Kraven's Last Hunt cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL21017508W",
+      "meta": {
+        "author": "J. M. DeMatteis",
+        "year": "1987"
+      }
+    },
+    {
+      "id": "house-of-m",
+      "name": "House of M",
+      "imageFile": "https://covers.openlibrary.org/b/id/11185315-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/house-of-m.webp",
+      "imageCredit": "House of M cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL21406995W",
+      "meta": {
+        "author": "Brian Michael Bendis",
+        "year": "2005"
+      }
+    },
+    {
+      "id": "secret-wars",
+      "name": "Secret Wars",
+      "imageFile": "https://covers.openlibrary.org/b/id/661371-L.jpg",
+      "imageUrl": "img/c/marvel-and-dc-comics/secret-wars.webp",
+      "imageCredit": "Secret wars cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL3677488W",
+      "meta": {
+        "author": "Jim Shooter",
+        "year": "1984"
+      }
+    }
+  ]
+}

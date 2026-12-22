@@ -1,0 +1,250 @@
+{
+  "id": "dr-seuss-books",
+  "name": "Dr. Seuss Books",
+  "tagline": "Green eggs, red fish, blue fish. Rank the rhymes.",
+  "subcategories": [
+    "books-comics"
+  ],
+  "items": [
+    {
+      "id": "the-cat-in-the-hat",
+      "name": "The Cat in the Hat",
+      "imageFile": "https://covers.openlibrary.org/b/id/11342-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/the-cat-in-the-hat.webp",
+      "imageCredit": "The Cat in the Hat cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1898309W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1957"
+      }
+    },
+    {
+      "id": "green-eggs-and-ham",
+      "name": "Green Eggs and Ham",
+      "imageFile": "https://covers.openlibrary.org/b/id/231746-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/green-eggs-and-ham.webp",
+      "imageCredit": "Green Eggs and Ham cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1898308W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1960"
+      }
+    },
+    {
+      "id": "how-the-grinch-stole-christmas",
+      "name": "How the Grinch Stole Christmas!",
+      "imageFile": "https://covers.openlibrary.org/b/id/12055-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/how-the-grinch-stole-christmas.webp",
+      "imageCredit": "How the Grinch Stole Christmas! cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261169W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1957"
+      }
+    },
+    {
+      "id": "oh-the-places-you-ll-go",
+      "name": "Oh, the Places You'll Go!",
+      "imageFile": "https://covers.openlibrary.org/b/id/5020952-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/oh-the-places-you-ll-go.webp",
+      "imageCredit": "Oh, the Places You'll Go! cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261196W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1990"
+      }
+    },
+    {
+      "id": "one-fish-two-fish-red-fish-blue-fish",
+      "name": "One Fish Two Fish Red Fish Blue Fish",
+      "imageFile": "https://covers.openlibrary.org/b/id/12096-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/one-fish-two-fish-red-fish-blue-fish.webp",
+      "imageCredit": "One Fish, Two Fish, Red Fish, Blue Fish cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261202W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1960"
+      }
+    },
+    {
+      "id": "the-lorax",
+      "name": "The Lorax",
+      "imageFile": "https://covers.openlibrary.org/b/id/422253-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/the-lorax.webp",
+      "imageCredit": "The Lorax cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261155W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1971"
+      }
+    },
+    {
+      "id": "horton-hears-a-who",
+      "name": "Horton Hears a Who!",
+      "imageFile": "https://covers.openlibrary.org/b/id/422050-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/horton-hears-a-who.webp",
+      "imageCredit": "Horton Hears a Who! cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261228W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1954"
+      }
+    },
+    {
+      "id": "fox-in-socks",
+      "name": "Fox in Socks",
+      "imageFile": "https://covers.openlibrary.org/b/id/8832133-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/fox-in-socks.webp",
+      "imageCredit": "Fox in Socks cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261159W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1965"
+      }
+    },
+    {
+      "id": "hop-on-pop",
+      "name": "Hop on Pop",
+      "imageFile": "https://covers.openlibrary.org/b/id/254551-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/hop-on-pop.webp",
+      "imageCredit": "Hop on Pop cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261164W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1963"
+      }
+    },
+    {
+      "id": "the-cat-in-the-hat-comes-back",
+      "name": "The Cat in the Hat Comes Back",
+      "imageFile": "https://covers.openlibrary.org/b/id/11344-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/the-cat-in-the-hat-comes-back.webp",
+      "imageCredit": "The Cat in the Hat Comes Back cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261147W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1958"
+      }
+    },
+    {
+      "id": "yertle-the-turtle",
+      "name": "Yertle the Turtle",
+      "imageFile": "https://covers.openlibrary.org/b/id/10230104-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/yertle-the-turtle.webp",
+      "imageCredit": "Yertle the turtle cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261235W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1958"
+      }
+    },
+    {
+      "id": "the-sneetches",
+      "name": "The Sneetches",
+      "imageFile": "https://covers.openlibrary.org/b/id/11354-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/the-sneetches.webp",
+      "imageCredit": "The Sneetches and other stories cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1898283W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1961"
+      }
+    },
+    {
+      "id": "dr-seuss-s-abc",
+      "name": "Dr. Seuss's ABC",
+      "imageFile": "https://covers.openlibrary.org/b/id/423014-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/dr-seuss-s-abc.webp",
+      "imageCredit": "Dr. Seuss's ABC cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261152W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1963"
+      }
+    },
+    {
+      "id": "horton-hatches-the-egg",
+      "name": "Horton Hatches the Egg",
+      "imageFile": "https://covers.openlibrary.org/b/id/254565-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/horton-hatches-the-egg.webp",
+      "imageCredit": "Horton Hatches the Egg cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261166W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1940"
+      }
+    },
+    {
+      "id": "if-i-ran-the-zoo",
+      "name": "If I Ran the Zoo",
+      "imageFile": "https://covers.openlibrary.org/b/id/10959614-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/if-i-ran-the-zoo.webp",
+      "imageCredit": "If I Ran the Zoo cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261177W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1950"
+      }
+    },
+    {
+      "id": "mr-brown-can-moo-can-you",
+      "name": "Mr. Brown Can Moo! Can You?",
+      "imageFile": "https://covers.openlibrary.org/b/id/4735556-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/mr-brown-can-moo-can-you.webp",
+      "imageCredit": "Mr. Brown Can Moo, Can You? (Bright & Early Book) cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261190W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1970"
+      }
+    },
+    {
+      "id": "bartholomew-and-the-oobleck",
+      "name": "Bartholomew and the Oobleck",
+      "imageFile": "https://covers.openlibrary.org/b/id/4616232-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/bartholomew-and-the-oobleck.webp",
+      "imageCredit": "Bartholomew and the oobleck cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261221W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1949"
+      }
+    },
+    {
+      "id": "and-to-think-that-i-saw-it-on-mulberry-street",
+      "name": "And to Think That I Saw It on Mulberry Street",
+      "imageFile": "https://covers.openlibrary.org/b/id/11872-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/and-to-think-that-i-saw-it-on-mulberry-street.webp",
+      "imageCredit": "And to Think That I Saw It on Mulberry Street (Dr Seuss Green Back Book) cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL261145W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1937"
+      }
+    },
+    {
+      "id": "there-s-a-wocket-in-my-pocket",
+      "name": "There's a Wocket in My Pocket!",
+      "imageFile": "https://covers.openlibrary.org/b/id/255219-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/there-s-a-wocket-in-my-pocket.webp",
+      "imageCredit": "There's a Wocket in my Pocket! cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1898300W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1974"
+      }
+    },
+    {
+      "id": "the-butter-battle-book",
+      "name": "The Butter Battle Book",
+      "imageFile": "https://covers.openlibrary.org/b/id/4616233-L.jpg",
+      "imageUrl": "img/c/dr-seuss-books/the-butter-battle-book.webp",
+      "imageCredit": "The butter battle book cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL1898265W",
+      "meta": {
+        "author": "Dr. Seuss",
+        "year": "1984"
+      }
+    }
+  ]
+}

@@ -10,47 +10,62 @@
     {
       "id": "1980s-san-francisco-49ers",
       "name": "1980s San Francisco 49ers",
+      "imageFile": "San_Francisco_49ers_at_Denver_Broncos_1985-11-11_(ticket)_(crop).jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1980s-san-francisco-49ers.webp",
+      "imageCredit": "Denver Broncos/Unlimited Printing & Systems, Inc. / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:San_Francisco_49ers_at_Denver_Broncos_1985-11-11_(ticket)_(crop).jpg",
       "meta": {
         "span": "1981-1989",
         "titles": "4 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "2001-2019-new-england-patriots",
       "name": "2001-2019 New England Patriots",
+      "imageFile": "Tom_Brady_In_2019.jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/2001-2019-new-england-patriots.webp",
+      "imageCredit": "All-Pro Reels / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tom_Brady_In_2019.jpg",
       "meta": {
         "span": "2001-2019",
         "titles": "6 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1970s-pittsburgh-steelers",
       "name": "1970s Pittsburgh Steelers",
+      "imageFile": "Pro_Football_Hall_of_Fame_(27034551619).jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1970s-pittsburgh-steelers.webp",
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pro_Football_Hall_of_Fame_(27034551619).jpg",
       "meta": {
         "span": "1974-1979",
         "titles": "4 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1960s-green-bay-packers",
       "name": "1960s Green Bay Packers",
+      "imageFile": "Bart_starr_bw.jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1960s-green-bay-packers.webp",
+      "imageCredit": "Unknown authorUnknown author / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bart_starr_bw.jpg",
       "meta": {
         "span": "1961-1967",
         "titles": "5 NFL titles"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1990s-dallas-cowboys",
       "name": "1990s Dallas Cowboys",
+      "imageFile": "Pro_Football_Hall_of_Fame_(38093566614).jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1990s-dallas-cowboys.webp",
+      "imageCredit": "Erik Drost / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pro_Football_Hall_of_Fame_(38093566614).jpg",
       "meta": {
         "span": "1992-1995",
         "titles": "3 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1970s-miami-dolphins",
@@ -82,11 +97,14 @@
     {
       "id": "2020s-kansas-city-chiefs",
       "name": "2020s Kansas City Chiefs",
+      "imageFile": "Patrick_Mahomes_II.JPG",
+      "imageUrl": "img/c/nfl-dynasty-runs/2020s-kansas-city-chiefs.webp",
+      "imageCredit": "Jeffrey Beall / CC BY 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Patrick_Mahomes_II.JPG",
       "meta": {
         "span": "2019-",
         "titles": "3 Super Bowls"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "1980s-new-york-giants",
@@ -100,20 +118,26 @@
     {
       "id": "1950s-60s-cleveland-browns",
       "name": "1950s-60s Cleveland Browns",
+      "imageFile": "Jim_Brown_1959_Topps_cropped_and_recoloured.jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/1950s-60s-cleveland-browns.webp",
+      "imageCredit": "Topps / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jim_Brown_1959_Topps_cropped_and_recoloured.jpg",
       "meta": {
         "span": "1950-1964",
         "titles": "4 titles, Graham to Brown"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "2000s-indianapolis-colts",
       "name": "2000s Indianapolis Colts",
+      "imageFile": "Peyton_Manning,_September_26,2010,_vs_Denver.jpg",
+      "imageUrl": "img/c/nfl-dynasty-runs/2000s-indianapolis-colts.webp",
+      "imageCredit": "Jeffrey Beall / CC BY-SA 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peyton_Manning,_September_26,2010,_vs_Denver.jpg",
       "meta": {
         "span": "2003-2010",
         "titles": "1 Super Bowl, 7 straight 12-win"
-      },
-      "imageUrl": ""
+      }
     }
   ]
 }

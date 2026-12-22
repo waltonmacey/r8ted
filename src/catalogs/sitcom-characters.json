@@ -276,6 +276,126 @@
         "show": "Parks and Recreation",
         "actor": "Chris Pratt"
       }
+    },
+    {
+      "id": "rachel-green",
+      "name": "Rachel Green",
+      "imageFile": "own:cd9577c567b2.jpeg",
+      "imageUrl": "img/c/sitcom-characters/rachel-green.webp",
+      "imageCredit": "Friends (1994) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1668",
+      "meta": {
+        "show": "Friends",
+        "actor": "Jennifer Aniston"
+      }
+    },
+    {
+      "id": "ross-geller",
+      "name": "Ross Geller",
+      "imageFile": "own:88791beca2f5.jpeg",
+      "imageUrl": "img/c/sitcom-characters/ross-geller.webp",
+      "imageCredit": "Friends (1994) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1668",
+      "meta": {
+        "show": "Friends",
+        "actor": "David Schwimmer"
+      }
+    },
+    {
+      "id": "pam-beesly",
+      "name": "Pam Beesly",
+      "imageFile": "own:7711ac450706.jpeg",
+      "imageUrl": "img/c/sitcom-characters/pam-beesly.webp",
+      "imageCredit": "The Office (2005) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2316",
+      "meta": {
+        "show": "The Office",
+        "actor": "Jenna Fischer"
+      }
+    },
+    {
+      "id": "kevin-malone",
+      "name": "Kevin Malone",
+      "imageFile": "own:dc4def3a3c76.jpeg",
+      "imageUrl": "img/c/sitcom-characters/kevin-malone.webp",
+      "imageCredit": "The Office (2005) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2316",
+      "meta": {
+        "show": "The Office",
+        "actor": "Brian Baumgartner"
+      }
+    },
+    {
+      "id": "liz-lemon",
+      "name": "Liz Lemon",
+      "imageFile": "own:464348d7ef0e.jpeg",
+      "imageUrl": "img/c/sitcom-characters/liz-lemon.webp",
+      "imageCredit": "30 Rock (2006) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4608",
+      "meta": {
+        "show": "30 Rock",
+        "actor": "Tina Fey"
+      }
+    },
+    {
+      "id": "schmidt",
+      "name": "Schmidt",
+      "imageFile": "own:1a3b6c6b65d7.jpeg",
+      "imageUrl": "img/c/sitcom-characters/schmidt.webp",
+      "imageCredit": "New Girl (2011) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1420",
+      "meta": {
+        "show": "New Girl",
+        "actor": "Max Greenfield"
+      }
+    },
+    {
+      "id": "phil-dunphy",
+      "name": "Phil Dunphy",
+      "imageFile": "own:f0c8874ada88.jpeg",
+      "imageUrl": "img/c/sitcom-characters/phil-dunphy.webp",
+      "imageCredit": "Modern Family (2009) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1421",
+      "meta": {
+        "show": "Modern Family",
+        "actor": "Ty Burrell"
+      }
+    },
+    {
+      "id": "al-bundy",
+      "name": "Al Bundy",
+      "imageFile": "own:1655ab41953c.jpeg",
+      "imageUrl": "img/c/sitcom-characters/al-bundy.webp",
+      "imageCredit": "Married... with Children (1987) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/4239",
+      "meta": {
+        "show": "Married... with Children",
+        "actor": "Ed O'Neill"
+      }
+    },
+    {
+      "id": "sam-malone",
+      "name": "Sam Malone",
+      "imageFile": "own:7c07827d864a.jpeg",
+      "imageUrl": "img/c/sitcom-characters/sam-malone.webp",
+      "imageCredit": "Cheers (1982) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/141",
+      "meta": {
+        "show": "Cheers",
+        "actor": "Ted Danson"
+      }
+    },
+    {
+      "id": "archie-bunker",
+      "name": "Archie Bunker",
+      "imageFile": "own:3af2c5ccc5a9.jpeg",
+      "imageUrl": "img/c/sitcom-characters/archie-bunker.webp",
+      "imageCredit": "All in the Family (1971) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1922",
+      "meta": {
+        "show": "All in the Family",
+        "actor": "Carroll O'Connor"
+      }
     }
   ]
 }
