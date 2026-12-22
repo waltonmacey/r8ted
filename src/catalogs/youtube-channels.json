@@ -62,20 +62,26 @@
     {
       "id": "practical-engineering",
       "name": "Practical Engineering",
+      "imageFile": "Grady_Hillhouse_head_shot.png",
+      "imageUrl": "img/c/youtube-channels/practical-engineering.webp",
+      "imageCredit": "Gshillhouse / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Grady_Hillhouse_head_shot.png",
       "meta": {
         "started": "2016",
         "lane": "Infrastructure"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "defunctland",
       "name": "Defunctland",
+      "imageFile": "Defunctland_logo.png",
+      "imageUrl": "img/c/youtube-channels/defunctland.webp",
+      "imageCredit": "Kevin Perjurer / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Defunctland_logo.png",
       "meta": {
         "started": "2017",
         "lane": "Theme park history"
-      },
-      "imageUrl": ""
+      }
     },
     {
       "id": "dropout",
@@ -86,7 +92,76 @@
       "wideFocus": 0.35,
       "imageUrl": "img/c/youtube-channels/dropout.webp",
       "imageCredit": "Sela Shiloni / CC BY-SA 4.0 / via Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Samreich.jpg"
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Samreich.jpg",
+      "meta": {
+        "started": "2018",
+        "lane": "Comedy"
+      }
+    },
+    {
+      "id": "marques-brownlee",
+      "name": "Marques Brownlee",
+      "wiki": "Marques Brownlee",
+      "imageFile": "Marques_Brownlee_cropped.jpg",
+      "imageUrl": "img/c/youtube-channels/marques-brownlee.webp",
+      "imageCredit": "Marques Brownlee / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marques_Brownlee_cropped.jpg",
+      "meta": {
+        "started": "2008",
+        "lane": "Tech"
+      }
+    },
+    {
+      "id": "veritasium",
+      "name": "Veritasium",
+      "wiki": "Charli D'Amelio",
+      "imageFile": "Derek_Muller_Ted@Syndey_2012.png",
+      "imageUrl": "img/c/youtube-channels/veritasium.webp",
+      "imageCredit": "TED@Sydney / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Derek_Muller_Ted@Syndey_2012.png",
+      "meta": {
+        "started": "2010",
+        "lane": "Science"
+      }
+    },
+    {
+      "id": "kurzgesagt",
+      "name": "Kurzgesagt",
+      "wiki": "The Scale of the Universe",
+      "imageFile": "Kurzgesagt_in_a_nutshell_wordmark.svg",
+      "imageUrl": "img/c/youtube-channels/kurzgesagt.webp",
+      "imageCredit": "in a nutshell – kurzgesagt GmbH / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kurzgesagt_in_a_nutshell_wordmark.svg",
+      "meta": {
+        "started": "2013",
+        "lane": "Animated science"
+      }
+    },
+    {
+      "id": "pewdiepie",
+      "name": "PewDiePie",
+      "wiki": "PewDiePie",
+      "imageFile": "Pewdiepie_head_shot_(3x4_cropped).jpg",
+      "imageUrl": "img/c/youtube-channels/pewdiepie.webp",
+      "imageCredit": "Cold Ones Clips / CC BY 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pewdiepie_head_shot_(3x4_cropped).jpg",
+      "meta": {
+        "started": "2010",
+        "lane": "Gaming"
+      }
+    },
+    {
+      "id": "good-mythical-morning",
+      "name": "Good Mythical Morning",
+      "wiki": "11th Streamy Awards",
+      "imageFile": "Rhett_and_Link_High_Angle.jpg",
+      "imageUrl": "img/c/youtube-channels/good-mythical-morning.webp",
+      "imageCredit": "Raul Rubiera / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rhett_and_Link_High_Angle.jpg",
+      "meta": {
+        "started": "2012",
+        "lane": "Talk show"
+      }
     }
   ]
 }

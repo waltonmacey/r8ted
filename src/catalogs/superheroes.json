@@ -251,6 +251,70 @@
         "publisher": "Dark Horse",
         "debut": "1993"
       }
+    },
+    {
+      "id": "green-arrow",
+      "name": "Green Arrow",
+      "wiki": "Green Arrow",
+      "imageFile": "https://image.tmdb.org/t/p/original/u8ZHFj1jC384JEkTt3vNg1DfWEb.jpg",
+      "imageUrl": "img/c/superheroes/green-arrow.webp",
+      "imageCredit": "Arrow (2012) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1412",
+      "meta": {
+        "publisher": "DC",
+        "debut": "1941"
+      }
+    },
+    {
+      "id": "scarlet-witch",
+      "name": "Scarlet Witch",
+      "wiki": "Scarlet Witch",
+      "imageFile": "https://image.tmdb.org/t/p/original/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+      "imageUrl": "img/c/superheroes/scarlet-witch.webp",
+      "imageCredit": "WandaVision (2021) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/85271",
+      "meta": {
+        "publisher": "Marvel",
+        "debut": "1964"
+      }
+    },
+    {
+      "id": "ant-man",
+      "name": "Ant-Man",
+      "wiki": "Ant-Man",
+      "imageFile": "https://image.tmdb.org/t/p/original/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+      "imageUrl": "img/c/superheroes/ant-man.webp",
+      "imageCredit": "Ant-Man (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/102899",
+      "meta": {
+        "publisher": "Marvel",
+        "debut": "1962"
+      }
+    },
+    {
+      "id": "supergirl",
+      "name": "Supergirl",
+      "wiki": "Supergirl",
+      "imageFile": "https://image.tmdb.org/t/p/original/90mSQajf4STPROA6H7Hh8OvyWdK.jpg",
+      "imageUrl": "img/c/superheroes/supergirl.webp",
+      "imageCredit": "Supergirl (2015) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/62688",
+      "meta": {
+        "publisher": "DC",
+        "debut": "1959"
+      }
+    },
+    {
+      "id": "shazam",
+      "name": "Shazam!",
+      "imageFile": "https://image.tmdb.org/t/p/original/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
+      "imageUrl": "img/c/superheroes/shazam.webp",
+      "imageCredit": "Shazam! (2019) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/287947",
+      "meta": {
+        "publisher": "DC",
+        "debut": "1939"
+      }
     }
   ]
 }

@@ -155,6 +155,45 @@
         "year": "1997",
         "developer": "Rare"
       }
+    },
+    {
+      "id": "the-legend-of-zelda-majora-s-mask",
+      "name": "The Legend of Zelda: Majora's Mask",
+      "wiki": "The Legend of Zelda: Majora's Mask",
+      "imageFile": "The_Legend_of_Zelda_Majora's_Mask.svg",
+      "imageUrl": "img/c/n64-games/the-legend-of-zelda-majora-s-mask.webp",
+      "imageCredit": "WikiPhoenix / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Majora%27s_Mask.svg",
+      "meta": {
+        "year": "2000",
+        "developer": "Nintendo EAD"
+      }
+    },
+    {
+      "id": "conker-s-bad-fur-day",
+      "name": "Conker's Bad Fur Day",
+      "wiki": "Conker's Bad Fur Day",
+      "imageFile": "Conker's_Bad_Fur_Day_logo_black.svg",
+      "imageUrl": "img/c/n64-games/conker-s-bad-fur-day.webp",
+      "imageCredit": "various / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Conker%27s_Bad_Fur_Day_logo_black.svg",
+      "meta": {
+        "year": "2001",
+        "developer": "Rare"
+      }
+    },
+    {
+      "id": "pokemon-stadium",
+      "name": "Pokémon Stadium",
+      "wiki": "Pokémon Stadium",
+      "imageFile": "Pokemon_Stadium.svg",
+      "imageUrl": "img/c/n64-games/pokemon-stadium.webp",
+      "imageCredit": "en:Game Freak, en:Nintendo, en:The Pokémon Company fox221 / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pokemon_Stadium.svg",
+      "meta": {
+        "year": "1999",
+        "developer": "Nintendo EAD"
+      }
     }
   ]
 }

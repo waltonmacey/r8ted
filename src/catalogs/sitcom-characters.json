@@ -156,6 +156,126 @@
         "show": "Arrested Development",
         "actor": "Will Arnett"
       }
+    },
+    {
+      "id": "jim-halpert",
+      "name": "Jim Halpert",
+      "imageFile": "own:03c3579f6d38.jpeg",
+      "imageUrl": "img/c/sitcom-characters/jim-halpert.webp",
+      "imageCredit": "The Office (2005) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2316",
+      "meta": {
+        "show": "The Office",
+        "actor": "John Krasinski"
+      }
+    },
+    {
+      "id": "elaine-benes",
+      "name": "Elaine Benes",
+      "imageFile": "own:0c28a456e955.jpeg",
+      "imageUrl": "img/c/sitcom-characters/elaine-benes.webp",
+      "imageCredit": "Seinfeld (1989) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1400",
+      "meta": {
+        "show": "Seinfeld",
+        "actor": "Julia Louis-Dreyfus"
+      }
+    },
+    {
+      "id": "sheldon-cooper",
+      "name": "Sheldon Cooper",
+      "imageFile": "own:8d0d4cf5eaa1.jpeg",
+      "imageUrl": "img/c/sitcom-characters/sheldon-cooper.webp",
+      "imageCredit": "The Big Bang Theory (2007) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1418",
+      "meta": {
+        "show": "The Big Bang Theory",
+        "actor": "Jim Parsons"
+      }
+    },
+    {
+      "id": "chandler-bing",
+      "name": "Chandler Bing",
+      "imageFile": "own:1bc6e63801f7.jpeg",
+      "imageUrl": "img/c/sitcom-characters/chandler-bing.webp",
+      "imageCredit": "Friends (1994) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1668",
+      "meta": {
+        "show": "Friends",
+        "actor": "Matthew Perry"
+      }
+    },
+    {
+      "id": "joey-tribbiani",
+      "name": "Joey Tribbiani",
+      "imageFile": "own:fc8406a98e12.jpeg",
+      "imageUrl": "img/c/sitcom-characters/joey-tribbiani.webp",
+      "imageCredit": "Friends (1994) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/1668",
+      "meta": {
+        "show": "Friends",
+        "actor": "Matt LeBlanc"
+      }
+    },
+    {
+      "id": "frasier-crane",
+      "name": "Frasier Crane",
+      "imageFile": "own:18b94f516c8c.jpeg",
+      "imageUrl": "img/c/sitcom-characters/frasier-crane.webp",
+      "imageCredit": "Frasier (1993) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/3452",
+      "meta": {
+        "show": "Frasier",
+        "actor": "Kelsey Grammer"
+      }
+    },
+    {
+      "id": "jake-peralta",
+      "name": "Jake Peralta",
+      "imageFile": "own:ca0772898ec8.jpeg",
+      "imageUrl": "img/c/sitcom-characters/jake-peralta.webp",
+      "imageCredit": "Brooklyn Nine-Nine (2013) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/48891",
+      "meta": {
+        "show": "Brooklyn Nine-Nine",
+        "actor": "Andy Samberg"
+      }
+    },
+    {
+      "id": "raymond-holt",
+      "name": "Raymond Holt",
+      "imageFile": "own:d6ada6352722.jpeg",
+      "imageUrl": "img/c/sitcom-characters/raymond-holt.webp",
+      "imageCredit": "Brooklyn Nine-Nine (2013) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/48891",
+      "meta": {
+        "show": "Brooklyn Nine-Nine",
+        "actor": "Andre Braugher"
+      }
+    },
+    {
+      "id": "dennis-reynolds",
+      "name": "Dennis Reynolds",
+      "imageFile": "own:eeb13d1b72b3.jpeg",
+      "imageUrl": "img/c/sitcom-characters/dennis-reynolds.webp",
+      "imageCredit": "It's Always Sunny in Philadelphia (2005) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/2710",
+      "meta": {
+        "show": "It's Always Sunny",
+        "actor": "Glenn Howerton"
+      }
+    },
+    {
+      "id": "andy-dwyer",
+      "name": "Andy Dwyer",
+      "imageFile": "own:f1e662a292ed.jpeg",
+      "imageUrl": "img/c/sitcom-characters/andy-dwyer.webp",
+      "imageCredit": "Parks and Recreation (2009) still / via TMDB",
+      "imageSource": "https://www.themoviedb.org/tv/8592",
+      "meta": {
+        "show": "Parks and Recreation",
+        "actor": "Chris Pratt"
+      }
     }
   ]
 }

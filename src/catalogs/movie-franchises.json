@@ -197,6 +197,30 @@
         "began": "1979",
         "films": "4"
       }
+    },
+    {
+      "id": "pirates-of-the-caribbean",
+      "name": "Pirates of the Caribbean",
+      "imageFile": "https://image.tmdb.org/t/p/original/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg",
+      "imageUrl": "img/c/movie-franchises/pirates-of-the-caribbean.webp",
+      "imageCredit": "Pirates of the Caribbean: The Curse of the Black Pearl (2003) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/22",
+      "meta": {
+        "year": "2003",
+        "director": "Gore Verbinski"
+      }
+    },
+    {
+      "id": "the-matrix",
+      "name": "The Matrix",
+      "imageFile": "https://image.tmdb.org/t/p/original/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+      "imageUrl": "img/c/movie-franchises/the-matrix.webp",
+      "imageCredit": "The Matrix (1999) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/603",
+      "meta": {
+        "year": "1999",
+        "director": "Lana Wachowski, Lilly Wachowski"
+      }
     }
   ]
 }

@@ -157,6 +157,71 @@
         "released": "2015",
         "players": "2-8+"
       }
+    },
+    {
+      "id": "trivial-pursuit",
+      "name": "Trivial Pursuit",
+      "wiki": "Trivial Pursuit",
+      "imageFile": "Trivial_pursuit_classic_edition_cover.jpg",
+      "imageUrl": "img/c/board-games/trivial-pursuit.webp",
+      "imageCredit": "Unknown / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trivial_pursuit_classic_edition_cover.jpg",
+      "meta": {
+        "released": "1981",
+        "players": "2-6"
+      }
+    },
+    {
+      "id": "battleship",
+      "name": "Battleship",
+      "wiki": "Battleship (game)",
+      "imageFile": "Hra_námořní_bitva_(1).jpg",
+      "imageUrl": "img/c/board-games/battleship.webp",
+      "imageCredit": "I would appreciate being notified if you use my work outside Wikimedia. Do not copy this image illegally by ignoring the / CC BY-SA 3.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hra_n%C3%A1mo%C5%99n%C3%AD_bitva_(1).jpg",
+      "meta": {
+        "released": "1967",
+        "players": "2"
+      }
+    },
+    {
+      "id": "sorry",
+      "name": "Sorry!",
+      "wiki": "Sorry! (game)",
+      "imageFile": "Sorry_diamond_edit.jpg",
+      "imageUrl": "img/c/board-games/sorry.webp",
+      "imageCredit": "myguitarzz on Flickr / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sorry_diamond_edit.jpg",
+      "meta": {
+        "released": "1934",
+        "players": "2-4"
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "wiki": "Azul (board game)",
+      "imageFile": "A_game_of_Azul_in_progress.jpg",
+      "imageUrl": "img/c/board-games/azul.webp",
+      "imageCredit": "Honza F. / CC0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A_game_of_Azul_in_progress.jpg",
+      "meta": {
+        "released": "2017",
+        "players": "2-4"
+      }
+    },
+    {
+      "id": "connect-four",
+      "name": "Connect Four",
+      "wiki": "Connect Four",
+      "imageFile": "Connect-four.jpg",
+      "imageUrl": "img/c/board-games/connect-four.webp",
+      "imageCredit": "Jonathan Kellenberg from Seattle, WA / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Connect-four.jpg",
+      "meta": {
+        "released": "1974",
+        "players": "2"
+      }
     }
   ]
 }

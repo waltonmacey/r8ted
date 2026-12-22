@@ -117,28 +117,6 @@
       }
     },
     {
-      "id": "freddy-krueger",
-      "name": "Freddy Krueger",
-      "imageFile": "https://image.tmdb.org/t/p/original/b9rMHAAKISRmIonaQd9Cccx0S4X.jpg",
-      "imageUrl": "img/c/movie-monsters/freddy-krueger.webp",
-      "imageCredit": "A Nightmare on Elm Street (1984) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/377",
-      "meta": {
-        "film": "A Nightmare on Elm Street (1984)"
-      }
-    },
-    {
-      "id": "michael-myers",
-      "name": "Michael Myers",
-      "imageFile": "https://image.tmdb.org/t/p/original/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
-      "imageUrl": "img/c/movie-monsters/michael-myers.webp",
-      "imageCredit": "Halloween (1978) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/948",
-      "meta": {
-        "film": "Halloween (1978)"
-      }
-    },
-    {
       "id": "the-thing",
       "name": "The Thing",
       "imageFile": "https://image.tmdb.org/t/p/original/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
@@ -147,40 +125,6 @@
       "imageSource": "https://www.themoviedb.org/movie/1091",
       "meta": {
         "film": "The Thing (1982)"
-      }
-    },
-    {
-      "id": "chucky",
-      "name": "Chucky",
-      "imageFile": "https://image.tmdb.org/t/p/original/wvpgvcWNkF2HLuTEMIM7K83MvZ.jpg",
-      "imageUrl": "img/c/movie-monsters/chucky.webp",
-      "imageCredit": "Child's Play (1988) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/10585",
-      "meta": {
-        "film": "Child's Play (1988)"
-      }
-    },
-    {
-      "id": "jason-voorhees",
-      "name": "Jason Voorhees",
-      "imageFile": "https://image.tmdb.org/t/p/original/c9bOu9WbsCKShV10nRArtG1EGcr.jpg",
-      "imageUrl": "img/c/movie-monsters/jason-voorhees.webp",
-      "imageCredit": "Friday the 13th Part III (1982) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/9728",
-      "meta": {
-        "film": "Friday the 13th (1980)"
-      }
-    },
-    {
-      "id": "leatherface",
-      "name": "Leatherface",
-      "imageFile": "https://image.tmdb.org/t/p/original/kvaLXaC4RX8KLYkJkWWJCyMsEw3.jpg",
-      "wideFocus": 0.12,
-      "imageUrl": "img/c/movie-monsters/leatherface.webp",
-      "imageCredit": "The Texas Chain Saw Massacre (1974) poster / via TMDB",
-      "imageSource": "https://www.themoviedb.org/movie/30497",
-      "meta": {
-        "film": "The Texas Chain Saw Massacre (1974)"
       }
     },
     {
@@ -226,6 +170,61 @@
       "imageSource": "https://www.themoviedb.org/movie/242224",
       "meta": {
         "film": "The Babadook (2014)"
+      }
+    },
+    {
+      "id": "the-death-angels",
+      "name": "The Death Angels",
+      "imageFile": "https://image.tmdb.org/t/p/original/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+      "imageUrl": "img/c/movie-monsters/the-death-angels.webp",
+      "imageCredit": "A Quiet Place (2018) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/447332",
+      "meta": {
+        "film": "A Quiet Place (2018)"
+      }
+    },
+    {
+      "id": "the-kaiju",
+      "name": "The Kaiju",
+      "imageFile": "https://image.tmdb.org/t/p/original/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+      "imageUrl": "img/c/movie-monsters/the-kaiju.webp",
+      "imageCredit": "Pacific Rim (2013) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/68726",
+      "meta": {
+        "film": "Pacific Rim (2013)"
+      }
+    },
+    {
+      "id": "the-cloverfield-monster",
+      "name": "The Cloverfield Monster",
+      "imageFile": "https://image.tmdb.org/t/p/original/qIegUGJqyMMCRjkKV1s7A9MqdJ8.jpg",
+      "imageUrl": "img/c/movie-monsters/the-cloverfield-monster.webp",
+      "imageCredit": "Cloverfield (2008) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/7191",
+      "meta": {
+        "film": "Cloverfield (2008)"
+      }
+    },
+    {
+      "id": "the-graboids",
+      "name": "The Graboids",
+      "imageFile": "https://image.tmdb.org/t/p/original/cA4ggkZ3r1d5r9hOAUWC8x5ul2i.jpg",
+      "imageUrl": "img/c/movie-monsters/the-graboids.webp",
+      "imageCredit": "Tremors (1990) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/9362",
+      "meta": {
+        "film": "Tremors (1990)"
+      }
+    },
+    {
+      "id": "mothra",
+      "name": "Mothra",
+      "imageFile": "https://image.tmdb.org/t/p/original/87hiAyyGFHPuuJ3iXHK8xZSMcRP.jpg",
+      "imageUrl": "img/c/movie-monsters/mothra.webp",
+      "imageCredit": "Mothra (1961) poster / via TMDB",
+      "imageSource": "https://www.themoviedb.org/movie/39410",
+      "meta": {
+        "film": "Mothra (1961)"
       }
     }
   ]

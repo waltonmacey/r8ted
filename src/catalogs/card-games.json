@@ -151,13 +151,56 @@
       }
     },
     {
-      "id": "bridge",
-      "name": "Bridge",
+      "id": "cribbage",
+      "name": "Cribbage",
+      "wiki": "Cribbage",
+      "imageFile": "Afternoon_cribbage_on_the_patio._(50002851016).jpg",
+      "imageUrl": "img/c/card-games/cribbage.webp",
+      "imageCredit": "J Wynia from Minneapolis, United States / CC BY 2.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Afternoon_cribbage_on_the_patio._(50002851016).jpg",
       "meta": {
-        "origin": "1900s, England",
-        "players": "4"
-      },
-      "imageUrl": ""
+        "origin": "1600s, England",
+        "players": "2-4"
+      }
+    },
+    {
+      "id": "exploding-kittens",
+      "name": "Exploding Kittens",
+      "wiki": "Exploding Kittens",
+      "imageFile": "Exploding_Kittens_game_play_test_01.JPG",
+      "imageUrl": "img/c/card-games/exploding-kittens.webp",
+      "imageCredit": "Geraldshields11 / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Exploding_Kittens_game_play_test_01.JPG",
+      "meta": {
+        "origin": "2015, US",
+        "players": "2-5"
+      }
+    },
+    {
+      "id": "crazy-eights",
+      "name": "Crazy Eights",
+      "wiki": "Crazy Eights",
+      "imageFile": "Crazy_Eights.jpg",
+      "imageUrl": "img/c/card-games/crazy-eights.webp",
+      "imageCredit": "Belbury / CC BY-SA 4.0 / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Crazy_Eights.jpg",
+      "meta": {
+        "origin": "1930s, UK",
+        "players": "2-7"
+      }
+    },
+    {
+      "id": "phase-10",
+      "name": "Phase 10",
+      "wiki": "Phase 10",
+      "imageFile": "Phase_10.jpg",
+      "imageUrl": "img/c/card-games/phase-10.webp",
+      "imageCredit": "Jagriff1 at English Wikipedia / Public domain / via Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Phase_10.jpg",
+      "meta": {
+        "origin": "1982, US",
+        "players": "2-6"
+      }
     }
   ]
 }
