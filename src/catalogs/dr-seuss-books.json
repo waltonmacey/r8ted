@@ -45,10 +45,10 @@
     {
       "id": "oh-the-places-you-ll-go",
       "name": "Oh, the Places You'll Go!",
-      "imageFile": "https://covers.openlibrary.org/b/id/5020952-L.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/812411-L.jpg",
       "imageUrl": "img/c/dr-seuss-books/oh-the-places-you-ll-go.webp",
-      "imageCredit": "Oh, the Places You'll Go! cover / via Open Library",
-      "imageSource": "https://openlibrary.org/works/OL261196W",
+      "imageCredit": "Blank journal cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL14949131W",
       "meta": {
         "author": "Dr. Seuss",
         "year": "1990"
@@ -93,9 +93,9 @@
     {
       "id": "fox-in-socks",
       "name": "Fox in Socks",
-      "imageFile": "https://covers.openlibrary.org/b/id/8832133-L.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/13207921-L.jpg",
       "imageUrl": "img/c/dr-seuss-books/fox-in-socks.webp",
-      "imageCredit": "Fox in Socks cover / via Open Library",
+      "imageCredit": "Fox in socks cover / via Open Library",
       "imageSource": "https://openlibrary.org/works/OL261159W",
       "meta": {
         "author": "Dr. Seuss",
@@ -117,10 +117,10 @@
     {
       "id": "the-cat-in-the-hat-comes-back",
       "name": "The Cat in the Hat Comes Back",
-      "imageFile": "https://covers.openlibrary.org/b/id/11344-L.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/1060941-L.jpg",
       "imageUrl": "img/c/dr-seuss-books/the-cat-in-the-hat-comes-back.webp",
-      "imageCredit": "The Cat in the Hat Comes Back cover / via Open Library",
-      "imageSource": "https://openlibrary.org/works/OL261147W",
+      "imageCredit": "The Cat in the Hat Comes Back (Dr Seuss Book & Tape) cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL9413772M",
       "meta": {
         "author": "Dr. Seuss",
         "year": "1958"
@@ -189,10 +189,10 @@
     {
       "id": "mr-brown-can-moo-can-you",
       "name": "Mr. Brown Can Moo! Can You?",
-      "imageFile": "https://covers.openlibrary.org/b/id/4735556-L.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/12474094-L.jpg",
       "imageUrl": "img/c/dr-seuss-books/mr-brown-can-moo-can-you.webp",
-      "imageCredit": "Mr. Brown Can Moo, Can You? (Bright & Early Book) cover / via Open Library",
-      "imageSource": "https://openlibrary.org/works/OL261190W",
+      "imageCredit": "Dr. Seuss's Mr. Brown can moo! Can you? cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL26446519W",
       "meta": {
         "author": "Dr. Seuss",
         "year": "1970"
@@ -201,7 +201,7 @@
     {
       "id": "bartholomew-and-the-oobleck",
       "name": "Bartholomew and the Oobleck",
-      "imageFile": "https://covers.openlibrary.org/b/id/4616232-L.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/6798604-L.jpg",
       "imageUrl": "img/c/dr-seuss-books/bartholomew-and-the-oobleck.webp",
       "imageCredit": "Bartholomew and the oobleck cover / via Open Library",
       "imageSource": "https://openlibrary.org/works/OL261221W",
@@ -237,10 +237,10 @@
     {
       "id": "the-butter-battle-book",
       "name": "The Butter Battle Book",
-      "imageFile": "https://covers.openlibrary.org/b/id/4616233-L.jpg",
+      "imageFile": "https://covers.openlibrary.org/b/id/15427061-L.jpg",
       "imageUrl": "img/c/dr-seuss-books/the-butter-battle-book.webp",
-      "imageCredit": "The butter battle book cover / via Open Library",
-      "imageSource": "https://openlibrary.org/works/OL1898265W",
+      "imageCredit": "The Butter Battle Book cover / via Open Library",
+      "imageSource": "https://openlibrary.org/works/OL31585766W",
       "meta": {
         "author": "Dr. Seuss",
         "year": "1984"
