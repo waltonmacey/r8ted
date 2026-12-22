@@ -7,10 +7,10 @@
   ],
   "items": [
     {
-      "id": "pokemon-red-and-blue",
-      "name": "Pokémon Red & Blue",
-      "imageFile": "own:39224fa78f7f.jpeg",
-      "imageUrl": "img/c/pokemon-games/pokemon-red-and-blue.webp",
+      "id": "pokemon-red",
+      "name": "Pokémon Red",
+      "imageFile": "own:db017add3987.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-red.webp",
       "imageCredit": "Pokémon Red, Blue, Yellow / via RAWG",
       "imageSource": "https://rawg.io/games/pokemon-red",
       "meta": {
@@ -19,13 +19,52 @@
       }
     },
     {
-      "id": "pokemon-gold-and-silver",
-      "name": "Pokémon Gold & Silver",
+      "id": "pokemon-blue",
+      "name": "Pokémon Blue",
+      "imageFile": "own:09e75acb00fa.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-blue.webp",
+      "imageCredit": "Pokémon Red, Blue, Yellow / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-red",
+      "meta": {
+        "year": "1996",
+        "platform": "Game Boy"
+      }
+    },
+    {
+      "id": "pokemon-yellow",
+      "name": "Pokémon Yellow",
+      "imageFile": "own:de096bdbf656.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-yellow.webp",
+      "imageCredit": "Pokémon Red, Blue, Yellow / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-red",
+      "meta": {
+        "year": "1998",
+        "platform": "Game Boy"
+      }
+    },
+    {
+      "id": "pokemon-gold",
+      "name": "Pokémon Gold",
+      "imageFile": "own:9c46f2278c05.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-gold.webp",
+      "imageCredit": "Pokémon Gold Version / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-gold-version",
       "meta": {
         "year": "1999",
         "platform": "Game Boy Color"
-      },
-      "imageUrl": ""
+      }
+    },
+    {
+      "id": "pokemon-silver",
+      "name": "Pokémon Silver",
+      "imageFile": "own:728ee1bede14.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-silver.webp",
+      "imageCredit": "Pokémon Silver Version / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-silver-version",
+      "meta": {
+        "year": "1999",
+        "platform": "Game Boy Color"
+      }
     },
     {
       "id": "pokemon-crystal",
@@ -46,10 +85,22 @@
       "imageUrl": ""
     },
     {
-      "id": "pokemon-firered-and-leafgreen",
-      "name": "Pokémon FireRed & LeafGreen",
-      "imageFile": "own:0cee7c338d5d.jpeg",
-      "imageUrl": "img/c/pokemon-games/pokemon-firered-and-leafgreen.webp",
+      "id": "pokemon-firered",
+      "name": "Pokémon FireRed",
+      "imageFile": "own:2937e9991122.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-firered.webp",
+      "imageCredit": "Pokémon FireRed, LeafGreen / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-firered",
+      "meta": {
+        "year": "2004",
+        "platform": "Game Boy Advance"
+      }
+    },
+    {
+      "id": "pokemon-leafgreen",
+      "name": "Pokémon LeafGreen",
+      "imageFile": "own:f85d41f9175f.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-leafgreen.webp",
       "imageCredit": "Pokémon FireRed, LeafGreen / via RAWG",
       "imageSource": "https://rawg.io/games/pokemon-firered",
       "meta": {
@@ -166,10 +217,22 @@
       "imageUrl": ""
     },
     {
-      "id": "pokemon-let-s-go-pikachu-and-eevee",
-      "name": "Pokémon: Let's Go, Pikachu! & Eevee!",
-      "imageFile": "own:a5ca126b7d04.jpeg",
-      "imageUrl": "img/c/pokemon-games/pokemon-let-s-go-pikachu-and-eevee.webp",
+      "id": "pokemon-let-s-go-pikachu",
+      "name": "Pokémon: Let's Go, Pikachu!",
+      "imageFile": "own:a00be8e51628.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-let-s-go-pikachu.webp",
+      "imageCredit": "Pokémon: Let's Go, Pikachu! and Eevee! / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemontm-lets-go-pikachu-eevee",
+      "meta": {
+        "year": "2018",
+        "platform": "Nintendo Switch"
+      }
+    },
+    {
+      "id": "pokemon-let-s-go-eevee",
+      "name": "Pokémon: Let's Go, Eevee!",
+      "imageFile": "own:6675e9364a18.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-let-s-go-eevee.webp",
       "imageCredit": "Pokémon: Let's Go, Pikachu! and Eevee! / via RAWG",
       "imageSource": "https://rawg.io/games/pokemontm-lets-go-pikachu-eevee",
       "meta": {
@@ -214,10 +277,22 @@
       }
     },
     {
-      "id": "pokemon-scarlet-and-violet",
-      "name": "Pokémon Scarlet & Violet",
-      "imageFile": "own:6f0c8024b8cd.jpeg",
-      "imageUrl": "img/c/pokemon-games/pokemon-scarlet-and-violet.webp",
+      "id": "pokemon-scarlet",
+      "name": "Pokémon Scarlet",
+      "imageFile": "own:dbe480ab4b43.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-scarlet.webp",
+      "imageCredit": "Pokémon Scarlet and Violet / via RAWG",
+      "imageSource": "https://rawg.io/games/pokemon-scarletviolet",
+      "meta": {
+        "year": "2022",
+        "platform": "Nintendo Switch"
+      }
+    },
+    {
+      "id": "pokemon-violet",
+      "name": "Pokémon Violet",
+      "imageFile": "own:438dfafd0d22.jpeg",
+      "imageUrl": "img/c/pokemon-games/pokemon-violet.webp",
       "imageCredit": "Pokémon Scarlet and Violet / via RAWG",
       "imageSource": "https://rawg.io/games/pokemon-scarletviolet",
       "meta": {
