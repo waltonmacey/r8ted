@@ -25,7 +25,7 @@ import { useTitle } from '../lib/useTitle'
 import { DOMAINS, accentFor } from '../lib/taxonomy'
 import { allCatalogs, catalogStatus } from '../lib/catalogLoader'
 import { GUEST } from '../lib/storage'
-import { useLists } from '../lib/useStored'
+import { useLists, useMyFollowing } from '../lib/useStored'
 import { useAuth } from '../lib/auth'
 import { rankedEntries, entryImage, entryHeroImage, onImageError } from '../lib/entries'
 import { ranks, r8tedRanking, MIN_LISTS } from '../lib/consensus'
@@ -93,6 +93,7 @@ export default function Explore() {
   const isMine = (l) => firebaseEnabled && (user ? l.ownerId === user.uid : l.ownerId === GUEST)
   const topics = useMemo(() => buildExplore(lists, { isMine }), [lists, user, firebaseEnabled]) // eslint-disable-line react-hooks/exhaustive-deps
   const counts = pickCounts(topics)
+  const { following } = useMyFollowing()
 
   function set(next) {
     const p = { d: domainId, sort, ...next }
@@ -108,7 +109,10 @@ export default function Explore() {
       <Counts counts={counts} />
       <Rankings topics={topics} domainId={domainId} sort={sort} set={set} />
       <div className="mt-14 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-2">
-        <JustRanked lists={lists} firebaseEnabled={firebaseEnabled} />
+        <div className="flex flex-col gap-12">
+          <FromFollowing lists={lists} following={following} />
+          <JustRanked lists={lists} firebaseEnabled={firebaseEnabled} skip={following} />
+        </div>
         <NewTopics topics={topics} skip={new Set(counts.cards.map((t) => t.catalog.id))} />
       </div>
     </div>
@@ -431,19 +435,40 @@ function ago(t) {
   return new Date(t).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
 }
 
-function JustRanked({ lists, firebaseEnabled }) {
+// Lists people ranked lately, newest first: everyone's (minus people you
+// follow, who get their own row above), or only people you follow.
+function recent(lists, keep, count) {
   const now = Date.now()
-  const feed = lists
-    .filter((l) => l.visibility !== 'private' && rankedEntries(l.entries).length > 0 && (!firebaseEnabled || (l.ownerId && l.ownerId !== GUEST)))
+  return lists
+    .filter((l) => l.visibility !== 'private' && rankedEntries(l.entries).length > 0 && keep(l))
     .map((l) => ({ l, t: stamp(l.updatedAt, now), top: rankedEntries(l.entries).slice(0, 4) }))
     .filter((x) => x.t > 0)
     .sort((a, b) => b.t - a.t)
-    .slice(0, 6)
+    .slice(0, count)
+}
+
+function FromFollowing({ lists, following }) {
+  if (!following || following.size === 0) return null
+  const feed = recent(lists, (l) => following.has(l.ownerHandle), 4)
   if (feed.length === 0) return null
+  return <Feed id="following-title" title="From people you follow" feed={feed} />
+}
+
+function JustRanked({ lists, firebaseEnabled, skip }) {
+  const feed = recent(
+    lists,
+    (l) => (!firebaseEnabled || (l.ownerId && l.ownerId !== GUEST)) && !skip?.has(l.ownerHandle),
+    6
+  )
+  if (feed.length === 0) return null
+  return <Feed id="recent-title" title="Just ranked" feed={feed} />
+}
+
+function Feed({ id, title, feed }) {
   const who = (l) => (l.ownerHandle ? `@${l.ownerHandle}` : 'Someone')
   return (
-    <section aria-labelledby="recent-title">
-      <h2 id="recent-title" className="font-ui text-xl font-semibold">Just ranked</h2>
+    <section aria-labelledby={id}>
+      <h2 id={id} className="font-ui text-xl font-semibold">{title}</h2>
       {/* Rows: who, topic and when, then the top 4 numbered and the #1's name. */}
       <div className="mt-2">
         {feed.map(({ l, t, top }) => (

@@ -1,6 +1,7 @@
 // Storage adapter. Interface: getLists(), getScoped(scope), getList(id), getProfile(handle), saveList(list),
 // deleteList(id), all async, plus listsOwnedBy / importGuestLists /
-// deleteAllMine / backfillLegacy for the account flows.
+// deleteAllMine / backfillLegacy for the account flows, and the follow calls
+// getFollows / myFollowing / getPeopleLists / follow / unfollow.
 //
 // A list document: { id, title, tagline, domainId, subId, scoreLabels[4],
 //   catalogId, entries: [{ id, name, blurb, keyStat, imageUrl, scores, catalogItemRef }],
@@ -137,6 +138,18 @@ function localAdapter() {
     async saveCardSpots(spots) {
       putSpots(store, spots)
     },
+    // No accounts without Firebase, so nobody follows anyone.
+    async getFollows() {
+      return { following: [], followers: [] }
+    },
+    async myFollowing() {
+      return []
+    },
+    async getPeopleLists(handles) {
+      return store.all().filter((l) => handles.includes(l.ownerHandle) && l.visibility !== 'private')
+    },
+    async follow() {},
+    async unfollow() {},
   }
 }
 
@@ -148,6 +161,7 @@ function firestoreAdapter() {
     return { db, ...fns }
   }
   const COL = 'lists'
+  const FOLLOWS = 'follows'
   const fromSnap = (snaps) => snaps.flatMap((s) => s.docs.map((d) => ({ id: d.id, ...d.data() })))
 
   async function remoteLists() {
@@ -237,6 +251,60 @@ function firestoreAdapter() {
       await batch.commit()
     },
 
+    // ---- follows (December 2026) ----
+    // One-way, like Instagram: follows/{followerUid}_{followedUid} holds both
+    // handles. Anyone may read them; only the follower may create one, and
+    // either side may remove it (firestore.rules).
+
+    async getFollows(handle) {
+      const { db, collection, getDocs, query, where } = await f()
+      const col = collection(db, FOLLOWS)
+      const [out, inn] = await Promise.all([
+        getDocs(query(col, where('followerHandle', '==', handle))),
+        getDocs(query(col, where('followedHandle', '==', handle))),
+      ])
+      const rows = (snap, key) =>
+        snap.docs
+          .map((d) => ({ handle: d.data()[key], at: d.data().createdAt?.toMillis?.() ?? 0 }))
+          .sort((a, b) => b.at - a.at)
+      return { following: rows(out, 'followedHandle'), followers: rows(inn, 'followerHandle') }
+    },
+    async myFollowing() {
+      if (!session.uid) return []
+      const { db, collection, getDocs, query, where } = await f()
+      const snap = await getDocs(query(collection(db, FOLLOWS), where('followerId', '==', session.uid)))
+      return snap.docs.map((d) => d.data().followedHandle)
+    },
+    // Public lists of a few people, for their rows in a follow list.
+    async getPeopleLists(handles) {
+      const { db, collection, getDocs, query, where } = await f()
+      const col = collection(db, COL)
+      const reads = []
+      for (let i = 0; i < handles.length; i += 30)
+        reads.push(getDocs(query(col, where('visibility', '==', 'public'), where('ownerHandle', 'in', handles.slice(i, i + 30)))))
+      return fromSnap(await Promise.all(reads))
+    },
+    async follow(handle) {
+      if (!session.uid || !session.handle) throw new Error('Sign in to follow people.')
+      const { db, doc, getDoc, setDoc, serverTimestamp } = await f()
+      const taken = await getDoc(doc(db, 'handles', handle))
+      if (!taken.exists()) throw new Error(`No one goes by @${handle}.`)
+      const uid = taken.data().uid
+      await setDoc(doc(db, FOLLOWS, `${session.uid}_${uid}`), {
+        followerId: session.uid,
+        followerHandle: session.handle,
+        followedId: uid,
+        followedHandle: handle,
+        createdAt: serverTimestamp(),
+      })
+    },
+    async unfollow(handle) {
+      if (!session.uid) return
+      const { db, doc, getDoc, deleteDoc } = await f()
+      const taken = await getDoc(doc(db, 'handles', handle))
+      if (taken.exists()) await deleteDoc(doc(db, FOLLOWS, `${session.uid}_${taken.data().uid}`))
+    },
+
     // ---- account flows ----
 
     guestLists: () => guest.all(),
@@ -260,6 +328,14 @@ function firestoreAdapter() {
       const { db, collection, getDocs, query, where, deleteDoc } = await f()
       const snap = await getDocs(query(collection(db, COL), where('ownerId', '==', session.uid)))
       await Promise.all(snap.docs.map((d) => deleteDoc(d.ref)))
+      // Who you followed and who followed you go too.
+      const follows = await Promise.all(
+        ['followerId', 'followedId'].map((k) => getDocs(query(collection(db, FOLLOWS), where(k, '==', session.uid))))
+      ).catch((err) => {
+        console.warn('Could not remove follows', err)
+        return []
+      })
+      await Promise.all(follows.flatMap((f) => f.docs.map((d) => deleteDoc(d.ref))))
       return snap.size
     },
 
@@ -331,6 +407,10 @@ function withUpgrades(adapter) {
     async getProfile(handle) {
       const [profile] = await Promise.all([adapter.getProfile(handle), catalogsReady()])
       return { ...profile, lists: profile.lists.map(upgrade) }
+    },
+    async getPeopleLists(handles) {
+      const [lists] = await Promise.all([adapter.getPeopleLists(handles), catalogsReady()])
+      return lists.map(upgrade)
     },
     // A narrower read that falls back to everything if it fails (say a query
     // the database rejects), so a page never comes up empty because of it.

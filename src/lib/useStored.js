@@ -130,9 +130,130 @@ export function useStoredList(listId) {
 // Clear the cached lists, e.g. on sign-out or account deletion.
 export function clearListCache() {
   memory.clear()
+  mine = { who: null, set: null, loading: false }
   try {
     localStorage.removeItem(CACHE_KEY)
   } catch {
     /* ignore */
   }
+}
+
+// ---- follows ----
+// Who you follow, loaded once per sign-in and shared by every page. Following
+// or unfollowing updates it straight away and bumps `rev`, so follow lists on
+// screen reload.
+let mine = { who: null, set: null, loading: false }
+let rev = 0
+const listeners = new Set()
+const notify = () => listeners.forEach((fn) => fn())
+
+function useFollowTick() {
+  const [, tick] = useState(0)
+  useEffect(() => {
+    const fn = () => tick((n) => n + 1)
+    listeners.add(fn)
+    return () => listeners.delete(fn)
+  }, [])
+  return rev
+}
+
+// { following: Set of handles (null while loading or signed out), canFollow, toggle(handle) }
+export function useMyFollowing() {
+  const { ready, user, handle } = useAuth()
+  const who = ready && user && handle ? user.uid : null
+  useFollowTick()
+  useEffect(() => {
+    if (!who || (mine.who === who && (mine.set || mine.loading))) return
+    mine = { who, set: null, loading: true }
+    getStorage()
+      .myFollowing()
+      .catch((err) => {
+        console.warn('Could not load who you follow', err)
+        return []
+      })
+      .then((hs) => {
+        if (mine.who !== who) return
+        mine = { who, set: new Set(hs), loading: false }
+        notify()
+      })
+  }, [who])
+  const toggle = useCallback(
+    async (h) => {
+      if (!who || mine.who !== who || !mine.set) return
+      const was = mine.set.has(h)
+      const flip = (on) => {
+        const next = new Set(mine.set)
+        if (on) next.add(h)
+        else next.delete(h)
+        mine = { ...mine, set: next }
+        rev++
+        notify()
+      }
+      flip(!was)
+      try {
+        await (was ? getStorage().unfollow(h) : getStorage().follow(h))
+      } catch (err) {
+        flip(was)
+        throw err
+      } finally {
+        rev++
+        notify()
+      }
+    },
+    [who]
+  )
+  return { following: who && mine.who === who ? mine.set : null, canFollow: Boolean(who), toggle }
+}
+
+// Someone's follow lists: { following: [{ handle, at }], followers: [...] },
+// undefined while loading, null if it failed.
+export function useFollows(handle) {
+  const r = useFollowTick()
+  const [state, setState] = useState({ key: null, value: undefined })
+  const key = `${handle}|${r}`
+  useEffect(() => {
+    let live = true
+    getStorage()
+      .getFollows(handle)
+      .then((value) => live && setState({ key, value }))
+      .catch((err) => {
+        console.warn('Could not load follows', err)
+        if (live) setState({ key, value: null })
+      })
+    return () => {
+      live = false
+    }
+  }, [handle, key])
+  // Keep showing the last answer for this person while a reload runs.
+  return state.key === key || state.key?.startsWith(`${handle}|`) ? state.value : undefined
+}
+
+// Public lists of the given people, for their rows. Uses every list already
+// in memory when there is a fresh copy, so no extra reads.
+export function usePeopleLists(handles) {
+  const { ready, version, user } = useAuth()
+  const who = user?.uid ?? 'anon'
+  const key = handles.join(',')
+  const [state, setState] = useState({ key: null, lists: [] })
+  useEffect(() => {
+    if (!ready || !key) return
+    const all = remembered(who, 'all', version)
+    const wanted = new Set(key.split(','))
+    if (all) {
+      setState({ key, lists: all.filter((l) => wanted.has(l.ownerHandle) && l.visibility !== 'private') })
+      return
+    }
+    let live = true
+    getStorage()
+      .getPeopleLists([...wanted])
+      .then((lists) => live && setState({ key, lists }))
+      .catch((err) => {
+        console.warn('Could not load people', err)
+        if (live) setState({ key, lists: [] })
+      })
+    return () => {
+      live = false
+    }
+  }, [ready, who, version, key])
+  return state.key === key ? state.lists : null
 }
