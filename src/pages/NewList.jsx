@@ -298,9 +298,6 @@ function Carousel({ domainId, sub, accent, catalogs, topic, onTopic, open, toAll
             See all {catalogs.length}
           </button>
         )}
-        <button type="button" onClick={() => open(BLANK)} className={quietLink}>
-          Start with a blank list
-        </button>
       </div>
       <div className="mt-3 flex justify-center gap-2">
         <NoteButton target={subTarget(domainId, sub)} />
@@ -339,9 +336,6 @@ function AllTopics({ domainId, sub, accent, catalogs, open, back }) {
           </button>
         ))}
       </div>
-      <button type="button" onClick={() => open(BLANK)} className={`${quietLink} mt-8`}>
-        Start with a blank list
-      </button>
     </div>
   )
 }

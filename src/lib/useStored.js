@@ -64,6 +64,27 @@ export function useLists() {
   return [lists, setLists, reload, loadedFor === who]
 }
 
+// A public profile: { exists, lists } once loaded, undefined while loading,
+// null if it could not be read. Public lists need no sign-in, so this doesn't
+// wait for auth.
+export function useProfile(handle) {
+  const [state, setState] = useState({ handle: null, profile: undefined })
+  useEffect(() => {
+    let live = true
+    getStorage()
+      .getProfile(handle)
+      .then((profile) => live && setState({ handle, profile }))
+      .catch((err) => {
+        console.warn('Could not load profile', err)
+        if (live) setState({ handle, profile: null })
+      })
+    return () => {
+      live = false
+    }
+  }, [handle])
+  return state.handle === handle ? state.profile : undefined
+}
+
 // undefined while loading, null when missing or not readable.
 export function useStoredList(listId) {
   const { ready, version } = useAuth()

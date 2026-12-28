@@ -10,13 +10,14 @@ import { CARD_MAX, CARD_START, topOf, topicLabel } from '../lib/card'
 import { entryHeroImage, entryImage, onImageError } from '../lib/entries'
 import ListLink from './ListLink'
 import Icon from './Icon'
+import RankSplit from './RankSplit'
 
-export default function TradingCard({ name, cards, waiting, ideas, rankedCount, onAdd, onChange }) {
+export default function TradingCard({ name, cards, waiting, ideas, rankedCount, lists = [], profileTo, onAdd, onChange }) {
   const [wantsEdit, setEditing] = useState(false)
   const editing = wantsEdit && cards.length > 0
   return (
     <section aria-label="Your card" className="me-stage">
-      <Front name={name} cards={cards} waiting={waiting} ideas={ideas} onAdd={onAdd} />
+      <CardFront name={name} cards={cards} waiting={waiting} ideas={ideas} onAdd={onAdd} />
       <div className={`me-back ${editing ? 'is-editing' : ''}`}>
         <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <h1 className="font-display text-[2.1rem] font-bold leading-none tracking-[-0.04em] lg:text-[2.6rem]">This is me</h1>
@@ -48,13 +49,25 @@ export default function TradingCard({ name, cards, waiting, ideas, rankedCount, 
               : `Picked from ${rankedCount} ranked ${rankedCount === 1 ? 'list' : 'lists'}`}
           </p>
         )}
+        {!editing && rankedCount > 0 && (
+          <div className="mt-5">
+            <RankSplit lists={lists} title="What you rank" />
+            {profileTo && (
+              <Link to={profileTo} className="focus-ring mt-3 inline-flex min-h-11 items-center font-body text-[15px] font-semibold underline underline-offset-4 hover:no-underline">
+                See your public page &rarr;
+              </Link>
+            )}
+          </div>
+        )}
       </div>
     </section>
   )
 }
 
-function Front({ name, cards, waiting, ideas, onAdd }) {
-  const spots = Math.max(CARD_START, cards.length)
+// The front alone. `readOnly` (someone else's card on their profile) draws
+// only the picks, with no open spots to fill.
+export function CardFront({ name, cards, waiting = 0, ideas = [], onAdd, readOnly = false }) {
+  const spots = readOnly ? Math.max(1, cards.length) : Math.max(CARD_START, cards.length)
   const open = spots - cards.length
   const odd = spots % 2 === 1
   // Shrinks long handles so they always fit beside the star.

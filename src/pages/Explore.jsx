@@ -92,6 +92,7 @@ export default function Explore() {
 
   const isMine = (l) => firebaseEnabled && (user ? l.ownerId === user.uid : l.ownerId === GUEST)
   const topics = useMemo(() => buildExplore(lists, { isMine }), [lists, user, firebaseEnabled]) // eslint-disable-line react-hooks/exhaustive-deps
+  const counts = pickCounts(topics)
 
   function set(next) {
     const p = { d: domainId, sort, ...next }
@@ -104,11 +105,11 @@ export default function Explore() {
   return (
     <div className="pb-8">
       <Matchup topics={topics} />
-      <Counts topics={topics} />
+      <Counts counts={counts} />
       <Rankings topics={topics} domainId={domainId} sort={sort} set={set} />
       <div className="mt-14 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-2">
         <JustRanked lists={lists} firebaseEnabled={firebaseEnabled} />
-        <NewTopics topics={topics} />
+        <NewTopics topics={topics} skip={new Set(counts.cards.map((t) => t.catalog.id))} />
       </div>
     </div>
   )
@@ -218,13 +219,18 @@ function Matchup({ topics }) {
 
 // ---------------------------------------------------------------- 2. Your list counts here
 
-function Counts({ topics }) {
+// Which topics the counts row shows. Worked out once in Explore, so the topics
+// row at the bottom can skip them.
+function pickCounts(topics) {
   const unlock = topics.filter((t) => t.n > 0 && t.n < MIN_LISTS && !t.mine).sort((a, b) => b.n - a.n || b.last - a.last)
   const popular = topics
     .filter((t) => t.ranking && !t.mine)
     .sort((a, b) => Number(b.close) - Number(a.close) || b.n - a.n || b.last - a.last)
   const early = unlock.length >= 3
-  const cards = (early ? [...unlock, ...popular] : [...popular, ...unlock]).slice(0, 8)
+  return { early, cards: (early ? [...unlock, ...popular] : [...popular, ...unlock]).slice(0, 8) }
+}
+
+function Counts({ counts: { early, cards } }) {
   if (cards.length === 0) return null
 
   return (
@@ -438,51 +444,58 @@ function JustRanked({ lists, firebaseEnabled }) {
   return (
     <section aria-labelledby="recent-title">
       <h2 id="recent-title" className="font-ui text-xl font-semibold">Just ranked</h2>
-      {/* Cards: each list's top 4 as posters, then who and when. */}
-        <div className="scroll-row -mx-4 mt-4 flex gap-3 px-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-4 sm:px-0">
-          {feed.map(({ l, t, top }) => (
-            <ListLink key={l.id} id={l.id} className="focus-ring group block w-[15rem] shrink-0 rounded border border-outline-variant bg-surface-container-low p-2.5 hover:border-on-surface-variant sm:w-auto">
-              <span className="grid grid-cols-4 gap-1">
+      {/* Rows: who, topic and when, then the top 4 numbered and the #1's name. */}
+      <div className="mt-2">
+        {feed.map(({ l, t, top }) => (
+          <ListLink key={l.id} id={l.id} className="focus-ring group grid grid-cols-[36px_minmax(0,1fr)] gap-3 border-b border-outline-variant py-4 hover:bg-surface-container-low">
+            <Initials handle={l.ownerHandle} size={36} />
+            <span className="min-w-0">
+              <span className="flex items-baseline justify-between gap-3">
+                <span className="min-w-0 truncate font-body text-[15px]"><span className="font-semibold">{who(l)}</span> <span className="text-on-surface-variant">{l.title}</span></span>
+                <span className="shrink-0 font-mono text-[12px] text-outline">{ago(t)}</span>
+              </span>
+              <span className="mt-2.5 flex items-center gap-2">
                 {top.map((e, i) => (
-                  <span key={e.id || i} className="relative">
-                    <img src={entryImage(e)} onError={onImageError(e)} alt="" loading="lazy" className="img-muted aspect-[2/3] w-full rounded-sm object-cover" />
+                  <span key={e.id || i} className="relative w-10 shrink-0 sm:w-12">
+                    <img src={entryImage(e)} onError={onImageError(e)} alt="" loading="lazy" className="img-muted aspect-[4/5] w-full rounded-sm object-cover" />
                     <span className="absolute bottom-0 left-0 bg-background px-1 font-mono text-[11px] font-bold" style={{ color: i === 0 ? accentFor(l.domainId) : undefined }}>{i + 1}</span>
                   </span>
                 ))}
+                <span className="ml-2 min-w-0 truncate font-display text-lg">#1 {top[0].name}</span>
               </span>
-              <span className="mt-2.5 flex items-center gap-2">
-                <Initials handle={l.ownerHandle} size={28} />
-                <span className="min-w-0 flex-1">
-                  <span className="block truncate font-body text-[14px]"><span className="font-semibold">{who(l)}</span> <span className="text-on-surface-variant">{l.title}</span></span>
-                  <span className="block font-mono text-[11px] text-outline">{ago(t)}</span>
-                </span>
-              </span>
-            </ListLink>
-          ))}
-        </div>
+            </span>
+          </ListLink>
+        ))}
+      </div>
     </section>
   )
 }
 
 const GRADE_ORDER = { A: 0, B: 1, C: 2 }
 
-function NewTopics({ topics }) {
-  const fresh = topics
-    .filter((t) => !t.any)
-    .sort((a, b) => (GRADE_ORDER[a.catalog.grade] ?? 3) - (GRADE_ORDER[b.catalog.grade] ?? 3))
-    .slice(0, 8)
-  if (fresh.length === 0) return null
+// Topics nobody has ranked, while there are enough of them. Once nearly every
+// topic has a first list, the same spot becomes topics you haven't ranked,
+// quieter ones first (the counts row above already shows the popular ones).
+const FRESH_MIN = 4
+
+function NewTopics({ topics, skip }) {
+  const byGrade = (a, b) => (GRADE_ORDER[a.catalog.grade] ?? 3) - (GRADE_ORDER[b.catalog.grade] ?? 3)
+  const fresh = topics.filter((t) => !t.any).sort(byGrade)
+  const firsts = fresh.length >= FRESH_MIN
+  const yours = topics.filter((t) => t.any && !t.mine && !skip.has(t.catalog.id)).sort((a, b) => byGrade(a, b) || a.n - b.n)
+  const shown = (firsts ? fresh : [...fresh, ...yours]).slice(0, 8)
+  if (shown.length === 0) return null
   return (
     <section aria-labelledby="fresh-title">
-      <h2 id="fresh-title" className="font-ui text-xl font-semibold">New topics · be the first</h2>
+      <h2 id="fresh-title" className="font-ui text-xl font-semibold">{firsts ? 'New topics · be the first' : "Topics you haven't ranked"}</h2>
       <div className="scroll-row -mx-4 mt-4 flex gap-3 px-4 sm:mx-0 sm:grid sm:grid-cols-4 sm:px-0">
-        {fresh.map((t) => {
+        {shown.map((t) => {
           const cover = coverOf(t.catalog)
           return (
             <Link key={t.catalog.id} to={newPath(t)} className="focus-ring group block w-[8.5rem] shrink-0 sm:w-auto">
               <img src={entryImage(cover)} onError={onImageError(cover)} alt="" loading="lazy" className="img-muted aspect-[4/5] w-full rounded-sm object-cover" />
               <span className="mt-2 block h-[2.4em] overflow-hidden font-ui text-sm font-semibold leading-tight">{t.catalog.name}</span>
-              <span className="mt-1 block font-body text-[13px] text-secondary-container">Rank it first</span>
+              <span className="mt-1 block font-body text-[13px] text-secondary-container">{t.any ? listsWord(t.n) : 'Rank it first'}</span>
             </Link>
           )
         })}

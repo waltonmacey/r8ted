@@ -229,7 +229,13 @@ export default function ListDetail() {
               ) : (
                 <>
                   <Initials handle={list.ownerHandle} size={20} />
-                  <span className="normal-case tracking-normal">by @{list.ownerHandle || 'unknown'}</span>
+                  {list.ownerHandle ? (
+                    <Link to={`/u/${list.ownerHandle}`} className="focus-ring normal-case tracking-normal underline-offset-4 hover:text-on-surface hover:underline">
+                      by @{list.ownerHandle}
+                    </Link>
+                  ) : (
+                    <span className="normal-case tracking-normal">by @unknown</span>
+                  )}
                 </>
               )}
               {isPrivate && (

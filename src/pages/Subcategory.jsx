@@ -182,19 +182,13 @@ function RankRow({ catalogs, domainId, subId }) {
           </Link>
         ))}
       </div>
-      <p className="mt-3 flex flex-wrap items-center gap-x-3 font-body text-[15px]">
-        {catalogs.length > ROW_MAX && (
-          <>
-            <Link to={`${base}?view=all`} className="focus-ring inline-flex min-h-11 items-center text-secondary-container hover:text-secondary">
-              All {catalogs.length} topics
-            </Link>
-            <span className="text-outline">or</span>
-          </>
-        )}
-        <Link to={`${base}?catalog=blank`} className="focus-ring inline-flex min-h-11 items-center text-secondary-container hover:text-secondary">
-          {catalogs.length > ROW_MAX ? 'start a blank list' : 'Start a blank list'}
-        </Link>
-      </p>
+      {catalogs.length > ROW_MAX && (
+        <p className="mt-3 font-body text-[15px]">
+          <Link to={`${base}?view=all`} className="focus-ring inline-flex min-h-11 items-center text-secondary-container hover:text-secondary">
+            All {catalogs.length} topics
+          </Link>
+        </p>
+      )}
     </section>
   )
 }

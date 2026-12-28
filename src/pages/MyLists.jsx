@@ -141,6 +141,8 @@ export default function MyLists() {
           waiting={waiting.length}
           ideas={ideas}
           rankedCount={champions.length}
+          lists={mine}
+          profileTo={user && handle ? `/u/${handle}` : null}
           onAdd={() => setAdding(true)}
           onChange={changeCard}
         />

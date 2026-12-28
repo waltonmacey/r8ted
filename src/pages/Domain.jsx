@@ -96,7 +96,7 @@ export default function Domain() {
                   ))}
                 </div>
               ) : (
-                <p className="font-body text-sm text-on-surface-variant">No topics yet. Start a blank list.</p>
+                <p className="font-body text-sm text-on-surface-variant">No topics yet.</p>
               )}
               <p className="font-body text-[13px]" style={{ color: domain.accent }}>
                 <span className="sm:hidden">

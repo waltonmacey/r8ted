@@ -52,6 +52,7 @@ const ListDetail = page(() => import('./pages/ListDetail'))
 const NewList = page(() => import('./pages/NewList'), { catalogs: true })
 const Explore = page(() => import('./pages/Explore'), { catalogs: true })
 const MyLists = page(() => import('./pages/MyLists'), { catalogs: true })
+const Profile = page(() => import('./pages/Profile'), { catalogs: true })
 const ContenderPicker = page(() => import('./pages/ContenderPicker'), { catalogs: true })
 const Arrange = page(() => import('./pages/Arrange'))
 const DuelSession = page(() => import('./pages/DuelSession'))
@@ -118,6 +119,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/new/:domainId/:subId" element={<NewList />} />
             <Route path="/explore" element={<Explore />} />
             <Route path="/me" element={<MyLists />} />
+            <Route path="/u/:handle" element={<Profile />} />
             <Route path="/pick/:listId" element={<ContenderPicker />} />
             <Route path="/arrange/:listId" element={<Arrange />} />
             <Route path="/admin/notes" element={<AdminNotes />} />

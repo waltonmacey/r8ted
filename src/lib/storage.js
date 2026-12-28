@@ -1,4 +1,4 @@
-// Storage adapter. Interface: getLists(), getList(id), saveList(list),
+// Storage adapter. Interface: getLists(), getList(id), getProfile(handle), saveList(list),
 // deleteList(id), all async, plus listsOwnedBy / importGuestLists /
 // deleteAllMine / backfillLegacy for the account flows.
 //
@@ -120,6 +120,10 @@ function localAdapter() {
     async getList(id) {
       return store.get(id)
     },
+    async getProfile(handle) {
+      const lists = store.all().filter((l) => l.ownerHandle === handle && l.visibility !== 'private')
+      return { exists: lists.length > 0, lists }
+    },
     async saveList(list) {
       return store.put(stamp(list))
     },
@@ -177,6 +181,16 @@ function firestoreAdapter() {
         // permission-denied: someone else's private list.
         return null
       }
+    },
+    // A profile page (#/u/:handle): that person's public lists, plus whether
+    // the handle exists at all. Only their lists are read, never everyone's.
+    async getProfile(handle) {
+      const { db, collection, doc, getDoc, getDocs, query, where } = await f()
+      const [snap, taken] = await Promise.all([
+        getDocs(query(collection(db, COL), where('visibility', '==', 'public'), where('ownerHandle', '==', handle))),
+        getDoc(doc(db, 'handles', handle)),
+      ])
+      return { exists: taken.exists() || !snap.empty, lists: fromSnap([snap]) }
     },
     async saveList(list) {
       const next = stamp(list)
@@ -287,6 +301,10 @@ function withUpgrades(adapter) {
     async getList(id) {
       const [list] = await Promise.all([adapter.getList(id), catalogsReady()])
       return list ? upgrade(list) : list
+    },
+    async getProfile(handle) {
+      const [profile] = await Promise.all([adapter.getProfile(handle), catalogsReady()])
+      return { ...profile, lists: profile.lists.map(upgrade) }
     },
   }
 }

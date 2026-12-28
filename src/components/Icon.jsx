@@ -21,6 +21,7 @@ const PATHS = {
   right: 'M9 5l7 7-7 7',
   grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
   settings: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4',
+  share: 'M12 3v12M7 8l5-5 5 5M5 14v6h14v-6',
 }
 
 export default function Icon({ name, size = 20, className = '' }) {
