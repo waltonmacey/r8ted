@@ -145,6 +145,11 @@ export function resolveSubId(subId) {
   return SUB_ALIASES[subId] ?? subId
 }
 
+// A subcategory id plus any retired ids that now point to it, for queries.
+export function subIdsFor(subId) {
+  return [subId, ...Object.keys(SUB_ALIASES).filter((k) => SUB_ALIASES[k] === subId)]
+}
+
 export function getSubcategory(domainId, subId) {
   return getDomain(domainId)?.subcategories.find((s) => s.id === resolveSubId(subId))
 }

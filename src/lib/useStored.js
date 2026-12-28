@@ -9,7 +9,7 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { useAuth } from './auth'
-import { getStorage } from './storage'
+import { getStorage, writeCount } from './storage'
 
 const CACHE_KEY = 'r8ted:lists-cache:v1'
 const MAX_BYTES = 2_000_000
@@ -39,29 +39,60 @@ export function patchListCache(change) {
   if (c) writeCache(c.who, c.lists.map(change))
 }
 
+// Lists fetched this visit, shared by every page so moving around doesn't
+// download them again. An entry is reused while it is young, nobody has saved
+// since (writeCount) and the same account is signed in (auth version).
+// Every list ("all") also answers any narrower scope: pages filter themselves.
+const FRESH_MS = 3 * 60000
+const memory = new Map() // `${who}|${key}` -> { at, writes, version, lists }
+
+function remembered(who, key, version) {
+  const hit = (k) => {
+    const m = memory.get(`${who}|${k}`)
+    return m && m.version === version && m.writes === writeCount() && Date.now() - m.at < FRESH_MS ? m.lists : null
+  }
+  return hit(key) ?? (key === 'all' ? null : hit('all'))
+}
+
+// useLists() is every list a visitor may see. useLists(scope) asks for less:
+// your own lists plus { subIds } and/or { myCatalogs } (storage getScoped).
 // The fourth value is false until this account's lists have arrived once.
-export function useLists() {
+export function useLists(scope) {
   const { ready, version, user } = useAuth()
   const who = user?.uid ?? 'anon'
+  const key = scope ? JSON.stringify(scope) : 'all'
   const [lists, setLists] = useState(() => {
+    const m = remembered(who, key, version)
+    if (m) return m
     const c = readCache()
     // Before auth settles we don't know who is looking; the last account this
     // browser used is the best guess. After, only that account's copy.
     return c && (!ready || c.who === who) ? c.lists : []
   })
-  const [loadedFor, setLoadedFor] = useState(null)
-  const reload = useCallback(() => {
-    if (!ready) return
-    getStorage()
-      .getLists()
-      .then((ls) => {
+  const [loadedFor, setLoadedFor] = useState(() => (remembered(who, key, version) ? `${who}|${key}` : null))
+  const load = useCallback(
+    (force) => {
+      if (!ready) return
+      const m = !force && remembered(who, key, version)
+      if (m) {
+        setLists(m)
+        setLoadedFor(`${who}|${key}`)
+        return
+      }
+      const writes = writeCount()
+      const storage = getStorage()
+      ;(key === 'all' ? storage.getLists() : storage.getScoped(JSON.parse(key))).then((ls) => {
+        memory.set(`${who}|${key}`, { at: Date.now(), writes, version, lists: ls })
         setLists(ls)
-        setLoadedFor(who)
-        writeCache(who, ls)
+        setLoadedFor(`${who}|${key}`)
+        if (key === 'all') writeCache(who, ls)
       })
-  }, [ready, who])
-  useEffect(reload, [reload, version])
-  return [lists, setLists, reload, loadedFor === who]
+    },
+    [ready, who, key, version]
+  )
+  useEffect(() => load(false), [load])
+  const reload = useCallback(() => load(true), [load])
+  return [lists, setLists, reload, loadedFor === `${who}|${key}`]
 }
 
 // A public profile: { exists, lists } once loaded, undefined while loading,
@@ -98,6 +129,7 @@ export function useStoredList(listId) {
 
 // Clear the cached lists, e.g. on sign-out or account deletion.
 export function clearListCache() {
+  memory.clear()
   try {
     localStorage.removeItem(CACHE_KEY)
   } catch {

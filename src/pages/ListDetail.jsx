@@ -101,7 +101,7 @@ export default function ListDetail() {
   const onCard = Number.isFinite(list.cardSpot)
   async function changeCard(pickIds) {
     try {
-      const mine = ownLists(await getStorage().getLists(), { firebaseEnabled, user })
+      const mine = ownLists(await getStorage().getScoped({}), { firebaseEnabled, user })
       const cards = cardLists(mine)
       const ids = pickIds(cards)
       if (!ids) return setSwapping(cards)

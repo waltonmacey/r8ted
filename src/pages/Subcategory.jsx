@@ -31,7 +31,7 @@ import { useTitle } from '../lib/useTitle'
 import SubIcon from '../components/SubIcon'
 import { Initials } from '../components/AccountMenu'
 import { subTarget } from '../lib/notes'
-import { getDomain, getSubcategory, resolveSubId } from '../lib/taxonomy'
+import { subIdsFor, getDomain, getSubcategory, resolveSubId } from '../lib/taxonomy'
 import { catalogsForSubcategory, getCatalog } from '../lib/catalogLoader'
 import { GUEST } from '../lib/storage'
 import { useLists } from '../lib/useStored'
@@ -59,7 +59,7 @@ export default function Subcategory() {
   const domain = getDomain(domainId)
   const sub = getSubcategory(domainId, subId)
   const { user, firebaseEnabled } = useAuth()
-  const [lists] = useLists()
+  const [lists] = useLists({ subIds: subIdsFor(subId) })
   const [params, setParams] = useSearchParams()
 
   useTitle(sub?.name)

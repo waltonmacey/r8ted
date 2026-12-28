@@ -22,6 +22,9 @@ import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
 
 const CLOSED_KEY = 'r8ted.me.closedDomains'
+// Your lists plus everyone's public lists of the same catalogs, enough for
+// R8ted's ranking next to each of yours.
+const MY_SCOPE = { myCatalogs: true }
 
 const FILTERS = [
   ['all', 'All'],
@@ -33,7 +36,7 @@ const FILTERS = [
 export default function MyLists() {
   useTitle('Me')
   const { firebaseEnabled, ready, user, handle } = useAuth()
-  const [lists, setLists, reload, loaded] = useLists()
+  const [lists, setLists, reload, loaded] = useLists(MY_SCOPE)
   const [adding, setAdding] = useState(false)
   const [incoming, setIncoming] = useState(null) // waiting for a spot on a full card
   const [cardError, setCardError] = useState('')

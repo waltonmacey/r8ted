@@ -1,4 +1,4 @@
-// Storage adapter. Interface: getLists(), getList(id), getProfile(handle), saveList(list),
+// Storage adapter. Interface: getLists(), getScoped(scope), getList(id), getProfile(handle), saveList(list),
 // deleteList(id), all async, plus listsOwnedBy / importGuestLists /
 // deleteAllMine / backfillLegacy for the account flows.
 //
@@ -36,6 +36,7 @@ export const GUEST_KEY = 'r8ted:guest-lists:v1'
 export const GUEST = 'guest'
 const SEED_FLAG = 'r8ted:seeded:v1'
 const TAXONOMY_MIGRATION_FLAG = 'r8ted:migrated:taxonomy-4x4'
+const BACKFILL_FLAG = 'r8ted:backfill-done:v1'
 
 let session = { uid: null, handle: null, isAdmin: false }
 export function setSession(next) {
@@ -120,6 +121,9 @@ function localAdapter() {
     async getList(id) {
       return store.get(id)
     },
+    async getScoped() {
+      return store.all()
+    },
     async getProfile(handle) {
       const lists = store.all().filter((l) => l.ownerHandle === handle && l.visibility !== 'private')
       return { exists: lists.length > 0, lists }
@@ -182,6 +186,24 @@ function firestoreAdapter() {
         return null
       }
     },
+    // Fewer reads than getLists: your own lists (or this browser's guest
+    // lists) plus only the public lists a page needs, by subcategory and/or
+    // the catalogs you have lists for. Pages filter further themselves.
+    async getScoped({ subIds = [], myCatalogs = false } = {}) {
+      const { db, collection, getDocs, query, where } = await f()
+      const col = collection(db, COL)
+      const own = session.uid ? fromSnap([await getDocs(query(col, where('ownerId', '==', session.uid)))]) : guest.all()
+      const pub = []
+      const inChunks = (field, ids) => {
+        for (let i = 0; i < ids.length; i += 30) pub.push(getDocs(query(col, where('visibility', '==', 'public'), where(field, 'in', ids.slice(i, i + 30)))))
+      }
+      if (subIds.length) inChunks('subId', subIds)
+      if (myCatalogs) inChunks('catalogId', [...new Set(own.map((l) => l.catalogId).filter(Boolean))])
+      const byId = new Map()
+      for (const l of [...fromSnap(await Promise.all(pub)), ...own]) byId.set(l.id, l)
+      return [...byId.values()]
+    },
+
     // A profile page (#/u/:handle): that person's public lists, plus whether
     // the handle exists at all. Only their lists are read, never everyone's.
     async getProfile(handle) {
@@ -246,6 +268,9 @@ function firestoreAdapter() {
     // run before the step 3 firestore.rules are published (see README).
     async backfillLegacy() {
       if (!session.isAdmin || !session.uid) return 0
+      // It reads every list, so once per browser is plenty: legacy lists were
+      // all fixed in December 2026.
+      if (localStorage.getItem(BACKFILL_FLAG) === session.uid) return 0
       const { db, collection, getDocs, doc, updateDoc } = await f()
       const snap = await getDocs(collection(db, COL))
       const legacy = snap.docs.filter((d) => !d.data().ownerId)
@@ -264,6 +289,7 @@ function firestoreAdapter() {
         ? snap.docs.filter((d) => d.data().ownerId === session.uid && !d.data().ownerHandle)
         : []
       for (const d of nameless) await updateDoc(doc(db, COL, d.id), { ownerHandle: session.handle })
+      if (session.handle) localStorage.setItem(BACKFILL_FLAG, session.uid)
       return legacy.length + nameless.length
     },
   }
@@ -306,7 +332,36 @@ function withUpgrades(adapter) {
       const [profile] = await Promise.all([adapter.getProfile(handle), catalogsReady()])
       return { ...profile, lists: profile.lists.map(upgrade) }
     },
+    // A narrower read that falls back to everything if it fails (say a query
+    // the database rejects), so a page never comes up empty because of it.
+    async getScoped(scope) {
+      const load = adapter.getScoped(scope).catch((err) => {
+        console.warn('Scoped read failed, loading every list', err)
+        return adapter.getLists()
+      })
+      const [lists] = await Promise.all([load, catalogsReady()])
+      return lists.map(upgrade)
+    },
+    ...counted(adapter, ['saveList', 'deleteList', 'saveCardSpots', 'importGuestLists', 'deleteAllMine', 'backfillLegacy']),
   }
+}
+
+// Every write bumps this, so lists kept in memory (useLists) know to reload.
+let writes = 0
+export const writeCount = () => writes
+function counted(adapter, names) {
+  const out = {}
+  for (const name of names) {
+    if (!adapter[name]) continue
+    out[name] = async (...args) => {
+      try {
+        return await adapter[name](...args)
+      } finally {
+        writes++
+      }
+    }
+  }
+  return out
 }
 
 // Catalog refs, plus a retired subcategory id mapped to the one that replaced it.
