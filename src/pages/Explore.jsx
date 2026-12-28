@@ -22,13 +22,13 @@ import ListLink from '../components/ListLink'
 import DomainIcon from '../components/DomainIcon'
 import { Initials } from '../components/AccountMenu'
 import { useTitle } from '../lib/useTitle'
-import { DOMAINS } from '../lib/taxonomy'
+import { DOMAINS, accentFor } from '../lib/taxonomy'
 import { allCatalogs, catalogStatus } from '../lib/catalogLoader'
 import { GUEST } from '../lib/storage'
 import { useLists } from '../lib/useStored'
 import { useAuth } from '../lib/auth'
 import { rankedEntries, entryImage, entryHeroImage, onImageError } from '../lib/entries'
-import { ranks, topEntry, r8tedRanking, MIN_LISTS } from '../lib/consensus'
+import { ranks, r8tedRanking, MIN_LISTS } from '../lib/consensus'
 
 const DAY = 86400000
 const WEEK = 7 * DAY
@@ -429,32 +429,37 @@ function JustRanked({ lists, firebaseEnabled }) {
   const now = Date.now()
   const feed = lists
     .filter((l) => l.visibility !== 'private' && rankedEntries(l.entries).length > 0 && (!firebaseEnabled || (l.ownerId && l.ownerId !== GUEST)))
-    .map((l) => ({ l, t: stamp(l.updatedAt, now) }))
+    .map((l) => ({ l, t: stamp(l.updatedAt, now), top: rankedEntries(l.entries).slice(0, 4) }))
     .filter((x) => x.t > 0)
     .sort((a, b) => b.t - a.t)
     .slice(0, 6)
   if (feed.length === 0) return null
+  const who = (l) => (l.ownerHandle ? `@${l.ownerHandle}` : 'Someone')
   return (
     <section aria-labelledby="recent-title">
       <h2 id="recent-title" className="font-ui text-xl font-semibold">Just ranked</h2>
-      <div className="mt-2">
-        {feed.map(({ l, t }) => {
-          const top = topEntry(l)
-          return (
-            <ListLink key={l.id} id={l.id} className="focus-ring grid h-16 grid-cols-[36px_minmax(0,1fr)_36px] items-center gap-3 border-b border-outline-variant hover:bg-surface-container-low sm:h-[4.25rem]">
-              <Initials handle={l.ownerHandle} size={36} />
-              <span className="min-w-0 font-body text-[15px]">
-                <span className="block truncate">
-                  <span className="font-semibold">{l.ownerHandle ? `@${l.ownerHandle}` : 'Someone'}</span>{' '}
-                  <span className="text-on-surface-variant">{l.title}</span>
-                </span>
-                <span className="block font-mono text-[12px] text-outline">{ago(t)}</span>
+      {/* Cards: each list's top 4 as posters, then who and when. */}
+        <div className="scroll-row -mx-4 mt-4 flex gap-3 px-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-4 sm:px-0">
+          {feed.map(({ l, t, top }) => (
+            <ListLink key={l.id} id={l.id} className="focus-ring group block w-[15rem] shrink-0 rounded border border-outline-variant bg-surface-container-low p-2.5 hover:border-on-surface-variant sm:w-auto">
+              <span className="grid grid-cols-4 gap-1">
+                {top.map((e, i) => (
+                  <span key={e.id || i} className="relative">
+                    <img src={entryImage(e)} onError={onImageError(e)} alt="" loading="lazy" className="img-muted aspect-[2/3] w-full rounded-sm object-cover" />
+                    <span className="absolute bottom-0 left-0 bg-background px-1 font-mono text-[11px] font-bold" style={{ color: i === 0 ? accentFor(l.domainId) : undefined }}>{i + 1}</span>
+                  </span>
+                ))}
               </span>
-              {top && <img src={entryImage(top)} onError={onImageError(top)} alt="" loading="lazy" className="img-muted h-[45px] w-9 rounded-sm object-cover" />}
+              <span className="mt-2.5 flex items-center gap-2">
+                <Initials handle={l.ownerHandle} size={28} />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-body text-[14px]"><span className="font-semibold">{who(l)}</span> <span className="text-on-surface-variant">{l.title}</span></span>
+                  <span className="block font-mono text-[11px] text-outline">{ago(t)}</span>
+                </span>
+              </span>
             </ListLink>
-          )
-        })}
-      </div>
+          ))}
+        </div>
     </section>
   )
 }
