@@ -4,7 +4,8 @@
 //
 //  - All: one card per catalog showing R8ted's top 3 (#1 in front, #2 and #3
 //    tucked behind it), then each list's #1 and your own.
-//  - Explore: R8ted's top 3 per catalog cycle in a banner (dots to jump,
+//  - Latest (?view=explore, the id kept so old links work; renamed from
+//    Explore when the site-wide #/explore page arrived): R8ted's top 3 per catalog cycle in a banner (dots to jump,
 //    hover to pause), then the newest lists from everyone.
 //  - Ranked by you: your lists here, with how they line up against R8ted's
 //    ranking, then the catalogs you haven't ranked. Hidden from signed-out
@@ -41,7 +42,7 @@ import { NotFound } from './Domain'
 
 const VIEWS = [
   { id: 'all', label: 'All', hint: "R8ted's top 3 for each topic, from everyone's lists." },
-  { id: 'explore', label: 'Explore', hint: "R8ted's rankings, then the newest lists from everyone." },
+  { id: 'explore', label: 'Latest', hint: "R8ted's rankings, then the newest lists from everyone." },
   { id: 'yours', label: 'Ranked by you', hint: "Your lists here, and what you haven't ranked yet." },
   { id: 'compare', label: 'Compare', hint: "You and R8ted, one topic at a time." },
 ]

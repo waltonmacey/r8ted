@@ -50,6 +50,7 @@ const Domain = page(() => import('./pages/Domain'), { catalogs: true })
 const Subcategory = page(() => import('./pages/Subcategory'), { catalogs: true })
 const ListDetail = page(() => import('./pages/ListDetail'))
 const NewList = page(() => import('./pages/NewList'), { catalogs: true })
+const Explore = page(() => import('./pages/Explore'), { catalogs: true })
 const MyLists = page(() => import('./pages/MyLists'), { catalogs: true })
 const ContenderPicker = page(() => import('./pages/ContenderPicker'), { catalogs: true })
 const Arrange = page(() => import('./pages/Arrange'))
@@ -115,6 +116,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="/sub/:domainId/:subId" element={<Subcategory />} />
             <Route path="/list/:listId" element={<ListDetail />} />
             <Route path="/new/:domainId/:subId" element={<NewList />} />
+            <Route path="/explore" element={<Explore />} />
             <Route path="/me" element={<MyLists />} />
             <Route path="/pick/:listId" element={<ContenderPicker />} />
             <Route path="/arrange/:listId" element={<Arrange />} />
