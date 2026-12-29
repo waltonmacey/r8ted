@@ -1,9 +1,11 @@
-// #/me: the viewer's trading card (lib/card.js), then everything they have
-// ranked: totals, a wall of their #1 picks, and every list grouped by
-// domain with its podium, progress and how it lines up with R8ted's ranking
-// of the same catalog (everyone's lists averaged, lib/consensus.js).
+// #/me: your page. The top matches your public page (#/u/:handle): your
+// trading card (lib/card.js), handle, facts and what you rank, plus "Edit
+// your card". Then tabs: your lists, who you follow, who follows you.
+// Lists are grouped by area; the first few show their podium, progress and
+// how they line up with R8ted's ranking of the same catalog (everyone's
+// lists averaged, lib/consensus.js), the rest are compact rows.
 
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { useMemo, useState } from 'react'
 import { DOMAINS, getSubcategory } from '../lib/taxonomy'
 import { useLists } from '../lib/useStored'
@@ -20,8 +22,10 @@ import { CARD_MAX, cardLists, ownLists, setCard, suggestions, topOf } from '../l
 import { openSignIn } from '../components/Nav'
 import DomainIcon from '../components/DomainIcon'
 import SubIcon from '../components/SubIcon'
+import { ShareButton, Tabs, People, tabFrom } from '../components/ProfileParts'
 
 const CLOSED_KEY = 'r8ted.me.closedDomains'
+const BIG = 3 // full-size lists per area on a computer (2 on a phone); the rest are rows
 // Your lists plus everyone's public lists of the same catalogs, enough for
 // R8ted's ranking next to each of yours.
 const MY_SCOPE = { myCatalogs: true }
@@ -41,6 +45,7 @@ export default function MyLists() {
   const [incoming, setIncoming] = useState(null) // waiting for a spot on a full card
   const [cardError, setCardError] = useState('')
   const [filter, setFilter] = useState('all')
+  const [params] = useSearchParams()
   // Categories folded shut, remembered on this device.
   const [closed, setClosed] = useState(() => {
     try {
@@ -93,18 +98,19 @@ export default function MyLists() {
     return true
   })
 
-  const stats = {
-    lists: mine.length,
-    ranked: mine.reduce((n, l) => n + rankedEntries(l.entries).length, 0),
-    duels: mine.reduce((n, l) => n + (l.duels?.length ?? 0), 0),
-    subs: new Set(mine.map((l) => `${l.domainId}/${l.subId}`)).size,
-  }
   const champions = mine
     .map((l) => ({ list: l, top: rankedEntries(l.entries)[0] }))
     .filter((c) => c.top)
   const guest = firebaseEnabled && ready && !user
 
   const cards = cardLists(mine)
+  const since = mine.map((l) => l.createdAt).filter(Boolean).sort()[0]
+  const facts = [
+    cards.length > 0 && `${cards.length} #1${cards.length === 1 ? '' : 's'} on the card`,
+    `${champions.length} ${champions.length === 1 ? 'list' : 'lists'} ranked`,
+    since && `since ${new Date(since).toLocaleDateString(undefined, { month: 'short', year: 'numeric' })}`,
+  ].filter(Boolean)
+  const tab = user && handle ? tabFrom(params) : 'lists'
   const onCard = new Set(cards.map((l) => l.id))
   const waiting = mine.filter((l) => topOf(l) && !onCard.has(l.id))
   const ideas = suggestions(mine, 8)
@@ -140,12 +146,32 @@ export default function MyLists() {
       {ready && (loaded || mine.length > 0) ? (
         <TradingCard
           name={handle || 'Me'}
+          title={handle ? `@${handle}` : 'Me'}
           cards={cards}
           waiting={waiting.length}
           ideas={ideas}
           rankedCount={champions.length}
           lists={mine}
-          profileTo={user && handle ? `/u/${handle}` : null}
+          facts={facts}
+          actions={
+            user && handle ? (
+              <>
+                <ShareButton handle={handle} quiet />
+                <Link to={`/u/${handle}`} className="focus-ring btn-ghost inline-flex items-center">Public page</Link>
+              </>
+            ) : null
+          }
+          note={
+            guest ? (
+              <p className="mt-4 font-body text-[15px] text-on-surface-variant">
+                Saved in this browser only, card included.{' '}
+                <button onClick={() => openSignIn()} className="focus-ring underline underline-offset-4 hover:text-on-surface">
+                  Sign in
+                </button>{' '}
+                to keep them on your account.
+              </p>
+            ) : null
+          }
           onAdd={() => setAdding(true)}
           onChange={changeCard}
         />
@@ -156,40 +182,11 @@ export default function MyLists() {
       {adding && <AddPick lists={waiting} ideas={ideas} onPick={add} onClose={() => setAdding(false)} />}
       {incoming && <SwapPick incoming={incoming} lists={cards} onPick={swap} onClose={() => setIncoming(null)} />}
 
-      {/* Your lists */}
-      <header className="mt-16 flex flex-col gap-6 border-b border-outline-variant pb-8 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h2 className="font-display text-headline-lg-mobile sm:text-headline-lg">Your lists</h2>
-          <p className="mt-1 font-body text-[15px] text-on-surface-variant">
-            {guest ? (
-              <>
-                Saved in this browser only, card included.{' '}
-                <button onClick={() => openSignIn()} className="focus-ring underline underline-offset-4 hover:text-on-surface">
-                  Sign in
-                </button>{' '}
-                to keep them on your account.
-              </>
-            ) : (
-              'Everything you have ranked, in one place.'
-            )}
-          </p>
-        </div>
-        <dl className="grid grid-cols-4 gap-px overflow-hidden rounded border border-outline-variant bg-outline-variant">
-          {[
-            ['Lists', stats.lists],
-            ['Ranked', stats.ranked],
-            ['Duels', stats.duels],
-            ['Categories', stats.subs],
-          ].map(([k, v]) => (
-            <div key={k} className="bg-surface-container px-4 py-3 sm:px-6">
-              <dd className="font-display text-headline-md tabular-nums">{v}</dd>
-              <dt className="font-body text-[13px] text-on-surface-variant">{k}</dt>
-            </div>
-          ))}
-        </dl>
-      </header>
+      {user && handle ? <Tabs tab={tab} listsName="Your lists" /> : <h2 className="mt-14 border-b border-outline-variant pb-3 font-display text-headline-md">Your lists</h2>}
 
-      {!(ready && loaded) && mine.length === 0 ? (
+      {tab !== 'lists' ? (
+        <People handle={handle} kind={tab} mine />
+      ) : !(ready && loaded) && mine.length === 0 ? (
         <p className="mt-10 font-body text-xs text-on-surface-variant">Loading…</p>
       ) : mine.length === 0 ? (
         <div className="mt-10 rounded border border-dashed border-outline-variant p-10 text-center">
@@ -201,39 +198,8 @@ export default function MyLists() {
         </div>
       ) : (
         <>
-          {/* Your #1s */}
-          {champions.length > 0 && (
-            <section className="mt-10">
-              <h2 className="font-display text-headline-md">Your #1s</h2>
-              <div className="-mx-4 mt-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:px-0">
-                {champions.map(({ list, top }) => (
-                  <ListLink
-                    key={list.id}
-                    id={list.id}
-                    className="focus-ring group relative flex h-48 w-36 shrink-0 snap-start flex-col justify-end overflow-hidden rounded border border-outline-variant bg-surface-container p-3 hover:border-secondary-container"
-                  >
-                    <img
-                      src={entryImage(top)}
-                      onError={onImageError(top)}
-                      alt=""
-                      loading="lazy"
-                      className="img-muted absolute inset-0 h-full w-full object-cover"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" aria-hidden="true" />
-                    <div className="relative">
-                      <p className="font-ui text-sm font-bold leading-tight">{top.name}</p>
-                      <p className="mt-1 truncate font-body text-[13px] text-on-surface-variant">
-                        {list.title}
-                      </p>
-                    </div>
-                  </ListLink>
-                ))}
-              </div>
-            </section>
-          )}
-
           {/* Filters */}
-          <div className="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filter your lists">
+          <div className="mt-6 flex flex-wrap gap-2" role="group" aria-label="Filter your lists">
             {FILTERS.map(([id, label]) => (
               <button
                 key={id}
@@ -293,10 +259,19 @@ export default function MyLists() {
                   </button>
                 </h2>
                 {open && (
-                  <div id={`me-domain-${d.id}`} className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                    {group.map((l) => (
-                      <ListSummary key={l.id} list={l} accent={d.accent} ranking={rankingByCatalog.get(l.catalogId)} />
-                    ))}
+                  <div id={`me-domain-${d.id}`}>
+                    <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                      {group.slice(0, BIG).map((l, i) => (
+                        <ListSummary key={l.id} list={l} accent={d.accent} ranking={rankingByCatalog.get(l.catalogId)} className={i === BIG - 1 ? 'hidden lg:flex' : ''} />
+                      ))}
+                    </div>
+                    {group.length >= BIG && (
+                      <ul className="mt-3">
+                        {group.slice(BIG - 1).map((l, i) => (
+                          <ListRow key={l.id} list={l} accent={d.accent} className={i === 0 ? 'lg:hidden' : ''} />
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 )}
               </section>
@@ -322,7 +297,7 @@ export default function MyLists() {
   )
 }
 
-function ListSummary({ list, accent, ranking }) {
+function ListSummary({ list, accent, ranking, className = 'flex' }) {
   const ranked = rankedEntries(list.entries)
   const total = list.entries?.length ?? 0
   const top = ranked[0]
@@ -335,7 +310,7 @@ function ListSummary({ list, accent, ranking }) {
   return (
     <ListLink
       id={list.id}
-      className="focus-ring group flex flex-col overflow-hidden rounded border border-outline-variant bg-surface-container transition-colors hover:border-secondary-container"
+      className={`focus-ring group flex-col overflow-hidden rounded border border-outline-variant bg-surface-container transition-colors hover:border-secondary-container ${className || 'flex'}`}
     >
       <div className="relative h-28 overflow-hidden">
         {top ? (
@@ -400,6 +375,44 @@ function ListSummary({ list, accent, ranking }) {
         </div>
       </div>
     </ListLink>
+  )
+}
+
+// A list past the first few in its area: topic, top posters numbered, the
+// #1 and when. Phones show 3 posters, computers 5.
+function ListRow({ list, accent, className = '' }) {
+  const ranked = rankedEntries(list.entries)
+  const total = list.entries?.length ?? 0
+  const topic = list.catalogId ? getCatalog(list.catalogId)?.name ?? list.title : list.title
+  const status = ranked[0] ? `#1 ${ranked[0].name}` : 'Nothing ranked yet'
+  return (
+    <li className={className}>
+      <ListLink
+        id={list.id}
+        className="focus-ring group flex items-center gap-3 border-b border-outline-variant py-2.5 hover:bg-surface-container-low sm:grid sm:grid-cols-[minmax(0,14rem)_auto_minmax(0,1fr)_5.5rem] sm:gap-5"
+      >
+        <span className="order-2 min-w-0 flex-1 sm:order-none">
+          <span className="flex items-center gap-2">
+            <span className="truncate font-body text-[15px] font-semibold">{topic}</span>
+            {list.visibility === 'private' && <Badge>Private</Badge>}
+          </span>
+          <span className="block truncate font-display text-[15px] text-on-surface-variant sm:hidden">{status}</span>
+        </span>
+        <span className="order-1 flex shrink-0 gap-1 sm:order-none sm:gap-1.5" aria-hidden="true">
+          {ranked.slice(0, 5).map((e, i) => (
+            <span key={e.id || i} className={`relative w-8 sm:w-9 ${i > 2 ? 'hidden sm:block' : ''}`}>
+              <img src={entryImage(e)} onError={onImageError(e)} alt="" loading="lazy" className="img-muted aspect-[3/4] w-full rounded-sm object-cover" />
+              <span className="absolute bottom-0 left-0 bg-background px-1 font-mono text-[10px] font-bold" style={{ color: i === 0 ? accent : undefined }}>{i + 1}</span>
+            </span>
+          ))}
+        </span>
+        <span className="hidden min-w-0 truncate font-display text-lg sm:block">
+          {status}
+          {total > 0 && ranked.length < total && <span className="ml-2 font-body text-[13px] text-on-surface-variant">{ranked.length} of {total} ranked</span>}
+        </span>
+        <span className="order-3 shrink-0 text-right font-mono text-[12px] text-outline sm:order-none">{ago(list.updatedAt)}</span>
+      </ListLink>
+    </li>
   )
 }
 

@@ -1,7 +1,7 @@
-// The trading card: photos on the front, the same picks as a list on the back.
-// Side by side on a computer; on a phone the list sits under the card.
+// The trading card: photos on the front. On #/me the info column beside it
+// becomes the card's back while you edit.
 //
-// Edit turns the list into rows you can drag by the handle, move with arrows,
+// Edit shows rows you can drag by the handle, move with arrows,
 // or remove. The handle uses pointer events, so it works with a finger too.
 
 import { useRef, useState } from 'react'
@@ -12,54 +12,64 @@ import ListLink from './ListLink'
 import Icon from './Icon'
 import RankSplit from './RankSplit'
 
-export default function TradingCard({ name, cards, waiting, ideas, rankedCount, lists = [], profileTo, onAdd, onChange }) {
+// Big for a short handle, shrinking so a long one still fits on one line in
+// its column (29.375rem wide, or the screen on a phone).
+export function headingSize(handle) {
+  const k = ((handle.length + 1) * 0.62).toFixed(2)
+  return `min(4.5rem, calc(90vw / ${k}), calc(29.375rem / ${k}))`
+}
+
+// Your own card on #/me: the same look as your public page (card, @handle,
+// facts, what you rank), plus "Edit your card", which swaps the info column
+// for the card's cream back with rows to reorder, add or remove.
+export default function TradingCard({ name, title = name, cards, waiting, ideas, rankedCount, lists = [], facts = [], actions = null, note = null, onAdd, onChange }) {
   const [wantsEdit, setEditing] = useState(false)
   const editing = wantsEdit && cards.length > 0
   return (
     <section aria-label="Your card" className="me-stage">
       <CardFront name={name} cards={cards} waiting={waiting} ideas={ideas} onAdd={onAdd} />
-      <div className={`me-back ${editing ? 'is-editing' : ''}`}>
-        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <h1 className="font-display text-[2.1rem] font-bold leading-none tracking-[-0.04em] lg:text-[2.6rem]">This is me</h1>
-          <div className="flex gap-2">
-            {(cards.length >= CARD_START || editing) && (
+      {editing ? (
+        <div className="me-back is-editing">
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+            <h1 className="font-display text-[2.1rem] font-bold leading-none tracking-[-0.04em] lg:text-[2.6rem]">Your card</h1>
+            <div className="flex gap-2">
               <button type="button" onClick={onAdd} className="me-btn focus-ring">
                 {cards.length >= CARD_MAX ? 'Swap one' : 'Add'}
               </button>
-            )}
-            {cards.length > 0 && (
-              <button type="button" onClick={() => setEditing(!editing)} className="me-btn focus-ring">
-                {editing ? 'Done' : 'Edit'}
+              <button type="button" onClick={() => setEditing(false)} className="me-btn focus-ring">Done</button>
+            </div>
+          </div>
+          <Rows cards={cards} editing onChange={onChange} />
+          <p className="me-quiet mt-auto pt-4 text-[15px]">Removing a pick keeps its list.</p>
+        </div>
+      ) : (
+        <div className="flex w-[min(100%,29.375rem)] flex-col">
+          <h1 className="font-display font-bold leading-none tracking-[-0.03em] [overflow-wrap:anywhere]" style={{ fontSize: headingSize(title) }}>
+            {title}
+          </h1>
+          {facts.length > 0 && <p className="mt-3 font-body text-[17px] text-on-surface-variant">{facts.join(' · ')}</p>}
+          {cards.length === 0 && (
+            <p className="mt-3 max-w-sm font-body text-[15px] leading-relaxed text-on-surface-variant">
+              Put 4 to 8 of your #1s on your card: the picks that are most you.{' '}
+              {waiting > 0 ? 'Tap a spot to choose from what you have ranked.' : 'Tap a topic to rank it, and its winner can go here.'}
+            </p>
+          )}
+          <div className="mt-6 flex flex-wrap gap-2">
+            {(cards.length > 0 || waiting > 0) && (
+              <button type="button" onClick={() => (cards.length > 0 ? setEditing(true) : onAdd())} className="focus-ring btn-primary">
+                {cards.length > 0 ? 'Edit your card' : 'Fill your card'}
               </button>
             )}
+            {actions}
           </div>
+          {note}
+          {rankedCount > 0 && (
+            <div className="mt-8">
+              <RankSplit lists={lists} title="What you rank" />
+            </div>
+          )}
         </div>
-        {cards.length === 0 ? (
-          <p className="me-quiet mt-5 max-w-sm text-base leading-relaxed">
-            Put 4 to 8 of your #1s on your card: the picks that are most you.{' '}
-            {waiting > 0 ? 'Tap a spot to choose from what you have ranked.' : 'Tap a topic to rank it, and its winner can go here.'}
-          </p>
-        ) : (
-          <Rows cards={cards} editing={editing} onChange={onChange} />
-        )}
-        {cards.length > 0 && (
-          <p className="me-quiet mt-auto pt-4 text-[15px]">
-            {editing
-              ? 'Removing a pick keeps its list.'
-              : `Picked from ${rankedCount} ranked ${rankedCount === 1 ? 'list' : 'lists'}`}
-          </p>
-        )}
-        {!editing && rankedCount > 0 && (
-          <div className="mt-5">
-            <RankSplit lists={lists} title="What you rank" />
-            {profileTo && (
-              <Link to={profileTo} className="focus-ring mt-3 inline-flex min-h-11 items-center font-body text-[15px] font-semibold underline underline-offset-4 hover:no-underline">
-                See your public page &rarr;
-              </Link>
-            )}
-          </div>
-        )}
-      </div>
+      )}
     </section>
   )
 }
@@ -87,6 +97,8 @@ export function CardFront({ name, cards, waiting = 0, ideas = [], onAdd, readOnl
                 className={`absolute inset-0 h-full w-full object-cover ${top.imageUrl?.startsWith('img/') ? '' : 'object-[50%_20%]'}`}
               />
               <span className="me-shade" aria-hidden="true" />
+              {/* Which list it's the #1 of: on hover or focus, always on touch screens. */}
+              <span className="me-tag" aria-hidden="true">{topicLabel(l)}</span>
               <span className="sr-only">{topicLabel(l)}: </span>
               <span className={`me-name ${spots > 6 ? 'is-small' : ''}`}>{top.name}</span>
             </ListLink>
